@@ -36,7 +36,7 @@ To specify that a block of text should be parsed using RST, use the *rst* proces
 This is a reference to |a ticket|
 
 .. |a ticket| trac:: #42
-}}}</code></pre></td><td><p>This is a reference to <a href="http://trac.sasview.org/ticket/42">#42</a></p></td></tr></tbody></table>
+}}}</code></pre></td><td><p>This is a reference to <a href="/SasView/sasview/issues/270">SasView/sasview#270</a></p></td></tr></tbody></table>
 
 -   Trac allows an even easier way of creating [TracLinks](TracLinks) in RST, using the custom `      :trac:     ` role.
 
@@ -45,7 +45,7 @@ This is a reference to |a ticket|
 This is a reference to ticket `#12`:trac:
 
 To learn how to use Trac, see `TracGuide`:trac:
-}}}</code></pre></td><td><p>This is a reference to ticket <a href="http://trac.sasview.org/ticket/12">#12</a></p><p>To learn how to use Trac, see <a href="TracGuide">TracGuide</a></p></td></tr></tbody></table>
+}}}</code></pre></td><td><p>This is a reference to ticket <a href="/SasView/sasview/issues/241">SasView/sasview#241</a></p><p>To learn how to use Trac, see <a href="TracGuide">TracGuide</a></p></td></tr></tbody></table>
 
 > For a complete example of all uses of the `      :trac:     ` role, please see [WikiRestructuredTextLinks](WikiRestructuredTextLinks) .
 
@@ -119,7 +119,7 @@ RST TracLinks
 See also ticket `#42`:trac:.
 
 .. _webpage: http://docutils.sourceforge.net/rst.html
-}}}</code></pre></td><td><h1 id="foobar-header">FooBar Header</h1><p>reStructuredText is <strong>nice</strong> . It has its own <a href="http://docutils.sourceforge.net/rst.html">webpage</a> .</p><p>A table:</p><table><thead><tr class="header"><th>Inputs</th><th>Output</th></tr></thead><tbody><tr class="odd"><td>A</td><td>B</td></tr><tr class="even"><td>False</td><td>False</td></tr><tr class="odd"><td>True</td><td>False</td></tr><tr class="even"><td>False</td><td>True</td></tr><tr class="odd"><td>True</td><td>True</td></tr></tbody></table><h1 id="rst-traclinks">RST TracLinks</h1><p>See also ticket <a href="http://trac.sasview.org/ticket/42">#42</a> .</p></td></tr></tbody></table>
+}}}</code></pre></td><td><h1 id="foobar-header">FooBar Header</h1><p>reStructuredText is <strong>nice</strong> . It has its own <a href="http://docutils.sourceforge.net/rst.html">webpage</a> .</p><p>A table:</p><table><thead><tr class="header"><th>Inputs</th><th>Output</th></tr></thead><tbody><tr class="odd"><td>A</td><td>B</td></tr><tr class="even"><td>False</td><td>False</td></tr><tr class="odd"><td>True</td><td>False</td></tr><tr class="even"><td>False</td><td>True</td></tr><tr class="odd"><td>True</td><td>True</td></tr></tbody></table><h1 id="rst-traclinks">RST TracLinks</h1><p>See also ticket <a href="/SasView/sasview/issues/270">SasView/sasview#270</a> .</p></td></tr></tbody></table>
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 

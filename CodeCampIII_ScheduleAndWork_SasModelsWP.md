@@ -176,14 +176,14 @@ Work Plan/Tasks/Ideas
 
 ### Level 1
 
--   Python Polydispersity - Paul - [\#313](http://trac.sasview.org/ticket/313 "task: Python polydispersity (closed: wontfix)")
--   Default to GPU when using OpenCL - David - [\#314](http://trac.sasview.org/ticket/314 "defect: Default to GPU when using OpenCL (closed: fixed)")
--   Be able to set choice of device for OpenCL - David - [\#315](http://trac.sasview.org/ticket/315 "task: Be able to set choice of device for OpenCL (closed: fixed)")
--   Autogenerate sasmodel \"shims\" - Andrew - [\#316](http://trac.sasview.org/ticket/316 "defect: Autogenerate sasmodel "shims" (closed: wontfix)")
--   Packaging of sasmodels (build scripts etc) - Andrew - [\#317](http://trac.sasview.org/ticket/317 "defect: Packaging of sasmodels (build scripts etc) (closed: fixed)")
-    -   Integration of sasmodels documentation with [SasView?](CodeCampIII_ScheduleAndWork_SasView) - Peter? - [\#318](http://trac.sasview.org/ticket/318 "task: Integration of sasmodels documentation with SasView (closed: fixed)")
+-   Python Polydispersity - Paul - [SasView/sasview\#448](/SasView/sasview/issues/448)
+-   Default to GPU when using OpenCL - David - [SasView/sasview\#449](/SasView/sasview/issues/449)
+-   Be able to set choice of device for OpenCL - David - [SasView/sasview\#450](/SasView/sasview/issues/450)
+-   Autogenerate sasmodel \"shims\" - Andrew - [SasView/sasview\#451](/SasView/sasview/issues/451)
+-   Packaging of sasmodels (build scripts etc) - Andrew - [SasView/sasview\#452](/SasView/sasview/issues/452)
+    -   Integration of sasmodels documentation with [SasView/sasview\#453](/SasView/sasview/issues/453)
     -   Build scripts for sasmodels package
--   sasmodels unittest - Paul K? or Peter? - [\#319](http://trac.sasview.org/ticket/319 "task: sasmodels unit testing (closed: fixed)")
+-   sasmodels unittest - Paul K? or Peter? - [SasView/sasview\#454](/SasView/sasview/issues/454)
 
 ### Level 2
 

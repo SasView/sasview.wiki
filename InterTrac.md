@@ -61,7 +61,7 @@ Now, given the above configuration, one could create the following links:
     -   `        trac:wiki:InterTrac       ` [​trac:wiki:InterTrac](http://trac.edgewall.org/intertrac/wiki%3AInterTrac "wiki:InterTrac in Trac project trac")
     -   `        t:wiki:InterTrac       ` t:wiki:InterTrac
     -   Keys are case insensitive: `        T:wiki:InterTrac       ` T:wiki:InterTrac
--   to the ticket [\#234](http://trac.sasview.org/ticket/234 "enhancement: Add warning about using the dataset drop down on Batch page (closed: fixed)") :
+-   to the ticket [SasView/sasview\#382](/SasView/sasview/issues/382) :
     -   `        trac:ticket:234       ` [​trac:ticket:234](http://trac.edgewall.org/intertrac/ticket%3A234 "ticket:234 in Trac project trac")
     -   `        trac:#234       ` [​trac:\#234](http://trac.edgewall.org/intertrac/%23234 "#234 in Trac project trac")
     -   `        #T234       ` \#T234

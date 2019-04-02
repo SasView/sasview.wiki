@@ -42,7 +42,7 @@ Admin Activity
 ### 2016-07-03
 
 -   Updated postfix configuration to only listen on localhost. Had noticed lots of (blocked) attempts to send spam via danse.chem. Hopefully this will sort it out and not break delivery from services running here.
--   fixed ntpd failure on danse.chem.utk.edu see update to [\#274](http://trac.sasview.org/ticket/274 "defect: Problem with time sync on danse.chem (closed: fixed)")
+-   fixed ntpd failure on danse.chem.utk.edu see update to [SasView/sasview\#421](/SasView/sasview/issues/421)
 
 ### 2015-11-18
 
@@ -77,7 +77,7 @@ Admin Activity
 
 <!-- -->
 
--   Note that danse.chem seems to have a clock that is running fast and ntpd is not updating it. Needs looking at see ticket [\#274](http://trac.sasview.org/ticket/274 "defect: Problem with time sync on danse.chem (closed: fixed)")
+-   Note that danse.chem seems to have a clock that is running fast and ntpd is not updating it. Needs looking at see ticket [SasView/sasview\#421](/SasView/sasview/issues/421)
 
 ### 2014-10-30
 

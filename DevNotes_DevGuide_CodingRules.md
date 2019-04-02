@@ -169,7 +169,7 @@ GIT
 -   Have a self-explanatory commit message. \"Merged with master\" is not sufficient. It is a good practice to do a git log before pushing to master and check for the top message. git commit ---amend can be used to fix commit message if we are not satisfied with it.
 -   Reference ticket numbers in commit message.
 -   Using git branches is encouraged when developing new features or implementing significant changes. It is also a good habit to regularly merge you branch with master as well as push it Github (as a backup).
--   Name branches after a ticket number where appropriate, such as ticket-835 for ticket [\#835](http://trac.sasview.org/ticket/835 "defect: Fractal model not useable with dQ data due to being undefined for negative ... (closed: fixed)") .
+-   Name branches after a ticket number where appropriate, such as ticket-835 for ticket [SasView/sasview\#930](/SasView/sasview/issues/930) .
 -   When merging a branch with multiple commits use ---squash or interactively rebase before pushing to master.
 
 Code Reviews

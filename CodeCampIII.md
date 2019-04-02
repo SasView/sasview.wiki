@@ -21,15 +21,15 @@ Initial goals set for the Code Camp
     -   Major bugs fixed
     -   Some new models added?
     -   IF POSSIBLE
-        -   ticket [\#23](http://trac.sasview.org/ticket/23 "enhancement: Provide ability to submit bug report directly from SasView (accepted)") and [\#262](http://trac.sasview.org/ticket/262 "enhancement: Provide acknowledgement text from UI (closed: fixed)") addressed (acknowledgement and bug report in GUI)
-        -   Address tickets [\#239](http://trac.sasview.org/ticket/239 "defect: Need to verify UTK vs. Caltech License ownership (new)") and [\#240](http://trac.sasview.org/ticket/240 "defect: Fix License.txt (closed: fixed)") (licensing)
+        -   ticket [SasView/sasview\#410](/SasView/sasview/issues/410) addressed (acknowledgement and bug report in GUI)
+        -   Address tickets [SasView/sasview\#388](/SasView/sasview/issues/388) (licensing)
 -   Non Release based Goals:
-    -   Easy developer set up - Ticket [\#219](http://trac.sasview.org/ticket/219 "task: easy developer setup (closed: obsolete)")
-    -   Create first draft of priority roadmap (from Monday Discussion) ticket [\#300](http://trac.sasview.org/ticket/300 "task: Develop Roadmap Document For SasView development (closed: fixed)")
+    -   Easy developer set up - Ticket [SasView/sasview\#367](/SasView/sasview/issues/367)
+    -   Create first draft of priority roadmap (from Monday Discussion) ticket [SasView/sasview\#435](/SasView/sasview/issues/435)
     -   Report on code camp activities
     -   IF POSSIBLE
-        -   Unit testing working properly - ticket [\#301](http://trac.sasview.org/ticket/301 "defect: Unit testing infrastructure is broken (closed: fixed)")
-        -   Paper started - ticket [\#299](http://trac.sasview.org/ticket/299 "task: write SasView Paper (accepted)")
+        -   Unit testing working properly - ticket [SasView/sasview\#436](/SasView/sasview/issues/436)
+        -   Paper started - ticket [SasView/sasview\#434](/SasView/sasview/issues/434)
         -   Advances on other projects which could involve providing a design or a report on options etc.
 
 Participants
