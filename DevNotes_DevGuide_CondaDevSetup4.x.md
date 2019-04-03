@@ -88,6 +88,7 @@ You should be ready to run sasview. Go to sasview directory and run
 
 If, when the docs build, you get an error like this:
 
+```python
     Traceback (most recent call last):
       File "C:\Anaconda2x64\envs\sasview\lib\site-packages\Sphinx-1.4.8-py2.7.egg\sphinx\ext\autodoc.py", line 519, in import_object
         __import__(self.modname)
@@ -98,7 +99,7 @@ If, when the docs build, you get an error like this:
       File "C:\Anaconda2x64\envs\sasview\lib\site-packages\pkg_resources\__init__.py", line 867, in resolve
         raise DistributionNotFound(req, requirers)
     DistributionNotFound: The 'mock' distribution was not found and is required by matplotlib
-
+```
 Also install the dependencies *mock* and *nose* .
 
 Step 6 - try the new sasview 5 with qt gui
