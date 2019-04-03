@@ -152,6 +152,7 @@ Installed multiple copies of mailman using the script and instructions from [​
 
 Config for webserver
 
+```xml
     <VirtualHost *:80>
       DocumentRoot /var/www/lists.sasview.org
       ServerName lists.sasview.org
@@ -184,6 +185,7 @@ Config for webserver
     </Directory>
 
     </VirtualHost>
+```
 
 VERY IMPORTANT : Set a mailmain site password
 
