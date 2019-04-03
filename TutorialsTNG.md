@@ -4,7 +4,7 @@ SasView Tutorials: The Next Generation
 Background
 ----------
 
-We need to replace the dated and monolithic (SasView 2.x) Tutorial [​(here)](https://github.com/SasView/sasview/blob/master/sasview/media/Tutorial.pdf) that presently ships with SasView 4.x with new materials that are fresh, engaging, and modern.
+We need to replace the dated and monolithic (SasView 2.x) Tutorial [​(here)](https://github.com/SasView/sasview/raw/master/docs/sasview/Tutorial.pdf) that presently ships with SasView 4.x with new materials that are fresh, engaging, and modern.
 
 Several existing tickets relating to the provision of \'tutorials\' are now captured on this wiki page and the corresponding tickets closed:
 
