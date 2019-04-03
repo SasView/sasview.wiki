@@ -31,10 +31,10 @@ Once LibreOffice is installed on the Build Servers it will also be straightforwa
 
 The issue of \'tutorials\' has previously been raised on this Wiki at:
 
--   <http://trac.sasview.org/wiki/Documentation%20Work%20Package> (first created Jan 2015)
+-   [SasView Documentation](/SasView/sasview/issues?q=is%3Aopen+is%3Aissue+label%3A"SasView+Documentation") (first created Jan 2015)
 -   [Rework Proposal](Rework%20Proposal) (first created Mar 2016)
 
-Wojciech has also made some suggestions regarding frameworks and infrastructure for new tutorial material in [​this document](https://github.com/SasView/documents/blob/master/Development/Tutorials/DAM-SasViewtutorial-040417-1545-114.pdf)
+Wojciech has also made some suggestions regarding frameworks and infrastructure for new tutorial material in [​this document](https://github.com/SasView/documents/raw/master/Development/Tutorials/DAM-SasViewtutorial-040417-1545-114.pdf)
 
 The Bigger Picture
 ------------------
@@ -44,7 +44,7 @@ Any tutorials we produce will be *part* of a bigger portfolio of \'documentation
 -   the in-program **Help** (actually called \'Documentation\' in SasView itself) - this is invariably the first place any Sasview User looks for answers
 -   the **Tutorials** themselves
 -   the SasView [​Website](http://www.sasview.org) - which has a good FAQ page created from actual questions from Users & links to other resources
--   the SasView [​TRAC](http://trac.sasview.org) site - primarily for the Development Team, but a lot of content should be accessible to \'advanced\' Users
+-   the SasView [​GitHub Issues](/SasView/sasview/issues) site - primarily for the Development Team, but a lot of content should be accessible to \'advanced\' Users
 
 Whilst there will be some cross-over between these different strands they should *not* seek to duplicate material unnecessarily.
 
