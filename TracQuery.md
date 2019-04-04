@@ -95,103 +95,7 @@ Example:
 
 This is displayed as:
 
->  [\#69](/ticket/69 "Add orientation to 1D plots") 
-> :   Add orientation to 1D plots
->
->  [\#202](/ticket/202 "Fix auto build of sphinx documentation") 
-> :   Fix auto build of sphinx documentation
->
->  [\#207](/ticket/207 "Batch fitting does not display the correct data") 
-> :   Batch fitting does not display the correct data
->
->  [\#258](/ticket/258 "Windows installer problems when previous versions are not uninstalled") 
-> :   Windows installer problems when previous versions are not uninstalled
->
->  [\#343](/ticket/343 "SESANS data loader") 
-> :   SESANS data loader
->
->  [\#369](/ticket/369 "clean up ImageViewer interface") 
-> :   clean up ImageViewer interface
->
->  [\#380](/ticket/380 "Build number is still 1 in installer version") 
-> :   Build number is still 1 in installer version
->
->  [\#388](/ticket/388 "Need BUMPS usage documentation") 
-> :   Need BUMPS usage documentation
->
->  [\#403](/ticket/403 "Two "Fitting" menus") 
-> :   Two \"Fitting\" menus
->
->  [\#415](/ticket/415 "Save Project and Save Analysis don't open on double clicking") 
-> :   Save Project and Save Analysis don\'t open on double clicking
->
->  [\#537](/ticket/537 "Magnetic sld not implemented for python models") 
-> :   Magnetic sld not implemented for python models
->
->  [\#630](/ticket/630 "rev-parse problem when running from non-git/unitilized directory") 
-> :   rev-parse problem when running from non-git/unitilized directory
->
->  [\#655](/ticket/655 "Polydispersity array doesn't work") 
-> :   Polydispersity array doesn\'t work
->
->  [\#739](/ticket/739 "Load project issues") 
-> :   Load project issues
->
->  [\#748](/ticket/748 "plug-in model unit tests from python shell not always working?") 
-> :   plug-in model unit tests from python shell not always working?
->
->  [\#752](/ticket/752 ""compute" button still not working") 
-> :   \"compute\" button still not working
->
->  [\#755](/ticket/755 "S(q) models should not have scale and background parameters added") 
-> :   S(q) models should not have scale and background parameters added
->
->  [\#781](/ticket/781 "blank fit page when selecting old style plugin after reload") 
-> :   blank fit page when selecting old style plugin after reload
->
->  [\#831](/ticket/831 "only process ticket updates from checkin messages when merged to master") 
-> :   only process ticket updates from checkin messages when merged to master
->
->  [\#863](/ticket/863 "Load Plugin error") 
-> :   Load Plugin error
->
->  [\#899](/ticket/899 "Igor Reader q calculation") 
-> :   Igor Reader q calculation
->
->  [\#904](/ticket/904 "Separated P(Q) and S(Q) not updated when model changes") 
-> :   Separated P(Q) and S(Q) not updated when model changes
->
->  [\#944](/ticket/944 "non fitting or derived parameters in models") 
-> :   non fitting or derived parameters in models
->
->  [\#954](/ticket/954 "cross check dll/opencl/python polydispersity and orientation results") 
-> :   cross check dll/opencl/python polydispersity and orientation results
->
->  [\#964](/ticket/964 "use Si from cephes") 
-> :   use Si from cephes
->
->  [\#1101](/ticket/1101 "Batch results page not displaying polydispersity values") 
-> :   Batch results page not displaying polydispersity values
->
->  [\#1119](/ticket/1119 "external calls to sasmodels needing beta(Q)") 
-> :   external calls to sasmodels needing beta(Q)
->
->  [\#1127](/ticket/1127 "File Loader is not loading valid NXcanSAS") 
-> :   File Loader is not loading valid NXcanSAS
->
->  [\#1168](/ticket/1168 "Create a separate Teixeira Fractal Structure Factor") 
-> :   Create a separate Teixeira Fractal Structure Factor
->
->  [\#1181](/ticket/1181 "Add FitPage name to Graph Title") 
-> :   Add FitPage name to Graph Title
->
->  [\#1189](/ticket/1189 "some magnetic parameters need to be hidden for multiplicity models") 
-> :   some magnetic parameters need to be hidden for multiplicity models
->
->  [\#1260](/ticket/1260 "Provide enhanced plugin testing in GUI") 
-> :   Provide enhanced plugin testing in GUI
->
->  [\#1261](/ticket/1261 "Default parameters for RPA model are generating an invalid example plot") 
+>  [SasView/sasview\#1283](/SasView/sasview/issues/1283) 
 > :   Default parameters for RPA model are generating an invalid example plot
 
 Just like the [query: wiki links](TracQuery#UsingTracLinks) , the parameter of this macro expects a query string formatted according to the rules of the simple [ticket query language](TracQuery#QueryLanguage) . This also allows displaying the link and description of a single ticket:
@@ -208,7 +112,7 @@ A more compact representation without the ticket summaries is also available:
 
 This is displayed as:
 
-> [\#69](/ticket/69 "Add orientation to 1D plots") , [\#202](/ticket/202 "Fix auto build of sphinx documentation") , [\#207](/ticket/207 "Batch fitting does not display the correct data") , [\#258](/ticket/258 "Windows installer problems when previous versions are not uninstalled") , [\#343](/ticket/343 "SESANS data loader") , [\#369](/ticket/369 "clean up ImageViewer interface") , [\#380](/ticket/380 "Build number is still 1 in installer version") , [\#388](/ticket/388 "Need BUMPS usage documentation") , [\#403](/ticket/403 "Two "Fitting" menus") , [\#415](/ticket/415 "Save Project and Save Analysis don't open on double clicking") , [\#537](/ticket/537 "Magnetic sld not implemented for python models") , [\#630](/ticket/630 "rev-parse problem when running from non-git/unitilized directory") , [\#655](/ticket/655 "Polydispersity array doesn't work") , [\#739](/ticket/739 "Load project issues") , [\#748](/ticket/748 "plug-in model unit tests from python shell not always working?") , [\#752](/ticket/752 ""compute" button still not working") , [\#755](/ticket/755 "S(q) models should not have scale and background parameters added") , [\#781](/ticket/781 "blank fit page when selecting old style plugin after reload") , [\#831](/ticket/831 "only process ticket updates from checkin messages when merged to master") , [\#863](/ticket/863 "Load Plugin error") , [\#899](/ticket/899 "Igor Reader q calculation") , [\#904](/ticket/904 "Separated P(Q) and S(Q) not updated when model changes") , [\#944](/ticket/944 "non fitting or derived parameters in models") , [\#954](/ticket/954 "cross check dll/opencl/python polydispersity and orientation results") , [\#964](/ticket/964 "use Si from cephes") , [\#1101](/ticket/1101 "Batch results page not displaying polydispersity values") , [\#1119](/ticket/1119 "external calls to sasmodels needing beta(Q)") , [\#1127](/ticket/1127 "File Loader is not loading valid NXcanSAS") , [\#1168](/ticket/1168 "Create a separate Teixeira Fractal Structure Factor") , [\#1181](/ticket/1181 "Add FitPage name to Graph Title") , [\#1189](/ticket/1189 "some magnetic parameters need to be hidden for multiplicity models") , [\#1260](/ticket/1260 "Provide enhanced plugin testing in GUI") , [\#1261](/ticket/1261 "Default parameters for RPA model are generating an invalid example plot")
+> [SasView/sasview\#1283](/SasView/sasview/issues/1283)
 
 Finally, if you wish to receive only the number of defects that match the query, use the `    ` count `    ` parameter.
 
@@ -233,9 +137,9 @@ Results (1 - 3 of 780)
 
 | [Ticket](http://trac.sasview.org/query?status=closed&max=3&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)") | [Resolution](http://trac.sasview.org/query?status=closed&max=3&col=id&col=resolution&col=summary&col=owner&col=reporter&order=resolution "Sort by Resolution (ascending)") | [Summary](http://trac.sasview.org/query?status=closed&max=3&col=id&col=resolution&col=summary&col=owner&col=reporter&order=summary "Sort by Summary (ascending)") | [Owner](http://trac.sasview.org/query?status=closed&max=3&col=id&col=resolution&col=summary&col=owner&col=reporter&order=owner "Sort by Owner (ascending)") | [Reporter](http://trac.sasview.org/query?status=closed&max=3&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)") |
 |------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [\#1262](/ticket/1262 "View ticket")                                                                                                                       | fixed                                                                                                                                                                      | [Recreate missing mailing list archives from personal mailbox](/ticket/1262 "View ticket")                                                                        | ajj                                                                                                                                                         | ajj                                                                                                                                                                  |
-| [\#1261](/ticket/1261 "View ticket")                                                                                                                       | duplicate                                                                                                                                                                  | [Default parameters for RPA model are generating an invalid example plot](/ticket/1261 "View ticket")                                                             |                                                                                                                                                             | smk78                                                                                                                                                                |
-| [\#1260](/ticket/1260 "View ticket")                                                                                                                       | duplicate                                                                                                                                                                  | [Provide enhanced plugin testing in GUI](/ticket/1260 "View ticket")                                                                                              |                                                                                                                                                             | smk78                                                                                                                                                                |
+| [SasView/sasview\#1284](/SasView/sasview/issues/1284)                                                                                                      | fixed                                                                                                                                                                      | [Recreate missing mailing list archives from personal mailbox](/SasView/sasview/issues/1284)                                                                      | ajj                                                                                                                                                         | ajj                                                                                                                                                                  |
+| [SasView/sasview\#1283](/SasView/sasview/issues/1283)                                                                                                      | duplicate                                                                                                                                                                  | [Default parameters for RPA model are generating an invalid example plot](/SasView/sasview/issues/1283)                                                           |                                                                                                                                                             | smk78                                                                                                                                                                |
+| [SasView/sasview\#1282](/SasView/sasview/issues/1282)                                                                                                      | duplicate                                                                                                                                                                  | [Provide enhanced plugin testing in GUI](/SasView/sasview/issues/1282)                                                                                            |                                                                                                                                                             | smk78                                                                                                                                                                |
 
 1 [2](http://trac.sasview.org/query?status=closed&max=3&page=2&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Page 2") [3](http://trac.sasview.org/query?status=closed&max=3&page=3&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Page 3") [4](http://trac.sasview.org/query?status=closed&max=3&page=4&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Page 4") [5](http://trac.sasview.org/query?status=closed&max=3&page=5&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Page 5") [6](http://trac.sasview.org/query?status=closed&max=3&page=6&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Page 6") [7](http://trac.sasview.org/query?status=closed&max=3&page=7&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Page 7") [8](http://trac.sasview.org/query?status=closed&max=3&page=8&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Page 8") [9](http://trac.sasview.org/query?status=closed&max=3&page=9&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Page 9") [10](http://trac.sasview.org/query?status=closed&max=3&page=10&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Page 10") [11](http://trac.sasview.org/query?status=closed&max=3&page=11&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Page 11") [→](/query?status=closed&max=3&page=2&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Next Page")
 
@@ -252,7 +156,7 @@ Results (1 - 3 of 780)
 
 1 [2](http://trac.sasview.org/query?status=closed&max=3&page=2&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 2") [3](http://trac.sasview.org/query?status=closed&max=3&page=3&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 3") [4](http://trac.sasview.org/query?status=closed&max=3&page=4&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 4") [5](http://trac.sasview.org/query?status=closed&max=3&page=5&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 5") [6](http://trac.sasview.org/query?status=closed&max=3&page=6&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 6") [7](http://trac.sasview.org/query?status=closed&max=3&page=7&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 7") [8](http://trac.sasview.org/query?status=closed&max=3&page=8&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 8") [9](http://trac.sasview.org/query?status=closed&max=3&page=9&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 9") [10](http://trac.sasview.org/query?status=closed&max=3&page=10&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 10") [11](http://trac.sasview.org/query?status=closed&max=3&page=11&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 11") [→](/query?status=closed&max=3&page=2&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Next Page")
 
-<table><colgroup><col style="width: 20%" /><col style="width: 20%" /><col style="width: 20%" /><col style="width: 20%" /><col style="width: 20%" /></colgroup><thead><tr class="header"><th><a href="http://trac.sasview.org/query?status=closed&amp;max=3&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=id&amp;row=description" title="Sort by Ticket (ascending)">Ticket</a></th><th><a href="http://trac.sasview.org/query?status=closed&amp;max=3&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=resolution&amp;row=description" title="Sort by Resolution (ascending)">Resolution</a></th><th><a href="http://trac.sasview.org/query?status=closed&amp;max=3&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=summary&amp;row=description" title="Sort by Summary (ascending)">Summary</a></th><th><a href="http://trac.sasview.org/query?status=closed&amp;max=3&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=owner&amp;row=description" title="Sort by Owner (ascending)">Owner</a></th><th><a href="http://trac.sasview.org/query?status=closed&amp;max=3&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=reporter&amp;row=description" title="Sort by Reporter (ascending)">Reporter</a></th></tr></thead><tbody><tr class="odd"><td><a href="/ticket/1262" title="View ticket">#1262</a></td><td>fixed</td><td><a href="/ticket/1262" title="View ticket">Recreate missing mailing list archives from personal mailbox</a></td><td>ajj</td><td>ajj</td></tr><tr class="even"><td>Description</td><td><p>Mail archives haven't been working since 2017. In order to recreate them, need to search/process personal mailbox to get all the messages into mbox format to then be uploaded and run through the mailman archiver.</p></td><td></td><td></td><td></td></tr><tr class="odd"><td><a href="/ticket/1261" title="View ticket">#1261</a></td><td>duplicate</td><td><a href="/ticket/1261" title="View ticket">Default parameters for RPA model are generating an invalid example plot</a></td><td></td><td>smk78</td></tr><tr class="even"><td>Description</td><td><p>The default parameters for the RPA model are generating an invalid example 1D plot in the model documentation.</p></td><td></td><td></td><td></td></tr><tr class="odd"><td><a href="/ticket/1260" title="View ticket">#1260</a></td><td>duplicate</td><td><a href="/ticket/1260" title="View ticket">Provide enhanced plugin testing in GUI</a></td><td></td><td>smk78</td></tr><tr class="even"><td>Description</td><td><p>Carried forward from <a href="/SasView/sasview/issues/799">SasView/sasview#799</a> :</p><p>The run_one() and compare.main() functions are currently only implemented in the developer version of SasView.</p><p>They could be implemented in the release version and provided as menu bar options (eg, &quot;Compare&quot;, &quot;Compare Random&quot; and &quot;Show Help&quot;) to augment the complicated command line usage described in the docs.</p></td><td></td><td></td><td></td></tr></tbody></table>
+<table><colgroup><col style="width: 20%" /><col style="width: 20%" /><col style="width: 20%" /><col style="width: 20%" /><col style="width: 20%" /></colgroup><thead><tr class="header"><th><a href="http://trac.sasview.org/query?status=closed&amp;max=3&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=id&amp;row=description" title="Sort by Ticket (ascending)">Ticket</a></th><th><a href="http://trac.sasview.org/query?status=closed&amp;max=3&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=resolution&amp;row=description" title="Sort by Resolution (ascending)">Resolution</a></th><th><a href="http://trac.sasview.org/query?status=closed&amp;max=3&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=summary&amp;row=description" title="Sort by Summary (ascending)">Summary</a></th><th><a href="http://trac.sasview.org/query?status=closed&amp;max=3&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=owner&amp;row=description" title="Sort by Owner (ascending)">Owner</a></th><th><a href="http://trac.sasview.org/query?status=closed&amp;max=3&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=reporter&amp;row=description" title="Sort by Reporter (ascending)">Reporter</a></th></tr></thead><tbody><tr class="odd"><td><a href="/SasView/sasview/issues/1284">SasView/sasview#1284</a></td><td>fixed</td><td><a href="/SasView/sasview/issues/1284">Recreate missing mailing list archives from personal mailbox</a></td><td>ajj</td><td>ajj</td></tr><tr class="even"><td>Description</td><td><p>Mail archives haven't been working since 2017. In order to recreate them, need to search/process personal mailbox to get all the messages into mbox format to then be uploaded and run through the mailman archiver.</p></td><td></td><td></td><td></td></tr><tr class="odd"><td><a href="/SasView/sasview/issues/1283">SasView/sasview#1283</a></td><td>duplicate</td><td><a href="/SasView/sasview/issues/1283">Default parameters for RPA model are generating an invalid example plot</a></td><td></td><td>smk78</td></tr><tr class="even"><td>Description</td><td><p>The default parameters for the RPA model are generating an invalid example 1D plot in the model documentation.</p></td><td></td><td></td><td></td></tr><tr class="odd"><td><a href="/SasView/sasview/issues/1282">SasView/sasview#1282</a></td><td>duplicate</td><td><a href="/SasView/sasview/issues/1282">Provide enhanced plugin testing in GUI</a></td><td></td><td>smk78</td></tr><tr class="even"><td>Description</td><td><p>Carried forward from <a href="/SasView/sasview/issues/799">SasView/sasview#799</a> :</p><p>The run_one() and compare.main() functions are currently only implemented in the developer version of SasView.</p><p>They could be implemented in the release version and provided as menu bar options (eg, &quot;Compare&quot;, &quot;Compare Random&quot; and &quot;Show Help&quot;) to augment the complicated command line usage described in the docs.</p></td><td></td><td></td><td></td></tr></tbody></table>
 
 1 [2](http://trac.sasview.org/query?status=closed&max=3&page=2&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 2") [3](http://trac.sasview.org/query?status=closed&max=3&page=3&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 3") [4](http://trac.sasview.org/query?status=closed&max=3&page=4&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 4") [5](http://trac.sasview.org/query?status=closed&max=3&page=5&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 5") [6](http://trac.sasview.org/query?status=closed&max=3&page=6&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 6") [7](http://trac.sasview.org/query?status=closed&max=3&page=7&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 7") [8](http://trac.sasview.org/query?status=closed&max=3&page=8&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 8") [9](http://trac.sasview.org/query?status=closed&max=3&page=9&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 9") [10](http://trac.sasview.org/query?status=closed&max=3&page=10&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 10") [11](http://trac.sasview.org/query?status=closed&max=3&page=11&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 11") [→](/query?status=closed&max=3&page=2&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Next Page")
 
