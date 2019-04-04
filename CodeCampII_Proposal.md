@@ -7,7 +7,7 @@ SasView Code Camp-II Planning
 
 **Where**
 
-Code Camp-II will be held at the ​Rutherford Appleton Laboratory (RAL), UK, home to ​ISIS & the ​Diamond Light Source .
+Code Camp-II will be held at the [​Rutherford Appleton Laboratory](http://www.stfc.ac.uk/2489.aspx) (RAL), UK, home to [​ISIS](http://www.isis.stfc.ac.uk/) & the [​Diamond Light Source](http://www.diamond.ac.uk/) .
 
 \
 
@@ -21,15 +21,15 @@ It is planned that there will be a \'meet-and-greet\' over dinner on the evening
 
 **Getting to/from RAL**
 
-The nearest international airport is London Heathrow ( ​LHR ). Journey time by car or taxi (latter is \~£120 one way) is approximately 50 min.
+The nearest international airport is London Heathrow ( [​LHR](http://www.heathrowairport.com/) ). Journey time by car or taxi (latter is \~£120 one way) is approximately 50 min.
 
-The nearest railway station is Didcot Parkway (DID) on the mainline from London Paddington (PAD), about 15 min from Reading (RDG). Journey time to Didcot from Paddington is approximately 45 min. For service information see the ​National Rail website.
+The nearest railway station is Didcot Parkway (DID) on the mainline from London Paddington (PAD), about 15 min from Reading (RDG). Journey time to Didcot from Paddington is approximately 45 min. For service information see the [​National Rail](http://www.nationalrail.co.uk/) website.
 
-Paddington is connected to Heathrow by the ​Heathrow Express rail service.
+Paddington is connected to Heathrow by the [​Heathrow Express](https://www.heathrowexpress.com/) rail service.
 
-Reading is connected to Heathrow by the ​Rail Air coach service.
+Reading is connected to Heathrow by the [​Rail Air](http://www.railair.com/) coach service.
 
-Taxis between Didcot at RAL cost \~£12, or there is a bus service (service numbers ​32/X1/X32 ). Get off at the Harwell Campus Bus Station.
+Taxis between Didcot at RAL cost \~£12, or there is a bus service (service numbers [​32/X1/X32](http://www.thames-travel.co.uk/timetables-fares/oxfordshire-and-reading/x32/) ). Get off at the Harwell Campus Bus Station.
 
 \
 
@@ -37,21 +37,21 @@ Taxis between Didcot at RAL cost \~£12, or there is a bus service (service numb
 
 There are a number of taxi companies in the Didcot/RAL area, and several do airport transfers. To assist you, here is a list taken from Google (in the order the search engine returned them; no particular endorsement is implied):
 
-Pryors Taxis ​www.pryors.co.uk 01235 812345
+Pryors Taxis [​www.pryors.co.uk](http://www.pryors.co.uk) 01235 812345
 
-Star Cars Of Didcot ​www.taxi-didcot.co.uk 07702 800999
+Star Cars Of Didcot [​www.taxi-didcot.co.uk](http://www.taxi-didcot.co.uk) 07702 800999
 
-Go Green Taxis Ltd ​www.gogreentaxisltd.co.uk 01235 811100
+Go Green Taxis Ltd [​www.gogreentaxisltd.co.uk](http://www.gogreentaxisltd.co.uk) 01235 811100
 
-Harold\'s Cars ​www.haroldstaxis.co.uk 01235 512345
+Harold\'s Cars [​www.haroldstaxis.co.uk](http://www.haroldstaxis.co.uk) 01235 512345
 
 Huggies Taxis Didcot 07837 457730
 
-Freedom Taxi Services ​www.freedomtaxiservices.co.uk 07739 814181
+Freedom Taxi Services [​www.freedomtaxiservices.co.uk](http://www.freedomtaxiservices.co.uk) 07739 814181
 
 Bobs Of Didcot 01235 512121
 
-HF Driving Service ​www.didcottaxi.co.uk 01235 470 016
+HF Driving Service [​www.didcottaxi.co.uk](http://www.didcottaxi.co.uk) 01235 470 016
 
 \
 
@@ -65,7 +65,7 @@ HF Driving Service ​www.didcottaxi.co.uk 01235 470 016
 
 **Local Organiser**
 
-​Dr Stephen King
+[​Dr Stephen King](http://www.isis.stfc.ac.uk/People/stephen_king5779.html)
 
 \
 
@@ -79,7 +79,7 @@ There is no registration fee for the Camp. Participants will be responsible for 
 
 **All external (non-STFC/non-Diamond/non-RC\@H) participants will need to be pre-registered by the Local Organiser in order to get a Site Pass and wireless network access.** Please email the Local Organiser your arrival and departure dates.
 
-A Site Pass is not necessary to access the Visitor Guesthouse , but is necessary to access the RAL Restaurant!
+A Site Pass is not necessary to access the Visitor [Guesthouse](CodeCampII_Proposal#anchor1) , but is necessary to access the RAL Restaurant!
 
 **The registration deadline is March 1 2014.**
 
@@ -89,13 +89,13 @@ A Site Pass is not necessary to access the Visitor Guesthouse , but is necessary
 
 **Accommodation**
 
-There is only limited accommodation in the immediate vicinity of RAL and so if participants *do not* wish to commute each day they are strongly encouraged to use the RAL Visitor Guesthouse, ​\'Ridgeway House\' . **Please note: Ridgeway is now fully booked (17 Dec).**
+There is only limited accommodation in the immediate vicinity of RAL and so if participants *do not* wish to commute each day they are strongly encouraged to use the RAL Visitor Guesthouse, [​\'Ridgeway House\'](http://www.stfc.ac.uk/1442.aspx) . **Please note: Ridgeway is now fully booked (17 Dec).**
 
-The suggested alternative accommodation is at the ​\'Premier Inn\' (a chain motel) at the Milton Interchange, Milton, Nr Didcot, Oxon OX14 4TX. This is 4 miles from RAL and 2 miles from the centre of Didcot (but does have its own 'pub'/restaurant -- and even a ​MacDonalds next door for our North American participants!).
+The suggested alternative accommodation is at the [​\'Premier Inn\'](http://www.premierinn.com/en/checkHotel/DIDAPP/oxford-south-didcot) (a chain motel) at the Milton Interchange, Milton, Nr Didcot, Oxon OX14 4TX. This is 4 miles from RAL and 2 miles from the centre of Didcot (but does have its own 'pub'/restaurant -- and even a [​MacDonalds](http://www.mcdonalds.co.uk/ukhome/Restaurants/restaurant_locator.html) next door for our North American participants!).
 
-At least one participant has chosen to stay at the ​Four Pillars Hotel in Abingdon. This is 8 miles from RAL and 1 mile from the centre of Abingdon. This option really requires a hire car (there is a bus but the journey is \~1 hour). *NOTE: There is also a Four Pillars Hotel in Oxford; you DO NOT want that one* !
+At least one participant has chosen to stay at the [​Four Pillars Hotel](http://oxford-abingdon-hotel.four-pillars.co.uk/) in Abingdon. This is 8 miles from RAL and 1 mile from the centre of Abingdon. This option really requires a hire car (there is a bus but the journey is \~1 hour). *NOTE: There is also a Four Pillars Hotel in Oxford; you DO NOT want that one* !
 
-If you do not mind sharing an apartment (with separate bedrooms!) with another participant you might consider the ​Chilton Apartments . The village of Chilton is 1 mile from RAL and you could easily walk in. If this option interests you, talk to Paul Butler. *NOTE: There are no shops/stores in Chilton, but there is a pub* !
+If you do not mind sharing an apartment (with separate bedrooms!) with another participant you might consider the [​Chilton Apartments](http://www.chiltonapartments.co.uk/) . The village of Chilton is 1 mile from RAL and you could easily walk in. If this option interests you, talk to Paul Butler. *NOTE: There are no shops/stores in Chilton, but there is a pub* !
 
 \
 

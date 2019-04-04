@@ -13,7 +13,7 @@ Current Issues
 Step 1 - Install Anaconda
 -------------------------
 
-Download the latest Windows **32-Bit** Python **2.7** Installer from ​http://continuum.io/downloads and run it.
+Download the latest Windows **32-Bit** Python **2.7** Installer from [​http://continuum.io/downloads](http://continuum.io/downloads) and run it.
 
 -   The recommended destination folder is as good as any. If you deviate from this then it\'s probably worthwhile to make sure the path is short and contains no spaces.
 
@@ -64,7 +64,7 @@ Step 3 - Install Git (or optionally stay with SVN)
 
 ### Git
 
-Download: ​http://git-scm.com/download/win
+Download: [​http://git-scm.com/download/win](http://git-scm.com/download/win)
 
 When installing, it may be worthwhile to make sure \"Use Git from the Windows Command Prompt\" is selected, rather than \"Use Git from Bash only\". This way you can use git from the same command line as you will use Anaconda.
 
@@ -75,7 +75,7 @@ Set up your credentials:
 
 ### SVN
 
-Download: ​http://sourceforge.net/projects/win32svn/files/latest/download
+Download: [​http://sourceforge.net/projects/win32svn/files/latest/download](http://sourceforge.net/projects/win32svn/files/latest/download)
 
 Step 4 - Download the SasView and SasModels Source Code
 -------------------------------------------------------
@@ -119,7 +119,7 @@ Hopefully, the first python installation in the list is the recently-installed A
 
 <!-- -->
 
-1.  Reorder your PATH/Path environment variables so that the Anaconda installation of Python appears BEFORE all the others. Environment variables can be modified by pressing the windows key, typing \"edit the system environment variables\" and hitting Enter. The built-in Windows way of doing this is not very nice. An easier way to edit environment variables is by installing ​RapidEE .
+1.  Reorder your PATH/Path environment variables so that the Anaconda installation of Python appears BEFORE all the others. Environment variables can be modified by pressing the windows key, typing \"edit the system environment variables\" and hitting Enter. The built-in Windows way of doing this is not very nice. An easier way to edit environment variables is by installing [​RapidEE](http://www.rapidee.com/en/download) .
 
 Some things to consider:
 
@@ -167,4 +167,4 @@ You should then be able to run SasView "in-place" from the code, using:
 Step 10 - Building the Help Docs
 --------------------------------
 
-The process for building the help docs has been steadily evolving. The latest instructions might be found here
+The process for building the help docs has been steadily evolving. The latest instructions might be found [here](DevNotes_DevGuide_BuildDocs)

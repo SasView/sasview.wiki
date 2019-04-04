@@ -13,7 +13,7 @@ The new `     [mainnav]    ` and `     [metanav]    ` configuration sections can
 
 In the following example, we rename the link to the Wiki start \"Home\", and make the \"View Tickets\" entry link to a specific report. The second example (below) also hides the \"Help/Guide\" link.
 
-Relevant excerpt from the TracIni :
+Relevant excerpt from the [TracIni](TracIni) :
 
     [mainnav]
     wiki.label = Home
@@ -50,12 +50,12 @@ The `     mainnav    ` and `     metanav    ` options in the `     [trac]    ` c
 
 In the following example, we change the order to prioritise the ticket related items further left.
 
-Relevant excerpt from the TracIni :
+Relevant excerpt from the [TracIni](TracIni) :
 
     [trac]
     mainnav = wiki,tickets,newticket,timeline,roadmap,browser,search,admin
 
-The default order and item names can be viewed in the trac section of TracIni .
+The default order and item names can be viewed in the [trac section of TracIni](http://trac.sasview.org/wiki/TracIni#trac-section) .
 
 ### Context Navigation
 
@@ -63,4 +63,4 @@ Note that it is still not possible to customize the **contextual navigation bar*
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-See also: TracInterfaceCustomization , and the ​TracHacks:NavAddPlugin or ​TracHacks:MenusPlugin (still needed for adding entries)
+See also: [TracInterfaceCustomization](TracInterfaceCustomization) , and the [​TracHacks:NavAddPlugin](http://trac-hacks.org/wiki/NavAddPlugin) or [​TracHacks:MenusPlugin](http://trac-hacks.org/wiki/MenusPlugin) (still needed for adding entries)

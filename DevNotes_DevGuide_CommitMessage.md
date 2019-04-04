@@ -21,4 +21,4 @@ To refer to issues in commit messages simply type the issue ref. In order to hav
 
 **NOTE2** : to reference an issue within the current repository \[issueno\] is just \#issueno. To reference an issue in another repository however \[issueno\] is username/repository\#issueno. for example to reference a sasview issue from a sasview commit use `     #10    ` . To reference a sasmodels issue in a sasview commit use `     SasView/sasmodels#10    `
 
-The full documentation is available on github: ​​ ​https://help.github.com/en/articles/closing-issues-using-keywords
+The full documentation is available on github: ​​ [​https://help.github.com/en/articles/closing-issues-using-keywords](https://help.github.com/en/articles/closing-issues-using-keywords)

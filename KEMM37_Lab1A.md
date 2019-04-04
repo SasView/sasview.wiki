@@ -1,15 +1,15 @@
 Exercise 9 - SANS Data Analysis using SasView
 =============================================
 
-| **Table of Contents**            |
-|----------------------------------|
-| Introduction                     |
-| 1\. Familiarisation with SasView |
-| 2\. Exploring geometrical models |
-| 2.1 Spheres                      |
-| 2.2 Cylinders                    |
-| 2.3 Polydispersity               |
-| 2.4 Resolution                   |
+| **Table of Contents**                                    |
+|----------------------------------------------------------|
+| [Introduction](KEMM37_Lab1A#intro)                       |
+| [1. Familiarisation with SasView](KEMM37_Lab1A#section1) |
+| [2. Exploring geometrical models](KEMM37_Lab1A#section2) |
+| [2.1 Spheres](KEMM37_Lab1A#section21)                    |
+| [2.2 Cylinders](KEMM37_Lab1A#section22)                  |
+| [2.3 Polydispersity](KEMM37_Lab1A#section23)             |
+| [2.4 Resolution](KEMM37_Lab1A#section24)                 |
 
 Introduction
 ------------
@@ -18,24 +18,24 @@ This exercise will introduce you to analysing SANS data using geometrical models
 
 This first exercise is divided into 2 sections:
 
-1.  Familiarisation with SasView
-2.  Exploring geometrical models
+1.  [Familiarisation with SasView](KEMM37_Lab1A#section1)
+2.  [Exploring geometrical models](KEMM37_Lab1A#section2)
 
-Before beginning the exercise, you must first ensure that SasView is installed. If you have not done so already, follow these installation instructions .
+Before beginning the exercise, you must first ensure that SasView is installed. If you have not done so already, follow [these installation instructions](KEMM37_InstallSasView) .
 
 Tasks you should perform are shown thus:
 
-**TASK 0:** Install SasView. Installation instructions can be found here: KEMM37/InstallSasView
+**TASK 0:** Install SasView. Installation instructions can be found here: [KEMM37/InstallSasView](KEMM37_InstallSasView)
 
 1. Familiarisation with SasView
 -------------------------------
 
 **TASK 1:** Start SasView. The application should open and look something like the images below.
 
-|                         |                             |
-|-------------------------|-----------------------------|
-|                         |                             |
-| SasView 4.1.2 on Mac OS | SasView 4.1.2 on Windows 10 |
+|                                                                                                                      |                                                                                                                      |
+|----------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------|
+| [![](attachments/KEMM37_Lab1A_kemm37_sasviewmac.png){width="500px"}](attachments/KEMM37_Lab1A_kemm37_sasviewmac.png) | [![](attachments/KEMM37_Lab1A_kemm37_sasviewwin.png){width="500px"}](attachments/KEMM37_Lab1A_kemm37_sasviewwin.png) |
+| SasView 4.1.2 on Mac OS                                                                                              | SasView 4.1.2 on Windows 10                                                                                          |
 
 The SasView user interface contains 4 main areas:
 
@@ -52,7 +52,7 @@ The SasView user interface contains 4 main areas:
 -   The plot windows (which appear when something is plotted)
 -   The menus, toolbar, and status area.
 
-The capabilities of SasView are described in more detail in the ​application documentation with links to the relevant parts of the documentation available as \"Help\" buttons in each part of the GUI.
+The capabilities of SasView are described in more detail in the [​application documentation](http://www.sasview.org/docs/user/user.html) with links to the relevant parts of the documentation available as \"Help\" buttons in each part of the GUI.
 
 **TASK 2:** Briefly familiarise yourself with SasView panels, menus and documentation. Try changing to different analysis tools.
 
@@ -72,6 +72,8 @@ Before starting this part of the exercise, you should have a clean SasView insta
 In the Fit Panel, there should be a single tab labelled \"Fitpage1\". In that tab, choose the model category \"Sphere\" and the model \"sphere\".
 
 The fit panel and a plot panel that appears should look like the following:
+
+[![](attachments/KEMM37_Lab1A_kemm37_fitpage1_1.png){width="500px"}](attachments/KEMM37_Lab1A_kemm37_fitpage1_1.png) [![](attachments/KEMM37_Lab1A_kemm37_sphere.png){width="500px"}](attachments/KEMM37_Lab1A_kemm37_sphere.png)
 
 **TASK 5:** Change the parameters and note the changes in the scattering pattern.
 
@@ -102,6 +104,8 @@ From the \"Fitting\" menu, select \"New Fit Page\".
 In the Fit panel, a new tab labelled \"Fitpage2\" should appear. In that tab, choose the model category \"Cylinder\" and the model \"cylinder\".
 
 The fit panel and a plot panel that appears should look like the following:
+
+[![](attachments/KEMM37_Lab1A_kemm37_fitpage2_1.png){width="500px"}](attachments/KEMM37_Lab1A_kemm37_fitpage2_1.png) [![](attachments/KEMM37_Lab1A_kemm37_cylinder.png){width="500px"}](attachments/KEMM37_Lab1A_kemm37_cylinder.png)
 
 **TASK 7:** Change the parameters and note the changes in the scattering pattern.
 
@@ -169,4 +173,4 @@ What effect does this have on the scattering curve?
 What\'s Next?
 -------------
 
-You can now move on to the second lab session looking at fitting of data : Lab 1B Data Fitting
+You can now move on to the second lab session looking at fitting of data : [Lab 1B Data Fitting](KEMM37_Lab1B)

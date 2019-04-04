@@ -1,7 +1,7 @@
 Installing Trac as CGI
 ======================
 
-> *Please note that using Trac via CGI is the slowest deployment method available. It is slower than mod\_python , FastCGI and even ​IIS/AJP on Windows.*
+> *Please note that using Trac via CGI is the slowest deployment method available. It is slower than [mod\_python](TracModPython) , [FastCGI](TracFastCgi) and even [​IIS/AJP](http://trac.edgewall.org/intertrac/TracOnWindowsIisAjp "TracOnWindowsIisAjp in Trac project trac") on Windows.*
 
 CGI script is the entrypoint that web-server calls when a web-request to an application is made. To generate the `     trac.cgi    ` script run:
 
@@ -12,7 +12,7 @@ CGI script is the entrypoint that web-server calls when a web-request to an appl
 Apache web-server configuration
 -------------------------------
 
-In ​Apache there are two ways to run Trac as CGI:
+In [​Apache](http://httpd.apache.org/) there are two ways to run Trac as CGI:
 
 1.  Use a `      ScriptAlias     ` directive that maps an URL to the `      trac.cgi     ` script (recommended)
 2.  Copy the `      trac.cgi     ` file into the directory for CGI executables used by your web server (commonly named `      cgi-bin     ` ). You can also create a symbolic link, but in that case make sure that the `      FollowSymLinks     ` option is enabled for the `      cgi-bin     ` directory.
@@ -45,24 +45,24 @@ Or to use multiple projects you can specify their common parent directory using 
         import os
         os.environ['TRAC_ENV_PARENT_DIR'] = "/path/to/project/parent/dir"
 
-If you are using the ​Apache suEXEC feature please see ​http://trac.edgewall.org/wiki/ApacheSuexec .
+If you are using the [​Apache suEXEC](http://httpd.apache.org/docs/suexec.html) feature please see [​http://trac.edgewall.org/wiki/ApacheSuexec](http://trac.edgewall.org/wiki/ApacheSuexec) .
 
 On some systems, you *may* need to edit the shebang line in the `     trac.cgi    ` file to point to your real Python installation path. On a Windows system you may need to configure Windows to know how to execute a .cgi file (Explorer → Tools → Folder Options → File Types → CGI).
 
 ### Using WSGI
 
-You can run a ​WSGI handler ​under CGI . You can write your own application function , or use the deployed trac.wsgi\'s application.
+You can run a [​WSGI handler](http://henry.precheur.org/python/how_to_serve_cgi) [​under CGI](http://pythonweb.org/projects/webmodules/doc/0.5.3/html_multipage/lib/example-webserver-web-wsgi-simple-cgi.html) . You can [write your own application function](http://trac.sasview.org/wiki/TracModWSGI#Thetrac.wsgiscript) , or use the deployed trac.wsgi\'s application.
 
 Mapping Static Resources
 ------------------------
 
-See TracInstall\#MappingStaticResources .
+See [TracInstall\#MappingStaticResources](TracInstall#MappingStaticResources) .
 
 Adding Authentication
 ---------------------
 
-See TracInstall\#ConfiguringAuthentication .
+See [TracInstall\#ConfiguringAuthentication](TracInstall#ConfiguringAuthentication) .
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-See also: TracGuide , TracInstall , TracModWSGI , TracFastCgi , TracModPython
+See also: [TracGuide](TracGuide) , [TracInstall](TracInstall) , [TracModWSGI](TracModWSGI) , [TracFastCgi](TracFastCgi) , [TracModPython](TracModPython)

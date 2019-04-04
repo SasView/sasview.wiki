@@ -1,19 +1,19 @@
 Trac Macros
 ===========
 
-1.  Trac Macros
-    1.  Using Macros
-        1.  Getting Detailed Help
-        2.  Example
-    2.  Available Macros
-    3.  Macros from around the world
-    4.  Developing Custom Macros
-        1.  Macro without arguments
-        2.  Macro with arguments
+1.  [Trac Macros](#TracMacros)
+    1.  [Using Macros](#UsingMacros)
+        1.  [Getting Detailed Help](#GettingDetailedHelp)
+        2.  [Example](#Example)
+    2.  [Available Macros](#AvailableMacros)
+    3.  [Macros from around the world](#Macrosfromaroundtheworld)
+    4.  [Developing Custom Macros](#DevelopingCustomMacros)
+        1.  [Macro without arguments](#Macrowithoutarguments)
+        2.  [Macro with arguments](#Macrowitharguments)
 
-Trac macros are plugins to extend the Trac engine with custom \'functions\' written in Python. A macro inserts dynamic HTML data in any context supporting WikiFormatting . Its syntax is `     [[macro-name(optional-arguments)]]    ` .
+Trac macros are plugins to extend the Trac engine with custom \'functions\' written in Python. A macro inserts dynamic HTML data in any context supporting [WikiFormatting](WikiFormatting) . Its syntax is `     [[macro-name(optional-arguments)]]    ` .
 
-The WikiProcessors are another kind of macros. They typically deal with alternate markup formats and transformation of larger \"blocks\" of information (like source code highlighting). They are used for processing the multiline `     {{{#!wiki-processor-name ... }}}    ` blocks.
+The [WikiProcessors](WikiProcessors) are another kind of macros. They typically deal with alternate markup formats and transformation of larger \"blocks\" of information (like source code highlighting). They are used for processing the multiline `     {{{#!wiki-processor-name ... }}}    ` blocks.
 
 Using Macros
 ------------
@@ -22,7 +22,7 @@ Macro calls are enclosed in two *square brackets* . Like Python functions, macro
 
 ### Getting Detailed Help
 
-The list of available macros and the full help can be obtained using the MacroList macro, as seen below .
+The list of available macros and the full help can be obtained using the MacroList macro, as seen [below](WikiMacros#AvailableMacros) .
 
 A brief list can be obtained via `     [[MacroList(*)]]    ` or `     [[?]]    ` .
 
@@ -32,12 +32,12 @@ Detailed help on a specific macro can be obtained by passing it as an argument t
 
 A list of 3 most recently changed wiki pages starting with \'Trac\':
 
-<table><colgroup><col style="width: 50%" /><col style="width: 50%" /></colgroup><thead><tr class="header"><th>Wiki Markup</th><th>Display</th></tr></thead><tbody><tr class="odd"><td><pre><code>[[RecentChanges(Trac,3)]]</code></pre></td><td><h3 id="oct-5-2016">Oct 5, 2016</h3><ul><li><span>TracNavigation</span> ( <span>diff</span> )</li><li><span>TracIni</span> ( <span>diff</span> )</li><li><span>TracModPython</span> ( <span>diff</span> )</li></ul></td></tr><tr class="even"><td><pre><code>[[RecentChanges?(Trac,3)]]</code></pre></td><td><h3 id="recentchanges"><code>        [[RecentChanges]]       </code></h3><p>List all pages that have recently been modified, ordered by the time they were last modified.</p><p>This macro accepts two ordered arguments and a named argument. The named argument can be placed in any position within the argument list.</p><p>The first parameter is a prefix string: if provided, only pages with names that start with the prefix are included in the resulting list. If this parameter is omitted, all pages are included in the list.</p><p>The second parameter is the maximum number of pages to include in the list.</p><p>The <code>        group       </code> parameter determines how the list is presented:</p><dl><dt> <code>         group=date        </code> </dt><dd>The pages are presented in bulleted lists that are grouped by date (default).</dd><dt> <code>         group=none        </code> </dt><dd>The pages are presented in a single bulleted list.</dd></dl><p>Tip: if you only want to specify a maximum number of entries and don't want to filter by prefix, specify an empty first parameter, e.g. <code>        [[RecentChanges(,10,group=none)]]       </code> .</p></td></tr><tr class="odd"><td><pre><code>[[?]]</code></pre></td><td><h3 id="image"><code>        [[Image]]       </code></h3>Embed an image in wiki-formatted text. The first argument is the file …<h3 id="intertrac"><code>        [[InterTrac]]       </code></h3>Provide a list of known <span>InterTrac</span> prefixes.<h3 id="interwiki"><code>        [[InterWiki]]       </code></h3>Provide a description list for the known <span>InterWiki</span> prefixes.<h3 id="knownmimetypes"><code>        [[KnownMimeTypes]]       </code></h3>List all known mime-types which can be used as <span>WikiProcessors</span> . Can be …<p>etc.</p></td></tr></tbody></table>
+<table><colgroup><col style="width: 50%" /><col style="width: 50%" /></colgroup><thead><tr class="header"><th>Wiki Markup</th><th>Display</th></tr></thead><tbody><tr class="odd"><td><pre><code>[[RecentChanges(Trac,3)]]</code></pre></td><td><h3 id="oct-5-2016">Oct 5, 2016</h3><ul><li><a href="TracNavigation">TracNavigation</a> ( <a href="http://trac.sasview.org/wiki/TracNavigation?action=diff&amp;version=4">diff</a> )</li><li><a href="TracIni">TracIni</a> ( <a href="http://trac.sasview.org/wiki/TracIni?action=diff&amp;version=4">diff</a> )</li><li><a href="TracModPython">TracModPython</a> ( <a href="http://trac.sasview.org/wiki/TracModPython?action=diff&amp;version=3">diff</a> )</li></ul></td></tr><tr class="even"><td><pre><code>[[RecentChanges?(Trac,3)]]</code></pre></td><td><h3 id="recentchanges"><code>        [[RecentChanges]]       </code></h3><p>List all pages that have recently been modified, ordered by the time they were last modified.</p><p>This macro accepts two ordered arguments and a named argument. The named argument can be placed in any position within the argument list.</p><p>The first parameter is a prefix string: if provided, only pages with names that start with the prefix are included in the resulting list. If this parameter is omitted, all pages are included in the list.</p><p>The second parameter is the maximum number of pages to include in the list.</p><p>The <code>        group       </code> parameter determines how the list is presented:</p><dl><dt> <code>         group=date        </code> </dt><dd>The pages are presented in bulleted lists that are grouped by date (default).</dd><dt> <code>         group=none        </code> </dt><dd>The pages are presented in a single bulleted list.</dd></dl><p>Tip: if you only want to specify a maximum number of entries and don't want to filter by prefix, specify an empty first parameter, e.g. <code>        [[RecentChanges(,10,group=none)]]       </code> .</p></td></tr><tr class="odd"><td><pre><code>[[?]]</code></pre></td><td><h3 id="image"><code>        [[Image]]       </code></h3>Embed an image in wiki-formatted text. The first argument is the file …<h3 id="intertrac"><code>        [[InterTrac]]       </code></h3>Provide a list of known <a href="/wiki/InterTrac">InterTrac</a> prefixes.<h3 id="interwiki"><code>        [[InterWiki]]       </code></h3>Provide a description list for the known <a href="/wiki/InterWiki">InterWiki</a> prefixes.<h3 id="knownmimetypes"><code>        [[KnownMimeTypes]]       </code></h3>List all known mime-types which can be used as <a href="/wiki/WikiProcessors">WikiProcessors</a> . Can be …<p>etc.</p></td></tr></tbody></table>
 
 Available Macros
 ----------------
 
-*Note that the following list will only contain the macro documentation if you\'ve not enabled `      -OO     ` optimizations, or not set the `      PythonOptimize     ` option for mod\_python .*
+*Note that the following list will only contain the macro documentation if you\'ve not enabled `      -OO     ` optimizations, or not set the `      PythonOptimize     ` option for [mod\_python](TracModPython) .*
 
 ### `     [[AboutWikiBoxes]]    `
 
@@ -68,7 +68,7 @@ where
 -   `      text     ` is the text to decorate. Enter a leading and/or trailing space character to surround the text with a decorated space.
 -   `      fg/bg/size     ` defines the foreground and background colors, and a font size. All parameters are optional and separated by slash character ( `      /     ` ).
 
-Colors may be specified as an RGB triplet in hexadecimal format (a hex triplet; e.g. `     #000    ` or `     #000000    ` for black); they may also be specified according to their common English names (e.g. red, green, blue etc.). See ​here for details.
+Colors may be specified as an RGB triplet in hexadecimal format (a hex triplet; e.g. `     #000    ` or `     #000000    ` for black); they may also be specified according to their common English names (e.g. red, green, blue etc.). See [​here](http://en.wikipedia.org/wiki/Web_colors) for details.
 
 Examples:
 
@@ -142,7 +142,7 @@ The remaining arguments are optional and allow configuring the attributes and st
 
 -   digits and unit are interpreted as the size (ex. 120, 25%) for the image
 -   `      right     ` , `      left     ` , `      center     ` , `      top     ` , `      bottom     ` and `      middle     ` are interpreted as the alignment for the image (alternatively, the first three can be specified using `      align=...     ` and the last three using `      valign=...     ` )
--   `      link=some TracLinks...     ` replaces the link to the image source by the one specified using a TracLinks . If no value is specified, the link is simply removed.
+-   `      link=some TracLinks...     ` replaces the link to the image source by the one specified using a [TracLinks](TracLinks) . If no value is specified, the link is simply removed.
 -   `      nolink     ` means without link to image source (deprecated, use `      link=     ` )
 -   `      key=value     ` style are interpreted as HTML attributes or CSS style indications for the image. Valid keys are:
     -   align, valign, border, width, height, alt, title, longdesc, class, margin, margin-(left,right,top,bottom), id and usemap
@@ -166,19 +166,19 @@ You can use image from other page, other ticket or other module.
         [[Image(source:/images/bee.jpg)]] # straight from the repository!
         [[Image(htdocs:foo/bar.png)]]   # image file in project htdocs dir.
 
-*Adapted from the Image.py macro created by Shun-ichi Goto \< ​gotoh\@taiyo.co.jp \>*
+*Adapted from the Image.py macro created by Shun-ichi Goto \< [​gotoh\@taiyo.co.jp](mailto:gotoh@taiyo.co.jp) \>*
 
 ### `     [[InterTrac]]    ` {#intertrac-1}
 
-Provide a list of known InterTrac prefixes.
+Provide a list of known [InterTrac](InterTrac) prefixes.
 
 ### `     [[InterWiki]]    ` {#interwiki-1}
 
-Provide a description list for the known InterWiki prefixes.
+Provide a description list for the known [InterWiki](InterWiki) prefixes.
 
 ### `     [[KnownMimeTypes]]    ` {#knownmimetypes-1}
 
-List all known mime-types which can be used as WikiProcessors .
+List all known mime-types which can be used as [WikiProcessors](WikiProcessors) .
 
 Can be given an optional argument which is interpreted as mime-type filter.
 
@@ -324,7 +324,7 @@ Wiki macro listing tickets that match certain criteria.
 
 This macro accepts a comma-separated list of keyed parameters, in the form \"key=value\".
 
-If the key is the name of a field, the value must use the syntax of a filter specifier as defined in TracQuery\#QueryLanguage . Note that this is *not* the same as the simplified URL syntax used for `     query:    ` links starting with a `     ?    ` character. Commas ( `     ,    ` ) can be included in field values by escaping them with a backslash ( `     \    ` ).
+If the key is the name of a field, the value must use the syntax of a filter specifier as defined in [TracQuery\#QueryLanguage](TracQuery#QueryLanguage) . Note that this is *not* the same as the simplified URL syntax used for `     query:    ` links starting with a `     ?    ` character. Commas ( `     ,    ` ) can be included in field values by escaping them with a backslash ( `     \    ` ).
 
 Groups of field constraints to be OR-ed together can be separated by a litteral `     or    ` argument.
 
@@ -386,19 +386,19 @@ Examples:
 
 Display a table of content for the Trac guide.
 
-This macro shows a quick and dirty way to make a table-of-contents for the Help/Guide? . The table of contents will contain the Trac\* and WikiFormatting pages, and can\'t be customized. Search for TocMacro? for a a more customizable table of contents.
+This macro shows a quick and dirty way to make a table-of-contents for the [Help/Guide?](Help_Guide) . The table of contents will contain the Trac\* and [WikiFormatting](WikiFormatting) pages, and can\'t be customized. Search for [TocMacro?](TocMacro) for a a more customizable table of contents.
 
 ### `     [[TracIni]]    `
 
 Produce documentation for the Trac configuration file.
 
-Typically, this will be used in the TracIni page. Optional arguments are a configuration section filter, and a configuration option name filter: only the configuration options whose section and name start with the filters are output.
+Typically, this will be used in the [TracIni](TracIni) page. Optional arguments are a configuration section filter, and a configuration option name filter: only the configuration options whose section and name start with the filters are output.
 
 ### `     [[Workflow]]    `
 
 Render a workflow graph.
 
-This macro accepts a TracWorkflow configuration and renders the states and transitions as a directed graph. If no parameters are given, the current ticket workflow is rendered. In WikiProcessors mode the `     width    ` and `     height    ` arguments can be specified.
+This macro accepts a [TracWorkflow](TracWorkflow) configuration and renders the states and transitions as a directed graph. If no parameters are given, the current ticket workflow is rendered. In [WikiProcessors](WikiProcessors) mode the `     width    ` and `     height    ` arguments can be specified.
 
 (Defaults: `     width = 800    ` and `     heigth = 600    ` )
 
@@ -503,7 +503,7 @@ See also the `     box    ` , `     rbox    ` and `     newsbox    ` macros (pro
 
 ### `     [[latex]]    `
 
-> This plugin allows embedded equations in Trac markup. Basically a port of ​http://www.amk.ca/python/code/mt-math to Trac.
+> This plugin allows embedded equations in Trac markup. Basically a port of [​http://www.amk.ca/python/code/mt-math](http://www.amk.ca/python/code/mt-math) to Trac.
 
 > Simply use
 >
@@ -618,22 +618,22 @@ A `     style    ` parameter is also accepted, to allow for custom styling of th
 Macros from around the world
 ----------------------------
 
-The ​Trac Hacks site provides a wide collection of macros and other Trac plugins contributed by the Trac community. If you\'re looking for new macros, or have written one that you\'d like to share with the world, please don\'t hesitate to visit that site.
+The [​Trac Hacks](http://trac-hacks.org/) site provides a wide collection of macros and other Trac [plugins](TracPlugins) contributed by the Trac community. If you\'re looking for new macros, or have written one that you\'d like to share with the world, please don\'t hesitate to visit that site.
 
 Developing Custom Macros
 ------------------------
 
-Macros, like Trac itself, are written in the ​Python programming language and are developed as part of TracPlugins .
+Macros, like Trac itself, are written in the [​Python programming language](http://python.org/) and are developed as part of [TracPlugins](TracPlugins) .
 
-For more information about developing macros, see the ​development resources on the main project site.
+For more information about developing macros, see the [​development resources](http://trac.edgewall.org/intertrac/TracDev "TracDev in Trac project trac") on the main project site.
 
 Here are 2 simple examples showing how to create a Macro with Trac 0.11.
 
-Also, have a look at ​Timestamp.py for an example that shows the difference between old style and new style macros and at the ​macros/README which provides a little more insight about the transition.
+Also, have a look at [​Timestamp.py](http://trac.edgewall.org/intertrac/source%3Atags/trac-0.11/sample-plugins/Timestamp.py "source:tags/trac-0.11/sample-plugins/Timestamp.py in Trac project trac") for an example that shows the difference between old style and new style macros and at the [​macros/README](http://trac.edgewall.org/intertrac/source%3Atags/trac-0.11/wiki-macros/README "source:tags/trac-0.11/wiki-macros/README in Trac project trac") which provides a little more insight about the transition.
 
 ### Macro without arguments
 
-To test the following code, you should saved it in a `     timestamp_sample.py    ` file located in the TracEnvironment \'s `     plugins/    ` directory.
+To test the following code, you should saved it in a `     timestamp_sample.py    ` file located in the [TracEnvironment](TracEnvironment) \'s `     plugins/    ` directory.
 
     from datetime import datetime
     # Note: since Trac 0.11, datetime objects are used internally
@@ -655,7 +655,7 @@ To test the following code, you should saved it in a `     timestamp_sample.py  
 
 ### Macro with arguments
 
-To test the following code, you should saved it in a `     helloworld_sample.py    ` file located in the TracEnvironment \'s `     plugins/    ` directory.
+To test the following code, you should saved it in a `     helloworld_sample.py    ` file located in the [TracEnvironment](TracEnvironment) \'s `     plugins/    ` directory.
 
     from genshi.core import Markup
 
@@ -690,7 +690,7 @@ To test the following code, you should saved it in a `     helloworld_sample.py 
             return 'Hello World, text = %s, args = %s' % \
                 (Markup.escape(text), Markup.escape(repr(args)))
 
-Note that `     expand_macro    ` optionally takes a 4 ^th^ parameter *`      args     `* . When the macro is called as a WikiProcessor , it\'s also possible to pass `     key=value    ` processor parameters . If given, those are stored in a dictionary and passed in this extra `     args    ` parameter. On the contrary, when called as a macro, `     args    ` is `     None    ` . ( *since 0.12* ).
+Note that `     expand_macro    ` optionally takes a 4 ^th^ parameter *`      args     `* . When the macro is called as a [WikiProcessor](WikiProcessors) , it\'s also possible to pass `     key=value    ` [processor parameters](WikiProcessors#UsingProcessors) . If given, those are stored in a dictionary and passed in this extra `     args    ` parameter. On the contrary, when called as a macro, `     args    ` is `     None    ` . ( *since 0.12* ).
 
 For example, when writing:
 

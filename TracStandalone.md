@@ -7,19 +7,19 @@ Pros
 ----
 
 -   Fewer dependencies: You don\'t need to install apache or any other web-server.
--   Fast: Should be almost as fast as the mod\_python version (and much faster than the CGI ), even more so since version 0.12 where the HTTP/1.1 version of the protocol is enabled by default
+-   Fast: Should be almost as fast as the [mod\_python](TracModPython) version (and much faster than the [CGI](TracCgi) ), even more so since version 0.12 where the HTTP/1.1 version of the protocol is enabled by default
 -   Automatic reloading: For development, Tracd can be used in *auto\_reload* mode, which will automatically restart the server whenever you make a change to the code (in Trac itself or in a plugin).
 
 Cons
 ----
 
 -   Fewer features: Tracd implements a very simple web-server and is not as configurable or as scalable as Apache httpd.
--   No native HTTPS support: ​sslwrap can be used instead, or ​stunnel \-- a tutorial on how to use stunnel with tracd or Apache with mod\_proxy.
+-   No native HTTPS support: [​sslwrap](http://www.rickk.com/sslwrap/) can be used instead, or [​stunnel \-- a tutorial on how to use stunnel with tracd](http://trac.edgewall.org/wiki/STunnelTracd) or Apache with mod\_proxy.
 
 Usage examples
 --------------
 
-A single project on port 8080. ( ​http://localhost:8080/ )
+A single project on port 8080. ( [​http://localhost:8080/](http://localhost:8080/) )
 
      $ tracd -p 8080 /path/to/project
 
@@ -27,7 +27,7 @@ Stricly speaking this will make your Trac accessible to everybody from your netw
 
      $ tracd --hostname=localhost -p 8080 /path/to/project
 
-With more than one project. ( ​http://localhost:8080/project1/ and ​http://localhost:8080/project2/ )
+With more than one project. ( [​http://localhost:8080/project1/](http://localhost:8080/project1/) and [​http://localhost:8080/project2/](http://localhost:8080/project2/) )
 
      $ tracd -p 8080 /path/to/project1 /path/to/project2
 
@@ -44,7 +44,7 @@ Installing as a Windows Service
 
 ### Option 1
 
-To install as a Windows service, get the ​SRVANY utility and run:
+To install as a Windows service, get the [​SRVANY](http://www.google.com/search?q=srvany.exe) utility and run:
 
      C:\path\to\instsrv.exe tracd C:\path\to\srvany.exe
      reg add HKLM\SYSTEM\CurrentControlSet\Services\tracd\Parameters /v Application /d "\"C:\path\to\python.exe\" \"C:\path\to\python\scripts\tracd-script.py\" <your tracd parameters>"
@@ -71,7 +71,7 @@ Three (string) parameters are provided:
 
 Note that, if the AppDirectory is set as above, the paths of the executable *and* of the script name and parameter values are relative to the directory. This makes updating Python a little simpler because the change can be limited, here, to a single point. (This is true for the path to the .htpasswd file, as well, despite the documentation calling out the /full/path/to/htpasswd; however, you may not wish to store that file under the Python directory.)
 
-For Windows 7 User, srvany.exe may not be an option, so you can use ​WINSERV utility and run:
+For Windows 7 User, srvany.exe may not be an option, so you can use [​WINSERV](http://www.google.com/search?q=winserv.exe) utility and run:
 
     "C:\path\to\winserv.exe" install tracd -displayname "tracd" -start auto "C:\path\to\python.exe" c:\path\to\python\scripts\tracd-script.py <your tracd parameters>"
 
@@ -79,7 +79,7 @@ For Windows 7 User, srvany.exe may not be an option, so you can use ​WINSERV u
 
 ### Option 2
 
-Use ​WindowsServiceScript , available at ​Trac Hacks . Installs, removes, starts, stops, etc. your Trac service.
+Use [​WindowsServiceScript](http://trac-hacks.org/wiki/WindowsServiceScript) , available at [​Trac Hacks](http://trac-hacks.org/) . Installs, removes, starts, stops, etc. your Trac service.
 
 ### Option 3
 
@@ -139,7 +139,7 @@ This section describes how to use `     tracd    ` with Apache .htpasswd files.
 
 > Note: It is necessary (at least with Python 2.6) to install the fcrypt package in order to decode some htpasswd formats. Trac source code attempt an `      import crypt     ` first, but there is no such package for Python 2.6. Only `      SHA-1     ` passwords (since Trac 1.0) work without this module.
 
-To create a .htpasswd file use Apache\'s `     htpasswd    ` command (see below for a method to create these files without using Apache):
+To create a .htpasswd file use Apache\'s `     htpasswd    ` command (see [below](TracStandalone#GeneratingPasswordsWithoutApache) for a method to create these files without using Apache):
 
      $ sudo htpasswd -c /path/to/env/.htpasswd username
 
@@ -159,13 +159,13 @@ For example:
 
 ### Digest authentication: Using a htdigest password file
 
-If you have Apache available, you can use the htdigest command to generate the password file. Type \'htdigest\' to get some usage instructions, or read ​this page from the Apache manual to get precise instructions. You\'ll be prompted for a password to enter for each user that you create. For the name of the password file, you can use whatever you like, but if you use something like `     users.htdigest    ` it will remind you what the file contains. As a suggestion, put it in your \<projectname\>/conf folder along with the trac.ini file.
+If you have Apache available, you can use the htdigest command to generate the password file. Type \'htdigest\' to get some usage instructions, or read [​this page](http://httpd.apache.org/docs/2.0/programs/htdigest.html) from the Apache manual to get precise instructions. You\'ll be prompted for a password to enter for each user that you create. For the name of the password file, you can use whatever you like, but if you use something like `     users.htdigest    ` it will remind you what the file contains. As a suggestion, put it in your \<projectname\>/conf folder along with the [trac.ini](TracIni) file.
 
 Note that you can start tracd without the `     --auth    ` argument, but if you click on the *Login* link you will get an error.
 
 ### Generating Passwords Without Apache
 
-Basic Authorization can be accomplished via this ​online HTTP Password generator which also supports `     SHA-1    ` . Copy the generated password-hash line to the .htpasswd file on your system. Note that Windows Python lacks the \"crypt\" module that is the default hash type for htpasswd ; Windows Python can grok MD5 password hashes just fine and you should use MD5.
+Basic Authorization can be accomplished via this [​online HTTP Password generator](http://aspirine.org/htpasswd_en.html) which also supports `     SHA-1    ` . Copy the generated password-hash line to the .htpasswd file on your system. Note that Windows Python lacks the \"crypt\" module that is the default hash type for htpasswd ; Windows Python can grok MD5 password hashes just fine and you should use MD5.
 
 You can use this simple Python script to generate a **digest** password file:
 
@@ -258,9 +258,9 @@ If `     tracd    ` is the only web server used for the project, it can also be 
 
 This static content should be put in the `     $TRAC_ENV/htdocs    ` folder, and is accessed by URLs like `     <project_URL>/chrome/site/...    ` .
 
-Example: given a `     $TRAC_ENV/htdocs/software-0.1.tar.gz    ` file, the corresponding relative URL would be `     /<project_name>/chrome/site/software-0.1.tar.gz    ` , which in turn can be written as `     htdocs:software-0.1.tar.gz    ` ( TracLinks syntax) or `     [/<project_name>/chrome/site/software-0.1.tar.gz]    ` (relative link syntax).
+Example: given a `     $TRAC_ENV/htdocs/software-0.1.tar.gz    ` file, the corresponding relative URL would be `     /<project_name>/chrome/site/software-0.1.tar.gz    ` , which in turn can be written as `     htdocs:software-0.1.tar.gz    ` ( [TracLinks](TracLinks) syntax) or `     [/<project_name>/chrome/site/software-0.1.tar.gz]    ` (relative link syntax).
 
-> *Support for `       htdocs:      ` TracLinks syntax was added in version 0.10*
+> *Support for `       htdocs:      ` [TracLinks](TracLinks) syntax was added in version 0.10*
 
 ### Using tracd behind a proxy
 
@@ -270,7 +270,7 @@ In this situation, you might experience issues with redirects, like being redire
 
 If you\'re using the AJP protocol to connect with `     tracd    ` (which is possible if you have flup installed), then you might experience problems with double quoting. Consider adding the `     --unquote    ` parameter.
 
-See also ​TracOnWindowsIisAjp , ​TracNginxRecipe .
+See also [​TracOnWindowsIisAjp](http://trac.edgewall.org/intertrac/TracOnWindowsIisAjp "TracOnWindowsIisAjp in Trac project trac") , [​TracNginxRecipe](http://trac.edgewall.org/intertrac/TracNginxRecipe "TracNginxRecipe in Trac project trac") .
 
 ### Authentication for tracd behind a proxy
 
@@ -307,7 +307,7 @@ Then we need a single file plugin to recognize HTTP\_REMOTE\_USER header as vali
                 return req.get_header('Remote-User') 
             return None
 
-Add this new parameter to your TracIni :
+Add this new parameter to your [TracIni](TracIni) :
 
     ...
     [trac]
@@ -319,7 +319,7 @@ Run tracd:
 
     tracd -p 8101 -r -s proxified --base-path=/project/proxified
 
-Note that if you want to install this plugin for all projects, you have to put it in your global plugins\_dir and enable it in your global trac.ini.
+Note that if you want to install this plugin for all projects, you have to put it in your [global plugins\_dir](TracPlugins#Plugindiscovery) and enable it in your global trac.ini.
 
 Global config (e.g. `     /srv/trac/conf/trac.ini    ` ):
 
@@ -343,4 +343,4 @@ Tracd supports serving projects with different base urls than /\<project\>. The 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-See also: TracInstall , TracCgi , TracModPython , TracGuide , ​Running tracd.exe as a Windows service
+See also: [TracInstall](TracInstall) , [TracCgi](TracCgi) , [TracModPython](TracModPython) , [TracGuide](TracGuide) , [​Running tracd.exe as a Windows service](http://trac.edgewall.org/intertrac/TracOnWindowsStandalone%23RunningTracdasservice "TracOnWindowsStandalone#RunningTracdasservice in Trac project trac")

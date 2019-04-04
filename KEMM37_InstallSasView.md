@@ -4,7 +4,7 @@ KEMM37l SasView Instructions
 Installing for Windows or Mac
 -----------------------------
 
-Download and install the latest release of SasView for your platform (Windows 32bit / Windows 64bit / Mac) from: ​https://github.com/SasView/sasview/releases/tag/v4.1.2
+Download and install the latest release of SasView for your platform (Windows 32bit / Windows 64bit / Mac) from: [​https://github.com/SasView/sasview/releases/tag/v4.1.2](https://github.com/SasView/sasview/releases/tag/v4.1.2)
 
 Running Sasview on Linux
 ------------------------
@@ -64,4 +64,4 @@ There are currently no packaged releases of SasView for Linux. Thus some familia
 
 ### Building the Help Docs
 
-The process for building the help docs has been steadily evolving. The latest instructions might be found here
+The process for building the help docs has been steadily evolving. The latest instructions might be found [here](BuildDocs)

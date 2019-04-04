@@ -23,7 +23,7 @@ Andrew Jackson - 20 min + 5 min questions
 -   How to write and distribute a model and the model marketplace. **Needs:** *contributing models*
 -   Questions/discussion
 
-Wojciech Potrzebowski - 35 min + 5 min questions
+[Wojciech Potrzebowski](attachments/CodeCampIVPlanning_CodeStructure.pdf) - 35 min + 5 min questions
 
 -   Code structure (where bits live) - **Needs:** *contributing non model code and testing and validation*
     -   Overview - SasView, sasmodels, bumps

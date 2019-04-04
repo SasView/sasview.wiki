@@ -1,7 +1,7 @@
 Using HTML in Wiki Text
 =======================
 
-Trac supports inserting HTML into any wiki context, accomplished using the `     #!html    ` WikiProcessor .
+Trac supports inserting HTML into any wiki context, accomplished using the `     #!html    ` [WikiProcessor](WikiProcessors) .
 
 However a constraint is that this HTML has to be well-formed. In particular you can\'t insert a start tag in an `     #!html    ` block, resume normal wiki text and insert the corresponding end tag in a second `     #!html    ` block.
 
@@ -50,12 +50,12 @@ as specifying no class attribute, as this will remove
 the //wikipage// default class.
 }}}</code></pre></td><td><p><strong>important</strong> is a predefined class.</p><p><strong>wikipage</strong> is another predefined class that will be used when no class is specified.</p><p><strong>compact</strong> is another predefined class reducing the padding within the <code>        &lt;div&gt;       </code> to a minimum.</p><p>Classes can be combined (here <strong>wikipage</strong> and <strong>compact</strong> ) which results in this case in reduced <em>vertical</em> padding but there's still some horizontal space for coping with headings.</p><p>Explicitly specifying no classes is <em>not</em> the same as specifying no class attribute, as this will remove the <em>wikipage</em> default class.</p></td></tr></tbody></table>
 
-Note that the contents of a `     #!div    ` block are contained in one or more paragraphs, which have a non-zero top and bottom margin. This leads to the top and bottom padding in the example above. To remove the top and bottom margin of the contents, add the `     compact    ` class to the `     #!div    ` . Another predefined class besides `     wikipage    ` and `     compact    ` is `     important    ` , which can be used to make a paragraph stand out. Extra CSS classes can be defined via the `     site/style.css    ` file for example, see TracInterfaceCustomization\#SiteAppearance .
+Note that the contents of a `     #!div    ` block are contained in one or more paragraphs, which have a non-zero top and bottom margin. This leads to the top and bottom padding in the example above. To remove the top and bottom margin of the contents, add the `     compact    ` class to the `     #!div    ` . Another predefined class besides `     wikipage    ` and `     compact    ` is `     important    ` , which can be used to make a paragraph stand out. Extra CSS classes can be defined via the `     site/style.css    ` file for example, see [TracInterfaceCustomization\#SiteAppearance](TracInterfaceCustomization#SiteAppearance) .
 
 For spans, you should rather use the Macro call syntax:
 
 <table><colgroup><col style="width: 100%" /></colgroup><thead><tr class="header"><th>Wiki Markup</th></tr></thead><tbody><tr class="odd"><td><pre><code>Hello 
-[[span(&#39;&#39;WORLD&#39;&#39; (click [#anchor here]), style=color: green; font-size: 120%, id=anchor)]]!</code></pre></td></tr><tr class="even"><td>Display</td></tr><tr class="odd"><td><blockquote><p>Hello <em>WORLD</em> (click <span>here</span> )!</p></blockquote></td></tr></tbody></table>
+[[span(&#39;&#39;WORLD&#39;&#39; (click [#anchor here]), style=color: green; font-size: 120%, id=anchor)]]!</code></pre></td></tr><tr class="even"><td>Display</td></tr><tr class="odd"><td><blockquote><p>Hello <em>WORLD</em> (click <a href="WikiHtml#anchor">here</a> )!</p></blockquote></td></tr></tbody></table>
 
 How to use `     #!td    ` and other table related processors
 -------------------------------------------------------------
@@ -121,7 +121,7 @@ attributes to the table itself...
   }}}
 }}}
 
-</code></pre></td><td><p>Simple 2x2 table with rich content:</p><table><colgroup><col style="width: 50%" /><col style="width: 50%" /></colgroup><thead><tr class="header"><th><ul><li>Left</li><li>Header</li></ul></th><th><ul><li>Right</li><li>Header</li></ul></th></tr></thead><tbody><tr class="odd"><td><ul><li>Left</li><li>Content</li></ul></td><td><p>RightContent</p></td></tr><tr class="even"><td>… and this can be mixed</td><td>with pipe-based cells</td></tr><tr class="odd"><td><p>Pick the style the more appropriate to your content</p><p>See <span>WikiFormatting#Tables</span> for details on the pipe-based table syntax.</p></td><td></td></tr></tbody></table><p>If one needs to add some attributes to the table itself…</p><table><colgroup><col style="width: 50%" /><col style="width: 50%" /></colgroup><thead><tr class="header"><th><p>Left header</p></th><th><p>Right header</p></th></tr></thead><tbody><tr class="odd"><td><p>1.1</p></td><td><p>1.2</p></td></tr><tr class="even"><td><p>2.1</p></td><td><p>2.2</p></td></tr></tbody></table></td></tr></tbody></table>
+</code></pre></td><td><p>Simple 2x2 table with rich content:</p><table><colgroup><col style="width: 50%" /><col style="width: 50%" /></colgroup><thead><tr class="header"><th><ul><li>Left</li><li>Header</li></ul></th><th><ul><li>Right</li><li>Header</li></ul></th></tr></thead><tbody><tr class="odd"><td><ul><li>Left</li><li>Content</li></ul></td><td><p>RightContent</p></td></tr><tr class="even"><td>… and this can be mixed</td><td>with pipe-based cells</td></tr><tr class="odd"><td><p>Pick the style the more appropriate to your content</p><p>See <a href="WikiFormatting#Tables">WikiFormatting#Tables</a> for details on the pipe-based table syntax.</p></td><td></td></tr></tbody></table><p>If one needs to add some attributes to the table itself…</p><table><colgroup><col style="width: 50%" /><col style="width: 50%" /></colgroup><thead><tr class="header"><th><p>Left header</p></th><th><p>Right header</p></th></tr></thead><tbody><tr class="odd"><td><p>1.1</p></td><td><p>1.2</p></td></tr><tr class="even"><td><p>2.1</p></td><td><p>2.2</p></td></tr></tbody></table></td></tr></tbody></table>
 
 Note that by default tables are assigned the \"wiki\" CSS class, which gives a distinctive look to the header cells and a default border to the table and cells (as can be seen for the tables on this page). By removing this class ( `     #!table class=""    ` ), one regains complete control on the table presentation. In particular, neither the table, the rows nor the cells will have a border, so this is a more effective way to get such an effect than having to specify a `     style="border: no"    ` parameter everywhere.
 
@@ -132,7 +132,7 @@ Note that by default tables are assigned the \"wiki\" CSS class, which gives a d
 ||||||=  numbers  =||
 }}}</code></pre></td><td><table><tbody><tr class="odd"><td>0</td><td>1</td><td>2</td></tr><tr class="even"><td>10</td><td>20</td><td>30</td></tr><tr class="odd"><td>11</td><td>22</td><td>33</td></tr><tr class="even"><td>numbers</td><td></td><td></td></tr></tbody></table></td></tr></tbody></table>
 
-Other classes can be specified as alternatives (remember that you can define your own in site/style.css ).
+Other classes can be specified as alternatives (remember that you can define your own in [site/style.css](TracInterfaceCustomization#SiteAppearance) ).
 
 <table><colgroup><col style="width: 50%" /><col style="width: 50%" /></colgroup><thead><tr class="header"><th>Wiki Markup</th><th>Display</th></tr></thead><tbody><tr class="odd"><td><pre><code>{{{#!table class=&quot;listing&quot;
 ||  0||  1||  2||
@@ -160,9 +160,9 @@ Please note that the character sequence \" `     --    ` \" is not allowed in HT
 More Information
 ----------------
 
--   ​http://www.w3.org/ --- World Wide Web Consortium
--   ​http://www.w3.org/MarkUp/ --- HTML Markup Home Page
+-   [​http://www.w3.org/](http://www.w3.org/) --- World Wide Web Consortium
+-   [​http://www.w3.org/MarkUp/](http://www.w3.org/MarkUp/) --- HTML Markup Home Page
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-See also: WikiProcessors , WikiFormatting , WikiRestructuredText
+See also: [WikiProcessors](WikiProcessors) , [WikiFormatting](WikiFormatting) , [WikiRestructuredText](WikiRestructuredText)

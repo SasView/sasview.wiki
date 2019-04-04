@@ -1,41 +1,41 @@
-TracAdmin
-=========
+[TracAdmin](TracAdmin)
+======================
 
 Table of Contents
 
--   Index
--   Installation
--   Customization
--   Plugins
--   Upgrading
--   Configuration
--   Administration
--   Backup
--   Logging
--   Permissions
--   The Wiki
--   Wiki Formatting
--   Timeline
--   Repository Browser
--   Revision Log
--   Changesets
--   Tickets
--   Workflow
--   Roadmap
--   Ticket Queries
--   Batch Modify
--   Reports
--   RSS Support
--   Notification
+-   [Index](TracGuide)
+-   [Installation](TracInstall)
+-   [Customization](TracInterfaceCustomization)
+-   [Plugins](TracPlugins)
+-   [Upgrading](TracUpgrade)
+-   [Configuration](TracIni)
+-   [Administration](TracAdmin)
+-   [Backup](TracBackup)
+-   [Logging](TracLogging)
+-   [Permissions](TracPermissions)
+-   [The Wiki](TracWiki)
+-   [Wiki Formatting](WikiFormatting)
+-   [Timeline](TracTimeline)
+-   [Repository Browser](TracBrowser)
+-   [Revision Log](TracRevisionLog)
+-   [Changesets](TracChangeset)
+-   [Tickets](TracTickets)
+-   [Workflow](TracWorkflow)
+-   [Roadmap](TracRoadmap)
+-   [Ticket Queries](TracQuery)
+-   [Batch Modify](TracBatchModify)
+-   [Reports](TracReports)
+-   [RSS Support](TracRss)
+-   [Notification](TracNotification)
 
 Trac is distributed with a powerful command-line configuration tool. This tool can be used to configure and customize your Trac-installation to better fit your needs.
 
-Some of those operations can also be performed via the *Admin* web interface, an updated version of the ​WebAdmin plugin now integrated within Trac (since version 0.11).
+Some of those operations can also be performed via the *Admin* web interface, an updated version of the [​WebAdmin](http://trac.edgewall.org/intertrac/WebAdmin "WebAdmin in Trac project trac") plugin now integrated within Trac (since version 0.11).
 
 Usage
 -----
 
-For nearly every `     trac-admin    ` command, you\'ll need to specify the path to the TracEnvironment that you want to administer as the first argument, for example:
+For nearly every `     trac-admin    ` command, you\'ll need to specify the path to the [TracEnvironment](TracEnvironment) that you want to administer as the first argument, for example:
 
     trac-admin /path/to/projenv wiki list
 
@@ -51,7 +51,7 @@ Some commands have a more detailed help, which you can access by specifying the 
 
 ### `     trac-admin <targetdir> initenv    `
 
-This subcommand is very important as it\'s the one used to create a TracEnvironment in the specified `     <targetdir>    ` . That directory must not exist prior to the call.
+This subcommand is very important as it\'s the one used to create a [TracEnvironment](TracEnvironment) in the specified `     <targetdir>    ` . That directory must not exist prior to the call.
 
     initenv [<projectname> <db> [<repostype> <repospath>]]
 
@@ -67,7 +67,7 @@ This subcommand is very important as it\'s the one used to create a TracEnvironm
         Relative paths are resolved relative to the "conf" directory of the new
         environment.
 
-It supports an extra `     --inherit    ` option, which can be used to specify a global configuration file which can be used share settings between several environments. You can also inherit from a shared configuration afterwards, by setting the `     [inherit] file    ` option in the `     conf/trac.ini    ` file in your newly created environment, but the advantage of specifying the inherited configuration file at environment creation time is that only the options *not* already specified in the global configuration file will be written in the created environment\'s `     conf/trac.ini    ` file. See TracIni\#GlobalConfiguration .
+It supports an extra `     --inherit    ` option, which can be used to specify a global configuration file which can be used share settings between several environments. You can also inherit from a shared configuration afterwards, by setting the `     [inherit] file    ` option in the `     conf/trac.ini    ` file in your newly created environment, but the advantage of specifying the inherited configuration file at environment creation time is that only the options *not* already specified in the global configuration file will be written in the created environment\'s `     conf/trac.ini    ` file. See [TracIni\#GlobalConfiguration](TracIni#GlobalConfiguration) .
 
 Note that in version 0.11 of Trac, `     initenv    ` lost an extra last argument `     <templatepath>    ` , which was used in previous versions to point to the `     templates    ` folder. If you are using the one-liner \' `     trac-admin /path/to/trac/ initenv <projectname> <db> <repostype> <repospath>    ` \' in the above and getting an error that reads **\' `      Wrong number of arguments to initenv: 4     `** \', then this is because you\'re using a `     trac-admin    ` script from an **older** version of Trac.
 
@@ -501,4 +501,4 @@ You\'ll find below the detailed help for all the commands available by default i
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-See also: TracGuide , TracBackup , TracPermissions , TracEnvironment , TracIni , ​TracMigrate
+See also: [TracGuide](TracGuide) , [TracBackup](TracBackup) , [TracPermissions](TracPermissions) , [TracEnvironment](TracEnvironment) , [TracIni](TracIni) , [​TracMigrate](http://trac.edgewall.org/intertrac/TracMigrate "TracMigrate in Trac project trac")

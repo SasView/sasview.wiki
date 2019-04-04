@@ -1,8 +1,8 @@
 Documentation is an ongoing (never ending) process. Initial plans were drawn up in Code camp II to overhaul the infrastructure for developing and maintaining documentation and that infrastructure was mostly completed in code camp III along with an update to the usage documentation (not inclusive of the model documentation). At code camp IV the model documentation was overhauled as part of the process of moving to the sasmodels package and a plan for documentation in general was started as described in:
 
-Documentation Rework Proposal
+Documentation [Rework Proposal](http://trac.sasview.org/wiki/Rework%20Proposal)
 
-Model Documentation Checks
+Model [Documentation Checks](http://trac.sasview.org/wiki/Documentation%20Checks)
 
 Documentation Tasks Code Camp III
 ---------------------------------
@@ -13,7 +13,7 @@ At code camp II it was agreed that we would move to using Sphinx to generate all
 
 Unfortunately to do the above requires moving to Wx3.0 which has proper html support
 
- SasView/sasview\#1285 
+ [SasView/sasview\#1285](/SasView/sasview/issues/1285) 
 :   Change source links in model docs to local paths
 
 Tasks - **ALL DONE**
@@ -21,7 +21,7 @@ Tasks - **ALL DONE**
 -   Move to Wx3.0 - **DONE**
 -   Get Sphinx to properly build all the docstrings and produce user documentation pushed to website at every build - **Peter Parker: DONE**
 -   Clean up and add developer documentation to modules. This will be a *forever* ongoing maintenance task. However the initial restructuring and implementation is - **DONE**
--   Get Sphinx to collect all RST documentation in various folders and create user documentation pushed to website on every build AND available in SasView? application directly - **Peter Parker: DONE**
+-   Get Sphinx to collect all RST documentation in various folders and create user documentation pushed to website on every build AND available in [SasView?](CodeCampIII_ScheduleAndWork_SasView) application directly - **Peter Parker: DONE**
 -   copy all model documentation to ReST files - **Steve King: DONE**
 -   copy all remaining documentation into ReST files (except for PDF tutorial for now which will need rewriting) - **Steve King (lead) and Paul Butler: DONE**
 -   convert eqations from images to TeX - Peter Parker to do first then **Paul Kienzle: DONE**

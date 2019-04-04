@@ -3,48 +3,48 @@ Trac Logging
 
 Table of Contents
 
--   Index
--   Installation
--   Customization
--   Plugins
--   Upgrading
--   Configuration
--   Administration
--   Backup
--   Logging
--   Permissions
--   The Wiki
--   Wiki Formatting
--   Timeline
--   Repository Browser
--   Revision Log
--   Changesets
--   Tickets
--   Workflow
--   Roadmap
--   Ticket Queries
--   Batch Modify
--   Reports
--   RSS Support
--   Notification
+-   [Index](TracGuide)
+-   [Installation](TracInstall)
+-   [Customization](TracInterfaceCustomization)
+-   [Plugins](TracPlugins)
+-   [Upgrading](TracUpgrade)
+-   [Configuration](TracIni)
+-   [Administration](TracAdmin)
+-   [Backup](TracBackup)
+-   [Logging](TracLogging)
+-   [Permissions](TracPermissions)
+-   [The Wiki](TracWiki)
+-   [Wiki Formatting](WikiFormatting)
+-   [Timeline](TracTimeline)
+-   [Repository Browser](TracBrowser)
+-   [Revision Log](TracRevisionLog)
+-   [Changesets](TracChangeset)
+-   [Tickets](TracTickets)
+-   [Workflow](TracWorkflow)
+-   [Roadmap](TracRoadmap)
+-   [Ticket Queries](TracQuery)
+-   [Batch Modify](TracBatchModify)
+-   [Reports](TracReports)
+-   [RSS Support](TracRss)
+-   [Notification](TracNotification)
 
-Trac supports logging of system messages using the standard ​logging module that comes with Python.
+Trac supports logging of system messages using the standard [​logging module](http://docs.python.org/library/logging.html) that comes with Python.
 
-Logging is configured in the `     [logging]    ` section in trac.ini .
+Logging is configured in the `     [logging]    ` section in [trac.ini](http://trac.sasview.org/wiki/TracIni#logging-section) .
 
 Supported Logging Methods
 -------------------------
 
-The log method is set using the `     log_type    ` option in trac.ini , which takes any of the following values:
+The log method is set using the `     log_type    ` option in [trac.ini](http://trac.sasview.org/wiki/TracIni#logging-section) , which takes any of the following values:
 
  **none ** 
 :   Suppress all log messages.
 
  **file** 
-:   Log messages to a file, specified with the `      log_file     ` option in trac.ini . Relative paths in `      log_file     ` are resolved relative to the `      log     ` directory of the environment.
+:   Log messages to a file, specified with the `      log_file     ` option in [trac.ini](http://trac.sasview.org/wiki/TracIni#logging-section) . Relative paths in `      log_file     ` are resolved relative to the `      log     ` directory of the environment.
 
  **stderr** 
-:   Output all log entries to console ( tracd only).
+:   Output all log entries to console ( [tracd](TracStandalone) only).
 
  **syslog** 
 :   (UNIX) Send all log messages to the local syslogd via named pipe `      /dev/log     ` . By default, syslog will write them to the file /var/log/messages.
@@ -55,7 +55,7 @@ The log method is set using the `     log_type    ` option in trac.ini , which t
 Log Levels
 ----------
 
-The verbosity level of logged messages can be set using the `     log_level    ` option in trac.ini . The log level defines the minimum level of urgency required for a message to be logged, and those levels are:
+The verbosity level of logged messages can be set using the `     log_level    ` option in [trac.ini](http://trac.sasview.org/wiki/TracIni#logging-section) . The log level defines the minimum level of urgency required for a message to be logged, and those levels are:
 
  **CRITICAL** 
 :   Log only the most critical (typically fatal) errors.
@@ -72,12 +72,12 @@ The verbosity level of logged messages can be set using the `     log_level    `
  **DEBUG** 
 :   Trace messages, profiling, etc.
 
-Note that starting with Trac 0.11.5 you can in addition enable logging of SQL statements, at debug level. This is turned off by default, as it\'s very verbose (set `     [trac] debug_sql = yes    ` in TracIni to activate).
+Note that starting with Trac 0.11.5 you can in addition enable logging of SQL statements, at debug level. This is turned off by default, as it\'s very verbose (set `     [trac] debug_sql = yes    ` in [TracIni](TracIni) to activate).
 
 Log Format
 ----------
 
-Starting with Trac 0.10.4 (see ​\#2844 ), it is possible to set the output format for log entries. This can be done through the `     log_format    ` option in trac.ini . The format is a string which can contain any of the ​Python logging Formatter variables . Additonally, the following Trac-specific variables can be used:
+Starting with Trac 0.10.4 (see [​\#2844](http://trac.edgewall.org/intertrac/%232844 "#2844 in Trac project trac") ), it is possible to set the output format for log entries. This can be done through the `     log_format    ` option in [trac.ini](http://trac.sasview.org/wiki/TracIni#logging-section) . The format is a string which can contain any of the [​Python logging Formatter variables](http://docs.python.org/library/logging.html#logrecord-attributes) . Additonally, the following Trac-specific variables can be used:
 
  **\$(basename)s** 
 :   The last path component of the current environment.
@@ -100,4 +100,4 @@ In a multi-project environment where all logs are sent to the same place (e.g. `
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-See also: TracIni , TracGuide , TracEnvironment
+See also: [TracIni](TracIni) , [TracGuide](TracGuide) , [TracEnvironment](TracEnvironment)

@@ -25,7 +25,7 @@ Admin Activity
 
 <!-- -->
 
--   Adding mail server and mailman for sasview.org and canvas.org : MailmanConfig
+-   Adding mail server and mailman for sasview.org and canvas.org : [MailmanConfig](DevNotes_Processeses_MailmanConfig)
 
 ### 2016-09-07
 
@@ -37,12 +37,12 @@ Admin Activity
 -   Upgrade of danse from Ubuntu 10.04
     -   First had to upgrade to 12.04
         -   Since 10.04 well outside EOL, had to fiddle with repository settings in /etc/apt/source.list
-        -   Problem with \"unauthenticated packages\" - fix as per ​https://bugs.launchpad.net/ubuntu/+source/update-manager/+bug/1513232
+        -   Problem with \"unauthenticated packages\" - fix as per [​https://bugs.launchpad.net/ubuntu/+source/update-manager/+bug/1513232](https://bugs.launchpad.net/ubuntu/+source/update-manager/+bug/1513232)
 
 ### 2016-07-03
 
 -   Updated postfix configuration to only listen on localhost. Had noticed lots of (blocked) attempts to send spam via danse.chem. Hopefully this will sort it out and not break delivery from services running here.
--   fixed ntpd failure on danse.chem.utk.edu see update to SasView/sasview\#421
+-   fixed ntpd failure on danse.chem.utk.edu see update to [SasView/sasview\#421](/SasView/sasview/issues/421)
 
 ### 2015-11-18
 
@@ -77,7 +77,7 @@ Admin Activity
 
 <!-- -->
 
--   Note that danse.chem seems to have a clock that is running fast and ntpd is not updating it. Needs looking at see ticket SasView/sasview\#421
+-   Note that danse.chem seems to have a clock that is running fast and ntpd is not updating it. Needs looking at see ticket [SasView/sasview\#421](/SasView/sasview/issues/421)
 
 ### 2014-10-30
 

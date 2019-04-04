@@ -3,43 +3,43 @@ Unicode Support in Trac
 
 Table of Contents
 
--   Index
--   Installation
--   Customization
--   Plugins
--   Upgrading
--   Configuration
--   Administration
--   Backup
--   Logging
--   Permissions
--   The Wiki
--   Wiki Formatting
--   Timeline
--   Repository Browser
--   Revision Log
--   Changesets
--   Tickets
--   Workflow
--   Roadmap
--   Ticket Queries
--   Batch Modify
--   Reports
--   RSS Support
--   Notification
+-   [Index](TracGuide)
+-   [Installation](TracInstall)
+-   [Customization](TracInterfaceCustomization)
+-   [Plugins](TracPlugins)
+-   [Upgrading](TracUpgrade)
+-   [Configuration](TracIni)
+-   [Administration](TracAdmin)
+-   [Backup](TracBackup)
+-   [Logging](TracLogging)
+-   [Permissions](TracPermissions)
+-   [The Wiki](TracWiki)
+-   [Wiki Formatting](WikiFormatting)
+-   [Timeline](TracTimeline)
+-   [Repository Browser](TracBrowser)
+-   [Revision Log](TracRevisionLog)
+-   [Changesets](TracChangeset)
+-   [Tickets](TracTickets)
+-   [Workflow](TracWorkflow)
+-   [Roadmap](TracRoadmap)
+-   [Ticket Queries](TracQuery)
+-   [Batch Modify](TracBatchModify)
+-   [Reports](TracReports)
+-   [RSS Support](TracRss)
+-   [Notification](TracNotification)
 
 Trac stores all text using UTF-8 encoding, including text in tickets and wiki pages. Internal processing of text uses true Unicode representations.
 
 As such, it supports most (all?) commonly used character encodings.
 
-If the default encoding in your source code repository is not UTF-8, you can specify it in the trac.ini , for example:
+If the default encoding in your source code repository is not UTF-8, you can specify it in the [trac.ini](http://trac.sasview.org/wiki/TracIni#trac-section) , for example:
 
     default_charset = gbk
 
-You also must make sure that your ​database backend stores its data in UTF-8; otherwise strange things will happen.
+You also must make sure that your [​database backend](http://trac.edgewall.org/intertrac/DatabaseBackend "DatabaseBackend in Trac project trac") stores its data in UTF-8; otherwise strange things will happen.
 
 To convert your database to UTF-8, the easiest way is to dump the database, convert the dump into UTF-8 and then import the converted dump back into the database.\
-You can use ​iconv to convert the dump.
+You can use [​iconv](http://www.gnu.org/software/libiconv/documentation/libiconv/iconv.1.html) to convert the dump.
 
 Examples
 --------
@@ -110,7 +110,7 @@ Latviešu valoda arī strādā!
 
 ### Lithuanian
 
-Sudalyvaukime ir mes. Ar veikia lietuviškos raidės? ąčęėįšųūž ĄČĘĖĮŠŲŪŽ Žinoma, kad veikia ![](http://trac.sasview.org/chrome/wikiextras-icons-16/smiley.png) Kas tie mes?
+Sudalyvaukime ir mes. Ar veikia lietuviškos raidės? ąčęėįšųūž ĄČĘĖĮŠŲŪŽ Žinoma, kad veikia ![:)](http://trac.sasview.org/chrome/wikiextras-icons-16/smiley.png) Kas tie mes?
 
 ### Persian (Farsi)
 

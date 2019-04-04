@@ -8,7 +8,7 @@ Travel and Accommodation
 
 ### Hotel Suggestion
 
--   Use ESS-DMSC suggestion ​Hotel\_Kong\_Arthur
+-   Use ESS-DMSC suggestion [​Hotel\_Kong\_Arthur](http://www.arthurhotels.dk/hotel-kong-arthur/rooms/single/)
 -   Or any other by your own choice
 
 ### Getting to Hotel Kong Arthur
@@ -26,9 +26,9 @@ Travel and Accommodation
 -   Or bus 185 towards Klampenborg St.
 -   You should get off at bus-stop "Universitetsparken".
 -   From there it's a 2 minutes walk to the DMSC premises at Universitetsparken 1, 2100 Copenhagen.
--   You can find a google map of the bus route here: ​Map\_to\_DMSC
+-   You can find a google map of the bus route here: [​Map\_to\_DMSC](https://maps.google.dk/maps?ll=55.6922873,12.5691654&z=15&geocode=FU_yUQMdq6q_ACmdfOJZVlJSRjGYX5fgu3aDVA;FdGrUQMdz9e_AClN6-otBVNSRjHSfBUpp3ex3g&saddr=Universitetsparken+1,+2100+København+Ø&daddr=Nørreport&dirflg=r&output=classic&dg=ntvb)
 -   A single bus ticket from the Hotel to DMSC is 24 DKK (app. 3 euros)
--   Further options can be found at ​Movia or at ​VisitCopenhagen
+-   Further options can be found at [​Movia](http://www.moviatrafik.dk/dinrejse/Tourist/English-tourist/Pages/English-tourist.aspx) or at [​VisitCopenhagen](http://www.visitcopenhagen.com/copenhagen/transportation/getting-around-copenhagen)
 
 Contact Information
 -------------------

@@ -1,16 +1,16 @@
 Swedness SANS Course - SANS Data Analysis using SasView
 =======================================================
 
-| **Table of Contents**            |
-|----------------------------------|
-| Introduction                     |
-| 1\. Familiarisation with SasView |
-| 2\. Exploring geometrical models |
-| 2.1 Spheres                      |
-| 2.2 Cylinders                    |
-| 2.3 Polydispersity               |
-| 2.4 Resolution                   |
-| 3\. Handling SANS Data           |
+| **Table of Contents**                                                |
+|----------------------------------------------------------------------|
+| [Introduction](Tutorials_Swedness_Lab1A#intro)                       |
+| [1. Familiarisation with SasView](Tutorials_Swedness_Lab1A#section1) |
+| [2. Exploring geometrical models](Tutorials_Swedness_Lab1A#section2) |
+| [2.1 Spheres](Tutorials_Swedness_Lab1A#section21)                    |
+| [2.2 Cylinders](Tutorials_Swedness_Lab1A#section22)                  |
+| [2.3 Polydispersity](Tutorials_Swedness_Lab1A#section23)             |
+| [2.4 Resolution](Tutorials_Swedness_Lab1A#section24)                 |
+| [3. Handling SANS Data](Tutorials_Swedness_Lab1A#section3)           |
 
 Introduction
 ------------
@@ -19,25 +19,25 @@ This exercise will introduce you to analysing SANS data using geometrical models
 
 This first exercise is divided into 3 sections:
 
-1.  Familiarisation with SasView
-2.  Exploring geometrical models
-3.  Handling SANS Data
+1.  [Familiarisation with SasView](Tutorials_Swedness_Lab1A#section1)
+2.  [Exploring geometrical models](Tutorials_Swedness_Lab1A#section2)
+3.  [Handling SANS Data](Tutorials_Swedness_Lab1A#section3)
 
-Before beginning the exercise, you must first ensure that SasView is installed. If you have not done so already, follow these installation instructions .
+Before beginning the exercise, you must first ensure that SasView is installed. If you have not done so already, follow [these installation instructions](KEMM37_InstallSasView) .
 
 Tasks you should perform are shown thus:
 
-**TASK 0:** Install SasView. Installation instructions can be found here: KEMM37/InstallSasView
+**TASK 0:** Install SasView. Installation instructions can be found here: [KEMM37/InstallSasView](KEMM37_InstallSasView)
 
 1. Familiarisation with SasView
 -------------------------------
 
 **TASK 1:** Start SasView. The application should open and look something like the images below.
 
-|                         |                             |
-|-------------------------|-----------------------------|
-|                         |                             |
-| SasView 4.1.2 on Mac OS | SasView 4.1.2 on Windows 10 |
+|                                                                                                                                              |                                                                                                                                              |
+|----------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
+| [![](attachments/Tutorials_Swedness_Lab1A_kemm37_sasviewmac.png){width="500px"}](attachments/Tutorials_Swedness_Lab1A_kemm37_sasviewmac.png) | [![](attachments/Tutorials_Swedness_Lab1A_kemm37_sasviewwin.png){width="500px"}](attachments/Tutorials_Swedness_Lab1A_kemm37_sasviewwin.png) |
+| SasView 4.1.2 on Mac OS                                                                                                                      | SasView 4.1.2 on Windows 10                                                                                                                  |
 
 The SasView user interface contains 4 main areas:
 
@@ -54,7 +54,7 @@ The SasView user interface contains 4 main areas:
 -   The plot windows (which appear when something is plotted)
 -   The menus, toolbar, and status area.
 
-The capabilities of SasView are described in more detail in the ​application documentation with links to the relevant parts of the documentation available as \"Help\" buttons in each part of the GUI.
+The capabilities of SasView are described in more detail in the [​application documentation](http://www.sasview.org/docs/user/user.html) with links to the relevant parts of the documentation available as \"Help\" buttons in each part of the GUI.
 
 **TASK 2:** Briefly familiarise yourself with SasView panels, menus and documentation. Try changing to different analysis tools.
 
@@ -74,6 +74,8 @@ Before starting this part of the exercise, you should have a clean SasView insta
 In the Fit Panel, there should be a single tab labelled \"Fitpage1\". In that tab, choose the model category \"Sphere\" and the model \"sphere\".
 
 The fit panel and a plot panel that appears should look like the following:
+
+[![](attachments/Tutorials_Swedness_Lab1A_kemm37_fitpage1_1.png){width="500px"}](attachments/Tutorials_Swedness_Lab1A_kemm37_fitpage1_1.png) [![](attachments/Tutorials_Swedness_Lab1A_kemm37_sphere.png){width="500px"}](attachments/Tutorials_Swedness_Lab1A_kemm37_sphere.png)
 
 **TASK 5:** Change the parameters and note the changes in the scattering pattern.
 
@@ -104,6 +106,8 @@ From the \"Fitting\" menu, select \"New Fit Page\".
 In the Fit panel, a new tab labelled \"Fitpage2\" should appear. In that tab, choose the model category \"Cylinder\" and the model \"cylinder\".
 
 The fit panel and a plot panel that appears should look like the following:
+
+[![](attachments/Tutorials_Swedness_Lab1A_kemm37_fitpage2_1.png){width="500px"}](attachments/Tutorials_Swedness_Lab1A_kemm37_fitpage2_1.png) [![](attachments/Tutorials_Swedness_Lab1A_kemm37_cylinder.png){width="500px"}](attachments/Tutorials_Swedness_Lab1A_kemm37_cylinder.png)
 
 **TASK 7:** Change the parameters and note the changes in the scattering pattern.
 
@@ -181,16 +185,18 @@ Before starting this part of the exercise, you should have a clean SasView insta
 
 Deep eutectic solvents are a class of ionic liquids formed from a hydrogen bond donor and a halide salt. At a certain mixture ratio, the eutectic mixture, the melting point is significantly depressed to values below room temperature.
 
-Here we will examine the self-assembly of a ​surfactant , ​sodium dodecyl sulfate (SDS) in the deep eutectic solvent formed from a 1:2 molar ratio mixture of ​choline chloride and ​urea .
+Here we will examine the self-assembly of a [​surfactant](https://en.wikipedia.org/wiki/Surfactant) , [​sodium dodecyl sulfate (SDS)](https://en.wikipedia.org/wiki/Sodium_dodecyl_sulfate) in the deep eutectic solvent formed from a 1:2 molar ratio mixture of [​choline chloride](https://en.wikipedia.org/wiki/Choline_chloride) and [​urea](https://en.wikipedia.org/wiki/Urea) .
 
-|                        |                  |      |
-|------------------------|------------------|------|
-| Sodium Dodecyl Sulfate | Choline Chloride | Urea |
-|                        |                  |      |
+|                                                                                                                 |                                                                                                                         |                                                                                                                   |
+|-----------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|
+| Sodium Dodecyl Sulfate                                                                                          | Choline Chloride                                                                                                        | Urea                                                                                                              |
+| [![](attachments/Tutorials_Swedness_Lab1A_kemm37_sds.png)](attachments/Tutorials_Swedness_Lab1A_kemm37_sds.png) | [![](attachments/Tutorials_Swedness_Lab1A_kemm37_choline.png)](attachments/Tutorials_Swedness_Lab1A_kemm37_choline.png) | [![](attachments/Tutorials_Swedness_Lab1A_kemm37_urea.png)](attachments/Tutorials_Swedness_Lab1A_kemm37_urea.png) |
 
-**TASK 11:** Download the SANS data : SwednessSasViewTutorialData.zip ​ and unzip the file in a known location on your filesystem. Note where you have placed the data.
+**TASK 11:** Download the SANS data : [SwednessSasViewTutorialData.zip](attachments/Tutorials_Swedness_Lab1A_SwednessSasViewTutorialData.zip "Attachment 'SwednessSasViewTutorialData.zip' in Tutorials/Swedness/Lab1A") [​](attachments/Tutorials_Swedness_Lab1A_SwednessSasViewTutorialData.zip "Download") and unzip the file in a known location on your filesystem. Note where you have placed the data.
 
 You should now have a folder called \"Subtracted\" containing a set of files named as follows:
+
+[![](attachments/Tutorials_Swedness_Lab1A_kemm37_datafileslist.png)](attachments/Tutorials_Swedness_Lab1A_kemm37_datafileslist.png)
 
 The data are SANS curves collected on SANS2D at ISIS and D22 at ILL for samples of protonated (normal) SDS in 1:2 d9-choline chloride:d4-urea. This sample was chosen to give maximum contrast and minimum background signal from incoherent scattering. There were 7 samples with 0.2 wt%, 0.5 wt%, 1.0 wt%, 2.0 wt%, 5.0 wt%, 7.5 wt% and 10 wt% of SDS in the DES with the filenames corresponding to each sample given below:
 
@@ -223,6 +229,8 @@ From the \"Tools\" menu, select \"Data Operation\".
 
 You should have a window that looks something like this:
 
+[![](attachments/Tutorials_Swedness_Lab1A_kemm37_dataoperation.png){width="500px"}](attachments/Tutorials_Swedness_Lab1A_kemm37_dataoperation.png)
+
 Give your output data set a name of your choosing in the \"Output Data Name\" box
 
 In the \"Data 1\" drop down, select the sample data set \"0p5hSDS\_dChCldUrea.txt\".
@@ -253,6 +261,8 @@ Locate the folder where you placed the data, select all the files in the \"subtr
 
 The Available Data section of the Data Explorer should look something like:
 
+[![](attachments/Tutorials_Swedness_Lab1A_kemm37_loaddata.png)](attachments/Tutorials_Swedness_Lab1A_kemm37_loaddata.png)
+
 **TASK 16:** Plot the loaded data
 
 Make sure that all the datasets have check marks next to them in the Available Data section of the Data Explorer, as shown above.
@@ -261,7 +271,9 @@ Click the \"New Plot\" button in the Data Explorer.
 
 A new window should appear with a plot of the data that looks something like:
 
+[![](attachments/Tutorials_Swedness_Lab1A_kemm37_dataplot.png)](attachments/Tutorials_Swedness_Lab1A_kemm37_dataplot.png)
+
 What\'s Next?
 -------------
 
-You can now move on to the second lab session looking at evaluation of data : Data Analysis II Rapid Evaluation
+You can now move on to the second lab session looking at evaluation of data : [Data Analysis II Rapid Evaluation](Tutorials_Swedness_Lab1B)

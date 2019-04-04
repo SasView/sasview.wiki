@@ -31,9 +31,9 @@ There are currently no packaged releases of SasView for Linux. Thus some familia
 
 <!-- -->
 
--   Intel : ​https://software.intel.com/en-us/articles/opencl-drivers
--   NVIDIA: ​https://developer.nvidia.com/opencl (either install the correct video drivers or you might need to install the CUDA developers kit)
--   AMD : ​http://support.amd.com/en-us/kb-articles/Pages/OpenCL2-Driver.aspx
+-   Intel : [​https://software.intel.com/en-us/articles/opencl-drivers](https://software.intel.com/en-us/articles/opencl-drivers)
+-   NVIDIA: [​https://developer.nvidia.com/opencl](https://developer.nvidia.com/opencl) (either install the correct video drivers or you might need to install the CUDA developers kit)
+-   AMD : [​http://support.amd.com/en-us/kb-articles/Pages/OpenCL2-Driver.aspx](http://support.amd.com/en-us/kb-articles/Pages/OpenCL2-Driver.aspx)
 
 ### Install dependencies using apt-get
 
@@ -78,4 +78,4 @@ Compile and install SasView
 Building the Help Docs
 ----------------------
 
-The process for building the help docs has been steadily evolving. The latest instructions might be found here
+The process for building the help docs has been steadily evolving. The latest instructions might be found [here](BuildDocs)

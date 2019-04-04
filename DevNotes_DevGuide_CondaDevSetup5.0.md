@@ -6,7 +6,7 @@ Note - if you want to be able to build SasView 5 alongside SasView  4 and the
 Step 1 - Install Anaconda
 -------------------------
 
-Download the latest **64-Bit** Python **3.6** Installer from ​https://repo.continuum.io/archive/ (e.g. Anaconda3-5.2.0-Windows-x86\_64.exe) and run it.
+Download the latest **64-Bit** Python **3.6** Installer from [​https://repo.continuum.io/archive/](https://repo.continuum.io/archive/) (e.g. Anaconda3-5.2.0-Windows-x86\_64.exe) and run it.
 
 -   The recommended destination folder is as good as any. If you deviate from this then it\'s probably worthwhile to make sure the path is short and contains no spaces, and is not the same as any previous installation (one reader installed 64 bit on top of previous 32 bit, not a good idea).
 
@@ -22,7 +22,7 @@ Download the latest **64-Bit** Python **3.6** Installer from ​https://repo.con
 Step 1.2 - Install Microsoft Visual C++ 14 Build Tools
 ------------------------------------------------------
 
-Some Python packages installed later require the Microsoft Visual C++ 14 build tools. If not already installed, e.g. by the complete Visual Studio, use ​this link to download the Visual C++ 2015 Build Tools directly. That will install Visual C++ 14 without installing Visual Studio. It requires Administrator permissions.
+Some Python packages installed later require the Microsoft Visual C++ 14 build tools. If not already installed, e.g. by the complete Visual Studio, use [​this link to download the Visual C++ 2015 Build Tools](http://go.microsoft.com/fwlink/?LinkId=691126&fixForIE=.exe.) directly. That will install Visual C++ 14 without installing Visual Studio. It requires Administrator permissions.
 
 Step 1.3 - Update conda to the latest version
 ---------------------------------------------
@@ -31,7 +31,7 @@ By opening the newly installed \'Anaconda Prompt\' and running
 
     conda update -n base -c defaults conda
 
-Otherwise, depending on the installed versions, the following error might interrupt the installation of the packages required for SasView? :
+Otherwise, depending on the installed versions, the following error might interrupt the installation of the packages required for [SasView?](DevNotes_DevGuide_SasView) :
 
     ERROR conda.core.link:_execute(507): An error occurred while installing package 'conda-forge::ipykernel-X.Y.Z-py36_0'.
     PermissionError(13, 'Permission denied')
@@ -41,7 +41,7 @@ In this case, update conda as shown above, delete the environment folder \'C:\\U
 Step 2 - Download SasView and sasmodels from github
 ---------------------------------------------------
 
-If you don\'t have git installed, go to the GIT section below ( Step 7 ) for instructions, otherwise simply run
+If you don\'t have git installed, go to the GIT section below ( [Step 7](http://trac.sasview.org/wiki/DevNotes/DevGuide/CondaDevSetup5.0#anchor1) ) for instructions, otherwise simply run
 
     git clone https://github.com/SasView/sasview.git sasview
     git clone https://github.com/SasView/sasmodels.git sasmodels
@@ -81,7 +81,7 @@ Note that in order to build the documentation, you will require a version of GNU
 
     conda install -c conda-forge make
 
-On Windows 10, you may find that the `     make    ` command does not work with the above method. You can find a Windows-compatible build of GNU Make here: ​http://gnuwin32.sourceforge.net/packages/make.htm Ensure that you add the install directory to your PATH.
+On Windows 10, you may find that the `     make    ` command does not work with the above method. You can find a Windows-compatible build of GNU Make here: [​http://gnuwin32.sourceforge.net/packages/make.htm](http://gnuwin32.sourceforge.net/packages/make.htm) Ensure that you add the install directory to your PATH.
 
 See further notes at \"Step 6\" of the SasView 4 developer notes.
 

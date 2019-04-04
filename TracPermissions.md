@@ -3,36 +3,36 @@ Trac Permissions
 
 Table of Contents
 
--   Index
--   Installation
--   Customization
--   Plugins
--   Upgrading
--   Configuration
--   Administration
--   Backup
--   Logging
--   Permissions
--   The Wiki
--   Wiki Formatting
--   Timeline
--   Repository Browser
--   Revision Log
--   Changesets
--   Tickets
--   Workflow
--   Roadmap
--   Ticket Queries
--   Batch Modify
--   Reports
--   RSS Support
--   Notification
+-   [Index](TracGuide)
+-   [Installation](TracInstall)
+-   [Customization](TracInterfaceCustomization)
+-   [Plugins](TracPlugins)
+-   [Upgrading](TracUpgrade)
+-   [Configuration](TracIni)
+-   [Administration](TracAdmin)
+-   [Backup](TracBackup)
+-   [Logging](TracLogging)
+-   [Permissions](TracPermissions)
+-   [The Wiki](TracWiki)
+-   [Wiki Formatting](WikiFormatting)
+-   [Timeline](TracTimeline)
+-   [Repository Browser](TracBrowser)
+-   [Revision Log](TracRevisionLog)
+-   [Changesets](TracChangeset)
+-   [Tickets](TracTickets)
+-   [Workflow](TracWorkflow)
+-   [Roadmap](TracRoadmap)
+-   [Ticket Queries](TracQuery)
+-   [Batch Modify](TracBatchModify)
+-   [Reports](TracReports)
+-   [RSS Support](TracRss)
+-   [Notification](TracNotification)
 
 Trac uses a simple, case sensitive, permission system to control what users can and can\'t access.
 
-Permission privileges are managed using the trac-admin tool or (new in version 0.11) the *General / Permissions* panel in the *Admin* tab of the web interface.
+Permission privileges are managed using the [trac-admin](TracAdmin) tool or (new in version 0.11) the *General / Permissions* panel in the *Admin* tab of the web interface.
 
-In addition to the default permission policy described in this page, it is possible to activate additional permission policies by enabling plugins and listing them in the `     [trac] permission_policies    ` configuration entry in the TracIni . See TracFineGrainedPermissions for more details.
+In addition to the default permission policy described in this page, it is possible to activate additional permission policies by enabling plugins and listing them in the `     [trac] permission_policies    ` configuration entry in the [TracIni](TracIni) . See [TracFineGrainedPermissions](TracFineGrainedPermissions) for more details.
 
 Non-authenticated users accessing the system are assigned the name \"anonymous\". Assign permissions to the \"anonymous\" user to set privileges for anonymous/guest users. The parts of Trac that a user does not have the privileges for will not be displayed in the navigation. In addition to these privileges, users can be granted additional individual rights in effect when authenticated and logged into the system. All logged in users belong to the virtual group \"authenticated\", which inherits permissions from \"anonymous\".
 
@@ -47,11 +47,11 @@ To access this tab, a user must have one of the following permissions: `     TRA
 
 Then, the user `     bob    ` will be able to see the Admin tab, and can then access the permissions menu. This menu will allow you to perform all the following actions, but from the browser without requiring root access to the server (just the correct permissions for your user account). **Use at least one lowercase character in user names, as all-uppercase names are reserved for permissions.**
 
-1.  ![](http://trac.sasview.org/chrome/site/../common/guide/admin.png)
-2.  ![](http://trac.sasview.org/chrome/site/../common/guide/admin-permissions.png)
-3.  ![](http://trac.sasview.org/chrome/site/../common/guide/admin-permissions-TICKET_ADMIN.png)
+1.  [![admin.png](http://trac.sasview.org/chrome/site/../common/guide/admin.png)](http://trac.sasview.org/chrome/site/../common/guide/admin.png)
+2.  [![admin-permissions.png](http://trac.sasview.org/chrome/site/../common/guide/admin-permissions.png)](http://trac.sasview.org/chrome/site/../common/guide/admin-permissions.png)
+3.  [![admin-permissions-TICKET\_ADMIN.png](http://trac.sasview.org/chrome/site/../common/guide/admin-permissions-TICKET_ADMIN.png)](http://trac.sasview.org/chrome/site/../common/guide/admin-permissions-TICKET_ADMIN.png)
 
-An easy way to quickly secure a new Trac install is to run the above command on the anonymous user, install the ​AccountManagerPlugin , create a new admin account graphically and then remove the TRAC\_ADMIN permission from the anonymous user.
+An easy way to quickly secure a new Trac install is to run the above command on the anonymous user, install the [​AccountManagerPlugin](http://trac-hacks.org/wiki/AccountManagerPlugin) , create a new admin account graphically and then remove the TRAC\_ADMIN permission from the anonymous user.
 
 Available Privileges
 --------------------
@@ -62,62 +62,62 @@ Otherwise, individual privileges can be assigned to users for the various differ
 
 ### Repository Browser
 
-|                               |                                                                       |
-|-------------------------------|-----------------------------------------------------------------------|
-| `       BROWSER_VIEW      `   | View directory listings in the repository browser                     |
-| `       LOG_VIEW      `       | View revision logs of files and directories in the repository browser |
-| `       FILE_VIEW      `      | View files in the repository browser                                  |
-| `       CHANGESET_VIEW      ` | View repository check-ins                                             |
+|                               |                                                                                      |
+|-------------------------------|--------------------------------------------------------------------------------------|
+| `       BROWSER_VIEW      `   | View directory listings in the [repository browser](TracBrowser)                     |
+| `       LOG_VIEW      `       | View revision logs of files and directories in the [repository browser](TracBrowser) |
+| `       FILE_VIEW      `      | View files in the [repository browser](TracBrowser)                                  |
+| `       CHANGESET_VIEW      ` | View [repository check-ins](TracChangeset)                                           |
 
 ### Ticket System
 
-|                                        |                                                                                                                                                                                                                                           |
-|----------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `       TICKET_VIEW      `             | View existing tickets and perform ticket queries                                                                                                                                                                                          |
-| `       TICKET_CREATE      `           | Create new tickets                                                                                                                                                                                                                        |
-| `       TICKET_APPEND      `           | Add comments or attachments to tickets                                                                                                                                                                                                    |
-| `       TICKET_CHGPROP      `          | Modify ticket properties (priority, assignment, keywords, etc.) with the following exceptions: edit description field, add/remove other users from cc field when logged in, and set email to pref                                         |
-| `       TICKET_MODIFY      `           | Includes both `       TICKET_APPEND      ` and `       TICKET_CHGPROP      ` , and in addition allows resolving tickets . Tickets can be assigned to users through a drop-down list when the list of possible owners has been restricted. |
-| `       TICKET_EDIT_CC      `          | Full modify cc field                                                                                                                                                                                                                      |
-| `       TICKET_EDIT_DESCRIPTION      ` | Modify description field                                                                                                                                                                                                                  |
-| `       TICKET_EDIT_COMMENT      `     | Modify comments                                                                                                                                                                                                                           |
-| `       TICKET_BATCH_MODIFY      `     | Batch modify tickets                                                                                                                                                                                                                      |
-| `       TICKET_ADMIN      `            | All `       TICKET_*      ` permissions, plus the deletion of ticket attachments and modification of the reporter and description fields. It also allows managing ticket properties in the WebAdmin? panel.                               |
+|                                        |                                                                                                                                                                                                                                                                                                                               |
+|----------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `       TICKET_VIEW      `             | View existing [tickets](TracTickets) and perform [ticket queries](TracQuery)                                                                                                                                                                                                                                                  |
+| `       TICKET_CREATE      `           | Create new [tickets](TracTickets)                                                                                                                                                                                                                                                                                             |
+| `       TICKET_APPEND      `           | Add comments or attachments to [tickets](TracTickets)                                                                                                                                                                                                                                                                         |
+| `       TICKET_CHGPROP      `          | Modify [ticket](TracTickets) properties (priority, assignment, keywords, etc.) with the following exceptions: edit description field, add/remove other users from cc field when logged in, and set email to pref                                                                                                              |
+| `       TICKET_MODIFY      `           | Includes both `       TICKET_APPEND      ` and `       TICKET_CHGPROP      ` , and in addition allows resolving [tickets](TracTickets) . Tickets can be assigned to users through a [drop-down list](http://trac.sasview.org/wiki/TracTickets#Assign-toasDrop-DownList) when the list of possible owners has been restricted. |
+| `       TICKET_EDIT_CC      `          | Full modify cc field                                                                                                                                                                                                                                                                                                          |
+| `       TICKET_EDIT_DESCRIPTION      ` | Modify description field                                                                                                                                                                                                                                                                                                      |
+| `       TICKET_EDIT_COMMENT      `     | Modify comments                                                                                                                                                                                                                                                                                                               |
+| `       TICKET_BATCH_MODIFY      `     | [Batch modify](TracBatchModify) tickets                                                                                                                                                                                                                                                                                       |
+| `       TICKET_ADMIN      `            | All `       TICKET_*      ` permissions, plus the deletion of ticket attachments and modification of the reporter and description fields. It also allows managing ticket properties in the [WebAdmin?](WebAdmin) panel.                                                                                                       |
 
 Attention: the \"view tickets\" button appears with the `     REPORT_VIEW    ` permission.
 
 ### Roadmap
 
-|                                 |                                                                              |
-|---------------------------------|------------------------------------------------------------------------------|
-| `       MILESTONE_VIEW      `   | View milestones and assign tickets to milestones.                            |
-| `       MILESTONE_CREATE      ` | Create a new milestone                                                       |
-| `       MILESTONE_MODIFY      ` | Modify existing milestones                                                   |
-| `       MILESTONE_DELETE      ` | Delete milestones                                                            |
-| `       MILESTONE_ADMIN      `  | All `       MILESTONE_*      ` permissions                                   |
-| `       ROADMAP_VIEW      `     | View the roadmap page, is not (yet) the same as MILESTONE\_VIEW, see ​\#4292 |
-| `       ROADMAP_ADMIN      `    | to be removed with ​\#3022 , replaced by MILESTONE\_ADMIN                    |
+|                                 |                                                                                                                                                                        |
+|---------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `       MILESTONE_VIEW      `   | View milestones and assign tickets to milestones.                                                                                                                      |
+| `       MILESTONE_CREATE      ` | Create a new milestone                                                                                                                                                 |
+| `       MILESTONE_MODIFY      ` | Modify existing milestones                                                                                                                                             |
+| `       MILESTONE_DELETE      ` | Delete milestones                                                                                                                                                      |
+| `       MILESTONE_ADMIN      `  | All `       MILESTONE_*      ` permissions                                                                                                                             |
+| `       ROADMAP_VIEW      `     | View the [roadmap](TracRoadmap) page, is not (yet) the same as MILESTONE\_VIEW, see [​\#4292](http://trac.edgewall.org/intertrac/%234292 "#4292 in Trac project trac") |
+| `       ROADMAP_ADMIN      `    | to be removed with [​\#3022](http://trac.edgewall.org/intertrac/%233022 "#3022 in Trac project trac") , replaced by MILESTONE\_ADMIN                                   |
 
 ### Reports
 
-|                                |                                                |
-|--------------------------------|------------------------------------------------|
-| `       REPORT_VIEW      `     | View reports , i.e. the \"view tickets\" link. |
-| `       REPORT_SQL_VIEW      ` | View the underlying SQL query of a report      |
-| `       REPORT_CREATE      `   | Create new reports                             |
-| `       REPORT_MODIFY      `   | Modify existing reports                        |
-| `       REPORT_DELETE      `   | Delete reports                                 |
-| `       REPORT_ADMIN      `    | All `       REPORT_*      ` permissions        |
+|                                |                                                               |
+|--------------------------------|---------------------------------------------------------------|
+| `       REPORT_VIEW      `     | View [reports](TracReports) , i.e. the \"view tickets\" link. |
+| `       REPORT_SQL_VIEW      ` | View the underlying SQL query of a [report](TracReports)      |
+| `       REPORT_CREATE      `   | Create new [reports](TracReports)                             |
+| `       REPORT_MODIFY      `   | Modify existing [reports](TracReports)                        |
+| `       REPORT_DELETE      `   | Delete [reports](TracReports)                                 |
+| `       REPORT_ADMIN      `    | All `       REPORT_*      ` permissions                       |
 
 ### Wiki System
 
 |                            |                                                                                 |
 |----------------------------|---------------------------------------------------------------------------------|
-| `       WIKI_VIEW      `   | View existing wiki pages                                                        |
-| `       WIKI_CREATE      ` | Create new wiki pages                                                           |
-| `       WIKI_MODIFY      ` | Change wiki pages                                                               |
-| `       WIKI_RENAME      ` | Rename wiki pages                                                               |
-| `       WIKI_DELETE      ` | Delete wiki pages and attachments                                               |
+| `       WIKI_VIEW      `   | View existing [wiki](TracWiki) pages                                            |
+| `       WIKI_CREATE      ` | Create new [wiki](TracWiki) pages                                               |
+| `       WIKI_MODIFY      ` | Change [wiki](TracWiki) pages                                                   |
+| `       WIKI_RENAME      ` | Rename [wiki](TracWiki) pages                                                   |
+| `       WIKI_DELETE      ` | Delete [wiki](TracWiki) pages and attachments                                   |
 | `       WIKI_ADMIN      `  | All `       WIKI_*      ` permissions, plus the management of *readonly* pages. |
 
 ### Permissions
@@ -130,22 +130,22 @@ Attention: the \"view tickets\" button appears with the `     REPORT_VIEW    ` p
 
 ### Others
 
-|                              |                                                                                                               |
-|------------------------------|---------------------------------------------------------------------------------------------------------------|
-| `       TIMELINE_VIEW      ` | View the timeline page                                                                                        |
-| `       SEARCH_VIEW      `   | View and execute search queries                                                                               |
-| `       CONFIG_VIEW      `   | Enables additional pages on *About Trac* that show the current configuration or the list of installed plugins |
-| `       EMAIL_VIEW      `    | Shows email addresses even if trac show\_email\_addresses configuration option is false                       |
+|                              |                                                                                                                                              |
+|------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
+| `       TIMELINE_VIEW      ` | View the [timeline](TracTimeline) page                                                                                                       |
+| `       SEARCH_VIEW      `   | View and execute [search](TracSearch) queries                                                                                                |
+| `       CONFIG_VIEW      `   | Enables additional pages on *About Trac* that show the current configuration or the list of installed plugins                                |
+| `       EMAIL_VIEW      `    | Shows email addresses even if [trac show\_email\_addresses](http://trac.sasview.org/wiki/TracIni#trac-section) configuration option is false |
 
 Creating New Privileges
 -----------------------
 
-To create custom permissions, for example to be used in a custom workflow, enable the optional ​tracopt.perm.config\_perm\_provider.ExtraPermissionsProvider component in the \"Plugins\" admin panel, and add the desired permissions to the `     [extra-permissions]    ` section in your trac.ini . For more information, please refer to the documentation of the component in the admin panel.
+To create custom permissions, for example to be used in a custom workflow, enable the optional [​tracopt.perm.config\_perm\_provider.ExtraPermissionsProvider](http://trac.edgewall.org/intertrac/ExtraPermissionsProvider "ExtraPermissionsProvider in Trac project trac") component in the \"Plugins\" admin panel, and add the desired permissions to the `     [extra-permissions]    ` section in your [trac.ini](http://trac.sasview.org/wiki/TracIni#extra-permissions-section) . For more information, please refer to the documentation of the component in the admin panel.
 
 Granting Privileges
 -------------------
 
-You grant privileges to users using trac-admin . The current set of privileges can be listed with the following command:
+You grant privileges to users using [trac-admin](TracAdmin) . The current set of privileges can be listed with the following command:
 
       $ trac-admin /path/to/projenv permission list
 
@@ -236,4 +236,4 @@ By default on a new Trac installation, the `     anonymous    ` user will have *
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-See also: TracAdmin , TracGuide and TracFineGrainedPermissions
+See also: [TracAdmin](TracAdmin) , [TracGuide](TracGuide) and [TracFineGrainedPermissions](TracFineGrainedPermissions)

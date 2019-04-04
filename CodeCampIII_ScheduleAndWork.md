@@ -61,7 +61,7 @@ The following schedule provides a framework for code camp activities but is mean
     -   12:30 - 13:30 Lunch
     -   13:30 - 14:00 Report progress & problems for individual work packages
     -   14:00 - 17:30 Work on individual work packages
-    -   18:00 - 20:15 ​Workshop Dinner in copenhagen
+    -   18:00 - 20:15 [​Workshop Dinner](http://cofoco.dk/en/restaurants/hoest/) in copenhagen
 -   February 20 ---- Wrap up / Departure
     -   09:00 - 12:00 Final status reports from work packages
     -   12:00 - 12:30 Wrap-up and next steps. Plan for the next code camp
@@ -72,7 +72,7 @@ The following schedule provides a framework for code camp activities but is mean
 
 Links to pages describing the work plans or tasks that will be worked on during the Code Camp.
 
--   SESANS Analysis Work Package
--   Sasmodels Work Package
--   Administration Work Package
--   Documentation Work Package
+-   [SESANS Analysis Work Package](SESANSAnalysis)
+-   [Sasmodels Work Package](CodeCampIII_ScheduleAndWork_SasModelsWP)
+-   [Administration Work Package](CodeCampIII_ScheduleAndWork_AdministrationWP)
+-   [Documentation Work Package](CodeCampIII_ScheduleAndWork_DocumentationWP)

@@ -61,8 +61,8 @@ a **formula** defining the function the model calculates:
 <!-- -->
 
 -   images of math functions should be replaced with Latex equivalents:
-    -   use the live demo Mathjax page ( ​http://www.mathjax.org/ ) to make sure the equation looks as expected
-    -   or copy the Latex code from Paul Kienzle\'s document ( ​http://sasview.org/attachment/wiki/SasModels%20Work%20Package/Equations.docx.pdf )
+    -   use the live demo Mathjax page ( [​http://www.mathjax.org/](http://www.mathjax.org/) ) to make sure the equation looks as expected
+    -   or copy the Latex code from Paul Kienzle\'s document ( [​http://sasview.org/attachment/wiki/SasModels%20Work%20Package/Equations.docx.pdf](http://sasview.org/attachment/wiki/SasModels%20Work%20Package/Equations.docx.pdf) )
 
 an **explanation of the parameters** :
 

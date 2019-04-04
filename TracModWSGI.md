@@ -1,27 +1,27 @@
 Trac and mod\_wsgi
 ==================
 
-​mod\_wsgi is an Apache module for running WSGI-compatible Python applications directly on top of the Apache webserver. The mod\_wsgi adapter is written completely in C and provides very good performances.
+[​mod\_wsgi](http://code.google.com/p/modwsgi/) is an Apache module for running WSGI-compatible Python applications directly on top of the Apache webserver. The mod\_wsgi adapter is written completely in C and provides very good performances.
 
 Overview
 
-1.  The `       trac.wsgi      ` script
-    1.  A very basic script
-    2.  A more elaborate script
-    3.  Recommended `         trac.wsgi        ` script
-2.  Mapping requests to the script
-3.  Configuring Authentication
-    1.  Using Basic Authentication
-    2.  Using Digest Authentication
-    3.  Using LDAP Authentication
-    4.  Using SSPI Authentication
-    5.  Using Apache authentication with the Account Manager plugin\'s Login form
-    6.  Example: Apache/mod\_wsgi with Basic Authentication, Trac being at the root of a virtual host
-4.  Troubleshooting
-    1.  Use a recent version
-    2.  Getting Trac to work nicely with SSPI and \'Require Group\'
-    3.  Trac with PostgreSQL
-    4.  Other resources
+1.  [The `       trac.wsgi      ` script](#Thetrac.wsgiscript)
+    1.  [A very basic script](#Averybasicscript)
+    2.  [A more elaborate script](#Amoreelaboratescript)
+    3.  [Recommended `         trac.wsgi        ` script](#Recommendedtrac.wsgiscript)
+2.  [Mapping requests to the script](#Mappingrequeststothescript)
+3.  [Configuring Authentication](#ConfiguringAuthentication)
+    1.  [Using Basic Authentication](#UsingBasicAuthentication)
+    2.  [Using Digest Authentication](#UsingDigestAuthentication)
+    3.  [Using LDAP Authentication](#UsingLDAPAuthentication)
+    4.  [Using SSPI Authentication](#UsingSSPIAuthentication)
+    5.  [Using Apache authentication with the Account Manager plugin\'s Login form](#UsingApacheauthenticationwiththeAccountManagerpluginsLoginform)
+    6.  [Example: Apache/mod\_wsgi with Basic Authentication, Trac being at the root of a virtual host](#Example:Apachemod_wsgiwithBasicAuthenticationTracbeingattherootofavirtualhost)
+4.  [Troubleshooting](#Troubleshooting)
+    1.  [Use a recent version](#Usearecentversion)
+    2.  [Getting Trac to work nicely with SSPI and \'Require Group\'](#GettingTractoworknicelywithSSPIandRequireGroup)
+    3.  [Trac with PostgreSQL](#TracwithPostgreSQL)
+    4.  [Other resources](#Otherresources)
 
 The `     trac.wsgi    ` script
 -------------------------------
@@ -68,7 +68,7 @@ Change it according to the path you installed the Trac libs at.
 
 ### Recommended `     trac.wsgi    ` script
 
-A somewhat robust and generic version of this file can be created using the `     trac-admin <env> deploy <dir>    ` command which automatically substitutes the required paths (see TracInstall\#cgi-bin ).
+A somewhat robust and generic version of this file can be created using the `     trac-admin <env> deploy <dir>    ` command which automatically substitutes the required paths (see [TracInstall\#cgi-bin](http://trac.sasview.org/wiki/TracInstall#cgi-bin) ).
 
 Mapping requests to the script
 ------------------------------
@@ -85,7 +85,7 @@ After you\'ve done preparing your .wsgi script, add the following to your Apache
 
 Here, the script is in a subdirectory of the Trac environment.
 
-If you followed the directions ​Generating the Trac cgi-bin directory , your Apache configuration file should look like following:
+If you followed the directions [​Generating the Trac cgi-bin directory](http://trac.edgewall.org/wiki/TracInstall#cgi-bin) , your Apache configuration file should look like following:
 
     WSGIScriptAlias /trac /usr/share/trac/cgi-bin/trac.wsgi
 
@@ -103,14 +103,14 @@ To test the setup of Apache, mod\_wsgi and Python itself (ie. without involving 
             start_response('200 OK',[('Content-type','text/html')])
             return ['<html><body>Hello World!</body></html>']
 
-For more information about using the mod\_wsgi specific directives, see the ​mod\_wsgi\'s wiki and more specifically the ​IntegrationWithTrac page.
+For more information about using the mod\_wsgi specific directives, see the [​mod\_wsgi\'s wiki](http://code.google.com/p/modwsgi/wiki/) and more specifically the [​IntegrationWithTrac](http://code.google.com/p/modwsgi/wiki/IntegrationWithTrac) page.
 
 Configuring Authentication
 --------------------------
 
 We describe in the the following sections different methods for setting up authentication.
 
-See also ​Authentication, Authorization and Access Control in the Apache guide.
+See also [​Authentication, Authorization and Access Control](http://httpd.apache.org/docs/2.2/howto/auth.html) in the Apache guide.
 
 ### Using Basic Authentication
 
@@ -130,7 +130,7 @@ After the first user, you dont need the \"-c\" option anymore:
 
 > *See the man page for `       htpasswd      ` for full documentation.*
 
-After you\'ve created the users, you can set their permissions using TracPermissions .
+After you\'ve created the users, you can set their permissions using [TracPermissions](TracPermissions) .
 
 Now, you\'ll need to enable authentication against the password file in the Apache configuration:
 
@@ -151,7 +151,7 @@ If you\'re hosting multiple projects you can use the same password file for all 
     </LocationMatch>
 
 Note that neither a file nor a directory named \'login\' needs to exist.\
-See also the ​mod\_auth\_basic documentation.
+See also the [​mod\_auth\_basic](http://httpd.apache.org/docs/2.2/mod/mod_auth_basic.html) documentation.
 
 ### Using Digest Authentication
 
@@ -178,11 +178,11 @@ Don\'t forget to activate the mod\_auth\_digest. For example, on a Debian 4.0r1 
 
         LoadModule auth_digest_module /usr/lib/apache2/modules/mod_auth_digest.so
 
-See also the ​mod\_auth\_digest documentation.
+See also the [​mod\_auth\_digest](http://httpd.apache.org/docs/2.2/mod/mod_auth_digest.html) documentation.
 
 ### Using LDAP Authentication
 
-Configuration for ​mod\_ldap authentication in Apache is a bit tricky (httpd 2.2.x and OpenLDAP: slapd 2.3.19)
+Configuration for [​mod\_ldap](http://httpd.apache.org/docs/2.2/mod/mod_ldap.html) authentication in Apache is a bit tricky (httpd 2.2.x and OpenLDAP: slapd 2.3.19)
 
 1.  You need to load the following modules in Apache httpd.conf
 
@@ -245,16 +245,16 @@ Note 2: You can also require the user be a member of a certain LDAP group, inste
 
 See also:
 
--   ​mod\_authnz\_ldap , documentation for mod\_authnz\_ldap
+-   [​mod\_authnz\_ldap](http://httpd.apache.org/docs/2.2/mod/mod_authnz_ldap.html) , documentation for mod\_authnz\_ldap
 
 <!-- -->
 
--   ​mod\_ldap , documentation for mod\_ldap, which provides connection pooling and a shared cache.
--   ​TracHacks:LdapPlugin for storing TracPermissions in LDAP.
+-   [​mod\_ldap](http://httpd.apache.org/docs/2.2/mod/mod_ldap.html) , documentation for mod\_ldap, which provides connection pooling and a shared cache.
+-   [​TracHacks:LdapPlugin](http://trac-hacks.org/wiki/LdapPlugin) for storing [TracPermissions](TracPermissions) in LDAP.
 
 ### Using SSPI Authentication
 
-If you are using Apache on Windows, you can use mod\_auth\_sspi to provide single-sign-on. Download the module from the SourceForge ​mod-auth-sspi project and then add the following to your VirtualHost:
+If you are using Apache on Windows, you can use mod\_auth\_sspi to provide single-sign-on. Download the module from the SourceForge [​mod-auth-sspi project](http://sourceforge.net/projects/mod-auth-sspi/) and then add the following to your VirtualHost:
 
         <Location /trac/login>
             AuthType SSPI
@@ -270,13 +270,13 @@ If you are using Apache on Windows, you can use mod\_auth\_sspi to provide singl
 
 Using the above, usernames in Trac will be of the form `     DOMAIN\username    ` , so you may have to re-add permissions and such. If you do not want the domain to be part of the username, set `     SSPIOmitDomain On    ` instead.
 
-Some common problems with SSPI authentication: ​\#1055 , ​\#1168 and ​\#3338 .
+Some common problems with SSPI authentication: [​\#1055](http://trac.edgewall.org/intertrac/%231055 "#1055 in Trac project trac") , [​\#1168](http://trac.edgewall.org/intertrac/%231168 "#1168 in Trac project trac") and [​\#3338](http://trac.edgewall.org/intertrac/%233338 "#3338 in Trac project trac") .
 
-See also ​TracOnWindows/Advanced .
+See also [​TracOnWindows/Advanced](http://trac.edgewall.org/intertrac/TracOnWindows/Advanced "TracOnWindows/Advanced in Trac project trac") .
 
 ### Using Apache authentication with the Account Manager plugin\'s Login form
 
-To begin with, see the basic instructions for using the Account Manager plugin\'s ​Login module and its ​HttpAuthStore authentication module .
+To begin with, see the basic instructions for using the Account Manager plugin\'s [​Login module](http://trac-hacks.org/wiki/AccountManagerPlugin/Modules#LoginModule) and its [​HttpAuthStore authentication module](http://trac-hacks.org/wiki/AccountManagerPlugin/AuthStores#HttpAuthStore) .
 
 **Note:** If is difficult to get HttpAuthStore to work with WSGI when using any Account Manager version prior to acct\_mgr-0.4. Upgrading is recommended.
 
@@ -342,12 +342,12 @@ Troubleshooting
 
 ### Use a recent version
 
-Please use either version 1.6, 2.4 or later of `     mod_wsgi    ` . Versions prior to 2.4 in the 2.X branch have problems with some Apache configurations that use WSGI file wrapper extension. This extension is used in Trac to serve up attachments and static media files such as style sheets. If you are affected by this problem attachments will appear to be empty and formatting of HTML pages will appear not to work due to style sheet files not loading properly. Another frequent symptom is that binary attachment downloads are truncated. See mod\_wsgi tickets ​\#100 and ​\#132 .
+Please use either version 1.6, 2.4 or later of `     mod_wsgi    ` . Versions prior to 2.4 in the 2.X branch have problems with some Apache configurations that use WSGI file wrapper extension. This extension is used in Trac to serve up attachments and static media files such as style sheets. If you are affected by this problem attachments will appear to be empty and formatting of HTML pages will appear not to work due to style sheet files not loading properly. Another frequent symptom is that binary attachment downloads are truncated. See mod\_wsgi tickets [​\#100](http://code.google.com/p/modwsgi/issues/detail?id=100) and [​\#132](http://code.google.com/p/modwsgi/issues/detail?id=132) .
 
-*Note: using mod\_wsgi 2.5 and Python 2.6.1 gave an Internal Server Error on my system (Apache 2.2.11 and Trac 0.11.2.1). Upgrading to Python 2.6.2 (as suggested ​here ) solved this for me\
+*Note: using mod\_wsgi 2.5 and Python 2.6.1 gave an Internal Server Error on my system (Apache 2.2.11 and Trac 0.11.2.1). Upgrading to Python 2.6.2 (as suggested [​here](http://www.mail-archive.com/modwsgi@googlegroups.com/msg01917.html) ) solved this for me\
 --- Graham Shanks*
 
-If you plan to use `     mod_wsgi    ` in embedded mode on Windows or with the MPM worker on Linux, then you\'ll even need version 0.3.4 or greater (see ​\#10675 for details).
+If you plan to use `     mod_wsgi    ` in embedded mode on Windows or with the MPM worker on Linux, then you\'ll even need version 0.3.4 or greater (see [​\#10675](http://trac.edgewall.org/intertrac/%2310675 "#10675 in Trac project trac") for details).
 
 ### Getting Trac to work nicely with SSPI and \'Require Group\'
 
@@ -384,12 +384,12 @@ or
 
 Now Trac drops the connection after serving a page and the connection count on the database will be kept minimal.
 
-*This is not a recommended approach though. See also the notes at the bottom of the ​mod\_wsgi\'s IntegrationWithTrac wiki page.*
+*This is not a recommended approach though. See also the notes at the bottom of the [​mod\_wsgi\'s IntegrationWithTrac](http://code.google.com/p/modwsgi/wiki/IntegrationWithTrac) wiki page.*
 
 ### Other resources
 
-For more troubleshooting tips, see also the mod\_python troubleshooting section, as most Apache-related issues are quite similar, plus discussion of potential ​application issues when using mod\_wsgi. The wsgi page also has a ​Integration With Trac document.
+For more troubleshooting tips, see also the [mod\_python troubleshooting](TracModPython#Troubleshooting) section, as most Apache-related issues are quite similar, plus discussion of potential [​application issues](http://code.google.com/p/modwsgi/wiki/ApplicationIssues) when using mod\_wsgi. The wsgi page also has a [​Integration With Trac](http://code.google.com/p/modwsgi/wiki/IntegrationWithTrac) document.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-See also: TracGuide , TracInstall , FastCGI , ModPython , ​TracNginxRecipe
+See also: [TracGuide](TracGuide) , [TracInstall](TracInstall) , [FastCGI](TracFastCgi) , [ModPython](TracModPython) , [​TracNginxRecipe](http://trac.edgewall.org/intertrac/TracNginxRecipe "TracNginxRecipe in Trac project trac")

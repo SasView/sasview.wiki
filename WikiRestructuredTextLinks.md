@@ -1,5 +1,5 @@
-TracLinks in reStructuredText
-=============================
+[TracLinks](TracLinks) in reStructuredText
+==========================================
 
 This document illustrates how to use the `     :trac:    ` role in reStructuredText. The page is written like:
 
@@ -31,22 +31,22 @@ Provided you have docutils installed, the above block will render as:
 
 Examples:
 
-> -   Tickets: ticket:1
-> -   Ticket comments: comment:ticket:1:2
-> -   Reports: {1} or report:1
-> -   Changesets: r1 , \[1\] or changeset:1
-> -   Revision log: r1:3 , \[1:3\] or log:\@1:3 , log:trunk\@1:3
-> -   Diffs (since version 0.10): diff:\@20:30 , diff:tags/trac-0.9.2/wiki-default//tags/trac-0.9.3/wiki-default or diff:trunk/trac\@3538//sandbox/vc-refactoring/trac\@3539
-> -   Wiki pages: CamelCase or wiki:CamelCase
-> -   Milestones: milestone:1.0
-> -   Attachment: attachment:ticket:944:attachment.1073.diff
-> -   Files: source:trunk/COPYING
-> -   A specific file revision: source:/trunk/COPYING\@200
-> -   A particular line of a specific file revision: source:/trunk/COPYING\@200\#L25
+> -   Tickets: [ticket:1](/SasView/sasview/issues/230)
+> -   Ticket comments: [comment:ticket:1:2](http://trac.sasview.org/ticket/1#comment:2)
+> -   Reports: [{1}](http://trac.sasview.org/report/1) or [report:1](http://trac.sasview.org/report/1)
+> -   Changesets: [r1]() , [\[1\]]() or [changeset:1]()
+> -   Revision log: [r1:3](http://trac.sasview.org/log/sasview/?revs=1-3) , [\[1:3\]](http://trac.sasview.org/log/sasview/?revs=1-3) or [log:\@1:3](http://trac.sasview.org/log/sasview/?revs=1-3) , [log:trunk\@1:3](http://trac.sasview.org/log/sasview/trunk?revs=1-3)
+> -   Diffs (since version 0.10): [diff:\@20:30](http://trac.sasview.org/changeset?new=30&old=20) , [diff:tags/trac-0.9.2/wiki-default//tags/trac-0.9.3/wiki-default](http://trac.sasview.org/changeset?new_path=tags%2Ftrac-0.9.3%2Fwiki-default&old_path=tags%2Ftrac-0.9.2%2Fwiki-default) or [diff:trunk/trac\@3538//sandbox/vc-refactoring/trac\@3539](http://trac.sasview.org/changeset?new=3539&new_path=sandbox%2Fvc-refactoring%2Ftrac&old=3538&old_path=trunk%2Ftrac)
+> -   Wiki pages: [CamelCase](CamelCase) or [wiki:CamelCase](CamelCase)
+> -   Milestones: [milestone:1.0](http://trac.sasview.org/milestone/1.0)
+> -   Attachment: [attachment:ticket:944:attachment.1073.diff]()
+> -   Files: [source:trunk/COPYING]()
+> -   A specific file revision: [source:/trunk/COPYING\@200]()
+> -   A particular line of a specific file revision: [source:/trunk/COPYING\@200\#L25]()
 
 An explicit label can be specified, separated from the link by a space:
 
-> -   See license .
+> -   See [license](/SasView/sasview/issues/230) .
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -63,8 +63,8 @@ This renders as:
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-See this ticket .
+See [this ticket]() .
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-See also: WikiRestructuredText , TracLinks
+See also: [WikiRestructuredText](WikiRestructuredText) , [TracLinks](TracLinks)

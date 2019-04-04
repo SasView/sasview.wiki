@@ -27,7 +27,7 @@ Potential Sites
 
 Potential sites can be locations where there is an existing or potential SasView community or some other connections or it could be more remote. This latter being more suitable for focusing on the core development while the former is helpful to promote the dual purpose of advancing the development with developing and engaging the broader community.
 
--   Pasadena (Caltech was the birthplace of SasView? \'s precursor .. maybe nice for the Xth code camp anniversary?)
+-   Pasadena (Caltech was the birthplace of [SasView?](SasView) \'s precursor .. maybe nice for the Xth code camp anniversary?)
 -   Munich (or Freisling?)
 -   Cologne (magnetic focus?)
 -   Knoxville (University of TN) - smokeys nearby. Nice renovated downtown and strip area.
@@ -45,4 +45,4 @@ Potential sites can be locations where there is an existing or potential SasView
 
 ### Boot camps
 
-http://trac.sasview.org/wiki/BootCamp
+[http://trac.sasview.org/wiki/BootCamp](BootCamp)

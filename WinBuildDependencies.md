@@ -7,15 +7,15 @@ The following are the SasView dependencies currently installed on our Windows bu
 
 <!-- -->
 
--   wxPython 3.0.2 (win32 unicode) ​https://sourceforge.net/projects/wxpython/files
+-   wxPython 3.0.2 (win32 unicode) [​https://sourceforge.net/projects/wxpython/files](https://sourceforge.net/projects/wxpython/files)
 
 <!-- -->
 
--   matplotlib 1.1.0 ​https://sourceforge.net/projects/matplotlib/files
+-   matplotlib 1.1.0 [​https://sourceforge.net/projects/matplotlib/files](https://sourceforge.net/projects/matplotlib/files)
 
 <!-- -->
 
--   SciPy 0.10.1 ​https://sourceforge.net/projects/scipy/files/
+-   SciPy 0.10.1 [​https://sourceforge.net/projects/scipy/files/](https://sourceforge.net/projects/scipy/files/)
 
 <!-- -->
 
@@ -75,7 +75,7 @@ The following are the SasView dependencies currently installed on our Windows bu
 
 The following site has all the dependencies nicely packaged:
 
-​http://www.lfd.uci.edu/\~gohlke/pythonlibs/
+[​http://www.lfd.uci.edu/\~gohlke/pythonlibs/](http://www.lfd.uci.edu/~gohlke/pythonlibs/)
 
 Windows Extra software required for developers.
 

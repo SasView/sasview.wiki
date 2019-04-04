@@ -3,32 +3,32 @@ Trac Ticket Batch Modification
 
 Table of Contents
 
--   Index
--   Installation
--   Customization
--   Plugins
--   Upgrading
--   Configuration
--   Administration
--   Backup
--   Logging
--   Permissions
--   The Wiki
--   Wiki Formatting
--   Timeline
--   Repository Browser
--   Revision Log
--   Changesets
--   Tickets
--   Workflow
--   Roadmap
--   Ticket Queries
--   Batch Modify
--   Reports
--   RSS Support
--   Notification
+-   [Index](TracGuide)
+-   [Installation](TracInstall)
+-   [Customization](TracInterfaceCustomization)
+-   [Plugins](TracPlugins)
+-   [Upgrading](TracUpgrade)
+-   [Configuration](TracIni)
+-   [Administration](TracAdmin)
+-   [Backup](TracBackup)
+-   [Logging](TracLogging)
+-   [Permissions](TracPermissions)
+-   [The Wiki](TracWiki)
+-   [Wiki Formatting](WikiFormatting)
+-   [Timeline](TracTimeline)
+-   [Repository Browser](TracBrowser)
+-   [Revision Log](TracRevisionLog)
+-   [Changesets](TracChangeset)
+-   [Tickets](TracTickets)
+-   [Workflow](TracWorkflow)
+-   [Roadmap](TracRoadmap)
+-   [Ticket Queries](TracQuery)
+-   [Batch Modify](TracBatchModify)
+-   [Reports](TracReports)
+-   [RSS Support](TracRss)
+-   [Notification](TracNotification)
 
-From custom query results Trac provides support for modifying a batch of tickets in one request.
+From [custom query](TracQuery) results Trac provides support for modifying a batch of tickets in one request.
 
 To perform a batch modification select the tickets you wish to modify and set the new field values using the section underneath the query results.
 

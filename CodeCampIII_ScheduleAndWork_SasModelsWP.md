@@ -1,25 +1,25 @@
 SasModels Redesign Tasks
 ------------------------
 
- SasView/sasmodel-marketplace\#14 
+ [SasView/sasmodel-marketplace\#14](/SasView/sasmodel-marketplace/issues/14) 
 :   convert non builtin models in the marketplace to new API
 
 Practicalities
 --------------
 
-The list of (non)overlapping SasView-SASfit models can be viewed at: ​https://ess-ics.atlassian.net/wiki/display/SAS/SasView-SasFit+Overlapping+Models
+The list of (non)overlapping SasView-SASfit models can be viewed at: [​https://ess-ics.atlassian.net/wiki/display/SAS/SasView-SasFit+Overlapping+Models](https://ess-ics.atlassian.net/wiki/display/SAS/SasView-SasFit+Overlapping+Models)
 
-OpenCL test results for various OS-GPU combinations.
+[OpenCL test results](OpenClTest) for various OS-GPU combinations.
 
-Instructions for converting models from old SasView to sasmodels
+[Instructions](ModelConvInst) for converting models from old SasView to sasmodels
 
-List of models for conversion
+[List of models](ListofModels) for conversion
 
-SasModels package code is here: ​http://github.com/SasView/sasmodels
+SasModels package code is here: [​http://github.com/SasView/sasmodels](http://github.com/SasView/sasmodels)
 
-SasView code is here: ​http://github.com/SasView/sasview
+SasView code is here: [​http://github.com/SasView/sasview](http://github.com/SasView/sasview)
 
-Preconverted latex (top and bottom of the file, missing some in the middle): ​http://sasview.org/attachment/wiki/SasModels%20Work%20Package/Equations.docx.pdf
+Preconverted latex (top and bottom of the file, missing some in the middle): [​http://sasview.org/attachment/wiki/SasModels%20Work%20Package/Equations.docx.pdf](http://sasview.org/attachment/wiki/SasModels%20Work%20Package/Equations.docx.pdf)
 
 Options for Angstrom symbol:
 
@@ -35,14 +35,14 @@ Work Plan/Tasks/Ideas
 
 ### Level 1
 
--   Python Polydispersity - Paul - SasView/sasview\#448
--   Default to GPU when using OpenCL - David - SasView/sasview\#449
--   Be able to set choice of device for OpenCL - David - SasView/sasview\#450
--   Autogenerate sasmodel \"shims\" - Andrew - SasView/sasview\#451
--   Packaging of sasmodels (build scripts etc) - Andrew - SasView/sasview\#452
-    -   Integration of sasmodels documentation with SasView/sasview\#453
+-   Python Polydispersity - Paul - [SasView/sasview\#448](/SasView/sasview/issues/448)
+-   Default to GPU when using OpenCL - David - [SasView/sasview\#449](/SasView/sasview/issues/449)
+-   Be able to set choice of device for OpenCL - David - [SasView/sasview\#450](/SasView/sasview/issues/450)
+-   Autogenerate sasmodel \"shims\" - Andrew - [SasView/sasview\#451](/SasView/sasview/issues/451)
+-   Packaging of sasmodels (build scripts etc) - Andrew - [SasView/sasview\#452](/SasView/sasview/issues/452)
+    -   Integration of sasmodels documentation with [SasView/sasview\#453](/SasView/sasview/issues/453)
     -   Build scripts for sasmodels package
--   sasmodels unittest - Paul K? or Peter? - SasView/sasview\#454
+-   sasmodels unittest - Paul K? or Peter? - [SasView/sasview\#454](/SasView/sasview/issues/454)
 
 ### Level 2
 
@@ -50,7 +50,7 @@ Work Plan/Tasks/Ideas
     -   **Magnetic models **
     -   Make \"template\" for a model
     -   Make \"standard\" list of parameter names
-    -   Define attributes on model (form factor, structure factor, multiplicity etc)
+    -   Define [attributes on model](SasmodelsAttributes) (form factor, structure factor, multiplicity etc)
     -   Move model details to python part (parameters, docs)
     -   Move scattering kernel to c part
     -   Unit tests

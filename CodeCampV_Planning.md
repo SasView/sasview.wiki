@@ -11,11 +11,11 @@ The meeting will start on the morning of Tuesday October 4th and run through the
 Schedule
 --------
 
-Tickets to be addressed at code camp
+[Tickets to be addressed at code camp](CodeCampV_Planning_Tickets)
 
-Work done at the code camp
+[Work done at the code camp](CodeCampV_Planning_WorkDone)
 
-Code Camp Working Groups
+[Code Camp Working Groups](CodeCampV_Planning_WorkingGroups)
 
 Tuesday 4
 
@@ -87,13 +87,13 @@ Travel and Accommodation
 
 ### Hotel Suggestion
 
--   We suggest staying at the ​DoubleTree in Oak Ridge.
--   Hotel reservation link: use group name ​SASVIEW Code Camp V
+-   We suggest staying at the [​DoubleTree](http://doubletree3.hilton.com/en/hotels/tennessee/doubletree-by-hilton-hotel-oak-ridge-knoxville-ORKDTDT/index.html) in Oak Ridge.
+-   Hotel reservation link: use group name [​SASVIEW Code Camp V](http://doubletree.hilton.com/en/dt/groups/personalized/O/ORKDTDT-SCC-20161004/index.jhtml?WT.mc_id=POG)
 
 ### Getting to the Hotel and the SNS
 
--   The hotel is about 30 minutes aways from ​McGhee Tyson Airport in Knoxville. See ​directions .
--   SNS is a ​short drive away from the hotel.
+-   The hotel is about 30 minutes aways from [​McGhee Tyson Airport](http://www.flyknoxville.com/) in Knoxville. See [​directions](https://goo.gl/maps/CJiFZA8JJD72) .
+-   SNS is a [​short drive](https://goo.gl/maps/zcEetJzYXwq) away from the hotel.
 
 Contact Information
 -------------------

@@ -1,17 +1,17 @@
 Importing ticket data
 =====================
 
-1.  Importing ticket data
-    1.  TicketImportPlugin
-    2.  ExportImportXlsPlugin
-    3.  Bugzilla
-    4.  Jira
-    5.  Mantis
-    6.  PlanetForge
-    7.  Scarab
-    8.  Sourceforge
-    9.  Other
-        1.  Comma delimited file - CSV
+1.  [Importing ticket data](#Importingticketdata)
+    1.  [TicketImportPlugin](#TicketImportPlugin)
+    2.  [ExportImportXlsPlugin](#ExportImportXlsPlugin)
+    3.  [Bugzilla](#Bugzilla)
+    4.  [Jira](#Jira)
+    5.  [Mantis](#Mantis)
+    6.  [PlanetForge](#PlanetForge)
+    7.  [Scarab](#Scarab)
+    8.  [Sourceforge](#Sourceforge)
+    9.  [Other](#Other)
+        1.  [Comma delimited file - CSV](#Commadelimitedfile-CSV)
 
 By means of migrating from other issue-tracking systems, perform some external actions over tickets or simply synchronize different data bases, there are some available tools, plug-ins or scripts which lets you import or up-date tickets into Trac.
 
@@ -20,23 +20,23 @@ Below, follows a collection of some of those.
 TicketImportPlugin
 ------------------
 
- ​TicketImportPlugin 
-:   mainly, but not only, this plug-in lets you import or up-date into Trac a series of tickets from a **CSV file** or (if the ​xlrd library is installed) from an **Excel file** .
+ [​TicketImportPlugin](http://trac-hacks.org/wiki/TicketImportPlugin) 
+:   mainly, but not only, this plug-in lets you import or up-date into Trac a series of tickets from a **CSV file** or (if the [​xlrd library](http://pypi.python.org/pypi/xlrd) is installed) from an **Excel file** .
 
 ExportImportXlsPlugin
 ---------------------
 
- ​ExportImportXlsPlugin 
+ [​ExportImportXlsPlugin](http://trac-hacks.org/wiki/ExportImportXlsPlugin) 
 :   this plug-in add an admin panel for export and import tickets via **XLS file** .
     -   It depends on the python packages xlwt/rxld.
 
 Bugzilla
 --------
 
- ​BugzillaIssueTrackingPlugin 
-:   integrates Bugzilla into Trac keeping TracLinks
+ [​BugzillaIssueTrackingPlugin](http://trac-hacks.org/wiki/BugzillaIssueTrackingPlugin) 
+:   integrates Bugzilla into Trac keeping [TracLinks](TracLinks)
 
-Ticket data can be imported from Bugzilla using the ​bugzilla2trac.py script, available in the contrib/ directory of the Trac distribution.
+Ticket data can be imported from Bugzilla using the [​bugzilla2trac.py](http://trac.edgewall.org/browser/trunk/contrib/bugzilla2trac.py) script, available in the contrib/ directory of the Trac distribution.
 
     $ bugzilla2trac.py
     bugzilla2trac - Imports a bug database from Bugzilla into Trac.
@@ -78,16 +78,16 @@ For more details on the available options, see the configuration section at the 
 Jira
 ----
 
- ​JiraToTracIntegration 
+ [​JiraToTracIntegration](http://trac-hacks.org/wiki/JiraToTracIntegration) 
 :   provides tools to import Atlassian Jira backup files into Trac. The plug-in consists of a Python 3.1 commandline tool that:
     -   Parses the Jira backup XML file
-    -   Sends the imported Jira data and attachments to Trac using the ​XmlRpcPlugin
+    -   Sends the imported Jira data and attachments to Trac using the [​XmlRpcPlugin](http://trac-hacks.org/wiki/XmlRpcPlugin)
     -   Generates a htpasswd file containing the imported Jira users and their SHA-512 base64 encoded passwords
 
 Mantis
 ------
 
- ​MantisImportScript 
+ [​MantisImportScript](http://trac-hacks.org/wiki/MantisImportScript) 
 :   script to import from Mantis into Trac the following data:
     -   bugs
     -   bug comments
@@ -97,36 +97,36 @@ Mantis
 PlanetForge
 -----------
 
- ​PlanetForgeImportExportPlugin 
+ [​PlanetForgeImportExportPlugin](http://trac-hacks.org/wiki/PlanetForgeImportExportPlugin) 
 :   this plugin exports Trac data (wiki, tickets, compoments, permissions, repositories, etc.) using the open format designed by the COCLICO project. It extends the webadmin panel and the \'trac admin ...\' command. Still has no \'import\' feature.
 
 Scarab
 ------
 
- ​ScarabToTracScript 
+ [​ScarabToTracScript](http://trac-hacks.org/wiki/ScarabToTracScript) 
 :   script that migrates Scarab issues to Trac tickets
-    -   Requires ​XmlRpcPlugin
+    -   Requires [​XmlRpcPlugin](http://trac-hacks.org/wiki/XmlRpcPlugin)
 
 Sourceforge
 -----------
 
- ​SfnToTracScript 
+ [​SfnToTracScript](http://trac-hacks.org/wiki/SfnToTracScript) 
 :   importer of SourceForge\'s new backup file (originated from \#Trac3521)
 
-Also, ticket data can be imported from Sourceforge using the ​sourceforge2trac.py script, available in the contrib/ directory of the Trac distribution.
+Also, ticket data can be imported from Sourceforge using the [​sourceforge2trac.py](http://trac.edgewall.org/browser/trunk/contrib/sourceforge2trac.py) script, available in the contrib/ directory of the Trac distribution.
 
 Other
 -----
 
-Since trac uses a SQL database to store the data, you can import from other systems by examining the database tables. Just go into ​sqlite command line to look at the tables and import into them from your application.
+Since trac uses a SQL database to store the data, you can import from other systems by examining the database tables. Just go into [​sqlite](http://www.sqlite.org/sqlite.html) command line to look at the tables and import into them from your application.
 
 ### Comma delimited file - CSV
 
-See ​csv2trac.2.py for details. This approach is particularly useful if one needs to enter a large number of tickets by hand. (note that the ticket type type field, (task etc...) is also needed for this script to work with more recent Trac releases) Comments on script: The script has an error on line 168, (\'Ticket\' needs to be \'ticket\'). Also, the listed values for severity and priority are swapped.
+See [​csv2trac.2.py](http://trac.edgewall.org/attachment/wiki/TracSynchronize/csv2trac.2.py) for details. This approach is particularly useful if one needs to enter a large number of tickets by hand. (note that the ticket type type field, (task etc...) is also needed for this script to work with more recent Trac releases) Comments on script: The script has an error on line 168, (\'Ticket\' needs to be \'ticket\'). Also, the listed values for severity and priority are swapped.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 See also:
 
--   to import/export wiki pages: TracAdmin ,
--   to export tickets: TracTickets , TracQuery
+-   to import/export wiki pages: [TracAdmin](TracAdmin) ,
+-   to export tickets: [TracTickets](TracTickets) , [TracQuery](TracQuery)
