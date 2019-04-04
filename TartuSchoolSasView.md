@@ -39,10 +39,10 @@ Tasks you should perform are shown thus:
 
 **TASK 1:** Start SasView. The application should open and look something like the images below.
 
-|                                                                                                                                |                                                                                                                                |
-|--------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------|
-| [![](attachments/TartuSchoolSasView_tartu_sasviewmac.png){width="500px"}](attachments/TartuSchoolSasView_tartu_sasviewmac.png) | [![](attachments/TartuSchoolSasView_tartu_sasviewwin.png){width="500px"}](attachments/TartuSchoolSasView_tartu_sasviewwin.png) |
-| SasView 4.1.2 on Mac OS                                                                                                        | SasView 4.1.2 on Windows 10                                                                                                    |
+|                                                                                                                 |                                                                                                                 |
+|-----------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|
+| [![](attachments/TartuSchoolSasView_tartu_sasviewmac.png)](attachments/TartuSchoolSasView_tartu_sasviewmac.png) | [![](attachments/TartuSchoolSasView_tartu_sasviewwin.png)](attachments/TartuSchoolSasView_tartu_sasviewwin.png) |
+| SasView 4.1.2 on Mac OS                                                                                         | SasView 4.1.2 on Windows 10                                                                                     |
 
 The SasView user interface contains 4 main areas:
 
@@ -80,7 +80,7 @@ In the Fit Panel, there should be a single tab labelled \"Fitpage1\". In that ta
 
 The fit panel and a plot panel that appears should look like the following:
 
-[![](attachments/TartuSchoolSasView_tartu_fitpage1_1.png){width="500px"}](attachments/TartuSchoolSasView_tartu_fitpage1_1.png) [![](attachments/TartuSchoolSasView_tartu_sphere.png){width="500px"}](attachments/TartuSchoolSasView_tartu_sphere.png)
+[![](attachments/TartuSchoolSasView_tartu_fitpage1_1.png)](attachments/TartuSchoolSasView_tartu_fitpage1_1.png) [![](attachments/TartuSchoolSasView_tartu_sphere.png)](attachments/TartuSchoolSasView_tartu_sphere.png)
 
 **TASK 5:** Change the parameters and note the changes in the scattering pattern.
 
@@ -112,7 +112,7 @@ In the Fit panel, a new tab labelled \"Fitpage2\" should appear. In that tab, ch
 
 The fit panel and a plot panel that appears should look like the following:
 
-[![](attachments/TartuSchoolSasView_tartu_fitpage2_1.png){width="500px"}](attachments/TartuSchoolSasView_tartu_fitpage2_1.png) [![](attachments/TartuSchoolSasView_tartu_cylinder.png){width="500px"}](attachments/TartuSchoolSasView_tartu_cylinder.png)
+[![](attachments/TartuSchoolSasView_tartu_fitpage2_1.png)](attachments/TartuSchoolSasView_tartu_fitpage2_1.png) [![](attachments/TartuSchoolSasView_tartu_cylinder.png)](attachments/TartuSchoolSasView_tartu_cylinder.png)
 
 **TASK 7:** Change the parameters and note the changes in the scattering pattern.
 
@@ -196,7 +196,7 @@ All the data files have been processed to 1D scattering curves with the solvent 
 
 The scattering length density is given by
 
-[![](attachments/TartuSchoolSasView_tartu_sld.png){width="100px"}](attachments/TartuSchoolSasView_tartu_sld.png)
+[![](attachments/TartuSchoolSasView_tartu_sld.png)](attachments/TartuSchoolSasView_tartu_sld.png)
 
 Scattering lengths of relevant elements:
 
@@ -229,7 +229,7 @@ Try multiple ways and see if you get the same answer!
 
 Remember that in mixtures, we use the volume fraction of each component to calculate the overall scattering length density:
 
-[![](attachments/TartuSchoolSasView_kemm37_volumefraction_sld.png){width="200px"}](attachments/TartuSchoolSasView_kemm37_volumefraction_sld.png)
+[![](attachments/TartuSchoolSasView_kemm37_volumefraction_sld.png)](attachments/TartuSchoolSasView_kemm37_volumefraction_sld.png)
 
 -   The scattering length density of SDS is 0.3x10 ^-6^ Å ^-2^ . If you have time, convince yourself that this is the correct value.
 

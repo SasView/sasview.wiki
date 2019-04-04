@@ -56,7 +56,7 @@ Additionally there is a folder called \"Not subtracted\" containing the data for
 
 The scattering length density is given by
 
-[![](attachments/Tutorials_Swedness_Lab1C_kemm37_sld.png){width="100px"}](attachments/Tutorials_Swedness_Lab1C_kemm37_sld.png)
+[![](attachments/Tutorials_Swedness_Lab1C_kemm37_sld.png)](attachments/Tutorials_Swedness_Lab1C_kemm37_sld.png)
 
 Scattering lengths of relevant elements:
 
@@ -89,7 +89,7 @@ Try calculating by hand and one or more of the other ways and see if you get the
 
 Remember that in mixtures, we use the volume fraction of each component to calculate the overall scattering length density:
 
-[![](attachments/Tutorials_Swedness_Lab1C_kemm37_volumefraction_sld.png){width="200px"}](attachments/Tutorials_Swedness_Lab1C_kemm37_volumefraction_sld.png)
+[![](attachments/Tutorials_Swedness_Lab1C_kemm37_volumefraction_sld.png)](attachments/Tutorials_Swedness_Lab1C_kemm37_volumefraction_sld.png)
 
 ### 5.3 Fitting the data
 

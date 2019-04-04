@@ -55,4 +55,4 @@ NB: Eclipse requires Java SE!
 
 -   Open sansview.py and hit the run button.
 
-[![](http://i.imgur.com/DTu5A.png){width="800px"}](http://i.imgur.com/DTu5A.png)
+[![](http://i.imgur.com/DTu5A.png)](http://i.imgur.com/DTu5A.png)

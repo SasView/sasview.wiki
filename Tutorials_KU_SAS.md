@@ -38,10 +38,10 @@ Tasks you should perform are shown thus:
 
 **TASK 1:** Start SasView. The application should open and look something like the images below.
 
-|                                                                                                                              |                                                                                                                              |
-|------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------|
-| [![](attachments/Tutorials_KU_SAS_kemm37_sasviewmac.png){width="500px"}](attachments/Tutorials_KU_SAS_kemm37_sasviewmac.png) | [![](attachments/Tutorials_KU_SAS_kemm37_sasviewwin.png){width="500px"}](attachments/Tutorials_KU_SAS_kemm37_sasviewwin.png) |
-| SasView 4.1.2 on Mac OS                                                                                                      | SasView 4.1.2 on Windows 10                                                                                                  |
+|                                                                                                               |                                                                                                               |
+|---------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------|
+| [![](attachments/Tutorials_KU_SAS_kemm37_sasviewmac.png)](attachments/Tutorials_KU_SAS_kemm37_sasviewmac.png) | [![](attachments/Tutorials_KU_SAS_kemm37_sasviewwin.png)](attachments/Tutorials_KU_SAS_kemm37_sasviewwin.png) |
+| SasView 4.1.2 on Mac OS                                                                                       | SasView 4.1.2 on Windows 10                                                                                   |
 
 The SasView user interface contains 4 main areas:
 
@@ -79,7 +79,7 @@ In the Fit Panel, there should be a single tab labelled \"Fitpage1\". In that ta
 
 The fit panel and a plot panel that appears should look like the following:
 
-[![](attachments/Tutorials_KU_SAS_kemm37_fitpage1_1.png){width="500px"}](attachments/Tutorials_KU_SAS_kemm37_fitpage1_1.png) [![](attachments/Tutorials_KU_SAS_kemm37_sphere.png){width="500px"}](attachments/Tutorials_KU_SAS_kemm37_sphere.png)
+[![](attachments/Tutorials_KU_SAS_kemm37_fitpage1_1.png)](attachments/Tutorials_KU_SAS_kemm37_fitpage1_1.png) [![](attachments/Tutorials_KU_SAS_kemm37_sphere.png)](attachments/Tutorials_KU_SAS_kemm37_sphere.png)
 
 **TASK 5:** Change the parameters and note the changes in the scattering pattern.
 
@@ -111,7 +111,7 @@ In the Fit panel, a new tab labelled \"Fitpage2\" should appear. In that tab, ch
 
 The fit panel and a plot panel that appears should look like the following:
 
-[![](attachments/Tutorials_KU_SAS_kemm37_fitpage2_1.png){width="500px"}](attachments/Tutorials_KU_SAS_kemm37_fitpage2_1.png) [![](attachments/Tutorials_KU_SAS_kemm37_cylinder.png){width="500px"}](attachments/Tutorials_KU_SAS_kemm37_cylinder.png)
+[![](attachments/Tutorials_KU_SAS_kemm37_fitpage2_1.png)](attachments/Tutorials_KU_SAS_kemm37_fitpage2_1.png) [![](attachments/Tutorials_KU_SAS_kemm37_cylinder.png)](attachments/Tutorials_KU_SAS_kemm37_cylinder.png)
 
 **TASK 7:** Change the parameters and note the changes in the scattering pattern.
 
@@ -223,7 +223,7 @@ Additionally there is a folder called \"Not subtracted\" containing the data for
 
 The scattering length density is given by
 
-[![](attachments/Tutorials_KU_SAS_kemm37_sld.png){width="100px"}](attachments/Tutorials_KU_SAS_kemm37_sld.png)
+[![](attachments/Tutorials_KU_SAS_kemm37_sld.png)](attachments/Tutorials_KU_SAS_kemm37_sld.png)
 
 Scattering lengths of relevant elements:
 
@@ -256,7 +256,7 @@ Try calculating by hand and one or more of the other ways and see if you get the
 
 Remember that in mixtures, we use the volume fraction of each component to calculate the overall scattering length density:
 
-[![](attachments/Tutorials_KU_SAS_kemm37_volumefraction_sld.png){width="200px"}](attachments/Tutorials_KU_SAS_kemm37_volumefraction_sld.png)
+[![](attachments/Tutorials_KU_SAS_kemm37_volumefraction_sld.png)](attachments/Tutorials_KU_SAS_kemm37_volumefraction_sld.png)
 
 ### 3.5 Loading data and Subtracting a Solvent Background
 
@@ -272,7 +272,7 @@ From the \"Tools\" menu, select \"Data Operation\".
 
 You should have a window that looks something like this:
 
-[![](attachments/Tutorials_KU_SAS_kemm37_dataoperation.png){width="500px"}](attachments/Tutorials_KU_SAS_kemm37_dataoperation.png)
+[![](attachments/Tutorials_KU_SAS_kemm37_dataoperation.png)](attachments/Tutorials_KU_SAS_kemm37_dataoperation.png)
 
 Give your output data set a name of your choosing in the \"Output Data Name\" box
 

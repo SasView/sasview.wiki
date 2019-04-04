@@ -57,7 +57,7 @@ Additionally there is a folder called \"Not subtracted\" containing the data for
 
 The scattering length density is given by
 
-[![](attachments/KEMM37_Lab1B_kemm37_sld.png){width="100px"}](attachments/KEMM37_Lab1B_kemm37_sld.png)
+[![](attachments/KEMM37_Lab1B_kemm37_sld.png)](attachments/KEMM37_Lab1B_kemm37_sld.png)
 
 Scattering lengths of relevant elements:
 
@@ -102,7 +102,7 @@ From the \"Tools\" menu, select \"Data Operation\".
 
 You should have a window that looks something like this:
 
-[![](attachments/KEMM37_Lab1B_kemm37_dataoperation.png){width="500px"}](attachments/KEMM37_Lab1B_kemm37_dataoperation.png)
+[![](attachments/KEMM37_Lab1B_kemm37_dataoperation.png)](attachments/KEMM37_Lab1B_kemm37_dataoperation.png)
 
 Give your output data set a name of your choosing in the \"Output Data Name\" box
 
