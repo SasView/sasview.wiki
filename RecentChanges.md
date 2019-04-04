@@ -1,5 +1,9 @@
 **[Index by Title](TitleIndex)** \| **Index by Date**
 
+### Apr 3, 2019
+
+-   [DevNotes/DevGuide/CondaDevSetup4.x](http://trac.sasview.org/wiki/DevNotes/DevGuide/CondaDevSetup4.x) ( [diff](http://trac.sasview.org/wiki/DevNotes/DevGuide/CondaDevSetup4.x?action=diff&version=2) )
+
 ### Apr 1, 2019
 
 -   [CodeCampIX/RoadmapDiscuss](CodeCampIX_RoadmapDiscuss) ( [diff](http://trac.sasview.org/wiki/CodeCampIX/RoadmapDiscuss?action=diff&version=6) )
@@ -29,10 +33,6 @@
 -   [DevNotes/DevGuide/CondaDevSetup5.0](http://trac.sasview.org/wiki/DevNotes/DevGuide/CondaDevSetup5.0) ( [diff](http://trac.sasview.org/wiki/DevNotes/DevGuide/CondaDevSetup5.0?action=diff&version=7) )
 -   [CodeCampIX/MagenticSANS](CodeCampIX_MagenticSANS)
 -   [CodeCampIX/Planning](CodeCampIX_Planning)
-
-### Mar 19, 2019
-
--   [DevNotes/DevGuide/CondaDevSetup4.x](http://trac.sasview.org/wiki/DevNotes/DevGuide/CondaDevSetup4.x)
 
 ### Mar 14, 2019
 
