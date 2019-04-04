@@ -3,38 +3,38 @@ Trac Reports
 
 Table of Contents
 
--   [Index](TracGuide)
--   [Installation](TracInstall)
--   [Customization](TracInterfaceCustomization)
--   [Plugins](TracPlugins)
--   [Upgrading](TracUpgrade)
--   [Configuration](TracIni)
--   [Administration](TracAdmin)
--   [Backup](TracBackup)
--   [Logging](TracLogging)
--   [Permissions](TracPermissions)
--   [The Wiki](TracWiki)
--   [Wiki Formatting](WikiFormatting)
--   [Timeline](TracTimeline)
--   [Repository Browser](TracBrowser)
--   [Revision Log](TracRevisionLog)
--   [Changesets](TracChangeset)
--   [Tickets](TracTickets)
--   [Workflow](TracWorkflow)
--   [Roadmap](TracRoadmap)
--   [Ticket Queries](TracQuery)
--   [Batch Modify](TracBatchModify)
--   [Reports](TracReports)
--   [RSS Support](TracRss)
--   [Notification](TracNotification)
+-   Index
+-   Installation
+-   Customization
+-   Plugins
+-   Upgrading
+-   Configuration
+-   Administration
+-   Backup
+-   Logging
+-   Permissions
+-   The Wiki
+-   Wiki Formatting
+-   Timeline
+-   Repository Browser
+-   Revision Log
+-   Changesets
+-   Tickets
+-   Workflow
+-   Roadmap
+-   Ticket Queries
+-   Batch Modify
+-   Reports
+-   RSS Support
+-   Notification
 
 The Trac reports module provides a simple, yet powerful reporting facility to present information about tickets in the Trac database.
 
-Rather than have its own report definition format, [TracReports](TracReports) relies on standard SQL `     SELECT    ` statements for custom report definition.
+Rather than have its own report definition format, TracReports relies on standard SQL `     SELECT    ` statements for custom report definition.
 
-> **Note:** *The report module is being phased out in its current form because it seriously limits the ability of the Trac team to make adjustments to the underlying database schema. We believe that the [query module](TracQuery) is a good replacement that provides more flexibility and better usability. While there are certain reports that cannot yet be handled by the query module, we intend to further enhance it so that at some point the reports module can be completely removed. This also means that there will be no major enhancements to the report module anymore.*
+> **Note:** *The report module is being phased out in its current form because it seriously limits the ability of the Trac team to make adjustments to the underlying database schema. We believe that the query module is a good replacement that provides more flexibility and better usability. While there are certain reports that cannot yet be handled by the query module, we intend to further enhance it so that at some point the reports module can be completely removed. This also means that there will be no major enhancements to the report module anymore.*
 
-> *You can already completely replace the reports module by the query module simply by disabling the former in [trac.ini](TracIni) :*
+> *You can already completely replace the reports module by the query module simply by disabling the former in trac.ini :*
 >
 >     [components]
 >     trac.ticket.report.* = disabled
@@ -45,7 +45,7 @@ A report consists of these basic parts:
 
 -   **ID** --- Unique (sequential) identifier
 -   **Title** --- Descriptive title
--   **Description** --- A brief description of the report, in [WikiFormatting](WikiFormatting) text.
+-   **Description** --- A brief description of the report, in WikiFormatting text.
 -   **Report Body** --- List of results from report query, formatted according to the methods described below.
 -   **Footer** --- Links to alternative download formats for this report.
 
@@ -80,7 +80,7 @@ Navigating Tickets
 
 Clicking on one of the report results will take you to that ticket. You can navigate through the results by clicking the *Next Ticket* or *Previous Ticket* links just below the main menu bar, or click the *Back to Report* link to return to the report page.
 
-You can safely edit any of the tickets and continue to navigate through the results using the *Next/Previous/Back to Report* links after saving your results, but when you return to the report, there will be no hint about what has changed, as would happen if you were navigating a list of tickets obtained from a query (see [TracQuery\#NavigatingTickets](TracQuery#NavigatingTickets) ). *(since 0.11)*
+You can safely edit any of the tickets and continue to navigate through the results using the *Next/Previous/Back to Report* links after saving your results, but when you return to the report, there will be no hint about what has changed, as would happen if you were navigating a list of tickets obtained from a query (see TracQuery\#NavigatingTickets ). *(since 0.11)*
 
 Alternative Download Formats
 ----------------------------
@@ -97,7 +97,7 @@ Like above, but uses tabs (\\t) instead of comma.
 
 ### RSS - XML Content Syndication
 
-All reports support syndication using XML/RSS 2.0. To subscribe to an RSS feed, click the orange \'XML\' icon at the bottom of the page. See [TracRss](TracRss) for general information on RSS support in Trac.
+All reports support syndication using XML/RSS 2.0. To subscribe to an RSS feed, click the orange \'XML\' icon at the bottom of the page. See TracRss for general information on RSS support in Trac.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -106,7 +106,7 @@ Creating Custom Reports
 
 *Creating a custom report requires a comfortable knowledge of SQL.*
 
-**Note that you need to set up [permissions](TracPermissions#Reports) in order to see the buttons for adding or editing reports.**
+**Note that you need to set up permissions in order to see the buttons for adding or editing reports.**
 
 A report is basically a single named SQL query, executed and presented by Trac. Reports can be viewed and created from a custom SQL expression directly in the web interface.
 
@@ -135,7 +135,7 @@ The *ticket* table has the following columns:
 -   description
 -   keywords
 
-See [TracTickets](TracTickets) for a detailed description of the column fields.
+See TracTickets for a detailed description of the column fields.
 
 Example: **All active tickets, sorted by priority and time**
 
@@ -188,7 +188,7 @@ Trac is also capable of more advanced reports, including custom layouts, result 
 
 ### Special Columns
 
-To format reports, [TracReports](TracReports) looks for \'magic\' column names in the query result. These \'magic\' names are processed and affect the layout and style of the final report.
+To format reports, TracReports looks for \'magic\' column names in the query result. These \'magic\' names are processed and affect the layout and style of the final report.
 
 ### Automatically formatted columns
 
@@ -202,9 +202,9 @@ To format reports, [TracReports](TracReports) looks for \'magic\' column names i
 
     SELECT id AS ticket, created, status, summary FROM ticket 
 
-Those columns can also be defined but marked as hidden, see [below](http://trac.sasview.org/wiki/TracReports#column-syntax) .
+Those columns can also be defined but marked as hidden, see below .
 
-See [​trac:wiki/CookBook/Configuration/Reports](http://trac.edgewall.org/intertrac/wiki/CookBook/Configuration/Reports "wiki/CookBook/Configuration/Reports in Trac project trac") for some example of creating reports for realms other than *ticket* .
+See ​trac:wiki/CookBook/Configuration/Reports for some example of creating reports for realms other than *ticket* .
 
 ### Custom formatting columns
 
@@ -263,15 +263,15 @@ By default, all columns on each row are display on a single row in the HTML repo
 
 ### Reporting on custom fields
 
-If you have added custom fields to your tickets (a feature since v0.8, see [TracTicketsCustomFields](TracTicketsCustomFields) ), you can write a SQL query to cover them. You\'ll need to make a join on the ticket\_custom table, but this isn\'t especially easy.
+If you have added custom fields to your tickets (a feature since v0.8, see TracTicketsCustomFields ), you can write a SQL query to cover them. You\'ll need to make a join on the ticket\_custom table, but this isn\'t especially easy.
 
-If you have tickets in the database *before* you declare the extra fields in trac.ini, there will be no associated data in the ticket\_custom table. To get around this, use SQL\'s \"LEFT OUTER JOIN\" clauses. See [​TracIniReportCustomFieldSample](http://trac.edgewall.org/intertrac/TracIniReportCustomFieldSample "TracIniReportCustomFieldSample in Trac project trac") for some examples.
+If you have tickets in the database *before* you declare the extra fields in trac.ini, there will be no associated data in the ticket\_custom table. To get around this, use SQL\'s \"LEFT OUTER JOIN\" clauses. See ​TracIniReportCustomFieldSample for some examples.
 
 ### A note about SQL rewriting
 
 Beyond the relatively trivial replacement of dynamic variables, the SQL query is also altered in order to support two features of the reports:
 
-1.  [changing the sort order](http://trac.sasview.org/wiki/TracReports#sort-order)
+1.  changing the sort order
 2.  pagination support (limitation of the number of result rows displayed on each page)
 
 In order to support the first feature, the sort column is inserted in the `     ORDER BY    ` clause in the first position or in the second position if a `     __group__    ` column is specified (an `     ORDER BY    ` clause is created if needed). In order to support pagination, a `     LIMIT ... OFFSET ...    ` clause is appended. The query might be too complex for the automatic rewrite to work correctly, resulting in an erroneous query. In this case you still have the possibility to control exactly how the rewrite is done by manually inserting the following tokens:
@@ -331,4 +331,4 @@ If you want to always sort first by priority and only then by the user selected 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-See also: [TracTickets](TracTickets) , [TracQuery](TracQuery) , [TracGuide](TracGuide) , [​Query Language Understood by SQLite](http://www.sqlite.org/lang_expr.html)
+See also: TracTickets , TracQuery , TracGuide , ​Query Language Understood by SQLite

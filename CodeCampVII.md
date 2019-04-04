@@ -11,12 +11,12 @@ Travel and Accommodation
 
 ### Hotel Suggestion
 
-The code camp hotel is Kong Arthur [​http://www.arthurhotels.dk/dk/hotel-kong-arthur/](http://www.arthurhotels.dk/dk/hotel-kong-arthur/)
+The code camp hotel is Kong Arthur ​http://www.arthurhotels.dk/dk/hotel-kong-arthur/
 
 ### Getting to ESS DMSC
 
 -   The DMSC is located in Cobis at Ole Maaløes Vej 3, 2200 Copenhagen N, Denmark. **Please note: DMSC location\'s changed since the last code camp held by ESS**
--   You can find directions to Cobis in the PDF [​DMSC Directions](https://europeanspallationsource.se/sites/default/files/downloads/2017/09/Directions%20to%20DMSC%20in%20Copenhagen.pdf)
+-   You can find directions to Cobis in the PDF ​DMSC Directions
 
 Entrance to the Cobis
 ---------------------

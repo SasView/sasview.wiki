@@ -6,8 +6,8 @@ The following outlines the SasView release process.
 Reminders
 ---------
 
--   The SasView builds can be found here: [​https://jenkins.esss.dk/sasview/view/Master-Builds/](https://jenkins.esss.dk/sasview/view/Master-Builds/) . Note we are not releasing Unix versions at this time despite the Ubuntu build machine.
--   The released software is available for download on [​GitHub](https://github.com/SasView/sasview/releases) .
+-   The SasView builds can be found here: ​https://jenkins.esss.dk/sasview/view/Master-Builds/ . Note we are not releasing Unix versions at this time despite the Ubuntu build machine.
+-   The released software is available for download on ​GitHub .
 
 Planning a new major release
 ----------------------------
@@ -45,7 +45,7 @@ Penultimate release steps performed by the release manager
 -   When branch changes (mainly release notes) are approved merge the proposed release branch into master - then delete the branch.
 -   Tag HEAD or the appropriate SasView commit point for the release. This can be done either by:
     -   Use git to tag HEAD or a commit `        $ git tag -a vx.y.z -m "SasView version x.y.z"       ` or
-    -   create a pre-release from github following instructions published on GitHub [​https://help.github.com/articles/creating-releases/](https://help.github.com/articles/creating-releases/) . NOTE: creating a `        Draft release       ` will **NOT** create a tag
+    -   create a pre-release from github following instructions published on GitHub ​https://help.github.com/articles/creating-releases/ . NOTE: creating a `        Draft release       ` will **NOT** create a tag
         -   **NOTE** 1: It is impotant at this point to label as pre-release so that the link from the webpage continues to send people to the old version as there is no executable yet for them to download from here.
         -   **NOTE** 2: if decision is made to make a release from an old enough commit point that it is not available on the GitHub interface the tag can be generated using the local git interface
 
@@ -58,7 +58,7 @@ We should only be using tagged version of sasmodels in a SasView release unless 
 -   Make sure to update `      sasmodels.__init__.py     ` to the correct version number
 -   Tag HEAD, or the appropriate commit with the release number. To do so one can either:
     -   Use git to tag HEAD or a commit `        $ git tag -a vx.y.z -m "sasmodels version x.y.z"       ` or
-    -   Create a release from github following instructions published at GitHub [​https://help.github.com/articles/creating-releases/](https://help.github.com/articles/creating-releases/) . NOTE: creating a `        Draft release       ` will **NOT** create a tag
+    -   Create a release from github following instructions published at GitHub ​https://help.github.com/articles/creating-releases/ . NOTE: creating a `        Draft release       ` will **NOT** create a tag
 
 ### Create the Jenkins release builds
 

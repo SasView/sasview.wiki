@@ -3,30 +3,30 @@ Trac Changeset Module
 
 Table of Contents
 
--   [Index](TracGuide)
--   [Installation](TracInstall)
--   [Customization](TracInterfaceCustomization)
--   [Plugins](TracPlugins)
--   [Upgrading](TracUpgrade)
--   [Configuration](TracIni)
--   [Administration](TracAdmin)
--   [Backup](TracBackup)
--   [Logging](TracLogging)
--   [Permissions](TracPermissions)
--   [The Wiki](TracWiki)
--   [Wiki Formatting](WikiFormatting)
--   [Timeline](TracTimeline)
--   [Repository Browser](TracBrowser)
--   [Revision Log](TracRevisionLog)
--   [Changesets](TracChangeset)
--   [Tickets](TracTickets)
--   [Workflow](TracWorkflow)
--   [Roadmap](TracRoadmap)
--   [Ticket Queries](TracQuery)
--   [Batch Modify](TracBatchModify)
--   [Reports](TracReports)
--   [RSS Support](TracRss)
--   [Notification](TracNotification)
+-   Index
+-   Installation
+-   Customization
+-   Plugins
+-   Upgrading
+-   Configuration
+-   Administration
+-   Backup
+-   Logging
+-   Permissions
+-   The Wiki
+-   Wiki Formatting
+-   Timeline
+-   Repository Browser
+-   Revision Log
+-   Changesets
+-   Tickets
+-   Workflow
+-   Roadmap
+-   Ticket Queries
+-   Batch Modify
+-   Reports
+-   RSS Support
+-   Notification
 
 Trac has a built-in functionality for visualizing "diffs" - changes to files.
 
@@ -75,28 +75,28 @@ The Different Ways to Get a Diff
 
 ### Examining a Changeset
 
-When viewing a repository check-in, such as when following a changeset [link](TracLinks) or a changeset event in the [timeline](TracTimeline) , Trac will display the exact changes made by the check-in.
+When viewing a repository check-in, such as when following a changeset link or a changeset event in the timeline , Trac will display the exact changes made by the check-in.
 
 There will be also navigation links to the *Previous Changeset* to and *Next Changeset* .
 
 ### Examining Differences Between Revisions
 
-Often you\'ll want to look at changes made on a file or on a directory spanning multiple revisions. The easiest way to get there is from the [TracRevisionLog](TracRevisionLog) , where you can select the *old* and the *new* revisions of the file or directory, and then click the *View changes* button.
+Often you\'ll want to look at changes made on a file or on a directory spanning multiple revisions. The easiest way to get there is from the TracRevisionLog , where you can select the *old* and the *new* revisions of the file or directory, and then click the *View changes* button.
 
 ### Examining Differences Between Branches
 
 One of the core features of version control systems is the possibility to work simultaneously on different *Lines of Developments* , commonly called "branches". Trac enables you to examine the exact differences between such branches.
 
-Using the **View changes ...** button in the [TracBrowser](TracBrowser) allows you to enter *From:* and *To:* path/revision pairs. The resulting set of differences consist of the changes that should be applied to the *From:* content in order to get to the *To:* content.
+Using the **View changes ...** button in the TracBrowser allows you to enter *From:* and *To:* path/revision pairs. The resulting set of differences consist of the changes that should be applied to the *From:* content in order to get to the *To:* content.
 
 For convenience, it is possible to invert the roles of the *old* and the *new* path/revision pairs by clicking the *Reverse Diff* link on the changeset page.
 
 ### Checking the Last Change
 
-The last possibility for examining changes is to use the *Last Change* link provided by the [TracBrowser](TracBrowser) .
+The last possibility for examining changes is to use the *Last Change* link provided by the TracBrowser .
 
 This link will take you to the last change that was made on that path. From there, you can use the *Previous Change* and *Next Change* links to traverse the change history of the file or directory.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-See also: [TracGuide](TracGuide) , [TracBrowser](TracBrowser)
+See also: TracGuide , TracBrowser

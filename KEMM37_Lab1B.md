@@ -1,14 +1,14 @@
 KEMM37 Lab 1B - SANS Data Analysis using SasView
 ================================================
 
-| **Table of Contents**                                               |
-|---------------------------------------------------------------------|
-| [3. Fitting SANS data](KEMM37_Lab1B#section3)                       |
-| [3.1 Background Information](KEMM37_Lab1B#section31)                |
-| [3.2 Calculating Scattering Length Density](KEMM37_Lab1B#section32) |
-| [3.3 Loading and Plotting the data](KEMM37_Lab1B#section33)         |
-| [3.4 Fitting the data](KEMM37_Lab1B#section34)                      |
-| [Resources](KEMM37_Lab1B#resources)                                 |
+| **Table of Contents**                     |
+|-------------------------------------------|
+| 3\. Fitting SANS data                     |
+| 3.1 Background Information                |
+| 3.2 Calculating Scattering Length Density |
+| 3.3 Loading and Plotting the data         |
+| 3.4 Fitting the data                      |
+| Resources                                 |
 
 3. Fitting SANS data
 --------------------
@@ -23,18 +23,16 @@ Before starting this part of the exercise, you should have a clean SasView insta
 
 Deep eutectic solvents are a class of ionic liquids formed from a hydrogen bond donor and a halide salt. At a certain mixture ratio, the eutectic mixture, the melting point is significantly depressed to values below room temperature.
 
-Here we will examine the self-assembly of a [​surfactant](https://en.wikipedia.org/wiki/Surfactant) , [​sodium dodecyl sulfate (SDS)](https://en.wikipedia.org/wiki/Sodium_dodecyl_sulfate) in the deep eutectic solvent formed from a 1:2 molar ratio mixture of [​choline chloride](https://en.wikipedia.org/wiki/Choline_chloride) and [​urea](https://en.wikipedia.org/wiki/Urea) .
+Here we will examine the self-assembly of a ​surfactant , ​sodium dodecyl sulfate (SDS) in the deep eutectic solvent formed from a 1:2 molar ratio mixture of ​choline chloride and ​urea .
 
-|                                                                         |                                                                             |                                                                          |
-|-------------------------------------------------------------------------|-----------------------------------------------------------------------------|--------------------------------------------------------------------------|
-| Sodium Dodecyl Sulfate                                                  | Choline Chloride                                                            | Urea                                                                     |
-| [](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1B/kemm37_sds.png) | [](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1B/kemm37_choline.png) | [](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1B/kemm37_urea.png) |
+|                        |                  |      |
+|------------------------|------------------|------|
+| Sodium Dodecyl Sulfate | Choline Chloride | Urea |
+|                        |                  |      |
 
-**TASK 11:** Download the SANS data : [KEMM37SasViewTutorialData.zip](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1B/KEMM37SasViewTutorialData.zip "Attachment 'KEMM37SasViewTutorialData.zip' in KEMM37/Lab1B") [​](http://trac.sasview.org/raw-attachment/wiki/KEMM37/Lab1B/KEMM37SasViewTutorialData.zip "Download") and unzip the file in a known location on your filesystem. Note where you have placed the data.
+**TASK 11:** Download the SANS data : KEMM37SasViewTutorialData.zip ​ and unzip the file in a known location on your filesystem. Note where you have placed the data.
 
 You should now have a folder called \"Subtracted\" containing a set of files named as follows:
-
-[](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1B/kemm37_datafileslist.png)
 
 The data are SANS curves collected on SANS2D at ISIS and D22 at ILL for samples of protonated (normal) SDS in 1:2 d9-choline chloride:d4-urea. This sample was chosen to give maximum contrast and minimum background signal from incoherent scattering. There were 7 samples with 0.2 wt%, 0.5 wt%, 1.0 wt%, 2.0 wt%, 5.0 wt%, 7.5 wt% and 10 wt% of SDS in the DES with the filenames corresponding to each sample given below:
 
@@ -56,8 +54,6 @@ Additionally there is a folder called \"Not subtracted\" containing the data for
 ### 3.2 Calculating Scattering Length Density
 
 The scattering length density is given by
-
-[](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1B/kemm37_sld.png)
 
 Scattering lengths of relevant elements:
 
@@ -84,7 +80,7 @@ Use the information in the table above to calculate the SLD. There are multiple 
 -   Calculating by hand
 -   Using a spreadsheet
 -   Using the SLD calculator built in to SasView (in the Tools menu).
--   Using online calculators e.g. [​https://www.ncnr.nist.gov/resources/activation/](https://www.ncnr.nist.gov/resources/activation/)
+-   Using online calculators e.g. ​https://www.ncnr.nist.gov/resources/activation/
 
 Try calculating by hand and one or more of the other ways and see if you get the same answer!
 
@@ -101,8 +97,6 @@ Locate the folder where you placed the data, select all the files in the \"Not s
 From the \"Tools\" menu, select \"Data Operation\".
 
 You should have a window that looks something like this:
-
-[](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1B/kemm37_dataoperation.png)
 
 Give your output data set a name of your choosing in the \"Output Data Name\" box
 
@@ -134,8 +128,6 @@ Locate the folder where you placed the data, select all the files in the \"subtr
 
 The Available Data section of the Data Explorer should look something like:
 
-[](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1B/kemm37_loaddata.png)
-
 **TASK 17:** Plot the loaded data
 
 Make sure that all the datasets have check marks next to them in the Available Data section of the Data Explorer, as shown above.
@@ -143,8 +135,6 @@ Make sure that all the datasets have check marks next to them in the Available D
 Click the \"New Plot\" button in the Data Explorer.
 
 A new window should appear with a plot of the data that looks something like:
-
-[](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1B/kemm37_dataplot.png)
 
 **TASK 18:** Examining the Data.
 
@@ -180,10 +170,10 @@ Having fitted all the data sets you can now summarise the results and comment on
 What\'s Next?
 -------------
 
-You can now move on to finishing your lab report - details are here : [KEMM37 Lab 1 Report](KEMM37_Report)
+You can now move on to finishing your lab report - details are here : KEMM37 Lab 1 Report
 
 Resources
 ---------
 
--   NIST SLD calculator [​https://www.ncnr.nist.gov/resources/activation/](https://www.ncnr.nist.gov/resources/activation/)
--   NIST Scattering Length and Scattering Cross Section Database [​https://www.ncnr.nist.gov/resources/n-lengths/](https://www.ncnr.nist.gov/resources/n-lengths/)
+-   NIST SLD calculator ​https://www.ncnr.nist.gov/resources/activation/
+-   NIST Scattering Length and Scattering Cross Section Database ​https://www.ncnr.nist.gov/resources/n-lengths/

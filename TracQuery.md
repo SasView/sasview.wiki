@@ -3,32 +3,32 @@ Trac Ticket Queries
 
 Table of Contents
 
--   [Index](TracGuide)
--   [Installation](TracInstall)
--   [Customization](TracInterfaceCustomization)
--   [Plugins](TracPlugins)
--   [Upgrading](TracUpgrade)
--   [Configuration](TracIni)
--   [Administration](TracAdmin)
--   [Backup](TracBackup)
--   [Logging](TracLogging)
--   [Permissions](TracPermissions)
--   [The Wiki](TracWiki)
--   [Wiki Formatting](WikiFormatting)
--   [Timeline](TracTimeline)
--   [Repository Browser](TracBrowser)
--   [Revision Log](TracRevisionLog)
--   [Changesets](TracChangeset)
--   [Tickets](TracTickets)
--   [Workflow](TracWorkflow)
--   [Roadmap](TracRoadmap)
--   [Ticket Queries](TracQuery)
--   [Batch Modify](TracBatchModify)
--   [Reports](TracReports)
--   [RSS Support](TracRss)
--   [Notification](TracNotification)
+-   Index
+-   Installation
+-   Customization
+-   Plugins
+-   Upgrading
+-   Configuration
+-   Administration
+-   Backup
+-   Logging
+-   Permissions
+-   The Wiki
+-   Wiki Formatting
+-   Timeline
+-   Repository Browser
+-   Revision Log
+-   Changesets
+-   Tickets
+-   Workflow
+-   Roadmap
+-   Ticket Queries
+-   Batch Modify
+-   Reports
+-   RSS Support
+-   Notification
 
-In addition to [reports](TracReports) , Trac provides support for *custom ticket queries* , used to display lists of tickets meeting a specified set of criteria.
+In addition to reports , Trac provides support for *custom ticket queries* , used to display lists of tickets meeting a specified set of criteria.
 
 To configure and execute a custom query, switch to the *View Tickets* module from the navigation bar, and select the *Custom Query* link.
 
@@ -65,7 +65,7 @@ Trac allows you to save the query as a named query accessible from the reports m
 
 *Note:* you must have the **REPORT\_CREATE** permission in order to save queries to the list of default reports. The *Save query* button will only appear if you are logged in as a user that has been granted this permission. If your account does not have permission to create reports, you can still use the methods below to save a query.
 
-### Using [TracLinks](TracLinks)
+### Using TracLinks
 
 You may want to save some queries so that you can come back to them later. You can do this by making a link to the query from any Wiki page.
 
@@ -73,9 +73,9 @@ You may want to save some queries so that you can come back to them later. You c
 
 Which is displayed as:
 
-> [Active tickets against 1.0](http://trac.sasview.org/query?status=new&status=assigned&status=reopened&order=priority)
+> Active tickets against 1.0
 
-This uses a very simple query language to specify the criteria (see [Query Language](TracQuery#QueryLanguage) ).
+This uses a very simple query language to specify the criteria (see Query Language ).
 
 Alternatively, you can copy the query string of a query and paste that into the Wiki link, including the leading `     ?    ` character:
 
@@ -83,11 +83,11 @@ Alternatively, you can copy the query string of a query and paste that into the 
 
 Which is displayed as:
 
-> [Assigned tickets by owner](http://trac.sasview.org/query?status=new&status=assigned&status=reopened&group=owner)
+> Assigned tickets by owner
 
 ### Using the `     [[TicketQuery]]    ` Macro
 
-The [​TicketQuery](http://trac.edgewall.org/intertrac/TicketQuery "TicketQuery in Trac project trac") macro lets you display lists of tickets matching certain criteria anywhere you can use [WikiFormatting](WikiFormatting) .
+The ​TicketQuery macro lets you display lists of tickets matching certain criteria anywhere you can use WikiFormatting .
 
 Example:
 
@@ -95,10 +95,10 @@ Example:
 
 This is displayed as:
 
->  [SasView/sasview\#1283](/SasView/sasview/issues/1283) 
+>  SasView/sasview\#1283 
 > :   Default parameters for RPA model are generating an invalid example plot
 
-Just like the [query: wiki links](TracQuery#UsingTracLinks) , the parameter of this macro expects a query string formatted according to the rules of the simple [ticket query language](TracQuery#QueryLanguage) . This also allows displaying the link and description of a single ticket:
+Just like the query: wiki links , the parameter of this macro expects a query string formatted according to the rules of the simple ticket query language . This also allows displaying the link and description of a single ticket:
 
     [[TicketQuery(id=123)]]
 
@@ -112,7 +112,7 @@ A more compact representation without the ticket summaries is also available:
 
 This is displayed as:
 
-> [SasView/sasview\#1283](/SasView/sasview/issues/1283)
+> SasView/sasview\#1283
 
 Finally, if you wish to receive only the number of defects that match the query, use the `    ` count `    ` parameter.
 
@@ -133,15 +133,15 @@ This is displayed as:
 Results (1 - 3 of 780)
 ----------------------
 
-1 [2](http://trac.sasview.org/query?status=closed&max=3&page=2&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Page 2") [3](http://trac.sasview.org/query?status=closed&max=3&page=3&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Page 3") [4](http://trac.sasview.org/query?status=closed&max=3&page=4&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Page 4") [5](http://trac.sasview.org/query?status=closed&max=3&page=5&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Page 5") [6](http://trac.sasview.org/query?status=closed&max=3&page=6&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Page 6") [7](http://trac.sasview.org/query?status=closed&max=3&page=7&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Page 7") [8](http://trac.sasview.org/query?status=closed&max=3&page=8&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Page 8") [9](http://trac.sasview.org/query?status=closed&max=3&page=9&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Page 9") [10](http://trac.sasview.org/query?status=closed&max=3&page=10&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Page 10") [11](http://trac.sasview.org/query?status=closed&max=3&page=11&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Page 11") [→](/query?status=closed&max=3&page=2&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Next Page")
+1 2 3 4 5 6 7 8 9 10 11 →
 
-| [Ticket](http://trac.sasview.org/query?status=closed&max=3&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)") | [Resolution](http://trac.sasview.org/query?status=closed&max=3&col=id&col=resolution&col=summary&col=owner&col=reporter&order=resolution "Sort by Resolution (ascending)") | [Summary](http://trac.sasview.org/query?status=closed&max=3&col=id&col=resolution&col=summary&col=owner&col=reporter&order=summary "Sort by Summary (ascending)") | [Owner](http://trac.sasview.org/query?status=closed&max=3&col=id&col=resolution&col=summary&col=owner&col=reporter&order=owner "Sort by Owner (ascending)") | [Reporter](http://trac.sasview.org/query?status=closed&max=3&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)") |
-|------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [SasView/sasview\#1284](/SasView/sasview/issues/1284)                                                                                                      | fixed                                                                                                                                                                      | [Recreate missing mailing list archives from personal mailbox](/SasView/sasview/issues/1284)                                                                      | ajj                                                                                                                                                         | ajj                                                                                                                                                                  |
-| [SasView/sasview\#1283](/SasView/sasview/issues/1283)                                                                                                      | duplicate                                                                                                                                                                  | [Default parameters for RPA model are generating an invalid example plot](/SasView/sasview/issues/1283)                                                           |                                                                                                                                                             | smk78                                                                                                                                                                |
-| [SasView/sasview\#1282](/SasView/sasview/issues/1282)                                                                                                      | duplicate                                                                                                                                                                  | [Provide enhanced plugin testing in GUI](/SasView/sasview/issues/1282)                                                                                            |                                                                                                                                                             | smk78                                                                                                                                                                |
+| Ticket                | Resolution | Summary                                                                 | Owner | Reporter |
+|-----------------------|------------|-------------------------------------------------------------------------|-------|----------|
+| SasView/sasview\#1284 | fixed      | Recreate missing mailing list archives from personal mailbox            | ajj   | ajj      |
+| SasView/sasview\#1283 | duplicate  | Default parameters for RPA model are generating an invalid example plot |       | smk78    |
+| SasView/sasview\#1282 | duplicate  | Provide enhanced plugin testing in GUI                                  |       | smk78    |
 
-1 [2](http://trac.sasview.org/query?status=closed&max=3&page=2&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Page 2") [3](http://trac.sasview.org/query?status=closed&max=3&page=3&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Page 3") [4](http://trac.sasview.org/query?status=closed&max=3&page=4&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Page 4") [5](http://trac.sasview.org/query?status=closed&max=3&page=5&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Page 5") [6](http://trac.sasview.org/query?status=closed&max=3&page=6&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Page 6") [7](http://trac.sasview.org/query?status=closed&max=3&page=7&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Page 7") [8](http://trac.sasview.org/query?status=closed&max=3&page=8&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Page 8") [9](http://trac.sasview.org/query?status=closed&max=3&page=9&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Page 9") [10](http://trac.sasview.org/query?status=closed&max=3&page=10&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Page 10") [11](http://trac.sasview.org/query?status=closed&max=3&page=11&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Page 11") [→](/query?status=closed&max=3&page=2&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Next Page")
+1 2 3 4 5 6 7 8 9 10 11 →
 
 Full rows
 
@@ -154,15 +154,15 @@ This is displayed as:
 Results (1 - 3 of 780)
 ----------------------
 
-1 [2](http://trac.sasview.org/query?status=closed&max=3&page=2&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 2") [3](http://trac.sasview.org/query?status=closed&max=3&page=3&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 3") [4](http://trac.sasview.org/query?status=closed&max=3&page=4&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 4") [5](http://trac.sasview.org/query?status=closed&max=3&page=5&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 5") [6](http://trac.sasview.org/query?status=closed&max=3&page=6&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 6") [7](http://trac.sasview.org/query?status=closed&max=3&page=7&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 7") [8](http://trac.sasview.org/query?status=closed&max=3&page=8&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 8") [9](http://trac.sasview.org/query?status=closed&max=3&page=9&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 9") [10](http://trac.sasview.org/query?status=closed&max=3&page=10&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 10") [11](http://trac.sasview.org/query?status=closed&max=3&page=11&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 11") [→](/query?status=closed&max=3&page=2&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Next Page")
+1 2 3 4 5 6 7 8 9 10 11 →
 
-<table><colgroup><col style="width: 20%" /><col style="width: 20%" /><col style="width: 20%" /><col style="width: 20%" /><col style="width: 20%" /></colgroup><thead><tr class="header"><th><a href="http://trac.sasview.org/query?status=closed&amp;max=3&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=id&amp;row=description" title="Sort by Ticket (ascending)">Ticket</a></th><th><a href="http://trac.sasview.org/query?status=closed&amp;max=3&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=resolution&amp;row=description" title="Sort by Resolution (ascending)">Resolution</a></th><th><a href="http://trac.sasview.org/query?status=closed&amp;max=3&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=summary&amp;row=description" title="Sort by Summary (ascending)">Summary</a></th><th><a href="http://trac.sasview.org/query?status=closed&amp;max=3&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=owner&amp;row=description" title="Sort by Owner (ascending)">Owner</a></th><th><a href="http://trac.sasview.org/query?status=closed&amp;max=3&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=reporter&amp;row=description" title="Sort by Reporter (ascending)">Reporter</a></th></tr></thead><tbody><tr class="odd"><td><a href="/SasView/sasview/issues/1284">SasView/sasview#1284</a></td><td>fixed</td><td><a href="/SasView/sasview/issues/1284">Recreate missing mailing list archives from personal mailbox</a></td><td>ajj</td><td>ajj</td></tr><tr class="even"><td>Description</td><td><p>Mail archives haven't been working since 2017. In order to recreate them, need to search/process personal mailbox to get all the messages into mbox format to then be uploaded and run through the mailman archiver.</p></td><td></td><td></td><td></td></tr><tr class="odd"><td><a href="/SasView/sasview/issues/1283">SasView/sasview#1283</a></td><td>duplicate</td><td><a href="/SasView/sasview/issues/1283">Default parameters for RPA model are generating an invalid example plot</a></td><td></td><td>smk78</td></tr><tr class="even"><td>Description</td><td><p>The default parameters for the RPA model are generating an invalid example 1D plot in the model documentation.</p></td><td></td><td></td><td></td></tr><tr class="odd"><td><a href="/SasView/sasview/issues/1282">SasView/sasview#1282</a></td><td>duplicate</td><td><a href="/SasView/sasview/issues/1282">Provide enhanced plugin testing in GUI</a></td><td></td><td>smk78</td></tr><tr class="even"><td>Description</td><td><p>Carried forward from <a href="/SasView/sasview/issues/799">SasView/sasview#799</a> :</p><p>The run_one() and compare.main() functions are currently only implemented in the developer version of SasView.</p><p>They could be implemented in the release version and provided as menu bar options (eg, &quot;Compare&quot;, &quot;Compare Random&quot; and &quot;Show Help&quot;) to augment the complicated command line usage described in the docs.</p></td><td></td><td></td><td></td></tr></tbody></table>
+<table><colgroup><col style="width: 20%" /><col style="width: 20%" /><col style="width: 20%" /><col style="width: 20%" /><col style="width: 20%" /></colgroup><thead><tr class="header"><th><span>Ticket</span></th><th><span>Resolution</span></th><th><span>Summary</span></th><th><span>Owner</span></th><th><span>Reporter</span></th></tr></thead><tbody><tr class="odd"><td><span>SasView/sasview#1284</span></td><td>fixed</td><td><span>Recreate missing mailing list archives from personal mailbox</span></td><td>ajj</td><td>ajj</td></tr><tr class="even"><td>Description</td><td><p>Mail archives haven't been working since 2017. In order to recreate them, need to search/process personal mailbox to get all the messages into mbox format to then be uploaded and run through the mailman archiver.</p></td><td></td><td></td><td></td></tr><tr class="odd"><td><span>SasView/sasview#1283</span></td><td>duplicate</td><td><span>Default parameters for RPA model are generating an invalid example plot</span></td><td></td><td>smk78</td></tr><tr class="even"><td>Description</td><td><p>The default parameters for the RPA model are generating an invalid example 1D plot in the model documentation.</p></td><td></td><td></td><td></td></tr><tr class="odd"><td><span>SasView/sasview#1282</span></td><td>duplicate</td><td><span>Provide enhanced plugin testing in GUI</span></td><td></td><td>smk78</td></tr><tr class="even"><td>Description</td><td><p>Carried forward from <span>SasView/sasview#799</span> :</p><p>The run_one() and compare.main() functions are currently only implemented in the developer version of SasView.</p><p>They could be implemented in the release version and provided as menu bar options (eg, &quot;Compare&quot;, &quot;Compare Random&quot; and &quot;Show Help&quot;) to augment the complicated command line usage described in the docs.</p></td><td></td><td></td><td></td></tr></tbody></table>
 
-1 [2](http://trac.sasview.org/query?status=closed&max=3&page=2&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 2") [3](http://trac.sasview.org/query?status=closed&max=3&page=3&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 3") [4](http://trac.sasview.org/query?status=closed&max=3&page=4&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 4") [5](http://trac.sasview.org/query?status=closed&max=3&page=5&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 5") [6](http://trac.sasview.org/query?status=closed&max=3&page=6&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 6") [7](http://trac.sasview.org/query?status=closed&max=3&page=7&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 7") [8](http://trac.sasview.org/query?status=closed&max=3&page=8&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 8") [9](http://trac.sasview.org/query?status=closed&max=3&page=9&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 9") [10](http://trac.sasview.org/query?status=closed&max=3&page=10&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 10") [11](http://trac.sasview.org/query?status=closed&max=3&page=11&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 11") [→](/query?status=closed&max=3&page=2&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Next Page")
+1 2 3 4 5 6 7 8 9 10 11 →
 
 ### Query Language
 
-`     query:    ` [TracLinks](TracLinks) and the `     [[TicketQuery]]    ` macro both use a mini "query language" for specifying query filters. Basically, the filters are separated by ampersands ( `     &    ` ). Each filter then consists of the ticket field name, an operator, and one or more values. More than one value are separated by a pipe ( `     |    ` ), meaning that the filter matches any of the values. To include a literal `     &    ` or `     |    ` in a value, escape the character with a backslash ( `     \    ` ).
+`     query:    ` TracLinks and the `     [[TicketQuery]]    ` macro both use a mini "query language" for specifying query filters. Basically, the filters are separated by ampersands ( `     &    ` ). Each filter then consists of the ticket field name, an operator, and one or more values. More than one value are separated by a pipe ( `     |    ` ), meaning that the filter matches any of the values. To include a literal `     &    ` or `     |    ` in a value, escape the character with a backslash ( `     \    ` ).
 
 The available operators are:
 
@@ -193,4 +193,4 @@ The date fields `     created    ` and `     modified    ` can be constrained by
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-See also: [TracTickets](TracTickets) , [TracReports](TracReports) , [TracGuide](TracGuide)
+See also: TracTickets , TracReports , TracGuide

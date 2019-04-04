@@ -14,8 +14,8 @@ New GUI
 -   Piotr Rozyczko
 -   David Mannicke
 
-[Sasmodels](CodeCampV_Planning_SasmodelsWG)
--------------------------------------------
+Sasmodels
+---------
 
 -   Addressing sasmodels issues and tickets
 -   Key enhancements from ticket list
@@ -71,9 +71,9 @@ Documentation & Training
 -   Richard Heenan
 -   Paul Butler
 
-Documentation [Rework Proposal](http://trac.sasview.org/wiki/Rework%20Proposal)
+Documentation Rework Proposal
 
-Model [Documentation Checks](http://trac.sasview.org/wiki/Documentation%20Checks)
+Model Documentation Checks
 
 SESANS
 ------
@@ -86,4 +86,4 @@ SESANS
 -   Wim Bouwman
 -   Jurrian Bakker
 
-[SESANSAnalysis](SESANSAnalysis)
+SESANSAnalysis

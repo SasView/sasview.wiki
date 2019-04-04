@@ -3,7 +3,7 @@ DEVELOPING SASVIEW \< 3.1 WITH ECLIPSE and SVN
 
 Steve King, March 2014, Rev 6.1
 
-**NOTE:** These instructions are outdated as of Feb 2015 (code camp III) when the code based was migrated from SVN at sourforge to git at Github. These may still be useful if trying to edit source code from versions prior to 3.1 which are on sourceforge SVN. For instructions on setting up a developer environment with the current code visit the [Easy Developer Setup on Windows Using Anaconda](DevNotes_Obsolete_AnacondaSetup) page
+**NOTE:** These instructions are outdated as of Feb 2015 (code camp III) when the code based was migrated from SVN at sourforge to git at Github. These may still be useful if trying to edit source code from versions prior to 3.1 which are on sourceforge SVN. For instructions on setting up a developer environment with the current code visit the Easy Developer Setup on Windows Using Anaconda page
 
 Installation & Setup
 --------------------
@@ -23,7 +23,7 @@ Do not install a version of Eclipse earlier than 4.3.1 Note that there are some 
 
 ### Setting Proxy
 
-If your internet access is normally via a proxy server, locate and edit your C:\\Users\\userid\\ [AppData?](DevNotes_Obsolete_AppData) \\Roaming\\Subversion\\servers file and add under the \"global\" section:
+If your internet access is normally via a proxy server, locate and edit your C:\\Users\\userid\\ AppData? \\Roaming\\Subversion\\servers file and add under the \"global\" section:
 
     http-proxy-host = site_proxy_server_address
     http-proxy-port = site_proxy_server_port
@@ -38,15 +38,15 @@ Window → Open Perspective → Other → PyDev
 
 If PyDev is not listed as a perspective it will be necessary to install it:
 
-Help → Install New Software... and in the Work With: drop-down select the [PyDev?](DevNotes_Obsolete_PyDev) Update Site. Let the list of available software refresh.
+Help → Install New Software... and in the Work With: drop-down select the PyDev? Update Site. Let the list of available software refresh.
 
 Check the box next to PyDev and click Next. The plug-in will install.
 
 If this doesn't work:
 
-Download the PyDev certificate from [​http://pydev.org/pydev\_certificate.cer](http://pydev.org/pydev_certificate.cer) and install it (in Windows, just right-click and select Install certificate)
+Download the PyDev certificate from ​http://pydev.org/pydev\_certificate.cer and install it (in Windows, just right-click and select Install certificate)
 
-Now get PyDev from [​http://sourceforge.net/projects/pydev/files/](http://sourceforge.net/projects/pydev/files/)
+Now get PyDev from ​http://sourceforge.net/projects/pydev/files/
 
 If you have Java 7 installed, you must install PyDev 3.4.1 or later. Extract the zip file to the Eclipse dropins folder and re-start Eclipse
 
@@ -77,7 +77,7 @@ To install the Subversive Connector:
 
 <!-- -->
 
--   Alongside the Work With drop-down, click Add and enter a URL in the Location box, e.g: [​http://community.polarion.com/projects/subversive/download/eclipse/3.0/kepler-site/](http://community.polarion.com/projects/subversive/download/eclipse/3.0/kepler-site/) (or visit [​http://www.polarion.com/products/svn/subversive/download.php](http://www.polarion.com/products/svn/subversive/download.php) for links to earlier versions of Subversive for Eclipse)
+-   Alongside the Work With drop-down, click Add and enter a URL in the Location box, e.g: ​http://community.polarion.com/projects/subversive/download/eclipse/3.0/kepler-site/ (or visit ​http://www.polarion.com/products/svn/subversive/download.php for links to earlier versions of Subversive for Eclipse)
 
 <!-- -->
 
@@ -101,14 +101,14 @@ If Eclipse fails to download the trunk, try repeating the import process but thi
 
 ELSE: Check 'Use existing repository location' → Select a SVN repository from the list shown → Next
 
-The SasView SVN repository is hosted by SourceForge at: [​https://svn.code.sf.net/p/sasview/code](https://svn.code.sf.net/p/sasview/code)
+The SasView SVN repository is hosted by SourceForge at: ​https://svn.code.sf.net/p/sasview/code
 
 For commit access aspiring developers need (read-only checkout is public):
 
 1.  to be registered with Source Forge, and
 2.  authorised by Paul Butler
 
-Eclipse will attempt to download the trunk. In the process it may be necessary to enter your [SourceForge?](DevNotes_Obsolete_SourceForge) login details several times (because you are required to authenticate at each level of the repository) so check the 'Save details' box to speed up the authentication process.
+Eclipse will attempt to download the trunk. In the process it may be necessary to enter your SourceForge? login details several times (because you are required to authenticate at each level of the repository) so check the 'Save details' box to speed up the authentication process.
 
 Enter a Workspace Location
 
@@ -118,8 +118,8 @@ If you want you can also give this location a custom label. Do not change any of
 
 Click OK
 
-Preparing to Build [SasView?](DevNotes_Obsolete_SasView)
---------------------------------------------------------
+Preparing to Build SasView?
+---------------------------
 
 NB: THIS MAY NOT WORK PROPERLY IF YOU ARE BEHIND A FIREWALL BECAUSE THE BUILD MAKES USE OF PYTHON EASY\_INSTALL WHICH DYNAMICALLY DOWNLOADS PACKAGES FROM THE WEB
 
@@ -170,7 +170,7 @@ IF no\_launch\_configuration shown:
 -   Select the 'Arguments' tab → Type 'install' (without the quotes) in the box marked 'Program arguments'
 -   Click OK
 
-### Building [SasView?](DevNotes_Obsolete_SasView) the First Time
+### Building SasView? the First Time
 
 Right-click on setup.py → Run As → Run Configurations...
 
@@ -180,7 +180,7 @@ SasView should build from your local trunk. If the build fails it will most like
 
 If you get an error about msvcr90.dll or msvcr90d.dll not being found, copy these from the Visual C++ Redistributable installation (if present) or from a reputable website and put in your MinGW/bin folder.
 
-### Re-building [SasView?](DevNotes_Obsolete_SasView) after Development
+### Re-building SasView? after Development
 
 Navigate to the setup.py within the trunk
 
@@ -190,7 +190,7 @@ SasView should build!
 
 The locally-built version of SasView should appear in drive:\\path\\Eclipse\_workspace\\workspace\_location\\dist as something similar to sasview-3.0.0\_r0-py2.7-win32.egg
 
-### Running [SasView?](DevNotes_Obsolete_SasView) from Eclipse
+### Running SasView? from Eclipse
 
 Navigate to the run.py within the trunk
 
@@ -262,7 +262,7 @@ NB: if you haven't been coding for a while, right-click on the top level of the 
 
 The Build Server automatically runs the unit tests as part of the build process, and reports the success/failure
 
-See, for example: [​http://build.sasview.org/job/SasView\_Ubuntu12.04\_Py2.7/](http://build.sasview.org/job/SasView_Ubuntu12.04_Py2.7/)
+See, for example: ​http://build.sasview.org/job/SasView\_Ubuntu12.04\_Py2.7/
 
 If a build has failed unit tests the 'ball' will be red
 

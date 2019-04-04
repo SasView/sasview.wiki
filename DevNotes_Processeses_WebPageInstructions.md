@@ -1,7 +1,7 @@
 How to update the webpages
 ==========================
 
-Check out web pages from from GitHub at [​https://github.com/SasView/sasview.github.io](https://github.com/SasView/sasview.github.io) . This can be done with
+Check out web pages from from GitHub at ​https://github.com/SasView/sasview.github.io . This can be done with
 
 -   Eclipse (or some other IDE)
 -   GUI git (like tortoiseGit for example) - this will require having valid credentials. In principle this is not required for check out but will make checking in much simpler.

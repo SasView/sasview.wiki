@@ -22,31 +22,31 @@ Travel and Accommodation
 
 As the Guesthouse is closed as will the canteen for dinners, we will once again stay in a hotel in the center of town. In keeping with the spirit of the *code camp* we encourage everyone to make reservations as soon as they can at the code camp hotel:
 
-[​ Europole](https://www.hoteleuropole.com/%20)
+​ Europole
 
 -   special rate: 114 euro/night with breakfast - 24h (prior to arrival) cancellation policy.
 -   Deadline: March 11, 2019
 -   reservation code: SASVIEW
--   website: [​https://www.hoteleuropole.com/](https://www.hoteleuropole.com/)
+-   website: ​https://www.hoteleuropole.com/
 -   you can register individually by email to resa at hoteleuropole.com. You will need a credit card (but you can cancel your reservation freely up to 24 h before arriving). Don\'t forget to use the reservation code SASVIEW when writing.
 
-If you need a really cheap accomodations, the Marie Curie residence is a good option with a rate of 41.50 euro/night, breakfast included. Link: [​https://www.sejours-affaires.com/residence-hoteliere-aparthotel-grenoble-7.html](https://www.sejours-affaires.com/residence-hoteliere-aparthotel-grenoble-7.html)
+If you need a really cheap accomodations, the Marie Curie residence is a good option with a rate of 41.50 euro/night, breakfast included. Link: ​https://www.sejours-affaires.com/residence-hoteliere-aparthotel-grenoble-7.html
 
 If you miss the deadline and cannot get a room at the Europole, other possibilities include:
 
--   Le Grand-Hotel: Very centric (close to place Grenette) and seems to be one of the nicest hotels in town. 120 euro/night. Link: [​http://www.grand-hotel-grenoble.fr/](http://www.grand-hotel-grenoble.fr/)
+-   Le Grand-Hotel: Very centric (close to place Grenette) and seems to be one of the nicest hotels in town. 120 euro/night. Link: ​http://www.grand-hotel-grenoble.fr/
 -   The next three hotels are situated in the same area, close to the World Trade Center, behind the train station and therefore quite close to the Marie Curie residence and not far from the campus.
-    -   Hipark Adagio: 75 euro/night. Studios and apartments only, I think. There is a meeting room and gym, but I think that there is no bar. Link: [​https://wwwbeta.adagio-city.com/fr/hotel-B2R8-hipark-by-adagio-grenoble/index.shtml?utm\_source=google%20Maps&utm\_medium=seo%20maps&utm\_campaign=seo%20maps](https://wwwbeta.adagio-city.com/fr/hotel-B2R8-hipark-by-adagio-grenoble/index.shtml?utm_source=google%20Maps&utm_medium=seo%20maps&utm_campaign=seo%20maps)
-    -   Novotel: 100 euro/night. Link: [​https://www.accorhotels.com/gb/hotel-1624-novotel-grenoble-centre/index.shtml](https://www.accorhotels.com/gb/hotel-1624-novotel-grenoble-centre/index.shtml)
-    -   Also not far from the train station, but on the other side: Ibis Styles Gare: 90 euro/night. Link: [​https://www.accorhotels.com/gb/hotel-7953-ibis-styles-grenoble-centre-gare/index.shtml](https://www.accorhotels.com/gb/hotel-7953-ibis-styles-grenoble-centre-gare/index.shtml)
+    -   Hipark Adagio: 75 euro/night. Studios and apartments only, I think. There is a meeting room and gym, but I think that there is no bar. Link: ​https://wwwbeta.adagio-city.com/fr/hotel-B2R8-hipark-by-adagio-grenoble/index.shtml?utm\_source=google%20Maps&utm\_medium=seo%20maps&utm\_campaign=seo%20maps
+    -   Novotel: 100 euro/night. Link: ​https://www.accorhotels.com/gb/hotel-1624-novotel-grenoble-centre/index.shtml
+    -   Also not far from the train station, but on the other side: Ibis Styles Gare: 90 euro/night. Link: ​https://www.accorhotels.com/gb/hotel-7953-ibis-styles-grenoble-centre-gare/index.shtml
 
-A few other options recommended by the ILL at our last user meeting can be found here: [​http://www.neutrons4europe.com/index.php?langue=en&onglet=5&acces=&idUser=&emailUser=&messageConfirmation=](http://www.neutrons4europe.com/index.php?langue=en&onglet=5&acces=&idUser=&emailUser=&messageConfirmation=)
+A few other options recommended by the ILL at our last user meeting can be found here: ​http://www.neutrons4europe.com/index.php?langue=en&onglet=5&acces=&idUser=&emailUser=&messageConfirmation=
 
 ### Getting to the Presqu\'île
 
-See [​https://www.ill.eu/about-ill/travelling-to-the-ill/](https://www.ill.eu/about-ill/travelling-to-the-ill/)
+See ​https://www.ill.eu/about-ill/travelling-to-the-ill/
 
-And to arrive to the main meeting room, see [​http://www.esrf.eu/files/live/sites/www/files/events/conferences/2013/holographicImaging/accessMD1-21.pdf](http://www.esrf.eu/files/live/sites/www/files/events/conferences/2013/holographicImaging/accessMD1-21.pdf)
+And to arrive to the main meeting room, see ​http://www.esrf.eu/files/live/sites/www/files/events/conferences/2013/holographicImaging/accessMD1-21.pdf
 
 Contact Information
 -------------------

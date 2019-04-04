@@ -4,7 +4,7 @@ Easy Developer Setup Using Anaconda
 Step 1 - Install Anaconda
 -------------------------
 
-Download the latest **64-Bit** Python **2.7** Installer from [​https://repo.continuum.io/archive/](https://repo.continuum.io/archive/) and run it.
+Download the latest **64-Bit** Python **2.7** Installer from ​https://repo.continuum.io/archive/ and run it.
 
 -   The recommended destination folder is as good as any. If you deviate from this then it\'s probably worthwhile to make sure the path is short and contains no spaces, and is not the same as any previous installation (one reader installed 64 bit on top of previous 32 bit, not a good idea).
 
@@ -20,7 +20,7 @@ Download the latest **64-Bit** Python **2.7** Installer from [​https://repo.co
 Step 2 - Download SasView and sasmodels from github
 ---------------------------------------------------
 
-If you don\'t have git installed, go to the GIT section below ( [Step 7](DevNotes_DevGuide_CondaDevSetup#anchor1) ) for instructions, otherwise simply run
+If you don\'t have git installed, go to the GIT section below ( Step 7 ) for instructions, otherwise simply run
 
     git clone https://github.com/SasView/sasview.git sasview
     git clone https://github.com/SasView/sasmodels.git sasmodels
@@ -49,7 +49,7 @@ Note that in order to build the documentation, you will require a version of GNU
 
     conda install -c conda-forge make
 
-On Windows 10, you may find that the `     make    ` command does not work with the above method, type *make* to see if it is a recognised command. You can find a Windows-compatible build of GNU Make here: [​http://gnuwin32.sourceforge.net/packages/make.htm](http://gnuwin32.sourceforge.net/packages/make.htm) Ensure that you add the install directory to your PATH.
+On Windows 10, you may find that the `     make    ` command does not work with the above method, type *make* to see if it is a recognised command. You can find a Windows-compatible build of GNU Make here: ​http://gnuwin32.sourceforge.net/packages/make.htm Ensure that you add the install directory to your PATH.
 
 Likewise on WIndows 10, *python setup.py docs* for some reason still needs a gcc compiler even though the main compile uses MSVC, type gcc to see if it is a recognised command, install mingw and make sure your path has e.g. *c:/mingw/bin* .
 
@@ -124,7 +124,7 @@ or else do \[is there any difference?\]:
 
     source activate qt5
 
-On Windows, as of July 2018, you will need to install Build Tools for Visual Studio 2015. This is found under the 2017 label, confusingly: [​https://visualstudio.microsoft.com/downloads/\#build-tools-for-visual-studio-2017](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2017) Download the installer and run it. Find \"Visual Studio Build Tools 2017\" and click Install. In the window that appears, navigate to \"Individual components\" and ensure that \"VC++ 2015.3 v14.00 (v140) toolset for desktop\" and a relevant Windows SDK (e.g. Windows 10 SDK, if you are using Windows 10) are selected. Finally, click Install.
+On Windows, as of July 2018, you will need to install Build Tools for Visual Studio 2015. This is found under the 2017 label, confusingly: ​https://visualstudio.microsoft.com/downloads/\#build-tools-for-visual-studio-2017 Download the installer and run it. Find \"Visual Studio Build Tools 2017\" and click Install. In the window that appears, navigate to \"Individual components\" and ensure that \"VC++ 2015.3 v14.00 (v140) toolset for desktop\" and a relevant Windows SDK (e.g. Windows 10 SDK, if you are using Windows 10) are selected. Finally, click Install.
 
 You can now run `     python run.py    ` as usual to start the application.
 

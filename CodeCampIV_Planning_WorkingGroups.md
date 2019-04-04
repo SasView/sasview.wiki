@@ -11,7 +11,7 @@ SESANS
 -   Jeff Krzywon
 -   Andrew Jackson
 
-[SESANSAnalysis](SESANSAnalysis)
+SESANSAnalysis
 
 Sasmodels
 ---------
@@ -22,9 +22,9 @@ Sasmodels
 -   Miguel Gonzales
 -   Richard Heenan
 
-[Sasmodel minutes](CodeCampIV_Planning_WorkingGroups_SasmodelsMinutes)
+Sasmodel minutes
 
-[ListofModels](ListofModels) for conversion (& status)
+ListofModels for conversion (& status)
 
 Sasmodels integration / build
 -----------------------------
@@ -32,7 +32,7 @@ Sasmodels integration / build
 -   Andrew Jackson
 -   Torben Nielsen
 
-[Build System Minutes](http://trac.sasview.org/wiki/CodeCampIV/Planning/WorkingGroups/Build_Minutes_CC4)
+Build System Minutes
 
 Documentation & Training
 ------------------------
@@ -40,6 +40,6 @@ Documentation & Training
 -   Steve King
 -   Paul Butler
 
-Documentation [Rework Proposal](http://trac.sasview.org/wiki/Rework%20Proposal)
+Documentation Rework Proposal
 
-Model [Documentation Checks](http://trac.sasview.org/wiki/Documentation%20Checks)
+Model Documentation Checks

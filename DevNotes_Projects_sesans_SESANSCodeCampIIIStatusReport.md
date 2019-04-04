@@ -1,7 +1,7 @@
 Status report on inclusion of SESANS data analysis in SASVIEW during Sasview Code Camp III (February 2015)
 ==========================================================================================================
 
-> Jurrian Bakker ( [​j.h.bakker\@tudelft.nl](mailto:j.h.bakker@tudelft.nl) ), Wim Bouwman ( [​w.g.bouwman\@tudelft.nl](mailto:w.g.bouwman@tudelft.nl) )
+> Jurrian Bakker ( ​j.h.bakker\@tudelft.nl ), Wim Bouwman ( ​w.g.bouwman\@tudelft.nl )
 
 > April 10, 2015
 
@@ -48,7 +48,7 @@ After discussion with partners (DUT/ISIS/ESS/ORNL, etc.), we might add more item
 
 At the moment, the data file is a tab-separated text file. Using tab as a separator elegantly avoids problems with whitespaces and special characters when parsing the data (keeps the dataloader code short, simple and flexible).
 
-> [DataFileTitle?](DevNotes_Projects_sesans_DataFileTitle) Polystyrene of Markus Strobl, Full Sine, ++ only
+> DataFileTitle? Polystyrene of Markus Strobl, Full Sine, ++ only
 
 > Sample Polystyrene 2 um in 53% H2O, 47% D2O
 
@@ -58,7 +58,7 @@ At the moment, the data file is a tab-separated text file. Using tab as a separa
 
 > Date ma 7 jul 2014 18:54:43
 
-> [ScanType?](DevNotes_Projects_sesans_ScanType) sine one element scan
+> ScanType? sine one element scan
 
 > Thickness \[mm\] 2
 
@@ -89,19 +89,19 @@ The data loader uses the data file and parses it for use in Sasview (plotting on
 
 One new file was created in the Sasview source code to load in data:
 
--   [​sesans\_reader.py](https://github.com/SasView/sasview/blob/master/src/sas/sascalc/dataloader/readers/sesans_reader.py) :: The code for this file has been added to this document in Appendix 7
+-   ​sesans\_reader.py :: The code for this file has been added to this document in Appendix 7
 
 Three existing files of the source code were modified:
 
--   [​data\_info.py](https://github.com/SasView/sasview/blob/master/src/sas/sascalc/dataloader/data_info.py) :: added the SESANSData1D class to handle SESANS data as opposed to Data1D or Data2D for SANS/SAXS data. Added the plottable sesans1D class to handle SESANS plots.
+-   ​data\_info.py :: added the SESANSData1D class to handle SESANS data as opposed to Data1D or Data2D for SANS/SAXS data. Added the plottable sesans1D class to handle SESANS plots.
 
 <!-- -->
 
--   [​associations.py](https://github.com/SasView/sasview/blob/master/src/sas/sascalc/dataloader/readers/associations.py) :: added sesans reader to the registry to allow use in Sasview.
+-   ​associations.py :: added sesans reader to the registry to allow use in Sasview.
 
 <!-- -->
 
--   [​defaults.json](https://github.com/SasView/sasview/blob/master/src/sas/sascalc/dataloader/readers/defaults.json) :: added default file extension .ses to allow automatic detection of SESANS data files; this is not yet working as intended.
+-   ​defaults.json :: added default file extension .ses to allow automatic detection of SESANS data files; this is not yet working as intended.
 
 4. Wrapper from SAS model to SESANS in absolute units
 -----------------------------------------------------
@@ -118,11 +118,11 @@ in which t is the thickness of the sample and λ is the wavelength of the neutro
 
 Two new files were created for fitting the SESANS data:
 
-[​sesansfit.py](https://github.com/SasView/sasmodels/blob/master/example/sesansfit.py) ::
+​sesansfit.py ::
 
 > The file containing the fit model and parameter boundaries to be used in the fitting
 
-[​sesans.py](https://github.com/SasView/sasmodels/blob/master/sasmodels/sesans.py) ::
+​sesans.py ::
 
 > The file containing the Hankel transform
 
@@ -146,15 +146,15 @@ Note that you can also call up a help menu using the -help option, we give no gu
 Appendix 1: Installation Guide
 ------------------------------
 
-For the moment, Sasview, and with it, the SESANS fitting module can only be used on Windows operating systems. Firstly, follow the \[ [AnacondaSetup?](DevNotes_Projects_sesans_AnacondaSetup) \]. Be sure to create a Github account if you have none. After completing the installation of sasview, perform the following steps:
+For the moment, Sasview, and with it, the SESANS fitting module can only be used on Windows operating systems. Firstly, follow the \[ AnacondaSetup? \]. Be sure to create a Github account if you have none. After completing the installation of sasview, perform the following steps:
 
 Clone the sasmodels package from github by entering the following into the command-line:
 
 > git clone https://github.com/Sasview/sasmodels.git sasmodels
 
-Download Intel Opencl drivers from: [​https://software.intel.com/en-us/articles/opencldrivers\#win64](https://software.intel.com/en-us/articles/opencldrivers#win64) and install it (this is to make the BUMPS package work).
+Download Intel Opencl drivers from: ​https://software.intel.com/en-us/articles/opencldrivers\#win64 and install it (this is to make the BUMPS package work).
 
-From [​http://www.lfd.uci.edu/\~gohlke/pythonlibs/\#pyopencl](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyopencl) , Download pyopencl- 2015.1-cp27-none-win32.whl Enter the following into the command-line:
+From ​http://www.lfd.uci.edu/\~gohlke/pythonlibs/\#pyopencl , Download pyopencl- 2015.1-cp27-none-win32.whl Enter the following into the command-line:
 
 > pip install pyopencl- 2015.1-cp27-none-win32.whl (make sure to be in the correct directrory, otherwise you need to enter the entire path to it).
 

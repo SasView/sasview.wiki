@@ -3,48 +3,48 @@ Trac plugins
 
 Table of Contents
 
--   [Index](TracGuide)
--   [Installation](TracInstall)
--   [Customization](TracInterfaceCustomization)
--   [Plugins](TracPlugins)
--   [Upgrading](TracUpgrade)
--   [Configuration](TracIni)
--   [Administration](TracAdmin)
--   [Backup](TracBackup)
--   [Logging](TracLogging)
--   [Permissions](TracPermissions)
--   [The Wiki](TracWiki)
--   [Wiki Formatting](WikiFormatting)
--   [Timeline](TracTimeline)
--   [Repository Browser](TracBrowser)
--   [Revision Log](TracRevisionLog)
--   [Changesets](TracChangeset)
--   [Tickets](TracTickets)
--   [Workflow](TracWorkflow)
--   [Roadmap](TracRoadmap)
--   [Ticket Queries](TracQuery)
--   [Batch Modify](TracBatchModify)
--   [Reports](TracReports)
--   [RSS Support](TracRss)
--   [Notification](TracNotification)
+-   Index
+-   Installation
+-   Customization
+-   Plugins
+-   Upgrading
+-   Configuration
+-   Administration
+-   Backup
+-   Logging
+-   Permissions
+-   The Wiki
+-   Wiki Formatting
+-   Timeline
+-   Repository Browser
+-   Revision Log
+-   Changesets
+-   Tickets
+-   Workflow
+-   Roadmap
+-   Ticket Queries
+-   Batch Modify
+-   Reports
+-   RSS Support
+-   Notification
 
-From version 0.9 onwards, Trac is extensible with [​plugins](http://trac.edgewall.org/intertrac/PluginList "PluginList in Trac project trac") . Plugin functionality is based on the [​component architecture](http://trac.edgewall.org/intertrac/TracDev/ComponentArchitecture "TracDev/ComponentArchitecture in Trac project trac") , with peculiarities described in the [plugin development?](TracDev_PluginDevelopment) page.
+From version 0.9 onwards, Trac is extensible with ​plugins . Plugin functionality is based on the ​component architecture , with peculiarities described in the plugin development? page.
 
 Plugin discovery
 ----------------
 
-From the user\'s point of view, a plugin is either a standalone .py file or an .egg package. Trac looks for plugins in the global shared plugins directory (see [Global Configuration](TracIni#GlobalConfiguration) ) and in the `     plugins    ` directory of the local [TracEnvironment](TracEnvironment) . Components defined in globally-installed plugins should be explicitly enabled in the [\[components\]](http://trac.sasview.org/wiki/TracIni#components-section) section of the trac.ini file.
+From the user\'s point of view, a plugin is either a standalone .py file or an .egg package. Trac looks for plugins in the global shared plugins directory (see Global Configuration ) and in the `     plugins    ` directory of the local TracEnvironment . Components defined in globally-installed plugins should be explicitly enabled in the \[components\] section of the trac.ini file.
 
 Requirements for Trac eggs
 --------------------------
 
-To use egg-based plugins in Trac, you need to have [​setuptools](http://peak.telecommunity.com/DevCenter/setuptools) (version 0.6) installed.
+To use egg-based plugins in Trac, you need to have ​setuptools (version 0.6) installed.
 
-To install `     setuptools    ` , download the bootstrap module [​ez\_setup.py](http://peak.telecommunity.com/dist/ez_setup.py) and execute it as follows:
+To install `     setuptools    ` , download the bootstrap module ​ez\_setup.py and execute it as follows:
 
     $ python ez_setup.py
 
-If the `     ez_setup.py    ` script fails to install the setuptools release, you can download it from [​PyPI](http://www.python.org/pypi/setuptools) and install it manually.
+If the `     ez_setup.py    ` script fails to install the setuptools release, you can download it from ​PyPI and install it manually.
 
 Plugins can also consist of a single `     .py    ` file dropped directly into either the project\'s or the shared `     plugins    ` directory.
 
@@ -53,7 +53,7 @@ Installing a Trac plugin
 
 ### For a single project
 
-Plugins are typically packaged as [​Python eggs](http://peak.telecommunity.com/DevCenter/PythonEggs) . That means they are .zip archives with the file extension `     .egg    ` .
+Plugins are typically packaged as ​Python eggs . That means they are .zip archives with the file extension `     .egg    ` .
 
 If you have downloaded a source distribution of a plugin, and want to build the `     .egg    ` file:
 
@@ -66,7 +66,7 @@ If you have downloaded a source distribution of a plugin, and want to build the 
 
 You should have a \*.egg file. Examine the output of running python to find where this was created.
 
-Once you have the plugin archive, copy it into the `     plugins    ` directory of the [project environment](TracEnvironment) . Also, make sure that the web server has sufficient permissions to read the plugin egg. Then restart the web server. If you are running as a [\"tracd\" standalone server](TracStandalone) , restart tracd (kill and run again).
+Once you have the plugin archive, copy it into the `     plugins    ` directory of the project environment . Also, make sure that the web server has sufficient permissions to read the plugin egg. Then restart the web server. If you are running as a \"tracd\" standalone server , restart tracd (kill and run again).
 
 To uninstall a plugin installed this way, remove the egg from the `     plugins    ` directory and restart the web server.
 
@@ -78,11 +78,11 @@ Note also: in a multi-project setup, a pool of Python interpreter instances will
 
 With an .egg file
 
-Some plugins (such as [​SpamFilter](http://trac.edgewall.org/intertrac/SpamFilter "SpamFilter in Trac project trac") ) are downloadable as an `     .egg    ` file that can be installed with the `     easy_install    ` program:
+Some plugins (such as ​SpamFilter ) are downloadable as an `     .egg    ` file that can be installed with the `     easy_install    ` program:
 
     easy_install TracSpamFilter
 
-If `     easy_install    ` is not on your system, see the Requirements section above to install it. Windows users will need to add the `     Scripts    ` directory of their Python installation (for example, `     C:\Python24\Scripts    ` ) to their `     PATH    ` environment variable (see [​easy\_install Windows notes](http://peak.telecommunity.com/DevCenter/EasyInstall#windows-notes) for more information).
+If `     easy_install    ` is not on your system, see the Requirements section above to install it. Windows users will need to add the `     Scripts    ` directory of their Python installation (for example, `     C:\Python24\Scripts    ` ) to their `     PATH    ` environment variable (see ​easy\_install Windows notes for more information).
 
 If Trac reports permission errors after installing a zipped egg, and you would rather not bother providing a egg cache directory writable by the web server, you can get around it by simply unzipping the egg. Just pass `     --always-unzip    ` to `     easy_install    ` :
 
@@ -90,7 +90,7 @@ If Trac reports permission errors after installing a zipped egg, and you would r
 
 You should end up with a directory having the same name as the zipped egg (complete with `     .egg    ` extension) and containing its uncompressed contents.
 
-Trac also searches for plugins installed in the shared plugins directory *(since 0.10)* ; see [TracIni\#GlobalConfiguration](TracIni#GlobalConfiguration) . This is a convenient way to share the installation of plugins across several, but not all, environments.
+Trac also searches for plugins installed in the shared plugins directory *(since 0.10)* ; see TracIni\#GlobalConfiguration . This is a convenient way to share the installation of plugins across several, but not all, environments.
 
 From source
 
@@ -100,7 +100,7 @@ From source
 
 Enabling the plugin
 
-Unlike plugins installed per-environment, you\'ll have to explicitly enable globally installed plugins via [trac.ini](TracIni) . This also applies to plugins installed in the shared plugins directory, i.e. the path specified in the `     [inherit] plugins_dir    ` configuration option.
+Unlike plugins installed per-environment, you\'ll have to explicitly enable globally installed plugins via trac.ini . This also applies to plugins installed in the shared plugins directory, i.e. the path specified in the `     [inherit] plugins_dir    ` configuration option.
 
 This is done in the `     [components]    ` section of the configuration file. For example:
 
@@ -135,7 +135,7 @@ To do this from the Apache configuration, use the `     SetEnv    ` directive:
 
     SetEnv PYTHON_EGG_CACHE /path/to/dir
 
-This works whether you\'re using the [CGI](TracCgi) or the [mod\_python](TracModPython) front-end. Put this directive next to where you set the path to the [Trac environment](TracEnvironment) , i.e. in the same `     <Location>    ` block.
+This works whether you\'re using the CGI or the mod\_python front-end. Put this directive next to where you set the path to the Trac environment , i.e. in the same `     <Location>    ` block.
 
 For example (for CGI):
 
@@ -154,7 +154,7 @@ Or (for mod\_python):
 
 > *Note: SetEnv requires the `       mod_env      ` module which needs to be activated for Apache. In this case the SetEnv directive can also be used in the `       mod_python      ` Location block.*
 
-For [FastCGI](TracFastCgi) , you\'ll need to `     -initial-env    ` option, or whatever is provided by your web server for setting environment variables.
+For FastCGI , you\'ll need to `     -initial-env    ` option, or whatever is provided by your web server for setting environment variables.
 
 > *Note: that if you already use -initial-env to set the project directory for either a single project or parent you will need to add an additional -initial-env directive to the FastCgiConfig directive. I.e.*
 
@@ -183,7 +183,7 @@ Also, verify that the egg file you downloaded is indeed a .zip archive. If you d
 
 ### Is the plugin enabled?
 
-If you install a plugin globally (i.e., *not* inside the `     plugins    ` directory of the Trac project environment), you must explicitly enable it in [trac.ini](TracIni) . Make sure that:
+If you install a plugin globally (i.e., *not* inside the `     plugins    ` directory of the Trac project environment), you must explicitly enable it in trac.ini . Make sure that:
 
 -   ...you actually added the necessary line(s) to the `      [components]     ` section.
 -   ...the package/module names are correct.
@@ -195,11 +195,11 @@ Trac must be able to read the .egg file.
 
 ### Check the log files
 
-Enable [logging](TracLogging) and set the log level to `     DEBUG    ` , then watch the log file for messages about loading plugins.
+Enable logging and set the log level to `     DEBUG    ` , then watch the log file for messages about loading plugins.
 
 ### Verify you have proper permissions
 
-Some plugins require you have special permissions in order to use them. [​WebAdmin](http://trac.edgewall.org/intertrac/WebAdmin "WebAdmin in Trac project trac") , for example, requires the user to have TRAC\_ADMIN permissions for it to show up on the navigation bar.
+Some plugins require you have special permissions in order to use them. ​WebAdmin , for example, requires the user to have TRAC\_ADMIN permissions for it to show up on the navigation bar.
 
 ### Is the wrong version of the plugin loading?
 
@@ -212,12 +212,12 @@ If you put your plugins inside plugins directories, and certainly if you have mo
 
 ### If all of the above failed
 
-Okay, so the logs don\'t mention plugins, the egg is readable, the Python version is correct, *and* the egg has been installed globally (and is enabled in trac.ini)... and it *still* doesn\'t work or give any error messages or any other indication as to why. Hop on the [​IrcChannel](http://trac.edgewall.org/intertrac/IrcChannel "IrcChannel in Trac project trac") and ask away!
+Okay, so the logs don\'t mention plugins, the egg is readable, the Python version is correct, *and* the egg has been installed globally (and is enabled in trac.ini)... and it *still* doesn\'t work or give any error messages or any other indication as to why. Hop on the ​IrcChannel and ask away!
 
 Web-based plugin administration
 -------------------------------
 
-The [WebAdmin?](WebAdmin) plugin (part of the core since 0.11) offers limited support for plugin configuration through the web to users with `     TRAC_ADMIN    ` permission:
+The WebAdmin? plugin (part of the core since 0.11) offers limited support for plugin configuration through the web to users with `     TRAC_ADMIN    ` permission:
 
 -   en/disabling installed plugins
 -   installing plugins by uploading them as eggs
@@ -230,4 +230,4 @@ This disables the whole panel, so the first function will no longer be available
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-See also [TracGuide](TracGuide) , [​plugin list](http://trac.edgewall.org/intertrac/PluginList "PluginList in Trac project trac") , [​component architecture](http://trac.edgewall.org/intertrac/TracDev/ComponentArchitecture "TracDev/ComponentArchitecture in Trac project trac") .
+See also TracGuide , ​plugin list , ​component architecture .

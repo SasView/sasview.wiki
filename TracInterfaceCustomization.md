@@ -3,40 +3,40 @@ Customizing the Trac Interface
 
 Table of Contents
 
--   [Index](TracGuide)
--   [Installation](TracInstall)
--   [Customization](TracInterfaceCustomization)
--   [Plugins](TracPlugins)
--   [Upgrading](TracUpgrade)
--   [Configuration](TracIni)
--   [Administration](TracAdmin)
--   [Backup](TracBackup)
--   [Logging](TracLogging)
--   [Permissions](TracPermissions)
--   [The Wiki](TracWiki)
--   [Wiki Formatting](WikiFormatting)
--   [Timeline](TracTimeline)
--   [Repository Browser](TracBrowser)
--   [Revision Log](TracRevisionLog)
--   [Changesets](TracChangeset)
--   [Tickets](TracTickets)
--   [Workflow](TracWorkflow)
--   [Roadmap](TracRoadmap)
--   [Ticket Queries](TracQuery)
--   [Batch Modify](TracBatchModify)
--   [Reports](TracReports)
--   [RSS Support](TracRss)
--   [Notification](TracNotification)
+-   Index
+-   Installation
+-   Customization
+-   Plugins
+-   Upgrading
+-   Configuration
+-   Administration
+-   Backup
+-   Logging
+-   Permissions
+-   The Wiki
+-   Wiki Formatting
+-   Timeline
+-   Repository Browser
+-   Revision Log
+-   Changesets
+-   Tickets
+-   Workflow
+-   Roadmap
+-   Ticket Queries
+-   Batch Modify
+-   Reports
+-   RSS Support
+-   Notification
 
-1.  [Customizing the Trac Interface](#CustomizingtheTracInterface)
-    1.  [Introduction](#Introduction)
-    2.  [Project Logo and Icon](#ProjectLogoandIcon)
-        1.  [Logo](#Logo)
-        2.  [Icon](#Icon)
-    3.  [Custom Navigation Entries](#CustomNavigationEntries)
-    4.  [Site Appearance](#SiteAppearance)
-    5.  [Project List](#ProjectList)
-    6.  [Project Templates](#ProjectTemplates)
+1.  Customizing the Trac Interface
+    1.  Introduction
+    2.  Project Logo and Icon
+        1.  Logo
+        2.  Icon
+    3.  Custom Navigation Entries
+    4.  Site Appearance
+    5.  Project List
+    6.  Project Templates
 
 Introduction
 ------------
@@ -46,13 +46,13 @@ This page is meant to give users suggestions on how they can customize the look 
 Project Logo and Icon
 ---------------------
 
-The easiest parts of the Trac interface to customize are the logo and the site icon. Both of these can be configured with settings in [trac.ini](TracIni) .
+The easiest parts of the Trac interface to customize are the logo and the site icon. Both of these can be configured with settings in trac.ini .
 
 The logo or icon image should be put in a folder named \"htdocs\" in your project\'s environment folder. ( *Note: in projects created with a Trac version prior to 0.9 you will need to create this folder* )
 
 > *Note: you can actually put the logo and icon anywhere on your server (as long as it\'s accessible through the web server), and use their absolute or server-relative URLs in the configuration.*
 
-Now configure the appropriate section of your [trac.ini](TracIni) :
+Now configure the appropriate section of your trac.ini :
 
 ### Logo
 
@@ -95,12 +95,12 @@ In the following example, we rename the link to the Wiki start \"Home\", and hid
     [metanav]
     help = disabled
 
-See also [TracNavigation](TracNavigation) for a more detailed explanation of the mainnav and metanav terms.
+See also TracNavigation for a more detailed explanation of the mainnav and metanav terms.
 
 Site Appearance
 ---------------
 
-Trac is using [​Genshi](http://genshi.edgewall.org) as the templating engine. Documentation is yet to be written, in the meantime the following tip should work.
+Trac is using ​Genshi as the templating engine. Documentation is yet to be written, in the meantime the following tip should work.
 
 Say you want to add a link to a custom stylesheet, and then your own header and footer. Save the following content as `     site.html    ` inside your projects `     templates/    ` directory (each Trac project can have their own `     site.html    ` ), e.g. `     /path/to/env/templates/site.html    ` :
 
@@ -130,9 +130,9 @@ Say you want to add a link to a custom stylesheet, and then your own header and 
       </body>
     </html>
 
-Those who are familiar with XSLT may notice that Genshi templates bear some similarities. However, there are some Trac specific features - for example `     ${href.chrome('site/style.css')}    ` attribute references a CSS file placed into environment\'s `     htdocs/    ` directory. In a similar fashion `     ${chrome.htdocs_location}    ` is used to specify the common `     htdocs/    ` directory belonging to a Trac installation. That latter location can however be overriden using the [\[trac\] htdocs\_location](http://trac.sasview.org/wiki/TracIni#trac-config) configuration setting.
+Those who are familiar with XSLT may notice that Genshi templates bear some similarities. However, there are some Trac specific features - for example `     ${href.chrome('site/style.css')}    ` attribute references a CSS file placed into environment\'s `     htdocs/    ` directory. In a similar fashion `     ${chrome.htdocs_location}    ` is used to specify the common `     htdocs/    ` directory belonging to a Trac installation. That latter location can however be overriden using the \[trac\] htdocs\_location configuration setting.
 
-`     site.html    ` is one file to contain all your modifications. It usually works using the `     py:match    ` directive (element or attribute), and it allows you to modify the page as it renders - the matches hook onto specific sections depending on what it tries to find and modify them. See [​this thread](http://groups.google.com/group/trac-users/browse_thread/thread/70487fb2c406c937/) for a detailed explanation of the above example `     site.html    ` . A `     site.html    ` can contain any number of such `     py:match    ` sections for whatever you need to modify. This is all Genshi, so the [​docs on the exact syntax](http://genshi.edgewall.org/wiki/Documentation/xml-templates.html) can be found there.
+`     site.html    ` is one file to contain all your modifications. It usually works using the `     py:match    ` directive (element or attribute), and it allows you to modify the page as it renders - the matches hook onto specific sections depending on what it tries to find and modify them. See ​this thread for a detailed explanation of the above example `     site.html    ` . A `     site.html    ` can contain any number of such `     py:match    ` sections for whatever you need to modify. This is all Genshi, so the ​docs on the exact syntax can be found there.
 
 Example snippet of adding introduction text to the new ticket form (but not shown during preview):
 
@@ -145,11 +145,11 @@ Example snippet of adding introduction text to the new ticket form (but not show
 
 This example illustrates a technique of using `     req.environ['PATH_INFO']    ` to limit scope of changes to one view only. For instance, to make changes in `     site.html    ` only for timeline and avoid modifying other sections - use `     req.environ['PATH_INFO'] == '/timeline'    ` condition in `     <py:if>    ` test.
 
-More examples snippets for `     site.html    ` can be found at [​CookBook/SiteHtml](http://trac.edgewall.org/intertrac/wiki%3ACookBook/SiteHtml "wiki:CookBook/SiteHtml in Trac project trac") .
+More examples snippets for `     site.html    ` can be found at ​CookBook/SiteHtml .
 
-Example snippets for `     style.css    ` can be found at [​CookBook/SiteStyleCss](http://trac.edgewall.org/intertrac/wiki%3ACookBook/SiteStyleCss "wiki:CookBook/SiteStyleCss in Trac project trac") .
+Example snippets for `     style.css    ` can be found at ​CookBook/SiteStyleCss .
 
-If the environment is upgraded from 0.10 and a `     site_newticket.cs    ` file already exists, it can actually be loaded by using a workaround - providing it contains no [ClearSilver?](ClearSilver) processing. In addition, as only one element can be imported, the content needs some sort of wrapper such as a `     <div>    ` block or other similar parent container. The XInclude namespace must be specified to allow includes, but that can be moved to document root along with the others:
+If the environment is upgraded from 0.10 and a `     site_newticket.cs    ` file already exists, it can actually be loaded by using a workaround - providing it contains no ClearSilver? processing. In addition, as only one element can be imported, the content needs some sort of wrapper such as a `     <div>    ` block or other similar parent container. The XInclude namespace must be specified to allow includes, but that can be moved to document root along with the others:
 
     <form py:match="div[@id='content' and @class='ticket']/form" py:attrs="select('@*')"
             xmlns:xi="http://www.w3.org/2001/XInclude">
@@ -159,7 +159,7 @@ If the environment is upgraded from 0.10 and a `     site_newticket.cs    ` file
       ${select('*')} 
     </form>
 
-Also note that the `     site.html    ` (despite its name) can be put in a common templates directory - see the [\[inherit\] templates\_dir](http://trac.sasview.org/wiki/TracIni#inherit-section) option. This could provide easier maintainence (and a migration path from 0.10 for larger installations) as one new global `     site.html    ` file can be made to include any existing header, footer and newticket snippets.
+Also note that the `     site.html    ` (despite its name) can be put in a common templates directory - see the \[inherit\] templates\_dir option. This could provide easier maintainence (and a migration path from 0.10 for larger installations) as one new global `     site.html    ` file can be made to include any existing header, footer and newticket snippets.
 
 Project List
 ------------
@@ -193,25 +193,25 @@ The following is the basic template used by Trac to display a list of links to t
 
 Once you\'ve created your custom template you will need to configure the webserver to tell Trac where the template is located (pls verify ... not yet changed to 0.11):
 
-For [mod\_wsgi](TracModWSGI) :
+For mod\_wsgi :
 
     os.environ['TRAC_ENV_INDEX_TEMPLATE'] = '/path/to/template.html'
 
-For [FastCGI](TracFastCgi) :
+For FastCGI :
 
     FastCgiConfig -initial-env TRAC_ENV_PARENT_DIR=/parent/dir/of/projects \
                   -initial-env TRAC_ENV_INDEX_TEMPLATE=/path/to/template
 
-For [mod\_python](TracModPython) :
+For mod\_python :
 
     PythonOption TracEnvParentDir /parent/dir/of/projects
     PythonOption TracEnvIndexTemplate /path/to/template
 
-For [CGI](TracCgi) :
+For CGI :
 
     SetEnv TRAC_ENV_INDEX_TEMPLATE /path/to/template
 
-For [TracStandalone](TracStandalone) , you\'ll need to set up the `     TRAC_ENV_INDEX_TEMPLATE    ` environment variable in the shell used to launch tracd:
+For TracStandalone , you\'ll need to set up the `     TRAC_ENV_INDEX_TEMPLATE    ` environment variable in the shell used to launch tracd:
 
 -   Unix
 
@@ -224,9 +224,9 @@ For [TracStandalone](TracStandalone) , you\'ll need to set up the `     TRAC_ENV
 Project Templates
 -----------------
 
-The appearance of each individual Trac environment (that is, instance of a project) can be customized independently of other projects, even those hosted by the same server. The recommended way is to use a `     site.html    ` template (see [\#SiteAppearance](TracInterfaceCustomization#SiteAppearance) ) whenever possible. Using `     site.html    ` means changes are made to the original templates as they are rendered, and you should not normally need to redo modifications whenever Trac is upgraded. If you do make a copy of `     theme.html    ` or any other Trac template, you need to migrate your modifiations to the newer version - if not, new Trac features or bug fixes may not work as expected.
+The appearance of each individual Trac environment (that is, instance of a project) can be customized independently of other projects, even those hosted by the same server. The recommended way is to use a `     site.html    ` template (see \#SiteAppearance ) whenever possible. Using `     site.html    ` means changes are made to the original templates as they are rendered, and you should not normally need to redo modifications whenever Trac is upgraded. If you do make a copy of `     theme.html    ` or any other Trac template, you need to migrate your modifiations to the newer version - if not, new Trac features or bug fixes may not work as expected.
 
-With that word of caution, any Trac template may be copied and customized. The default Trac templates are located inside the installed Trac egg ( `     /usr/lib/pythonVERSION/site-packages/Trac-VERSION.egg/trac/templates, .../trac/ticket/templates, .../trac/wiki/templates, ++    ` ). The [\#ProjectList](TracInterfaceCustomization#ProjectList) template file is called `     index.html    ` , while the template responsible for main layout is called `     theme.html    ` . Page assets such as images and CSS style sheets are located in the egg\'s `     trac/htdocs    ` directory.
+With that word of caution, any Trac template may be copied and customized. The default Trac templates are located inside the installed Trac egg ( `     /usr/lib/pythonVERSION/site-packages/Trac-VERSION.egg/trac/templates, .../trac/ticket/templates, .../trac/wiki/templates, ++    ` ). The \#ProjectList template file is called `     index.html    ` , while the template responsible for main layout is called `     theme.html    ` . Page assets such as images and CSS style sheets are located in the egg\'s `     trac/htdocs    ` directory.
 
 However, do not edit templates or site resources inside the Trac egg - installing Trac again can completely delete your modifications. Instead use one of two alternatives:
 
@@ -239,4 +239,4 @@ Trac caches templates in memory by default to improve performance. To apply a te
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-See also [TracGuide](TracGuide) , [TracIni](TracIni)
+See also TracGuide , TracIni

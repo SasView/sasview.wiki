@@ -20,4 +20,4 @@ To reference a ticket in a commit message:
 
 A bare reference to a ticket (e.g. \#48) will not trigger a ticket update on trac.
 
-More info on how to use is in the docs: ​ [​https://trac.edgewall.org/wiki/CommitTicketUpdater\#Usage](https://trac.edgewall.org/wiki/CommitTicketUpdater#Usage)
+More info on how to use is in the docs: ​ ​https://trac.edgewall.org/wiki/CommitTicketUpdater\#Usage

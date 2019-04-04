@@ -1,4 +1,4 @@
-**Note:** this page describes the process of converting models from SasView 3.x to sasmodels. For writing new models, see the user manual [​http://www.sasview.org/docs/user/sasgui/perspectives/fitting/plugin.html](http://www.sasview.org/docs/user/sasgui/perspectives/fitting/plugin.html)
+**Note:** this page describes the process of converting models from SasView 3.x to sasmodels. For writing new models, see the user manual ​http://www.sasview.org/docs/user/sasgui/perspectives/fitting/plugin.html
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -8,17 +8,17 @@
 
 In the new sasmodels package there are three ways of writing models:
 
--   As a pure python model : Example - [​broadpeak.py](https://github.com/SasView/sasmodels/blob/master/sasmodels/models/broad_peak.py)
--   As a python model with embedded C : Example - [​sphere.py](https://github.com/SasView/sasmodels/blob/master/sasmodels/models/sphere.py)
--   As a python wrapper with separate C code : Example - [​cylinder.py](https://github.com/SasView/sasmodels/blob/master/sasmodels/models/cylinder.py) , [​cylinder.c](https://github.com/SasView/sasmodels/blob/master/sasmodels/models/cylinder.c)
+-   As a pure python model : Example - ​broadpeak.py
+-   As a python model with embedded C : Example - ​sphere.py
+-   As a python wrapper with separate C code : Example - ​cylinder.py , ​cylinder.c
 
-The documentation for the sasmodels package can be found at [​http://www.sasview.org/sasmodels/](http://www.sasview.org/sasmodels/)
+The documentation for the sasmodels package can be found at ​http://www.sasview.org/sasmodels/
 
-Before following the conversion instructions below, it is worth reading the documentation at [​http://www.sasview.org/sasmodels/api/generate.html\#module-sasmodels.generate](http://www.sasview.org/sasmodels/api/generate.html#module-sasmodels.generate) which describes the structure of a model.
+Before following the conversion instructions below, it is worth reading the documentation at ​http://www.sasview.org/sasmodels/api/generate.html\#module-sasmodels.generate which describes the structure of a model.
 
 **CREATE NEW MODEL FILES** .
 
-If you have not already done so, download the sasmodels package from the repo at [​https://github.com/SasView/sasmodels](https://github.com/SasView/sasmodels) .
+If you have not already done so, download the sasmodels package from the repo at ​https://github.com/SasView/sasmodels .
 
 In the sasmodels/models directory, copy the appropriate files (using the examples above as templates) to mymodel.py (and mymodel.c, etc) as required, where \"mymodel\" is the NEW name for the model you are converting/creating. The OLD model files can be found in sasview/src/sas/models/ directory. *Please follow these new naming rules:*
 
@@ -29,11 +29,11 @@ In the sasmodels/models directory, copy the appropriate files (using the example
 
 The model interface definition is in the .py file. This file contains:
 
--   **MODEL DOCUMENTATION** (also see [Documentation Checks](http://trac.sasview.org/wiki/Documentation%20Checks) )
--   **doc string** . The .py starts with an r (for raw) and three sets of quotes to start the doc string and ends with a second set of 3 quotes. This is where the FULL documentation for the model goes (to be picked up by Sphinx). Paste the model documentation from the appropriate section of model\_functions.rst (found at [​src/sas/models/media/model\_functions.rst](https://github.com/SasView/sasview/blob/master/src/sas/models/media/model_functions.rst) ) here. DO NOT use the old html documentation. For example, for the BarBellModel, search for BarBellModel in the rst file then copy everything after the \*2.x.x. ModelNameModel\*\*. Then edit the result as follows:
+-   **MODEL DOCUMENTATION** (also see Documentation Checks )
+-   **doc string** . The .py starts with an r (for raw) and three sets of quotes to start the doc string and ends with a second set of 3 quotes. This is where the FULL documentation for the model goes (to be picked up by Sphinx). Paste the model documentation from the appropriate section of model\_functions.rst (found at ​src/sas/models/media/model\_functions.rst ) here. DO NOT use the old html documentation. For example, for the BarBellModel, search for BarBellModel in the rst file then copy everything after the \*2.x.x. ModelNameModel\*\*. Then edit the result as follows:
     -   the \*2.x.x.x Model\*\* section with its brief description of the model becomes the model title; it feels odd that the documentation string does not start with name and brief description but it is automatically added by the model loader.
     -   replace \*2.x.x.x. Definition\*\* with just Definition followed by 10 dashes on the line below.
-    -   wherever possible, try to replace images of math functions with Latex equivalents. You can use the live demo Mathjax page ( [​http://www.mathjax.org/](http://www.mathjax.org/) ) to make sure the equation looks as expected. Also a lot of the Latex code can be taken from (or edited) from the PDF document created by Paul Kienzle: [​http://sasview.org/attachment/wiki/SasModels%20Work%20Package/Equations.docx.pdf](http://sasview.org/attachment/wiki/SasModels%20Work%20Package/Equations.docx.pdf) .
+    -   wherever possible, try to replace images of math functions with Latex equivalents. You can use the live demo Mathjax page ( ​http://www.mathjax.org/ ) to make sure the equation looks as expected. Also a lot of the Latex code can be taken from (or edited) from the PDF document created by Paul Kienzle: ​http://sasview.org/attachment/wiki/SasModels%20Work%20Package/Equations.docx.pdf .
     -   remove the table of parameters which will get autogenerated.
     -   copy non-math figures from the sasview/src/sas/models/media/img subdirectory to the sasmodels/sasmodels/models/img subdirectory and rename them to something sensible. For example, image183.jpg became power\_law\_1d.jpg.
     -   figure captions should be indented relative to the ..image:: tag. This allows us to, for example, change the font of the caption through CSS.
@@ -41,9 +41,9 @@ The model interface definition is in the .py file. This file contains:
     -   make sure all references to model parameters are appropriately renamed, and that the relationship between equation variables and model parameters are obvious.
 -   **name = \"mymodel\".** This is the name of the model that is shown to the user. Use the name of the file as described above in 1. There will be less confusion if the model name matches the file name, but they could be different.
 -   **title = \"short description\".** This is a new string to be used for a tooltip, for example. It can probably be pulled directly from the model\_functions.rst file.
--   **description = \"\"\"doc string\"\"\".** Cut and paste the self.description string from the (old) SasView model header in [​src/sas/models/include](https://github.com/SasView/sasview/tree/master/src/sas/models/include) . This gives a brief description of the equation and the parameters without the need to read the entire model documentation. *Make sure the parameter names match the current model definition.*
+-   **description = \"\"\"doc string\"\"\".** Cut and paste the self.description string from the (old) SasView model header in ​src/sas/models/include . This gives a brief description of the equation and the parameters without the need to read the entire model documentation. *Make sure the parameter names match the current model definition.*
 -   **PARAMETERS**
-    -   **parameters = \[\[\"name\", \"units\", default, \[min,max\], \"type\", \"tooltip\"\],...\].** This is where the parameters get defined. The syntax should be obvious from the default. Copy the parameters from the model header file [​src/sas/models/include](https://github.com/SasView/sasview/tree/master/src/sas/models/include) .
+    -   **parameters = \[\[\"name\", \"units\", default, \[min,max\], \"type\", \"tooltip\"\],...\].** This is where the parameters get defined. The syntax should be obvious from the default. Copy the parameters from the model header file ​src/sas/models/include .
     -   *the order of the parameters in the definition will be the order of the parameters in the user interface and the order of the parameters in Iq(), Iqxy() and form\_volume().*
     -   VERY IMPORTANT: We are trying to make the model parameters more consistent between models. So sld\_solvent, for example, should have exactly the same name in every model.
         -   ***NOTE: There is no need to specify \'scale\' or \'background\', these are implicit to all models.***
@@ -60,9 +60,9 @@ The model interface definition is in the .py file. This file contains:
         -   \"volume\" parameters are passed to Iq(), Iqxy(), and form\_volume(), and have polydispersity loops generated automatically.
         -   \"orientation\" parameters are only passed to Iqxy().
     -   \"units\" is the string that is displayed to the user in the user interface. This is not latex markup. If you want the manual to show fancy markup, do the following:
-        -   check RST\_UNITS variable near the top of [​sasmodels/generate.py](https://github.com/SasView/sasmodels/tree/master/sasmodels/generate.py) for units with special markup
+        -   check RST\_UNITS variable near the top of ​sasmodels/generate.py for units with special markup
         -   if you don\'t see the units you need there, make a new entry in the RST\_UNITS table
-        -   use the macros defined in [​doc/rst\_prolog](https://github.com/SasView/sasmodels/tree/master/doc/rst_prolog) , or add your own if needed
+        -   use the macros defined in ​doc/rst\_prolog , or add your own if needed
         -   if the markup is trivial, or if the it is really a one-off, then you can put the restructured text commands into RST\_UNITS directly (I\'m not sure if \$latex\$ works in this context)
         -   if there is enough demand, we can set units to \"display string\|markup string\" and have the model loader/documentation generator select the correct version for whomever is asking
 -   **THE COMPUTATION**
@@ -73,11 +73,11 @@ The model interface definition is in the .py file. This file contains:
                 -   don\'t use if statements. Instead do tricks like \"a = x\*(q\>0) + y\*(q⇐0)\" which sets a to x if q is positive or y if q is zero or negative
                 -   return np.NaN if the parameters are not valid (e.g., cap\_radius \< radius for barbell)
         -   def Iqxy. If this model does not have an oriented form just set it equal to the square root of the sum of Iq(x) squared and Iq(y) squared.
-        -   [​src/sas/models](https://github.com/SasView/sasview/tree/master/src/sas/models) contains the pure python models, mixed together with the python + C models.
+        -   ​src/sas/models contains the pure python models, mixed together with the python + C models.
     -   Python + C
-        -   model Iq, Iqxy are defined in [​src/sas/models/c\_extension/c\_models](https://github.com/SasView/sasview/tree/master/src/sas/models/c_extension/c_models)
-        -   supporting scattering calculations are defined in [​src/sas/models/c\_extension/libigor](https://github.com/SasView/sasview/tree/master/src/sas/models/c_extension/libigor)
-        -   special functions are defined in [​src/sas/models/c\_extension/cephes](https://github.com/SasView/sasview/tree/master/src/sas/models/c_extension/cephes) . With model definitions you are limited to the simple math functions defined in [​opencl](https://www.khronos.org/registry/cl/sdk/1.1/docs/man/xhtml/mathFunctions.html)
+        -   model Iq, Iqxy are defined in ​src/sas/models/c\_extension/c\_models
+        -   supporting scattering calculations are defined in ​src/sas/models/c\_extension/libigor
+        -   special functions are defined in ​src/sas/models/c\_extension/cephes . With model definitions you are limited to the simple math functions defined in ​opencl
         -   common functions should be moved into their own file, such as lib/J1.c for the bessel function J1.
         -   in place of the above methods point to the C source files needed. This will be a list of any lib files needed, followed by the model.c file, where model is the same name as given to the python model.py. For example:
 
@@ -96,7 +96,7 @@ The model interface definition is in the .py file. This file contains:
     -   **oldpars** is the name of the parameters as used in SasView. For each parameter give the name of the parameter as used in the original SasView code version of this model. Again this is required for the transition.
 -   **UNIT TEST(S)**
     -   THESE ARE VERY IMPORTANT. Include at least one test for each model and PLEASE make sure that the answer value is correct (i.e. not a random number).
-    -   Existing tests can be found by hunting through the existing test files in the sasview code : [​test/sasmodels/test](https://github.com/SasView/sasview/tree/master/test/sasmodels/test)
+    -   Existing tests can be found by hunting through the existing test files in the sasview code : ​test/sasmodels/test
     -   **test** is a list of lists. Each list is one test and contains, in order:
         -   a dictionary of parameter values. This can be {} using the default parameters, or filled with some parameters that will be different from the default ({'radius':10.0, 'sld':4}). Unlisted parameters will be given the default values.
         -   the input q value or tuple of qx, qy values.
@@ -222,7 +222,7 @@ To build the docs you will need:
 
         conda install sphinx
 
--   gnu make (e.g., from [​http://gnuwin32.sourceforge.net/packages.html](http://gnuwin32.sourceforge.net/packages.html) , or maybe there is an anaconda mingw package)
+-   gnu make (e.g., from ​http://gnuwin32.sourceforge.net/packages.html , or maybe there is an anaconda mingw package)
 
 Make sure C:\\Program Files (x86)\\!GnuWin32\\bin and C:\\Python27 are on your path.
 
@@ -236,21 +236,21 @@ Navigate to path/to/sasmodels/doc/\_build/html in your file browser and open ind
 
 **FINALLY**
 
-Once compare and the unit test(s) pass properly and everything is done, commit your new model to the repo and then edit the models table at [http://trac.sasview.org/wiki/ListofModels](ListofModels) to indicate that the conversion is complete.
+Once compare and the unit test(s) pass properly and everything is done, commit your new model to the repo and then edit the models table at http://trac.sasview.org/wiki/ListofModels to indicate that the conversion is complete.
 
-Also complete the documentation check table [Checks](Documentation) .
+Also complete the documentation check table Checks .
 
 **OPENCL ISSUES** If the compare.sh modelname -1d test only generates one plot instead of three, or the compare.sh modelname -2d test complains that there is \"No module named pyopencl\", then you may not have OpenCL installed or set-up correctly. There are two parts to satisfying this:
 
 1.  Make sure you have an OpenCL driver installed that is compatible with your graphics card:
-    -   GeForce (Nvidia): [​http://www.nvidia.com/Download/index.aspx?lang=en-us](http://www.nvidia.com/Download/index.aspx?lang=en-us)
-    -   Radeon/FirePro (AMD): [​http://support.amd.com/en-us/kb-articles/Pages/OpenCL2-Driver.aspx](http://support.amd.com/en-us/kb-articles/Pages/OpenCL2-Driver.aspx)
-    -   Iris/HD (Intel): [​https://software.intel.com/en-us/articles/opencl-drivers](https://software.intel.com/en-us/articles/opencl-drivers)
+    -   GeForce (Nvidia): ​http://www.nvidia.com/Download/index.aspx?lang=en-us
+    -   Radeon/FirePro (AMD): ​http://support.amd.com/en-us/kb-articles/Pages/OpenCL2-Driver.aspx
+    -   Iris/HD (Intel): ​https://software.intel.com/en-us/articles/opencl-drivers
 
 <!-- -->
 
 1.  Make sure you have pyopencl installed:
-    -   Windows binaries are available at [​http://www.lfd.uci.edu/\~gohlke/pythonlibs/\#pyopencl](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyopencl)
+    -   Windows binaries are available at ​http://www.lfd.uci.edu/\~gohlke/pythonlibs/\#pyopencl
     -   Note: the link above distributes packages as \'wheels\' (.whl).
     -   To install a wheel (this example being for a 32-bit Python 2.7 installation with no additional packages), cd to the download folder and then:
 

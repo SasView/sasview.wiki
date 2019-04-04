@@ -1,13 +1,13 @@
-**NOTE 1:** as of February 2015 the SasView project has moved to [​ github](https://github.com/SasView/sasview%20) . Thus all instructions in the following help and links that apply to the repository are now obsolete. For more recent instructions please visit the [Easy Developer Setup on Windows Using Anaconda?](DevNotes_DevGuide_AnacondaSetup) wiki page.
+**NOTE 1:** as of February 2015 the SasView project has moved to ​ github . Thus all instructions in the following help and links that apply to the repository are now obsolete. For more recent instructions please visit the Easy Developer Setup on Windows Using Anaconda? wiki page.
 
-**NOTE 2:** These instructions are mostly correct. However, release 4.0 will completely change the architecture for models (see [​ new models](https://github.com/SasView/sasmodels%20) github repo. These instructions will remain valid for anyone wishing to download and work on an older revision of the code.
+**NOTE 2:** These instructions are mostly correct. However, release 4.0 will completely change the architecture for models (see ​ new models github repo. These instructions will remain valid for anyone wishing to download and work on an older revision of the code.
 
 Creating New Models in SasView
 ==============================
 
-This document provides an introduction for creating new scattering models in the software SasView (originallyl known as SansView). For the project homepage visit [​http://sourceforge.net/projects/sasview](http://sourceforge.net/projects/sasview) .
+This document provides an introduction for creating new scattering models in the software SasView (originallyl known as SansView). For the project homepage visit ​http://sourceforge.net/projects/sasview .
 
-Some information on developing models is given below. Other more recently written resources can be found at: [​http://danse.chem.utk.edu/lecture\_html/model\_les1.html](http://danse.chem.utk.edu/lecture_html/model_les1.html) . The developer\'s corner page [Developing SasView with Eclipse](DevNotes_Obsolete_Development) may also be of interest.
+Some information on developing models is given below. Other more recently written resources can be found at: ​http://danse.chem.utk.edu/lecture\_html/model\_les1.html . The developer\'s corner page Developing SasView with Eclipse may also be of interest.
 
 Architecture
 ------------
@@ -17,7 +17,7 @@ Most of Sansview including the GUI, plotting and fitting functions is written in
 Writing your C++ Model
 ----------------------
 
-Here we discuss only the basics of getting a model to work; for a more detailed tutorial on computation of form factors see the sans toolbox at [​http://www.ncnr.nist.gov/staff/hammouda/the\_SANS\_toolbox.pdf](http://www.ncnr.nist.gov/staff/hammouda/the_SANS_toolbox.pdf) or many other good online tutorials.
+Here we discuss only the basics of getting a model to work; for a more detailed tutorial on computation of form factors see the sans toolbox at ​http://www.ncnr.nist.gov/staff/hammouda/the\_SANS\_toolbox.pdf or many other good online tutorials.
 
 To begin writing the model, check out the project trunk on subversion using the link to sourceforge at the top of the page. Assuming you install it into your home directory \~/ (which in practice is a bad idea), check the project builds okay by running
 

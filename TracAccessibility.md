@@ -3,7 +3,7 @@ Accessibility Support in Trac
 
 Not every user has a graphic environment with a mouse or other pointing device. Some users rely on keyboard, alternative keyboard or voice input to navigate links, activate form controls, etc. In Trac, we work to assure users may interact with devices other than a pointing device.
 
-The keyboard shortcuts must be enabled for a session through the [Keyboard Shortcuts](http://trac.sasview.org/prefs/keybindings) preferences panel.
+The keyboard shortcuts must be enabled for a session through the Keyboard Shortcuts preferences panel.
 
 Trac supports accessibility keys for the most common operations.
 
@@ -14,17 +14,17 @@ Trac supports accessibility keys for the most common operations.
 Global Access Keys
 ------------------
 
--   `      1     ` - [WikiStart](WikiStart)
--   `      2     ` - [Timeline](TracTimeline)
--   `      3     ` - [Roadmap](TracRoadmap)
--   `      4     ` - [Search](TracSearch)
--   `      6     ` - [Trac Guide / Documentation](TracGuide)
--   `      7     ` - [New Ticket](TracTickets)
--   `      9     ` - [About Trac](http://trac.sasview.org/about)
+-   `      1     ` - WikiStart
+-   `      2     ` - Timeline
+-   `      3     ` - Roadmap
+-   `      4     ` - Search
+-   `      6     ` - Trac Guide / Documentation
+-   `      7     ` - New Ticket
+-   `      9     ` - About Trac
 -   `      0     ` - This page
 -   `      e     ` - Edit this page
 -   `      f     ` - Search
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-See also: [TracGuide](TracGuide)
+See also: TracGuide

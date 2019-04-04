@@ -6,7 +6,7 @@ Trac uses a directory structure and a database for storing project data. The dir
 Creating an Environment
 -----------------------
 
-A new Trac environment is created using [trac-admin\'s initenv](TracAdmin#initenv) :
+A new Trac environment is created using trac-admin\'s initenv :
 
     $ trac-admin /path/to/myproject initenv
 
@@ -26,16 +26,16 @@ A new Trac environment is created using [trac-admin\'s initenv](TracAdmin#initen
 
 <!-- -->
 
--   Also, it seems that project names with spaces can be problematic for authentication (see [​\#7163](http://trac.edgewall.org/intertrac/%237163 "#7163 in Trac project trac") ).
+-   Also, it seems that project names with spaces can be problematic for authentication (see ​\#7163 ).
 
 <!-- -->
 
--   [TracPlugins](TracPlugins) located in a [shared plugins folder](http://trac.sasview.org/wiki/TracIni#inherit-section) that is defined in an [inherited configuration](TracIni#GlobalConfiguration) are currently not loaded during creation, and hence, if they need to create extra tables for example, you\'ll need to [upgrade the environment](TracUpgrade#UpgradetheTracEnvironment) before being able to use it.
+-   TracPlugins located in a shared plugins folder that is defined in an inherited configuration are currently not loaded during creation, and hence, if they need to create extra tables for example, you\'ll need to upgrade the environment before being able to use it.
 
 Database Connection Strings
 ---------------------------
 
-Since version 0.9, Trac supports both [​SQLite](http://sqlite.org/) and [​PostgreSQL](http://www.postgresql.org/) database backends. Preliminary support for [​MySQL](http://mysql.com/) was added in 0.10. The default is to use SQLite, which is probably sufficient for most projects. The database file is then stored in the environment directory, and can easily be [backed up](TracBackup) together with the rest of the environment.
+Since version 0.9, Trac supports both ​SQLite and ​PostgreSQL database backends. Preliminary support for ​MySQL was added in 0.10. The default is to use SQLite, which is probably sufficient for most projects. The database file is then stored in the environment directory, and can easily be backed up together with the rest of the environment.
 
 ### SQLite Connection String
 
@@ -67,7 +67,7 @@ or a specific one:
 
 Note that with PostgreSQL you will have to create the database before running `     trac-admin initenv    ` .
 
-See the [​PostgreSQL documentation](http://www.postgresql.org/docs/) for detailed instructions on how to administer [​PostgreSQL](http://postgresql.org) . Generally, the following is sufficient to create a database user named `     tracuser    ` , and a database named `     trac    ` .
+See the ​PostgreSQL documentation for detailed instructions on how to administer ​PostgreSQL . Generally, the following is sufficient to create a database user named `     tracuser    ` , and a database named `     trac    ` .
 
     createuser -U postgres -E -P tracuser
     createdb -U postgres -O tracuser -E UTF8 trac
@@ -92,7 +92,7 @@ If you want to use MySQL instead, you\'ll have to use a different connection str
 Source Code Repository
 ----------------------
 
-Since version 0.12, a single Trac environment can be connected to more than one repository. There are many different ways to connect repositories to an environment, see [TracRepositoryAdmin](TracRepositoryAdmin) . This page also details the various attributes that can be set for a repository (like `     type    ` , `     url    ` , `     description    ` ).
+Since version 0.12, a single Trac environment can be connected to more than one repository. There are many different ways to connect repositories to an environment, see TracRepositoryAdmin . This page also details the various attributes that can be set for a repository (like `     type    ` , `     url    ` , `     description    ` ).
 
 In Trac 0.12 `     trac-admin    ` no longer asks questions related to repositories. Therefore, by default Trac is not connected to any source code repository, and the *Browse Source* toolbar item will not be displayed. You can also explicitly disable the `     trac.versioncontrol.*    ` components (which are otherwise still loaded)
 
@@ -122,14 +122,14 @@ An environment directory will usually consist of the following files and directo
 -   `      VERSION     ` - Contains the environment version identifier.
 -   `      attachments     ` - Attachments to wiki pages and tickets are stored here.
 -   `      conf     `
-    -   `        trac.ini       ` - Main configuration file. See [TracIni](TracIni) .
+    -   `        trac.ini       ` - Main configuration file. See TracIni .
 -   `      db     `
     -   `        trac.db       ` - The SQLite database (if you\'re using SQLite).
 -   `      htdocs     ` - directory containing web resources, which can be referenced in Genshi templates using `      /htdocs/site/...     ` URLs. *(since 0.11)*
 -   `      log     ` - default directory for log files, if logging is turned on and a relative path is given.
--   `      plugins     ` - Environment-specific [plugins](TracPlugins) (Python eggs or single file plugins, since [​0.10](http://trac.edgewall.org/intertrac/milestone%3A0.10 "milestone:0.10 in Trac project trac") )
+-   `      plugins     ` - Environment-specific plugins (Python eggs or single file plugins, since ​0.10 )
 -   `      templates     ` - Custom Genshi environment-specific templates. *(since 0.11)*
-    -   `        site.html       ` - method to customize header, footer, and style, described in [TracInterfaceCustomization\#SiteAppearance](TracInterfaceCustomization#SiteAppearance)
+    -   `        site.html       ` - method to customize header, footer, and style, described in TracInterfaceCustomization\#SiteAppearance
 
 ### Caveat: don\'t confuse a *Trac environment directory* with the *source code repository directory*
 
@@ -137,4 +137,4 @@ This is a common beginners\' mistake. It happens that the structure for a Trac e
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-See also: [TracAdmin](TracAdmin) , [TracBackup](TracBackup) , [TracIni](TracIni) , [TracGuide](TracGuide)
+See also: TracAdmin , TracBackup , TracIni , TracGuide

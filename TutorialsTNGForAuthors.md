@@ -1,19 +1,19 @@
 SasView Tutorials: The Next Generation - Author Instructions
 ============================================================
 
-Click [here](TutorialsTNGForAuthors#Tutorials) to jump straight to the current list of Tutorials.
+Click here to jump straight to the current list of Tutorials.
 
 Software
 --------
 
-You will need to install [​LibreOffice Writer](https://www.libreoffice.org/) if you do not already have it installed.
+You will need to install ​LibreOffice Writer if you do not already have it installed.
 
 LibreOffice is what used to be Open Office and is free to download and use! We have also chosen this program because it offers an \'open\' document format that our version control system can recognise, and because it allows us to generate several different types of document format from this (eg, PDF, etc).
 
 Tutorial Template
 -----------------
 
-Click [​here](http://www.sasview.org/tutorials/sasview_tutorial_template.fodt) to download a Tutorial template for LibreOffice Writer.
+Click ​here to download a Tutorial template for LibreOffice Writer.
 
 Contributing a NEW Tutorial
 ---------------------------
@@ -48,12 +48,12 @@ Here are some simple steps to contributing a *new* Tutorial:
 What you do next depends on whether you think you will need to edit your Tutorial (or any other Tutorials) in the future:
 
 -   I do *not* want to edit Tutorials:
-    -   simply email the Tutorial to [​tutorials\@sasview.org](mailto:tutorials@sasview.org) - if it is a rather large file it might be an idea to zip it first!
+    -   simply email the Tutorial to ​tutorials\@sasview.org - if it is a rather large file it might be an idea to zip it first!
 
 <!-- -->
 
 -   I do want to edit Tutorials:
-    -   if you do not already have one, create yourself a [​GitHub](https://github.com/join?source=header-home) account
+    -   if you do not already have one, create yourself a ​GitHub account
     -   login to GitHub
     -   in the search box at the top of the window type \'SasView/tutorials\' (without the quotes!) and press return
         -   you should now be looking at the Tutorials repository; there will be a file called README.md and a green button above it which says \'Clone or download\'
@@ -77,7 +77,7 @@ IMPORTANT! Once a Tutorial file is in the repository it is available for anyone 
     -   right-click anywhere on the page and choose \'Save as...\'
     -   save the Tutorial file (as type \'OpenDocument Text\', nothing else please!)
 
-*Warning: Unless you really are a [​steely-eyed missile man/woman](https://en.wiktionary.org/wiki/steely-eyed_missile_man) we do not advise that you edit the XML directly* !!!
+*Warning: Unless you really are a ​steely-eyed missile man/woman we do not advise that you edit the XML directly* !!!
 
 -   Edit the Tutorial in LibreOffice Writer!
 

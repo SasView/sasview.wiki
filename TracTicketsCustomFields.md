@@ -6,7 +6,7 @@ Trac supports adding custom, user-defined fields to the ticket module. Using cus
 Configuration
 -------------
 
-Configuring custom ticket fields is done in the [trac.ini](TracIni) file. All field definitions should be under a section named `     [ticket-custom]    ` .
+Configuring custom ticket fields is done in the trac.ini file. All field definitions should be under a section named `     [ticket-custom]    ` .
 
 The syntax of each field definition is:
 
@@ -24,7 +24,7 @@ The example below should help to explain the syntax.
     -   order: Sort order placement. (Determines relative placement in forms with respect to other custom fields.)
     -   format: One of:
         -   `          plain         ` for plain text
-        -   `          wiki         ` to interpret the content as [WikiFormatting](WikiFormatting) ( *since 0.11.3* )
+        -   `          wiki         ` to interpret the content as WikiFormatting ( *since 0.11.3* )
         -   `          reference         ` to treat the content as a queryable value ( *since 1.0* )
         -   `          list         ` to interpret the content as a list of queryable values, separated by whitespace ( *since 1.0* )
 -   **checkbox** : A boolean value check box.
@@ -47,7 +47,7 @@ The example below should help to explain the syntax.
     -   cols: Width in columns.
     -   rows: Height in lines.
     -   order: Sort order placement.
-    -   format: Either `        plain       ` for plain text or `        wiki       ` to interpret the content as [WikiFormatting](WikiFormatting) . ( *since 0.11.3* )
+    -   format: Either `        plain       ` for plain text or `        wiki       ` to interpret the content as WikiFormatting . ( *since 0.11.3* )
 
 ### Sample Config
 
@@ -143,4 +143,4 @@ If you added multiple custom fields at different points in time, you should be m
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-See also: [TracTickets](TracTickets) , [TracIni](TracIni)
+See also: TracTickets , TracIni

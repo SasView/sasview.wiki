@@ -1,26 +1,26 @@
 SasView Coding Rules and Practices
 ==================================
 
-The coding rules are based on few already existing rules of SasView and other programs available from SINE2020 project (primarily Mantid [​http://www.mantidproject.org/Coding\_Standards](http://www.mantidproject.org/Coding_Standards) ). The idea is to implement the coding rules at ESS and then potentially suggest the guideline for future developers within SasView community.
+The coding rules are based on few already existing rules of SasView and other programs available from SINE2020 project (primarily Mantid ​http://www.mantidproject.org/Coding\_Standards ). The idea is to implement the coding rules at ESS and then potentially suggest the guideline for future developers within SasView community.
 
 The following document is divided into subsections (Some of these needs to be written)
 
--   [Golden Rule](DevNotes_DevGuide_CodingRules#point1)
--   [Coding Standards](DevNotes_DevGuide_CodingRules#point2)
-    -   [Docstring](DevNotes_DevGuide_CodingRules#point3)
-    -   [Naming](DevNotes_DevGuide_CodingRules#point4)
-    -   [Imports](DevNotes_DevGuide_CodingRules#point5)
-    -   [Exception Handling](DevNotes_DevGuide_CodingRules#point6)
-    -   [Coding Style](DevNotes_DevGuide_CodingRules#point7)
+-   Golden Rule
+-   Coding Standards
+    -   Docstring
+    -   Naming
+    -   Imports
+    -   Exception Handling
+    -   Coding Style
 
 <!-- -->
 
--   [Testing](DevNotes_DevGuide_CodingRules#point8)
--   [GIT](DevNotes_DevGuide_CodingRules#point9)
--   [Code reviews](DevNotes_DevGuide_CodingRules#point10)
--   [Code Editors](DevNotes_DevGuide_CodingRules#point11)
--   [API interface](DevNotes_DevGuide_CodingRules#point12)
--   [GUI guidelines (to be included in the future)](DevNotes_DevGuide_CodingRules#point13)
+-   Testing
+-   GIT
+-   Code reviews
+-   Code Editors
+-   API interface
+-   GUI guidelines (to be included in the future)
 
 Golden Rule:
 ------------
@@ -32,7 +32,7 @@ Coding Standards
 
 Docstring
 
-> When in doubt, the best is to follow PEP 257 ( [​https://www.python.org/dev/peps/pep-0257/](https://www.python.org/dev/peps/pep-0257/) ). A few rules that are particularly recommended to follow are mentioned below:
+> When in doubt, the best is to follow PEP 257 ( ​https://www.python.org/dev/peps/pep-0257/ ). A few rules that are particularly recommended to follow are mentioned below:
 
 -   All modules should normally have docstrings, and all functions and classes exported by a module should also have docstrings.
 -   For consistency, always use \"\"\"triple double quotes\"\"\" around docstrings. Use r\"\"\"raw triple double quotes\"\"\" if you use any backslashes in your docstrings.
@@ -112,7 +112,7 @@ Exception Handling
 
 Coding Style
 
-When in doubt - follow PEP 8 ( [​https://www.python.org/dev/peps/pep-0008/](https://www.python.org/dev/peps/pep-0008/) )
+When in doubt - follow PEP 8 ( ​https://www.python.org/dev/peps/pep-0008/ )
 
 Indentation
 
@@ -169,7 +169,7 @@ GIT
 -   Have a self-explanatory commit message. \"Merged with master\" is not sufficient. It is a good practice to do a git log before pushing to master and check for the top message. git commit ---amend can be used to fix commit message if we are not satisfied with it.
 -   Reference ticket numbers in commit message.
 -   Using git branches is encouraged when developing new features or implementing significant changes. It is also a good habit to regularly merge you branch with master as well as push it Github (as a backup).
--   Name branches after a ticket number where appropriate, such as ticket-835 for ticket [SasView/sasview\#930](/SasView/sasview/issues/930) .
+-   Name branches after a ticket number where appropriate, such as ticket-835 for ticket SasView/sasview\#930 .
 -   When merging a branch with multiple commits use ---squash or interactively rebase before pushing to master.
 
 Code Reviews
@@ -221,7 +221,7 @@ Setters:
 
 -   All user accessible input/output data should be available through getters `      __getattr__     ` and `      __setattr__     ` should be avoided.
 -   Main functionality should be exposed as a method with easy to understand name, e.g. calculate() and should return the results object/structure
--   When defining the interface, type hints are an important part of the definition. Type hints are described in PEP-484 [​https://www.python.org/dev/peps/pep-0484](https://www.python.org/dev/peps/pep-0484) and should be added for all API methods.
+-   When defining the interface, type hints are an important part of the definition. Type hints are described in PEP-484 ​https://www.python.org/dev/peps/pep-0484 and should be added for all API methods.
 
 <!-- -->
 

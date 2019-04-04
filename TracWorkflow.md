@@ -3,30 +3,30 @@ The Trac Ticket Workflow System
 
 Table of Contents
 
--   [Index](TracGuide)
--   [Installation](TracInstall)
--   [Customization](TracInterfaceCustomization)
--   [Plugins](TracPlugins)
--   [Upgrading](TracUpgrade)
--   [Configuration](TracIni)
--   [Administration](TracAdmin)
--   [Backup](TracBackup)
--   [Logging](TracLogging)
--   [Permissions](TracPermissions)
--   [The Wiki](TracWiki)
--   [Wiki Formatting](WikiFormatting)
--   [Timeline](TracTimeline)
--   [Repository Browser](TracBrowser)
--   [Revision Log](TracRevisionLog)
--   [Changesets](TracChangeset)
--   [Tickets](TracTickets)
--   [Workflow](TracWorkflow)
--   [Roadmap](TracRoadmap)
--   [Ticket Queries](TracQuery)
--   [Batch Modify](TracBatchModify)
--   [Reports](TracReports)
--   [RSS Support](TracRss)
--   [Notification](TracNotification)
+-   Index
+-   Installation
+-   Customization
+-   Plugins
+-   Upgrading
+-   Configuration
+-   Administration
+-   Backup
+-   Logging
+-   Permissions
+-   The Wiki
+-   Wiki Formatting
+-   Timeline
+-   Repository Browser
+-   Revision Log
+-   Changesets
+-   Tickets
+-   Workflow
+-   Roadmap
+-   Ticket Queries
+-   Batch Modify
+-   Reports
+-   RSS Support
+-   Notification
 
 The Trac issue database provides a configurable workflow.
 
@@ -41,7 +41,7 @@ Graphically, that looks like this:
 
 Enable JavaScript to display the workflow graph.
 
-There are some significant \"warts\" in this; such as accepting a ticket sets it to \'assigned\' state, and assigning a ticket sets it to \'new\' state. Perfectly obvious, right? So you will probably want to migrate to \"basic\" workflow; [​contrib/workflow/migrate\_original\_to\_basic.py](http://trac.edgewall.org/intertrac/source%3Atrunk/contrib/workflow/migrate_original_to_basic.py "source:trunk/contrib/workflow/migrate_original_to_basic.py in Trac project trac") may be helpful.
+There are some significant \"warts\" in this; such as accepting a ticket sets it to \'assigned\' state, and assigning a ticket sets it to \'new\' state. Perfectly obvious, right? So you will probably want to migrate to \"basic\" workflow; ​contrib/workflow/migrate\_original\_to\_basic.py may be helpful.
 
 ### Environments created with 0.11
 
@@ -54,9 +54,9 @@ Enable JavaScript to display the workflow graph.
 Additional Ticket Workflows
 ---------------------------
 
-There are several example workflows provided in the Trac source tree; look in [​contrib/workflow](http://trac.edgewall.org/intertrac/source%3Atrunk/contrib/workflow "source:trunk/contrib/workflow in Trac project trac") for `     .ini    ` config sections. One of those may be a good match for what you want. They can be pasted into the `     [ticket-workflow]    ` section of your `     trac.ini    ` file. However if you have existing tickets then there may be issues if those tickets have states that are not in the new workflow.
+There are several example workflows provided in the Trac source tree; look in ​contrib/workflow for `     .ini    ` config sections. One of those may be a good match for what you want. They can be pasted into the `     [ticket-workflow]    ` section of your `     trac.ini    ` file. However if you have existing tickets then there may be issues if those tickets have states that are not in the new workflow.
 
-Here are some [​diagrams](http://trac.edgewall.org/wiki/WorkFlow/Examples) of the above examples.
+Here are some ​diagrams of the above examples.
 
 Basic Ticket Workflow Customization
 -----------------------------------
@@ -108,7 +108,7 @@ This also shows the use of the `     .default    ` attribute. This value is expe
 
 There are a couple of hard-coded constraints to the workflow. In particular, tickets are created with status `     new    ` , and tickets are expected to have a `     closed    ` state. Further, the default reports/queries treat any state other than `     closed    ` as an open state.
 
-While creating or modifying a ticket workflow, `     contrib/workflow/workflow_parser.py    ` may be useful. It can create `     .dot    ` files that [​GraphViz](http://www.graphviz.org) understands to provide a visual description of the workflow.
+While creating or modifying a ticket workflow, `     contrib/workflow/workflow_parser.py    ` may be useful. It can create `     .dot    ` files that ​GraphViz understands to provide a visual description of the workflow.
 
 This can be done as follows (your install path may be different).
 
@@ -117,7 +117,7 @@ This can be done as follows (your install path may be different).
 
 And then open up the resulting `     trac.pdf    ` file created by the script (it will be in the same directory as the `     trac.ini    ` file).
 
-An online copy of the workflow parser is available at [​http://foss.wush.net/cgi-bin/visual-workflow.pl](http://foss.wush.net/cgi-bin/visual-workflow.pl)
+An online copy of the workflow parser is available at ​http://foss.wush.net/cgi-bin/visual-workflow.pl
 
 After you have changed a workflow, you need to restart apache for the changes to take effect. This is important, because the changes will still show up when you run your script, but all the old workflow steps will still be there until the server is restarted.
 
@@ -140,13 +140,13 @@ By adding the following to your \[ticket-workflow\] section of trac.ini you get 
 
 ### How to combine the `     tracopt.ticket.commit_updater    ` with the testing workflow
 
-The [​tracopt.ticket.commit\_updater](http://trac.edgewall.org/intertrac/source%3Atrunk/tracopt/ticket/commit_updater.py "source:trunk/tracopt/ticket/commit_updater.py in Trac project trac") is the optional component that [replaces the old trac-post-commit-hook](http://trac.sasview.org/wiki/TracRepositoryAdmin#trac-post-commit-hook) , in Trac 0.12.
+The ​tracopt.ticket.commit\_updater is the optional component that replaces the old trac-post-commit-hook , in Trac 0.12.
 
 By default it reacts on some keywords found in changeset message logs like *close* , *fix* etc. and performs the corresponding workflow action.
 
 If you have a more complex workflow, like the testing stage described above and you want the *closes* keyword to move the ticket to the *testing* status instead of the *closed* status, you need to adapt the code a bit.
 
-Have a look at the [​Trac 0.11 recipe](http://trac.edgewall.org/intertrac/wiki%3A0.11/TracWorkflow%23How-ToCombineSVNtrac-post-commit-hookWithTestWorkflow "wiki:0.11/TracWorkflow#How-ToCombineSVNtrac-post-commit-hookWithTestWorkflow in Trac project trac") for the `     trac-post-commit-hook    ` , this will give you some ideas about how to modify the component.
+Have a look at the ​Trac 0.11 recipe for the `     trac-post-commit-hook    ` , this will give you some ideas about how to modify the component.
 
 Example: Add simple optional generic review state
 -------------------------------------------------
@@ -216,19 +216,19 @@ The above resolve\_new operation allows you to set the possible resolutions for 
 Advanced Ticket Workflow Customization
 --------------------------------------
 
-If the customization above is not extensive enough for your needs, you can extend the workflow using plugins. These plugins can provide additional operations for the workflow (like code\_review), or implement side-effects for an action (such as triggering a build) that may not be merely simple state changes. Look at [​sample-plugins/workflow](http://trac.edgewall.org/intertrac/source%3Atrunk/sample-plugins/workflow "source:trunk/sample-plugins/workflow in Trac project trac") for a few simple examples to get started.
+If the customization above is not extensive enough for your needs, you can extend the workflow using plugins. These plugins can provide additional operations for the workflow (like code\_review), or implement side-effects for an action (such as triggering a build) that may not be merely simple state changes. Look at ​sample-plugins/workflow for a few simple examples to get started.
 
 But if even that is not enough, you can disable the ConfigurableTicketWorkflow component and create a plugin that completely replaces it.
 
 Adding Workflow States to Milestone Progress Bars
 -------------------------------------------------
 
-If you add additional states to your workflow, you may want to customize your milestone progress bars as well. See [TracIni](http://trac.sasview.org/wiki/TracIni#milestone-groups-section) .
+If you add additional states to your workflow, you may want to customize your milestone progress bars as well. See TracIni .
 
 some ideas for next steps
 -------------------------
 
-New enhancement ideas for the workflow system should be filed as enhancement tickets against the `     ticket system    ` component. If desired, add a single-line link to that ticket here. Also look at the [​AdvancedTicketWorkflowPlugin](http://trac-hacks.org/wiki/AdvancedTicketWorkflowPlugin) as it provides experimental operations.
+New enhancement ideas for the workflow system should be filed as enhancement tickets against the `     ticket system    ` component. If desired, add a single-line link to that ticket here. Also look at the ​AdvancedTicketWorkflowPlugin as it provides experimental operations.
 
 If you have a response to the comments below, create an enhancement ticket, and replace the description below with a link to the ticket.
 
@@ -251,13 +251,13 @@ If you have a response to the comments below, create an enhancement ticket, and 
 
 -   Actions should be selectable based on the ticket type (different Workflows for different tickets)
 
-*Look into the [​AdvancedTicketWorkflowPlugin](http://trac-hacks.org/wiki/AdvancedTicketWorkflowPlugin) \'s `      triage     ` operation.*
+*Look into the ​AdvancedTicketWorkflowPlugin \'s `      triage     ` operation.*
 
 -   I\'d wish to have an option to perform automatic status changes. In my case, I do not want to start with \"new\", but with \"assigned\". So tickets in state \"new\" should automatically go into state \"assigned\". Or is there already a way to do this and I just missed it?
 
-*Have a look at [​TicketCreationStatusPlugin](http://trac-hacks.org/wiki/TicketCreationStatusPlugin) and [​TicketConditionalCreationStatusPlugin](http://trac-hacks.org/wiki/TicketConditionalCreationStatusPlugin)*
+*Have a look at ​TicketCreationStatusPlugin and ​TicketConditionalCreationStatusPlugin*
 
--   I added a \'testing\' state. A tester can close the ticket or reject it. I\'d like the transition from testing to rejected to set the owner to the person that put the ticket in \'testing\'. The [​AdvancedTicketWorkflowPlugin](http://trac-hacks.org/wiki/AdvancedTicketWorkflowPlugin) is close with set\_owner\_to\_field, but we need something like set\_field\_to\_owner.
+-   I added a \'testing\' state. A tester can close the ticket or reject it. I\'d like the transition from testing to rejected to set the owner to the person that put the ticket in \'testing\'. The ​AdvancedTicketWorkflowPlugin is close with set\_owner\_to\_field, but we need something like set\_field\_to\_owner.
 
 <!-- -->
 

@@ -1,4 +1,4 @@
--   [Link here to some ideas from Richard, now sent to tickets](CodeCampV_Planning_WorkingGroups_Richard)
+-   Link here to some ideas from Richard, now sent to tickets
 
 <!-- -->
 

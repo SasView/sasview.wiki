@@ -3,62 +3,62 @@ Trac and mod\_python
 
 Table of Contents
 
--   [Index](TracGuide)
--   [Installation](TracInstall)
--   [Customization](TracInterfaceCustomization)
--   [Plugins](TracPlugins)
--   [Upgrading](TracUpgrade)
--   [Configuration](TracIni)
--   [Administration](TracAdmin)
--   [Backup](TracBackup)
--   [Logging](TracLogging)
--   [Permissions](TracPermissions)
--   [The Wiki](TracWiki)
--   [Wiki Formatting](WikiFormatting)
--   [Timeline](TracTimeline)
--   [Repository Browser](TracBrowser)
--   [Revision Log](TracRevisionLog)
--   [Changesets](TracChangeset)
--   [Tickets](TracTickets)
--   [Workflow](TracWorkflow)
--   [Roadmap](TracRoadmap)
--   [Ticket Queries](TracQuery)
--   [Batch Modify](TracBatchModify)
--   [Reports](TracReports)
--   [RSS Support](TracRss)
--   [Notification](TracNotification)
+-   Index
+-   Installation
+-   Customization
+-   Plugins
+-   Upgrading
+-   Configuration
+-   Administration
+-   Backup
+-   Logging
+-   Permissions
+-   The Wiki
+-   Wiki Formatting
+-   Timeline
+-   Repository Browser
+-   Revision Log
+-   Changesets
+-   Tickets
+-   Workflow
+-   Roadmap
+-   Ticket Queries
+-   Batch Modify
+-   Reports
+-   RSS Support
+-   Notification
 
-Trac supports [​mod\_python](http://www.modpython.org/) , which speeds up Trac\'s response times considerably, especially compared to [CGI](TracCgi) , and permits use of many Apache features not possible with [tracd](TracStandalone) /mod\_proxy.
+Trac supports ​mod\_python , which speeds up Trac\'s response times considerably, especially compared to CGI , and permits use of many Apache features not possible with tracd /mod\_proxy.
 
 **A Word of Warning**
 
-As of 16 ^th^ June 2010, the mod\_python project is officially dead. If you are considering using mod\_python for a new installation, **please don\'t** ! There are known issues which will not be fixed and there are now better alternatives. Check out the main [TracInstall](TracInstall) pages for your target version for more information.
+As of 16 ^th^ June 2010, the mod\_python project is officially dead. If you are considering using mod\_python for a new installation, **please don\'t** ! There are known issues which will not be fixed and there are now better alternatives. Check out the main TracInstall pages for your target version for more information.
 
-These instructions are for Apache 2; if you are still using Apache 1.3, you may have some luck with [​TracModPython2.7](http://trac.edgewall.org/intertrac/wiki%3ATracModPython2.7 "wiki:TracModPython2.7 in Trac project trac") , but you\'ll be totally on your own.
+These instructions are for Apache 2; if you are still using Apache 1.3, you may have some luck with ​TracModPython2.7 , but you\'ll be totally on your own.
 
 Overview
 
-1.  [Simple configuration: single project](#Simpleconfiguration)
-    1.  [Python Egg Cache](#PythonEggCache)
-    2.  [Configuring Authentication](#ConfiguringAuthentication)
-2.  [Advanced Configuration](#AdvancedConfiguration)
-    1.  [Setting the Python Egg Cache](#SettingthePythonEggCache)
-    2.  [Setting the PythonPath](#SettingthePythonPath)
-    3.  [Setting up multiple projects](#Settingupmultipleprojects)
-    4.  [Virtual Host Configuration](#VirtualHostConfiguration)
-3.  [Troubleshooting](#Troubleshooting)
-    1.  [Login Not Working](#LoginNotWorking)
-    2.  [Expat-related segmentation faults](#expat)
-    3.  [Form submission problems](#Formsubmissionproblems)
-    4.  [Problem with virtual host configuration](#Problemwithvirtualhostconfiguration)
-    5.  [Problem with zipped egg](#Problemwithzippedegg)
-    6.  [Using .htaccess](#Using.htaccess)
-    7.  [Additional .htaccess help](#Additional.htaccesshelp)
-    8.  [Platform specific issues](#Platformspecificissues)
-    9.  [Subversion issues](#Subversionissues)
-    10. [Page layout issues](#Pagelayoutissues)
-    11. [HTTPS issues](#HTTPSissues)
-    12. [Segmentation fault with php5-mhash or other php5 modules](#Segmentationfaultwithphp5-mhashorotherphp5modules)
+1.  Simple configuration: single project
+    1.  Python Egg Cache
+    2.  Configuring Authentication
+2.  Advanced Configuration
+    1.  Setting the Python Egg Cache
+    2.  Setting the PythonPath
+    3.  Setting up multiple projects
+    4.  Virtual Host Configuration
+3.  Troubleshooting
+    1.  Login Not Working
+    2.  Expat-related segmentation faults
+    3.  Form submission problems
+    4.  Problem with virtual host configuration
+    5.  Problem with zipped egg
+    6.  Using .htaccess
+    7.  Additional .htaccess help
+    8.  Platform specific issues
+    9.  Subversion issues
+    10. Page layout issues
+    11. HTTPS issues
+    12. Segmentation fault with php5-mhash or other php5 modules
 
 Simple configuration: single project
 ------------------------------------
@@ -135,7 +135,7 @@ or you can uncompress the Genshi egg to resolve problems extracting from it.
 
 ### Configuring Authentication
 
-See corresponding section in the [TracModWSGI](TracModWSGI#ConfiguringAuthentication) page.
+See corresponding section in the TracModWSGI page.
 
 Advanced Configuration
 ----------------------
@@ -269,7 +269,7 @@ If you\'ve used `     <Location />    ` directive, it will override any other di
 
 This problem will most certainly hit you on Unix when using Python 2.4. In Python 2.4, some version of Expat (an XML parser library written in C) is used, and if Apache is using another version, this results in segmentation faults. As Trac 0.11 is using Genshi, which will indirectly use Expat, that problem can now hit you even if everything was working fine before with Trac 0.10.
 
-See Graham Dumpleton\'s detailed [​explanation and workarounds](http://www.dscpl.com.au/wiki/ModPython/Articles/ExpatCausingApacheCrash) for the issue.
+See Graham Dumpleton\'s detailed ​explanation and workarounds for the issue.
 
 ### Form submission problems
 
@@ -291,7 +291,7 @@ It\'s possible that your version of mod\_python will not import modules from zip
 
 Although it may seem trivial to rewrite the above configuration as a directory in your document root with a `     .htaccess    ` file, this does not work. Apache will append a \"/\" to any Trac URLs, which interferes with its correct operation.
 
-It may be possible to work around this with mod\_rewrite, but I failed to get this working. In all, it is more hassle than it is worth. Stick to the provided instructions.
+It may be possible to work around this with mod\_rewrite, but I failed to get this working. In all, it is more hassle than it is worth. Stick to the provided instructions. ![](http://trac.sasview.org/chrome/wikiextras-icons-16/smiley.png)
 
 A success story: For me it worked out-of-box, with following trivial config:
 
@@ -324,7 +324,7 @@ If you run trac with mod\_python \< 3.2 on Windows, uploading attachments will *
 
 OS X issues
 
-When using mod\_python on OS X you will not be able to restart Apache using `     apachectl restart    ` . This is apparently fixed in mod\_python 3.2, but there\'s also a patch available for earlier versions [​here](http://www.dscpl.com.au/projects/vampire/patches.html) .
+When using mod\_python on OS X you will not be able to restart Apache using `     apachectl restart    ` . This is apparently fixed in mod\_python 3.2, but there\'s also a patch available for earlier versions ​here .
 
 SELinux issues
 
@@ -332,31 +332,31 @@ If Trac reports something like: *Cannot get shared lock on db.lock* The security
 
     chcon -R -h -t httpd_sys_content_t PATH_TO_REPOSITORY
 
-See also [​http://subversion.tigris.org/faq.html\#reposperms](http://subversion.tigris.org/faq.html#reposperms)
+See also ​http://subversion.tigris.org/faq.html\#reposperms
 
 FreeBSD issues
 
 Pay attention to the version of the installed mod\_python and sqlite packages. Ports have both the new and old ones, but earlier versions of pysqlite and mod\_python won\'t integrate as the former requires threaded support in python, and the latter requires a threadless install.
 
-If you compiled and installed apache2, apache wouldn´t support threads (cause it doesn´t work very well on FreeBSD). You could force thread support when running ./configure for apache, using ---enable-threads, but this isn´t recommendable. The best option [​seems to be](http://modpython.org/pipermail/mod_python/2006-September/021983.html) adding to /usr/local/apache2/bin/ennvars the line
+If you compiled and installed apache2, apache wouldn´t support threads (cause it doesn´t work very well on FreeBSD). You could force thread support when running ./configure for apache, using ---enable-threads, but this isn´t recommendable. The best option ​seems to be adding to /usr/local/apache2/bin/ennvars the line
 
     export LD_PRELOAD=/usr/lib/libc_r.so
 
 Fedora 7 Issues
 
-Make sure you install the \'python-sqlite2\' package as it seems to be required for [TracModPython](TracModPython) but not for tracd
+Make sure you install the \'python-sqlite2\' package as it seems to be required for TracModPython but not for tracd
 
 ### Subversion issues
 
-If you get the following Trac Error `     Unsupported version control system "svn"    ` only under mod\_python, though it works well on the command-line and even with [TracStandalone](TracStandalone) , chances are that you forgot to add the path to the Python bindings with the [PythonPath](TracModPython#ConfiguringPythonPath) directive. (The better way is to add a link to the bindings in the Python `     site-packages    ` directory, or create a `     .pth    ` file in that directory.)
+If you get the following Trac Error `     Unsupported version control system "svn"    ` only under mod\_python, though it works well on the command-line and even with TracStandalone , chances are that you forgot to add the path to the Python bindings with the PythonPath directive. (The better way is to add a link to the bindings in the Python `     site-packages    ` directory, or create a `     .pth    ` file in that directory.)
 
 If this is not the case, it\'s possible that you\'re using Subversion libraries that are binary incompatible with the apache ones (an incompatibility of the `     apr    ` libraries is usually the cause). In that case, you also won\'t be able to use the svn modules for Apache ( `     mod_dav_svn    ` ).
 
-You also need a recent version of `     mod_python    ` in order to avoid a runtime error ( `     argument number 2: a 'apr_pool_t *' is expected    ` ) due to the default usage of multiple sub-interpreters. 3.2.8 *should* work, though it\'s probably better to use the workaround described in [​\#3371](http://trac.edgewall.org/intertrac/%233371 "#3371 in Trac project trac") , in order to force the use of the main interpreter:
+You also need a recent version of `     mod_python    ` in order to avoid a runtime error ( `     argument number 2: a 'apr_pool_t *' is expected    ` ) due to the default usage of multiple sub-interpreters. 3.2.8 *should* work, though it\'s probably better to use the workaround described in ​\#3371 , in order to force the use of the main interpreter:
 
     PythonInterpreter main_interpreter
 
-This is anyway the recommended workaround for other well-known issues seen when using the Python bindings for Subversion within mod\_python ( [​\#2611](http://trac.edgewall.org/intertrac/%232611 "#2611 in Trac project trac") , [​\#3455](http://trac.edgewall.org/intertrac/%233455 "#3455 in Trac project trac") ). See in particular Graham Dumpleton\'s comment in [​\#3455](http://trac.edgewall.org/intertrac/comment%3A9%3Aticket%3A3455 "comment:9:ticket:3455 in Trac project trac") explaining the issue.
+This is anyway the recommended workaround for other well-known issues seen when using the Python bindings for Subversion within mod\_python ( ​\#2611 , ​\#3455 ). See in particular Graham Dumpleton\'s comment in ​\#3455 explaining the issue.
 
 ### Page layout issues
 
@@ -384,10 +384,10 @@ If you want to run Trac fully under https you might find that it tries to redire
 
 ### Segmentation fault with php5-mhash or other php5 modules
 
-You may encounter segfaults (reported on debian etch) if php5-mhash module is installed. Try to remove it to see if this solves the problem. See debian bug report [​http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=411487](http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=411487)
+You may encounter segfaults (reported on debian etch) if php5-mhash module is installed. Try to remove it to see if this solves the problem. See debian bug report ​http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=411487
 
-Some people also have troubles when using php5 compiled with its own 3rd party libraries instead of system libraries. Check here [​http://www.djangoproject.com/documentation/modpython/\#if-you-get-a-segmentation-fault](http://www.djangoproject.com/documentation/modpython/#if-you-get-a-segmentation-fault)
+Some people also have troubles when using php5 compiled with its own 3rd party libraries instead of system libraries. Check here ​http://www.djangoproject.com/documentation/modpython/\#if-you-get-a-segmentation-fault
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-See also: [TracGuide](TracGuide) , [TracInstall](TracInstall) , [ModWSGI](TracModWSGI) , [FastCGI](TracFastCgi) , [​TracNginxRecipe](http://trac.edgewall.org/intertrac/TracNginxRecipe "TracNginxRecipe in Trac project trac")
+See also: TracGuide , TracInstall , ModWSGI , FastCGI , ​TracNginxRecipe

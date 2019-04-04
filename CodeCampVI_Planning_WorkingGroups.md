@@ -25,19 +25,19 @@ High long term priority (for a later release)
 
 ### SasFit
 
-<table><colgroup><col style="width: 50%" /><col style="width: 50%" /></colgroup><tbody><tr class="odd"><td><ul><li>Integration / collaboration with SasFit</li></ul></td><td><ul><li>Wojciech Potrzebowski</li><li>Joachim Kohlbrecher</li><li>Sylvain Prevost</li><li>Paul Kienzle</li><li><a href="CodeCampVI_Planning_WorkingGroups_AJJNotes">Andrew Jackson</a></li></ul></td></tr></tbody></table>
+<table><colgroup><col style="width: 50%" /><col style="width: 50%" /></colgroup><tbody><tr class="odd"><td><ul><li>Integration / collaboration with SasFit</li></ul></td><td><ul><li>Wojciech Potrzebowski</li><li>Joachim Kohlbrecher</li><li>Sylvain Prevost</li><li>Paul Kienzle</li><li><span>Andrew Jackson</span></li></ul></td></tr></tbody></table>
 
 ### Documentation & Training
 
-<table><colgroup><col style="width: 50%" /><col style="width: 50%" /></colgroup><tbody><tr class="odd"><td><ul><li>Tutorial - what style? How to write?</li><li>Creating a &quot;manual&quot;</li><li>Dealing with documentation tickets</li></ul><p>Documentation <a href="http://trac.sasview.org/wiki/Rework%20Proposal">Rework Proposal</a></p><p>Model <a href="http://trac.sasview.org/wiki/Documentation%20Checks">Documentation Checks</a></p></td><td><ul><li>Steve King</li><li>Richard Heenan</li><li>Paul Butler</li><li>Wojciech Potrzebowski</li></ul></td></tr></tbody></table>
+<table><colgroup><col style="width: 50%" /><col style="width: 50%" /></colgroup><tbody><tr class="odd"><td><ul><li>Tutorial - what style? How to write?</li><li>Creating a &quot;manual&quot;</li><li>Dealing with documentation tickets</li></ul><p>Documentation <span>Rework Proposal</span></p><p>Model <span>Documentation Checks</span></p></td><td><ul><li>Steve King</li><li>Richard Heenan</li><li>Paul Butler</li><li>Wojciech Potrzebowski</li></ul></td></tr></tbody></table>
 
-### [SESANS?](http://trac.sasview.org/wiki/CodeCampVI/Planning/SESANS%20Analysis)
+### SESANS?
 
 <table><colgroup><col style="width: 50%" /><col style="width: 50%" /></colgroup><tbody><tr class="odd"><td><ul><li>Data format (discuss Nexus with AJJ)</li><li>Validation</li><li>Alternative transforms</li><li>Documentation / Article preparation (part of SasView paper?)</li></ul></td><td><ul><li>Wim Bouwman</li><li>Jurrian Bakker</li><li>Adam Washington</li><li>Joachim Kohlbrecher</li></ul></td></tr></tbody></table>
 
 ### Admin and Ops
 
-<table><colgroup><col style="width: 50%" /><col style="width: 50%" /></colgroup><tbody><tr class="odd"><td><ul><li>Plan for migration from trac to Github Issues - how? pros? cons?</li><li>Marketplace functioning properly (server issues)</li><li>Server admin issues (e.g. Trac problems)</li><li>Release scripts</li><li>Admin tickets</li><li>Standardised testing - set of saved projects to load</li></ul></td><td><ul><li><a href="CodeCampVI_Planning_WorkingGroups_AJJNotes">Andrew Jackson</a></li><li>Miguel Gonzalez</li></ul></td></tr></tbody></table>
+<table><colgroup><col style="width: 50%" /><col style="width: 50%" /></colgroup><tbody><tr class="odd"><td><ul><li>Plan for migration from trac to Github Issues - how? pros? cons?</li><li>Marketplace functioning properly (server issues)</li><li>Server admin issues (e.g. Trac problems)</li><li>Release scripts</li><li>Admin tickets</li><li>Standardised testing - set of saved projects to load</li></ul></td><td><ul><li><span>Andrew Jackson</span></li><li>Miguel Gonzalez</li></ul></td></tr></tbody></table>
 
 Release 4.2
 -----------
@@ -48,8 +48,8 @@ Release 4.2
 
 ### sasmodels enhancements
 
-<table><colgroup><col style="width: 50%" /><col style="width: 50%" /></colgroup><tbody><tr class="odd"><td><ul><li>Constraints</li><li>Resolution</li><li>Execution model on remote resources - multi-CPU, multi-GPU</li><li>OpenCL optimisation (Tim)</li><li>Adaptive integration</li></ul></td><td><ul><li>Wojciech Potrzebowski</li><li>Richard Heenan</li><li>Tim Snow</li><li><a href="CodeCampVI_Planning_WorkingGroups_AJJNotes">Andrew Jackson</a></li></ul></td></tr></tbody></table>
+<table><colgroup><col style="width: 50%" /><col style="width: 50%" /></colgroup><tbody><tr class="odd"><td><ul><li>Constraints</li><li>Resolution</li><li>Execution model on remote resources - multi-CPU, multi-GPU</li><li>OpenCL optimisation (Tim)</li><li>Adaptive integration</li></ul></td><td><ul><li>Wojciech Potrzebowski</li><li>Richard Heenan</li><li>Tim Snow</li><li><span>Andrew Jackson</span></li></ul></td></tr></tbody></table>
 
 ### sasmodels new models
 
-<table><colgroup><col style="width: 50%" /><col style="width: 50%" /></colgroup><tbody><tr class="odd"><td><ul><li>Implement new models</li></ul></td><td><ul><li>Sylvain Prevost</li><li>Lionel Porcar</li><li>Paavo Penttila</li></ul></td></tr></tbody></table>
+<table><colgroup><col style="width: 50%" /><col style="width: 50%" /></colgroup><tbody><tr class="odd"><td><ul><li>Implement new models</li></ul></td><td><ul><li>Sylvain Prevost <img src="http://trac.sasview.org/chrome/wikiextras-icons-16/question.png" /></li><li>Lionel Porcar <img src="http://trac.sasview.org/chrome/wikiextras-icons-16/question.png" /></li><li>Paavo Penttila</li></ul></td></tr></tbody></table>
