@@ -1,7 +1,7 @@
 Code Camp IX
 ============
 
-The ninth SasView Code Camp was be held in Grenoble, France starting March 25th 2019.
+The ninth SasView Code Camp was held in Grenoble, France starting March 25th 2019.
 
 Planning details are on the [Planning Page](CodeCampIX_Planning)
 
