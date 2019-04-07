@@ -1,11 +1,8 @@
 SasView Developer Site
 ======================
-
-The latest release is on [​GitHub](https://github.com/SasView/sasview/releases/latest)
-
-Nightly Builds are available on the ESS [​Jenkins](https://jenkins.esss.dk/sasview/view/Master-Builds/) server
-
-To get the source code:
+The latest release is on [​GitHub](https://github.com/SasView/sasview/releases/latest)  
+Nightly Builds are available on the ESS [​Jenkins](https://jenkins.esss.dk/sasview/view/Master-Builds/) server  
+To get the source code:  
 `git clone https://github.com/SasView/sasview; git clone https://github.com/Sasview/sasmodels`
 
 The Developers\' Corner
@@ -16,14 +13,14 @@ Memos, tools, \'How to\' guides, and other resources for developers can be found
 Please comment on [​SasView 5.0 feedback form](https://docs.google.com/forms/d/1vq0kv8UxmQ0G3WHP7vAttU3ghDvT5ALFhF9N9_sihDM/edit) to go to sas2018 SasView user meeting attendees.
 
 For Tutorial Authors
-====================
+--------------------
 
 The philosophy behind the Next-Generation Tutorials for SasView are here: [TutorialsTNG](TutorialsTNG)
 
 The current list of Next-Generation Tutorials, and instructions on how to write and contribute them are here: [TutorialsTNGForAuthors](TutorialsTNGForAuthors)
 
 Code Camps
-==========
+----------
 
 [Code Camp planning page](CodeCampPlanning)
 
