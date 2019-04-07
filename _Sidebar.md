@@ -10,7 +10,6 @@
 ### For Tutorial Authors
 
 * [TutorialsTNG](TutorialsTNG)
-
 * [TutorialsTNGForAuthors](TutorialsTNGForAuthors)
 
 ### Code Camps
