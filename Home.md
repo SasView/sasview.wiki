@@ -1,23 +1,16 @@
 SasView Developer Site
 ======================
 
-Latest Release
-==============
+The latest release is on [​GitHub](https://github.com/SasView/sasview/releases/latest)
 
-[​GitHub](https://github.com/SasView/sasview/releases/latest)
+Nightly Builds are available on the ESS [​Jenkins](https://jenkins.esss.dk/sasview/view/Master-Builds/) server
 
-Nightly Builds
-==============
+To get the source code:
 
-[​Jenkins](https://jenkins.esss.dk/sasview/view/Master-Builds/)
-
-Source Code
-===========
-
-    git clone https://github.com/SasView/sasview; git clone https://github.com/Sasview/sasmodels
+    `git clone https://github.com/SasView/sasview; git clone https://github.com/Sasview/sasmodels`
 
 The Developers\' Corner
-=======================
+-----------------------
 
 Memos, tools, \'How to\' guides, and other resources for developers can be found on these [Developer Notes](DevNotes) pages
 
