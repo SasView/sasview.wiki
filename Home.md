@@ -6,8 +6,7 @@ The latest release is on [​GitHub](https://github.com/SasView/sasview/releases
 Nightly Builds are available on the ESS [​Jenkins](https://jenkins.esss.dk/sasview/view/Master-Builds/) server
 
 To get the source code:
-
-    `git clone https://github.com/SasView/sasview; git clone https://github.com/Sasview/sasmodels`
+`git clone https://github.com/SasView/sasview; git clone https://github.com/Sasview/sasmodels`
 
 The Developers\' Corner
 -----------------------
