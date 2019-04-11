@@ -63,15 +63,15 @@ Currently, the following data is imported from Bugzilla:
 
 The script provides a number of features to ease the conversion, such as:
 
--   PRODUCT\_KEYWORDS: Trac doesn\'t have the concept of products, so the script provides the ability to attach a ticket keyword instead.
+-   PRODUCT\_KEYWORDS: Trac doesn't have the concept of products, so the script provides the ability to attach a ticket keyword instead.
 
 <!-- -->
 
--   IGNORE\_COMMENTS: Don\'t import Bugzilla comments that match a certain regexp.
+-   IGNORE\_COMMENTS: Don't import Bugzilla comments that match a certain regexp.
 
 <!-- -->
 
--   STATUS\_KEYWORDS: Attach ticket keywords for the Bugzilla statuses not available in Trac. By default, the \'VERIFIED\' and \'RELEASED\' Bugzilla statuses are translated into Trac keywords.
+-   STATUS\_KEYWORDS: Attach ticket keywords for the Bugzilla statuses not available in Trac. By default, the 'VERIFIED' and 'RELEASED' Bugzilla statuses are translated into Trac keywords.
 
 For more details on the available options, see the configuration section at the top of the script.
 
@@ -98,7 +98,7 @@ PlanetForge
 -----------
 
  [​PlanetForgeImportExportPlugin](http://trac-hacks.org/wiki/PlanetForgeImportExportPlugin) 
-:   this plugin exports Trac data (wiki, tickets, compoments, permissions, repositories, etc.) using the open format designed by the COCLICO project. It extends the webadmin panel and the \'trac admin ...\' command. Still has no \'import\' feature.
+:   this plugin exports Trac data (wiki, tickets, compoments, permissions, repositories, etc.) using the open format designed by the COCLICO project. It extends the webadmin panel and the 'trac admin …' command. Still has no 'import' feature.
 
 Scarab
 ------
@@ -111,7 +111,7 @@ Sourceforge
 -----------
 
  [​SfnToTracScript](http://trac-hacks.org/wiki/SfnToTracScript) 
-:   importer of SourceForge\'s new backup file (originated from \#Trac3521)
+:   importer of SourceForge's new backup file (originated from \#Trac3521)
 
 Also, ticket data can be imported from Sourceforge using the [​sourceforge2trac.py](http://trac.edgewall.org/browser/trunk/contrib/sourceforge2trac.py) script, available in the contrib/ directory of the Trac distribution.
 
@@ -122,7 +122,7 @@ Since trac uses a SQL database to store the data, you can import from other syst
 
 ### Comma delimited file - CSV
 
-See [​csv2trac.2.py](http://trac.edgewall.org/attachment/wiki/TracSynchronize/csv2trac.2.py) for details. This approach is particularly useful if one needs to enter a large number of tickets by hand. (note that the ticket type type field, (task etc...) is also needed for this script to work with more recent Trac releases) Comments on script: The script has an error on line 168, (\'Ticket\' needs to be \'ticket\'). Also, the listed values for severity and priority are swapped.
+See [​csv2trac.2.py](http://trac.edgewall.org/attachment/wiki/TracSynchronize/csv2trac.2.py) for details. This approach is particularly useful if one needs to enter a large number of tickets by hand. (note that the ticket type type field, (task etc…) is also needed for this script to work with more recent Trac releases) Comments on script: The script has an error on line 168, ('Ticket' needs to be 'ticket'). Also, the listed values for severity and priority are swapped.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 

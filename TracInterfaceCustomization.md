@@ -41,22 +41,22 @@ Table of Contents
 Introduction
 ------------
 
-This page is meant to give users suggestions on how they can customize the look of Trac. Topics on this page cover editing the HTML templates and CSS files, but not the program code itself. The topics are intended to show users how they can modify the look of Trac to meet their specific needs. Suggestions for changes to Trac\'s interface applicable to all users should be filed as tickets, not listed on this page.
+This page is meant to give users suggestions on how they can customize the look of Trac. Topics on this page cover editing the HTML templates and CSS files, but not the program code itself. The topics are intended to show users how they can modify the look of Trac to meet their specific needs. Suggestions for changes to Trac's interface applicable to all users should be filed as tickets, not listed on this page.
 
 Project Logo and Icon
 ---------------------
 
 The easiest parts of the Trac interface to customize are the logo and the site icon. Both of these can be configured with settings in [trac.ini](TracIni) .
 
-The logo or icon image should be put in a folder named \"htdocs\" in your project\'s environment folder. ( *Note: in projects created with a Trac version prior to 0.9 you will need to create this folder* )
+The logo or icon image should be put in a folder named "htdocs" in your project's environment folder. ( *Note: in projects created with a Trac version prior to 0.9 you will need to create this folder* )
 
-> *Note: you can actually put the logo and icon anywhere on your server (as long as it\'s accessible through the web server), and use their absolute or server-relative URLs in the configuration.*
+> *Note: you can actually put the logo and icon anywhere on your server (as long as it's accessible through the web server), and use their absolute or server-relative URLs in the configuration.*
 
 Now configure the appropriate section of your [trac.ini](TracIni) :
 
 ### Logo
 
-Change the `     src    ` setting to `     site/    ` followed by the name of your image file. The `     width    ` and `     height    ` settings should be modified to match your image\'s dimensions (the Trac chrome handler uses \" `     site/    ` \" for files within the project directory `     htdocs    ` , and \" `     common/    ` \" for the common `     htdocs    ` directory belonging to a Trac installation). Note that \'site/\' is not a placeholder for your project name, it is the actual prefix that should be used (literally). For example, if your project is named \'sandbox\', and the image file is \'red\_logo.gif\' then the \'src\' setting would be \'site/red\_logo.gif\', not \'sandbox/red\_logo.gif\'.
+Change the `     src    ` setting to `     site/    ` followed by the name of your image file. The `     width    ` and `     height    ` settings should be modified to match your image's dimensions (the Trac chrome handler uses " `     site/    ` " for files within the project directory `     htdocs    ` , and " `     common/    ` " for the common `     htdocs    ` directory belonging to a Trac installation). Note that 'site/' is not a placeholder for your project name, it is the actual prefix that should be used (literally). For example, if your project is named 'sandbox', and the image file is 'red\_logo.gif' then the 'src' setting would be 'site/red\_logo.gif', not 'sandbox/red\_logo.gif'.
 
     [header_logo]
     src = site/my_logo.gif
@@ -66,7 +66,7 @@ Change the `     src    ` setting to `     site/    ` followed by the name of yo
 
 ### Icon
 
-Icons should be a 32x32 image in `     .gif    ` or `     .ico    ` format. Change the `     icon    ` setting to `     site/    ` followed by the name of your icon file. Icons will typically be displayed by your web browser next to the site\'s URL and in the `     Bookmarks    ` menu.
+Icons should be a 32x32 image in `     .gif    ` or `     .ico    ` format. Change the `     icon    ` setting to `     site/    ` followed by the name of your icon file. Icons will typically be displayed by your web browser next to the site's URL and in the `     Bookmarks    ` menu.
 
     [project]
     icon = site/my_icon.ico
@@ -76,7 +76,7 @@ Note though that this icon is ignored by Internet Explorer, which only accepts a
     [project]
     icon = /favicon.ico
 
-Should your browser have issues with your favicon showing up in the address bar, you may put a \"?\" (less the quotation marks) after your favicon file extension.
+Should your browser have issues with your favicon showing up in the address bar, you may put a "?" (less the quotation marks) after your favicon file extension.
 
     [project]
     icon = /favicon.ico?
@@ -86,7 +86,7 @@ Custom Navigation Entries
 
 The new \[mainnav\] and \[metanav\] can now be used to customize the text and link used for the navigation items, or even to disable them (but not for adding new ones).
 
-In the following example, we rename the link to the Wiki start \"Home\", and hide the \"Help/Guide\". We also make the \"View Tickets\" entry link to a specific report .
+In the following example, we rename the link to the Wiki start "Home", and hide the "Help/Guide". We also make the "View Tickets" entry link to a specific report .
 
     [mainnav]
     wiki.label = Home
@@ -130,7 +130,7 @@ Say you want to add a link to a custom stylesheet, and then your own header and 
       </body>
     </html>
 
-Those who are familiar with XSLT may notice that Genshi templates bear some similarities. However, there are some Trac specific features - for example `     ${href.chrome('site/style.css')}    ` attribute references a CSS file placed into environment\'s `     htdocs/    ` directory. In a similar fashion `     ${chrome.htdocs_location}    ` is used to specify the common `     htdocs/    ` directory belonging to a Trac installation. That latter location can however be overriden using the [\[trac\] htdocs\_location](http://trac.sasview.org/wiki/TracIni#trac-config) configuration setting.
+Those who are familiar with XSLT may notice that Genshi templates bear some similarities. However, there are some Trac specific features - for example `     ${href.chrome('site/style.css')}    ` attribute references a CSS file placed into environment's `     htdocs/    ` directory. In a similar fashion `     ${chrome.htdocs_location}    ` is used to specify the common `     htdocs/    ` directory belonging to a Trac installation. That latter location can however be overriden using the [\[trac\] htdocs\_location](TracIni#trac-config) configuration setting.
 
 `     site.html    ` is one file to contain all your modifications. It usually works using the `     py:match    ` directive (element or attribute), and it allows you to modify the page as it renders - the matches hook onto specific sections depending on what it tries to find and modify them. See [​this thread](http://groups.google.com/group/trac-users/browse_thread/thread/70487fb2c406c937/) for a detailed explanation of the above example `     site.html    ` . A `     site.html    ` can contain any number of such `     py:match    ` sections for whatever you need to modify. This is all Genshi, so the [​docs on the exact syntax](http://genshi.edgewall.org/wiki/Documentation/xml-templates.html) can be found there.
 
@@ -159,7 +159,7 @@ If the environment is upgraded from 0.10 and a `     site_newticket.cs    ` file
       ${select('*')} 
     </form>
 
-Also note that the `     site.html    ` (despite its name) can be put in a common templates directory - see the [\[inherit\] templates\_dir](http://trac.sasview.org/wiki/TracIni#inherit-section) option. This could provide easier maintainence (and a migration path from 0.10 for larger installations) as one new global `     site.html    ` file can be made to include any existing header, footer and newticket snippets.
+Also note that the `     site.html    ` (despite its name) can be put in a common templates directory - see the [\[inherit\] templates\_dir](TracIni#inherit-section) option. This could provide easier maintainence (and a migration path from 0.10 for larger installations) as one new global `     site.html    ` file can be made to include any existing header, footer and newticket snippets.
 
 Project List
 ------------
@@ -191,7 +191,7 @@ The following is the basic template used by Trac to display a list of links to t
       </body>
     </html>
 
-Once you\'ve created your custom template you will need to configure the webserver to tell Trac where the template is located (pls verify ... not yet changed to 0.11):
+Once you've created your custom template you will need to configure the webserver to tell Trac where the template is located (pls verify … not yet changed to 0.11):
 
 For [mod\_wsgi](TracModWSGI) :
 
@@ -211,7 +211,7 @@ For [CGI](TracCgi) :
 
     SetEnv TRAC_ENV_INDEX_TEMPLATE /path/to/template
 
-For [TracStandalone](TracStandalone) , you\'ll need to set up the `     TRAC_ENV_INDEX_TEMPLATE    ` environment variable in the shell used to launch tracd:
+For [TracStandalone](TracStandalone) , you'll need to set up the `     TRAC_ENV_INDEX_TEMPLATE    ` environment variable in the shell used to launch tracd:
 
 -   Unix
 
@@ -224,9 +224,9 @@ For [TracStandalone](TracStandalone) , you\'ll need to set up the `     TRAC_ENV
 Project Templates
 -----------------
 
-The appearance of each individual Trac environment (that is, instance of a project) can be customized independently of other projects, even those hosted by the same server. The recommended way is to use a `     site.html    ` template (see [\#SiteAppearance](TracInterfaceCustomization#SiteAppearance) ) whenever possible. Using `     site.html    ` means changes are made to the original templates as they are rendered, and you should not normally need to redo modifications whenever Trac is upgraded. If you do make a copy of `     theme.html    ` or any other Trac template, you need to migrate your modifiations to the newer version - if not, new Trac features or bug fixes may not work as expected.
+The appearance of each individual Trac environment (that is, instance of a project) can be customized independently of other projects, even those hosted by the same server. The recommended way is to use a `     site.html    ` template (see [\#SiteAppearance]{} ) whenever possible. Using `     site.html    ` means changes are made to the original templates as they are rendered, and you should not normally need to redo modifications whenever Trac is upgraded. If you do make a copy of `     theme.html    ` or any other Trac template, you need to migrate your modifiations to the newer version - if not, new Trac features or bug fixes may not work as expected.
 
-With that word of caution, any Trac template may be copied and customized. The default Trac templates are located inside the installed Trac egg ( `     /usr/lib/pythonVERSION/site-packages/Trac-VERSION.egg/trac/templates, .../trac/ticket/templates, .../trac/wiki/templates, ++    ` ). The [\#ProjectList](TracInterfaceCustomization#ProjectList) template file is called `     index.html    ` , while the template responsible for main layout is called `     theme.html    ` . Page assets such as images and CSS style sheets are located in the egg\'s `     trac/htdocs    ` directory.
+With that word of caution, any Trac template may be copied and customized. The default Trac templates are located inside the installed Trac egg ( `     /usr/lib/pythonVERSION/site-packages/Trac-VERSION.egg/trac/templates, .../trac/ticket/templates, .../trac/wiki/templates, ++    ` ). The [\#ProjectList]{} template file is called `     index.html    ` , while the template responsible for main layout is called `     theme.html    ` . Page assets such as images and CSS style sheets are located in the egg's `     trac/htdocs    ` directory.
 
 However, do not edit templates or site resources inside the Trac egg - installing Trac again can completely delete your modifications. Instead use one of two alternatives:
 

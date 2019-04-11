@@ -13,7 +13,7 @@ NB: Eclipse requires Java SE!
 
 <!-- -->
 
--   This section will explain how to set up SasView in Eclipse because it\'s the most commonly used open-source IDE. Get a copy and install it on your computer. [​http://www.eclipse.org/downloads/](http://www.eclipse.org/downloads/)
+-   This section will explain how to set up SasView in Eclipse because it's the most commonly used open-source IDE. Get a copy and install it on your computer. [​http://www.eclipse.org/downloads/](http://www.eclipse.org/downloads/)
 
 <!-- -->
 
@@ -29,7 +29,7 @@ NB: Eclipse requires Java SE!
 
 <!-- -->
 
--   Setup a new project. *File ‣ New ‣ PyDev Project* . Name it something sensible like [SasView?](SasView) Project. Leave all options as default but make sure the option \"Create \'src\' folder and add it to the PYTHONPATH\" is selected.
+-   Setup a new project. *File ‣ New ‣ PyDev Project* . Name it something sensible like [SasView?](SasView) Project. Leave all options as default but make sure the option "Create 'src' folder and add it to the PYTHONPATH" is selected.
 
 <!-- -->
 

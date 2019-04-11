@@ -20,10 +20,10 @@ Before following the conversion instructions below, it is worth reading the docu
 
 If you have not already done so, download the sasmodels package from the repo at [​https://github.com/SasView/sasmodels](https://github.com/SasView/sasmodels) .
 
-In the sasmodels/models directory, copy the appropriate files (using the examples above as templates) to mymodel.py (and mymodel.c, etc) as required, where \"mymodel\" is the NEW name for the model you are converting/creating. The OLD model files can be found in sasview/src/sas/models/ directory. *Please follow these new naming rules:*
+In the sasmodels/models directory, copy the appropriate files (using the examples above as templates) to mymodel.py (and mymodel.c, etc) as required, where "mymodel" is the NEW name for the model you are converting/creating. The OLD model files can be found in sasview/src/sas/models/ directory. *Please follow these new naming rules:*
 
 -   No capitalization and thus no CamelCase. If necessary use underscore to separate (i.e. barbell not BarBell or broad\_peak not BroadPeak)
--   Remove "model" from the name (i.e. barbell not BarBellModel)
+-   Remove “model” from the name (i.e. barbell not BarBellModel)
 
 **EDIT NEW MODEL FILES**
 
@@ -39,39 +39,39 @@ The model interface definition is in the .py file. This file contains:
     -   figure captions should be indented relative to the ..image:: tag. This allows us to, for example, change the font of the caption through CSS.
     -   remove the figure number since this will be generated automatically.
     -   make sure all references to model parameters are appropriately renamed, and that the relationship between equation variables and model parameters are obvious.
--   **name = \"mymodel\".** This is the name of the model that is shown to the user. Use the name of the file as described above in 1. There will be less confusion if the model name matches the file name, but they could be different.
--   **title = \"short description\".** This is a new string to be used for a tooltip, for example. It can probably be pulled directly from the model\_functions.rst file.
--   **description = \"\"\"doc string\"\"\".** Cut and paste the self.description string from the (old) SasView model header in [​src/sas/models/include](https://github.com/SasView/sasview/tree/master/src/sas/models/include) . This gives a brief description of the equation and the parameters without the need to read the entire model documentation. *Make sure the parameter names match the current model definition.*
+-   **name = "mymodel".** This is the name of the model that is shown to the user. Use the name of the file as described above in 1. There will be less confusion if the model name matches the file name, but they could be different.
+-   **title = "short description".** This is a new string to be used for a tooltip, for example. It can probably be pulled directly from the model\_functions.rst file.
+-   **description = """doc string""".** Cut and paste the self.description string from the (old) SasView model header in [​src/sas/models/include](https://github.com/SasView/sasview/tree/master/src/sas/models/include) . This gives a brief description of the equation and the parameters without the need to read the entire model documentation. *Make sure the parameter names match the current model definition.*
 -   **PARAMETERS**
-    -   **parameters = \[\[\"name\", \"units\", default, \[min,max\], \"type\", \"tooltip\"\],...\].** This is where the parameters get defined. The syntax should be obvious from the default. Copy the parameters from the model header file [​src/sas/models/include](https://github.com/SasView/sasview/tree/master/src/sas/models/include) .
+    -   **parameters = \[\["name", "units", default, \[min,max\], "type", "tooltip"\],…\].** This is where the parameters get defined. The syntax should be obvious from the default. Copy the parameters from the model header file [​src/sas/models/include](https://github.com/SasView/sasview/tree/master/src/sas/models/include) .
     -   *the order of the parameters in the definition will be the order of the parameters in the user interface and the order of the parameters in Iq(), Iqxy() and form\_volume().*
     -   VERY IMPORTANT: We are trying to make the model parameters more consistent between models. So sld\_solvent, for example, should have exactly the same name in every model.
-        -   ***NOTE: There is no need to specify \'scale\' or \'background\', these are implicit to all models.***
+        -   ***NOTE: There is no need to specify 'scale' or 'background', these are implicit to all models.***
         -   to see the list of parameters currently used across all models, use
 
                 python -m sasmodels.list_pars
 
     -   **the parameter default values are used to auto-generate a plot of the model function in the documentation** .
     -   lower and upper limits can be any number, or -inf or inf.
-        -   add limits where required the (old) sasview models don\'t usually define them.
+        -   add limits where required the (old) sasview models don't usually define them.
         -   the limits will show up as the default limits for the fit making it easy, for example, to force the radius to always be greater than zero.
-    -   **also note that as of Code Camp IV, sld\'s should be specified in units of 10 ^-6^ Ang ^-2^ *and not* simply Ang ^-2^** . This is because *sasmodels* now parses the parameter name looking for \"sld\" to decide if a parameter is an sld and automatically adjusts the volume normalisation factor accordingly!!!
-    -   \"type\" can take 3 values at this time: "", "volume", or "orientation".
-        -   \"volume\" parameters are passed to Iq(), Iqxy(), and form\_volume(), and have polydispersity loops generated automatically.
-        -   \"orientation\" parameters are only passed to Iqxy().
-    -   \"units\" is the string that is displayed to the user in the user interface. This is not latex markup. If you want the manual to show fancy markup, do the following:
+    -   **also note that as of Code Camp IV, sld's should be specified in units of 10 ^-6^ Ang ^-2^ *and not* simply Ang ^-2^** . This is because *sasmodels* now parses the parameter name looking for "sld" to decide if a parameter is an sld and automatically adjusts the volume normalisation factor accordingly!!!
+    -   "type" can take 3 values at this time: “”, “volume”, or “orientation”.
+        -   "volume" parameters are passed to Iq(), Iqxy(), and form\_volume(), and have polydispersity loops generated automatically.
+        -   "orientation" parameters are only passed to Iqxy().
+    -   "units" is the string that is displayed to the user in the user interface. This is not latex markup. If you want the manual to show fancy markup, do the following:
         -   check RST\_UNITS variable near the top of [​sasmodels/generate.py](https://github.com/SasView/sasmodels/tree/master/sasmodels/generate.py) for units with special markup
-        -   if you don\'t see the units you need there, make a new entry in the RST\_UNITS table
+        -   if you don't see the units you need there, make a new entry in the RST\_UNITS table
         -   use the macros defined in [​doc/rst\_prolog](https://github.com/SasView/sasmodels/tree/master/doc/rst_prolog) , or add your own if needed
-        -   if the markup is trivial, or if the it is really a one-off, then you can put the restructured text commands into RST\_UNITS directly (I\'m not sure if \$latex\$ works in this context)
-        -   if there is enough demand, we can set units to \"display string\|markup string\" and have the model loader/documentation generator select the correct version for whomever is asking
+        -   if the markup is trivial, or if the it is really a one-off, then you can put the restructured text commands into RST\_UNITS directly (I'm not sure if \$latex\$ works in this context)
+        -   if there is enough demand, we can set units to "display string|markup string" and have the model loader/documentation generator select the correct version for whomever is asking
 -   **THE COMPUTATION**
     -   Pure Python
         -   def Iq (this section does not exist for c models. It is replaced by the list of c files to call)
             -   Iq.vectorized = True or False. This is used to tag the definition as accepting a Q vector, or having to compute each Q individually.
                 -   use functions from numpy rather than math
-                -   don\'t use if statements. Instead do tricks like \"a = x\*(q\>0) + y\*(q⇐0)\" which sets a to x if q is positive or y if q is zero or negative
-                -   return np.NaN if the parameters are not valid (e.g., cap\_radius \< radius for barbell)
+                -   don't use if statements. Instead do tricks like "a = x\*(q&gt;0) + y\*(q⇐0)" which sets a to x if q is positive or y if q is zero or negative
+                -   return np.NaN if the parameters are not valid (e.g., cap\_radius &lt; radius for barbell)
         -   def Iqxy. If this model does not have an oriented form just set it equal to the square root of the sum of Iq(x) squared and Iq(y) squared.
         -   [​src/sas/models](https://github.com/SasView/sasview/tree/master/src/sas/models) contains the pure python models, mixed together with the python + C models.
     -   Python + C
@@ -84,13 +84,13 @@ The model interface definition is in the .py file. This file contains:
                     source = ["lib/J1.c", "lib/gauss76.c", "my_model.c"]
 
         -   the c file must contain the form\_volume, Iq, Iqxy methods. These and any other functions defined (e.g. the \_cyl() helper function) must be defined as doubles in the first lines of the file.
-        -   return NAN if the parameters are not valid (e.g., cap\_radius \< radius for barbell)
+        -   return NAN if the parameters are not valid (e.g., cap\_radius &lt; radius for barbell)
 
     -   *NOTE: for certain models, such as those that can be multiplied by a structure factor, the ER attribute should be set to the Equivalent Radius (of a sphere).*
-    -   *NOTE: for certain models, namely core-shell type models, the VR attribute returns the volume ratio for the core-shell - no they don\'t - but is irrelevant as for 4.0 we are going to remove the feature that causes volume and radius parameters to disappear.*
+    -   *NOTE: for certain models, namely core-shell type models, the VR attribute returns the volume ratio for the core-shell - no they don't - but is irrelevant as for 4.0 we are going to remove the feature that causes volume and radius parameters to disappear.*
     -   **volume normalization is now provided by the caller, so individual forms no longer need to be normalized by volume.** This generally means you can remove the volume calculation from the Iq/Iqxy functions and move it to the form\_volume function instead.
 -   **demo** is a dictionary containing the value of each parameter as given in the rst documentation. Make sure to enter the appropriate values from that documentation. This will then be used to generate the example curve in said documentation.
-    -   include polydispersity parameters (e.g., radius\_pd=0.2, radius\_pd\_n=9) so that you can compare the polydispersity calculations against those from sasview; use -mono on the compare.sh command line to see the direct calculation without polydispersity. For speed you can use small numbers for \_pd\_n. If you don\'t want polydispersity on a parameter by default in the demo, leave a reasonable value for \_pd, but set \_pd\_n to 0.
+    -   include polydispersity parameters (e.g., radius\_pd=0.2, radius\_pd\_n=9) so that you can compare the polydispersity calculations against those from sasview; use -mono on the compare.sh command line to see the direct calculation without polydispersity. For speed you can use small numbers for \_pd\_n. If you don't want polydispersity on a parameter by default in the demo, leave a reasonable value for \_pd, but set \_pd\_n to 0.
 -   **TRANSITION CHECKS**
     -   **oldname** is the name for this model used in SasView. Make sure to put the correct original name. This is required for the transition to allow compatibility and to test that the models are equivalent.
     -   **oldpars** is the name of the parameters as used in SasView. For each parameter give the name of the parameter as used in the original SasView code version of this model. Again this is required for the transition.
@@ -98,11 +98,11 @@ The model interface definition is in the .py file. This file contains:
     -   THESE ARE VERY IMPORTANT. Include at least one test for each model and PLEASE make sure that the answer value is correct (i.e. not a random number).
     -   Existing tests can be found by hunting through the existing test files in the sasview code : [​test/sasmodels/test](https://github.com/SasView/sasview/tree/master/test/sasmodels/test)
     -   **test** is a list of lists. Each list is one test and contains, in order:
-        -   a dictionary of parameter values. This can be {} using the default parameters, or filled with some parameters that will be different from the default ({'radius':10.0, 'sld':4}). Unlisted parameters will be given the default values.
+        -   a dictionary of parameter values. This can be {} using the default parameters, or filled with some parameters that will be different from the default ({‘radius’:10.0, ‘sld’:4}). Unlisted parameters will be given the default values.
         -   the input q value or tuple of qx, qy values.
         -   the output Iq or Iqxy expected of the model for the parameters and q value given.
         -   inputs and outputs can also be lists if you have several values to test for the same model parameters.
-    -   for ER and VR, give the inputs as \'ER\' and \'VR\' respectively.
+    -   for ER and VR, give the inputs as 'ER' and 'VR' respectively.
     -   to summarize:
 
                 tests = [
@@ -151,15 +151,15 @@ If the model has 2D orientational calculation, then you should additionally test
 
 **Brief help for the comparison script can be obtained by just running ./compare.sh**
 
-**If you are on Windows, just cd into the /sasmodel folder and omit the \'./\'**
+**If you are on Windows, just cd into the /sasmodel folder and omit the './'**
 
 If you have the error
 
-> ValueError: Model does not contain parameter ...
+> ValueError: Model does not contain parameter …
 
 then a parameter in sasmodels is not a parameter in sasview. Scale and background are the usual culprits, though polydispersity parameters can also be a problem, or where a converted model has parameters not present in the original SasView model. You will need to update the *namelist=* section of *sasmodels.convert.revert\_pars* and/or *sasmodels.convert.constrain\_new\_to\_old* to handle the differences.
 
-Run a number of random parameter sets through your model to make sure that your default values aren\'t special:
+Run a number of random parameter sets through your model to make sure that your default values aren't special:
 
     ./multi_compare.sh modelname 200 1d100 0 double > modelname-1d.csv
 
@@ -193,7 +193,7 @@ Run the lint check with:
 
     python -m pylint --rcfile=extra/pylint.rc sasmodels/models/modelname.py
 
-We are not aiming for zero lint just yet, only keeping it to a minimum. For now, don\'t worry too much about invalid-name. If you really want a variable name Rg for example because Rg is the right name for the model parameter then ignore the lint errors. Also, ignore missing-docstring for standard model functions Iq, Iqxy, etc.
+We are not aiming for zero lint just yet, only keeping it to a minimum. For now, don't worry too much about invalid-name. If you really want a variable name Rg for example because Rg is the right name for the model parameter then ignore the lint errors. Also, ignore missing-docstring for standard model functions Iq, Iqxy, etc.
 
 We will have delinting sessions at the code camp, where we can decide on standards for model files, parameter names, etc.
 
@@ -212,7 +212,7 @@ For now, you can tell pylint to ignore things. For example, to align you paramet
         ]
     # pylint: enable=bad-whitespace,line-too-long
 
-Don\'t put in too many pylint statements, though, since they make the code ugly.
+Don't put in too many pylint statements, though, since they make the code ugly.
 
 **CHECK THE DOCS**
 
@@ -226,13 +226,13 @@ To build the docs you will need:
 
 Make sure C:\\Program Files (x86)\\!GnuWin32\\bin and C:\\Python27 are on your path.
 
-Build the docs by changing path to /sasmodels/doc and typing \"make html\".
+Build the docs by changing path to /sasmodels/doc and typing "make html".
 
 *NOTE: The build also copies the images to be included in the documentation from drive:\\some\_folder\\sasmodels\\sasmodels\\models\\img to drive:\\some\_folder\\sasmodels\\doc\\model\\img. The script should create the destination folder, but if it cannot the docs build will fail. If this happens, just create the destination folder manually and then try the make again.*
 
 Navigate to path/to/sasmodels/doc/\_build/html in your file browser and open index.html.
 
-*NOTE: You will need to use firefox, chrome or safari since internet explorer doesn\'t seem to support mathjax from a local file.*
+*NOTE: You will need to use firefox, chrome or safari since internet explorer doesn't seem to support mathjax from a local file.*
 
 **FINALLY**
 
@@ -240,7 +240,7 @@ Once compare and the unit test(s) pass properly and everything is done, commit y
 
 Also complete the documentation check table [Checks](Documentation) .
 
-**OPENCL ISSUES** If the compare.sh modelname -1d test only generates one plot instead of three, or the compare.sh modelname -2d test complains that there is \"No module named pyopencl\", then you may not have OpenCL installed or set-up correctly. There are two parts to satisfying this:
+**OPENCL ISSUES** If the compare.sh modelname -1d test only generates one plot instead of three, or the compare.sh modelname -2d test complains that there is "No module named pyopencl", then you may not have OpenCL installed or set-up correctly. There are two parts to satisfying this:
 
 1.  Make sure you have an OpenCL driver installed that is compatible with your graphics card:
     -   GeForce (Nvidia): [​http://www.nvidia.com/Download/index.aspx?lang=en-us](http://www.nvidia.com/Download/index.aspx?lang=en-us)
@@ -251,7 +251,7 @@ Also complete the documentation check table [Checks](Documentation) .
 
 1.  Make sure you have pyopencl installed:
     -   Windows binaries are available at [​http://www.lfd.uci.edu/\~gohlke/pythonlibs/\#pyopencl](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyopencl)
-    -   Note: the link above distributes packages as \'wheels\' (.whl).
+    -   Note: the link above distributes packages as 'wheels' (.whl).
     -   To install a wheel (this example being for a 32-bit Python 2.7 installation with no additional packages), cd to the download folder and then:
 
             python -m pip install pyopencl-2015.1-cp27-none-win32.whl

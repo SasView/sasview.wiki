@@ -15,9 +15,9 @@ Fine grained permissions
 
 Before Trac 0.11, it was only possible to define fine-grained permissions checks on the repository browser sub-system.
 
-Since 0.11, there\'s a general mechanism in place that allows custom **permission policy plugins** to grant or deny any action on any kind of Trac resources, even at the level of specific versions of such resources.
+Since 0.11, there's a general mechanism in place that allows custom **permission policy plugins** to grant or deny any action on any kind of Trac resources, even at the level of specific versions of such resources.
 
-Note that for Trac 0.12, `     authz_policy    ` has been integrated as an optional module (in `     tracopt.perm.authz_policy.*    ` ), so it\'s installed by default and can simply be activated via the *Plugins* panel in the Trac administration module.
+Note that for Trac 0.12, `     authz_policy    ` has been integrated as an optional module (in `     tracopt.perm.authz_policy.*    ` ), so it's installed by default and can simply be activated via the *Plugins* panel in the Trac administration module.
 
 Permission Policies
 -------------------
@@ -29,11 +29,11 @@ Which policies are currently active is determined by a configuration setting in 
     [trac]
     permission_policies = AuthzSourcePolicy, DefaultPermissionPolicy, LegacyAttachmentPolicy
 
-This lists the [\#AuthzSourcePolicy](TracFineGrainedPermissions#AuthzSourcePolicy) described below as the first policy, followed by the DefaultPermissionPolicy which checks for the traditional coarse grained style permissions described in [TracPermissions](TracPermissions) , and the LegacyAttachmentPolicy which knows how to use the coarse grained permissions for checking the permissions available on attachments.
+This lists the [\#AuthzSourcePolicy]{} described below as the first policy, followed by the DefaultPermissionPolicy which checks for the traditional coarse grained style permissions described in [TracPermissions](TracPermissions) , and the LegacyAttachmentPolicy which knows how to use the coarse grained permissions for checking the permissions available on attachments.
 
-Among the possible optional choices, there is [\#AuthzPolicy](TracFineGrainedPermissions#AuthzPolicy) , a very generic permission policy, based on an Authz-style system. See [​authz\_policy.py](http://trac.edgewall.org/intertrac/source%3Abranches/0.12-stable/tracopt/perm/authz_policy.py "source:branches/0.12-stable/tracopt/perm/authz_policy.py in Trac project trac") for details.
+Among the possible optional choices, there is [\#AuthzPolicy]{} , a very generic permission policy, based on an Authz-style system. See [​authz\_policy.py](http://trac.edgewall.org/intertrac/source%3Abranches/0.12-stable/tracopt/perm/authz_policy.py "source:branches/0.12-stable/tracopt/perm/authz_policy.py in Trac project trac") for details.
 
-Another popular permission policy [\#AuthzSourcePolicy](TracFineGrainedPermissions#AuthzSourcePolicy) , re-implements the pre-0.12 support for checking fine-grained permissions limited to Subversion repositories in terms of the new system.
+Another popular permission policy [\#AuthzSourcePolicy]{} , re-implements the pre-0.12 support for checking fine-grained permissions limited to Subversion repositories in terms of the new system.
 
 See also [​sample-plugins/permissions](http://trac.edgewall.org/intertrac/source%3Abranches/0.12-stable/sample-plugins/permissions "source:branches/0.12-stable/sample-plugins/permissions in Trac project trac") for more examples.
 
@@ -45,7 +45,7 @@ Configuration
 -   Copy authz\_policy.py into your plugins directory (only for Trac 0.11).
 -   Put a [​authzpolicy.conf](http://swapoff.org/files/authzpolicy.conf) file somewhere, preferably on a secured location on the server, not readable for others than the webuser. If the file contains non-ASCII characters, the UTF-8 encoding should be used.
 -   Update your `      trac.ini     ` :
-    1.  modify the [permission\_policies](http://trac.sasview.org/wiki/TracIni#trac-section) entry in the `        [trac]       ` section
+    1.  modify the [permission\_policies](TracIni#trac-section) entry in the `        [trac]       ` section
 
             [trac]
             ...
@@ -109,11 +109,10 @@ The `     authzpolicy.conf    ` file is a `     .ini    ` style configuration fi
     -   If a key (username) is prefixed with a `        @       ` , it is treated as a group.
     -   If a value (permission) is prefixed with a `        !       ` , the permission is denied rather than granted.
 
-> The username will match any of \'anonymous\', \'authenticated\', \<username\> or \'\*\', using normal Trac permission rules.
->
-> |                                                                                                                                                                                                                                                                                                 |
-> |-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-> | **Note:** Other groups which are created by user (e.g. by \'adding subjects to groups\' on web interface page *Admin / Permissions* ) cannot be used. See [​\#5648](http://trac.edgewall.org/intertrac/ticket%3A5648 "ticket:5648 in Trac project trac") for details about this missing feature |
+> The username will match any of 'anonymous', 'authenticated', &lt;username&gt; or '\*', using normal Trac permission rules.
+> |                                                                                                                                                                                                                                                                                               |
+> |-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+> | **Note:** Other groups which are created by user (e.g. by 'adding subjects to groups' on web interface page *Admin / Permissions* ) cannot be used. See [​\#5648](http://trac.edgewall.org/intertrac/ticket%3A5648 "ticket:5648 in Trac project trac") for details about this missing feature |
 >
 For example, if the `     authz_file    ` contains:
 
@@ -218,7 +217,7 @@ Permission groups are not supported either. You cannot do the following:
 
 At the time of this writing, the old fine grained permissions system from Trac 0.11 and before used for restricting access to the repository has been converted to a permission policy component, but from the user point of view, this makes little if no difference.
 
-That kind of fine-grained permission control needs a definition file, which is the one used by Subversion\'s mod\_authz\_svn. More information about this file format and about its usage in Subversion is available in the [​Path-Based Authorization](http://svnbook.red-bean.com/en/1.5/svn.serverconfig.pathbasedauthz.html) section in the Server Configuration chapter of the svn book.
+That kind of fine-grained permission control needs a definition file, which is the one used by Subversion's mod\_authz\_svn. More information about this file format and about its usage in Subversion is available in the [​Path-Based Authorization](http://svnbook.red-bean.com/en/1.5/svn.serverconfig.pathbasedauthz.html) section in the Server Configuration chapter of the svn book.
 
 Example:
 

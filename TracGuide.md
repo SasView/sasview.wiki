@@ -33,7 +33,7 @@ Table of Contents
 Introduction
 ------------
 
-Trac is an enhanced wiki and issue tracking system for software development projects. Trac uses a minimalistic approach to web-based software project management. It strives to help developers write great software while staying out of the way. Trac should impose as little as possible on a team\'s established development process and policies.
+Trac is an enhanced wiki and issue tracking system for software development projects. Trac uses a minimalistic approach to web-based software project management. It strives to help developers write great software while staying out of the way. Trac should impose as little as possible on a team's established development process and policies.
 
 It provides an interface to Subversion (and other version control systems), an integrated Wiki and convenient reporting facilities.
 
@@ -43,53 +43,53 @@ User Guide
 ----------
 
 -   Using the Wiki subsystem
-    -   [TracWiki](TracWiki) --- How to use the built-in Wiki.
-    -   [WikiFormatting](WikiFormatting) --- Reference to the wiki syntax used throughout.
+    -   [TracWiki](TracWiki) — How to use the built-in Wiki.
+    -   [WikiFormatting](WikiFormatting) — Reference to the wiki syntax used throughout.
 -   Using the Version Control subsystem
-    -   [TracBrowser](TracBrowser) --- Browsing source code with Trac.
-    -   [TracChangeset](TracChangeset) --- Viewing changes to source code.
-    -   [TracRevisionLog](TracRevisionLog) --- Viewing change history.
+    -   [TracBrowser](TracBrowser) — Browsing source code with Trac.
+    -   [TracChangeset](TracChangeset) — Viewing changes to source code.
+    -   [TracRevisionLog](TracRevisionLog) — Viewing change history.
 -   Using the Ticket subsystem
-    -   [TracTickets](TracTickets) --- Using the issue tracker.
-    -   [TracRoadmap](TracRoadmap) --- The roadmap helps tracking project progress.
-    -   [TracReports](TracReports) --- Writing and using reports.
-    -   [TracQuery](TracQuery) --- Executing custom ticket queries.
+    -   [TracTickets](TracTickets) — Using the issue tracker.
+    -   [TracRoadmap](TracRoadmap) — The roadmap helps tracking project progress.
+    -   [TracReports](TracReports) — Writing and using reports.
+    -   [TracQuery](TracQuery) — Executing custom ticket queries.
     -   [TracBatchModify](TracBatchModify) - Modifying a batch of tickets in one request.
 -   Other modules and general topics
-    -   [TracSearch](TracSearch) --- Full text search in all content.
-    -   [TracTimeline](TracTimeline) --- The timeline provides a historic perspective on a project.
-    -   [TracRss](TracRss) --- RSS content syndication in Trac.
-    -   [TracAccessibility](TracAccessibility) --- Accessibility keys support
+    -   [TracSearch](TracSearch) — Full text search in all content.
+    -   [TracTimeline](TracTimeline) — The timeline provides a historic perspective on a project.
+    -   [TracRss](TracRss) — RSS content syndication in Trac.
+    -   [TracAccessibility](TracAccessibility) — Accessibility keys support
 
 Administrator Guide
 -------------------
 
 -   Installation and upgrade
-    -   [TracInstall](TracInstall) --- How to install and run Trac.
-    -   [TracUpgrade](TracUpgrade) --- How to upgrade existing installations.
-    -   [TracImport](TracImport) --- Importing tickets from other bug databases.
-    -   [TracPlugins](TracPlugins) --- Installing and managing Trac extensions.
+    -   [TracInstall](TracInstall) — How to install and run Trac.
+    -   [TracUpgrade](TracUpgrade) — How to upgrade existing installations.
+    -   [TracImport](TracImport) — Importing tickets from other bug databases.
+    -   [TracPlugins](TracPlugins) — Installing and managing Trac extensions.
 -   Configuration and customization
-    -   [TracIni](TracIni) --- Trac configuration file reference.
-    -   [TracPermissions](TracPermissions) --- Access control and permissions.
-    -   [TracNavigation](TracNavigation) --- Customize main navigation menus.
-    -   [TracInterfaceCustomization](TracInterfaceCustomization) --- Customizing the Trac interface.
-    -   [TracLogging](TracLogging) --- The Trac logging facility.
+    -   [TracIni](TracIni) — Trac configuration file reference.
+    -   [TracPermissions](TracPermissions) — Access control and permissions.
+    -   [TracNavigation](TracNavigation) — Customize main navigation menus.
+    -   [TracInterfaceCustomization](TracInterfaceCustomization) — Customizing the Trac interface.
+    -   [TracLogging](TracLogging) — The Trac logging facility.
 -   Administering the Version Control subsystem
-    -   [TracRepositoryAdmin](TracRepositoryAdmin) --- Management of Source Code Repositories.
+    -   [TracRepositoryAdmin](TracRepositoryAdmin) — Management of Source Code Repositories.
 -   Administering the Ticket subsystem
-    -   [TracTicketsCustomFields](TracTicketsCustomFields) --- Expanding tickets with customized fields.
-    -   [TracNotification](TracNotification) --- Email notification.
-    -   [TracWorkflow](TracWorkflow) --- Configurable Ticket Workflow.
+    -   [TracTicketsCustomFields](TracTicketsCustomFields) — Expanding tickets with customized fields.
+    -   [TracNotification](TracNotification) — Email notification.
+    -   [TracWorkflow](TracWorkflow) — Configurable Ticket Workflow.
 -   Reference
-    -   [TracEnvironment](TracEnvironment) --- All you need to know about Trac environments
-    -   [TracAdmin](TracAdmin) --- Administering a Trac project via the command-line.
+    -   [TracEnvironment](TracEnvironment) — All you need to know about Trac environments
+    -   [TracAdmin](TracAdmin) — Administering a Trac project via the command-line.
 
 Support and Other Sources of Information
 ----------------------------------------
 
--   [​Trac FAQ](http://trac.edgewall.org/intertrac/TracFaq "TracFaq in Trac project trac") --- A collection of Frequently Asked Questions (on the project website).
--   [​TracDev](http://trac.edgewall.org/intertrac/TracDev "TracDev in Trac project trac") and [​API docs](http://trac.edgewall.org/intertrac/TracDev/ApiDocs "TracDev/ApiDocs in Trac project trac") --- Trac Developer documentation
--   [TracSupport](TracSupport) --- How to get more information
+-   [​Trac FAQ](http://trac.edgewall.org/intertrac/TracFaq "TracFaq in Trac project trac") — A collection of Frequently Asked Questions (on the project website).
+-   [​TracDev](http://trac.edgewall.org/intertrac/TracDev "TracDev in Trac project trac") and [​API docs](http://trac.edgewall.org/intertrac/TracDev/ApiDocs "TracDev/ApiDocs in Trac project trac") — Trac Developer documentation
+-   [TracSupport](TracSupport) — How to get more information
 
 If you are looking for a good place to ask a question about Trac, look no further than the [​MailingList](http://trac.edgewall.org/wiki/MailingList) . It provides a friendly environment to discuss openly among Trac users and developers.

@@ -15,7 +15,7 @@ Trac with FastCGI
 
 Note that unlike mod\_python, FastCGI supports [​Apache SuEXEC](http://httpd.apache.org/docs/suexec.html) , i.e. run with different permissions than web server running with ( `     mod_wsgi    ` supports the `     WSGIDaemonProcess    ` with user / group parameters to achieve the same effect).
 
-**Note for Windows:** Trac\'s FastCGI does not run under Windows, as Windows does not implement `     Socket.fromfd    ` , which is used by `     _fcgi.py    ` . If you want to connect to IIS, you may want to try [​AJP](http://trac.edgewall.org/intertrac/TracOnWindowsIisAjp "TracOnWindowsIisAjp in Trac project trac") / [​ISAPI](http://trac.edgewall.org/intertrac/TracOnWindowsIisAjp "TracOnWindowsIisAjp in Trac project trac") .
+**Note for Windows:** Trac's FastCGI does not run under Windows, as Windows does not implement `     Socket.fromfd    ` , which is used by `     _fcgi.py    ` . If you want to connect to IIS, you may want to try [​AJP](http://trac.edgewall.org/intertrac/TracOnWindowsIisAjp "TracOnWindowsIisAjp in Trac project trac") / [​ISAPI](http://trac.edgewall.org/intertrac/TracOnWindowsIisAjp "TracOnWindowsIisAjp in Trac project trac") .
 
 Overview
 
@@ -33,7 +33,7 @@ Simple Apache configuration
 
 There are two FastCGI modules commonly available for Apache: `     mod_fastcgi    ` and `     mod_fcgid    ` (preferred). The latter is more up-to-date.
 
-The following sections focus on the FCGI specific setup, see also [TracModWSGI](TracModWSGI#ConfiguringAuthentication) for configuring the authentication in Apache.
+The following sections focus on the FCGI specific setup, see also [TracModWSGI]{} for configuring the authentication in Apache.
 
 Regardless of which cgi module is used, be sure the web server has executable permissions on the cgi-bin folder. While FastCGI will throw specific permissions errors, mod\_fcgid will throw an ambiguous error if this has not been done. (Connection reset by peer: mod\_fcgid: error reading data from FastCGI server)
 
@@ -74,7 +74,7 @@ To set up Trac environment for `     mod_fcgid    ` it is necessary to use `    
 
 ### alternative environment setup
 
-A better method to specify path to Trac environment is to embed the path into `     trac.fcgi    ` script itself. That doesn\'t require configuration of server environment variables, works for both [FastCgi?](FastCgi) modules (and for [​lighttpd](http://www.lighttpd.net/) and CGI as well):
+A better method to specify path to Trac environment is to embed the path into `     trac.fcgi    ` script itself. That doesn't require configuration of server environment variables, works for both [FastCgi?](FastCgi) modules (and for [​lighttpd](http://www.lighttpd.net/) and CGI as well):
 
     import os
     os.environ['TRAC_ENV'] = "/path/to/projectenv"
@@ -93,7 +93,7 @@ See [​this fcgid example config](https://coderanger.net/~coderanger/httpd/fcgi
 Simple Cherokee Configuration
 -----------------------------
 
-The configuration on Cherokee\'s side is quite simple. You will only need to know that you can spawn Trac as an SCGI process. You can either start it manually, or better yet, automatically by letting Cherokee spawn the server whenever it is down. First set up an information source in cherokee-admin with a local interpreter.
+The configuration on Cherokee's side is quite simple. You will only need to know that you can spawn Trac as an SCGI process. You can either start it manually, or better yet, automatically by letting Cherokee spawn the server whenever it is down. First set up an information source in cherokee-admin with a local interpreter.
 
     Host:
     localhost:4433
@@ -136,7 +136,7 @@ For using `     trac.fcgi    ` (prior to 0.11) / fcgi\_frontend.py (0.11) with l
 
 Note that you will need to add a new entry to `     fastcgi.server    ` for each separate Trac instance that you wish to run. Alternatively, you may use the `     TRAC_ENV_PARENT_DIR    ` variable instead of `     TRAC_ENV    ` as described above, and you may set one of the two in `     trac.fcgi    ` instead of in `     lighttpd.conf    ` using `     bin-environment    ` (as in the section above on Apache configuration).
 
-Note that lighttpd has a bug related to \'SCRIPT\_NAME\' and \'PATH\_INFO\' when the uri of fastcgi.server is \'/\' instead of \'/trac\' in this example (see [​\#2418](http://trac.edgewall.org/intertrac/%232418 "#2418 in Trac project trac") ). This is fixed in lighttpd 1.5, and under lighttpd 1.4.23 or later the workaround is to add `     "fix-root-scriptname" => "enable"    ` as a parameter of fastcgi.server.
+Note that lighttpd has a bug related to 'SCRIPT\_NAME' and 'PATH\_INFO' when the uri of fastcgi.server is '/' instead of '/trac' in this example (see [​\#2418](http://trac.edgewall.org/intertrac/%232418 "#2418 in Trac project trac") ). This is fixed in lighttpd 1.5, and under lighttpd 1.4.23 or later the workaround is to add `     "fix-root-scriptname" => "enable"    ` as a parameter of fastcgi.server.
 
 For using two projects with lighttpd add the following to your `     lighttpd.conf    ` :
 
@@ -162,9 +162,9 @@ For using two projects with lighttpd add the following to your `     lighttpd.co
 
 Note that field values are different. If you prefer setting the environment variables in the `     .fcgi    ` scripts, then copy/rename `     trac.fcgi    ` , e.g., to `     first.fcgi    ` and `     second.fcgi    ` , and reference them in the above settings. Note that the above will result in different processes in any event, even if both are running from the same `     trac.fcgi    ` script.
 
-**Note** It\'s very important the order on which server.modules are loaded, if mod\_auth is not loaded **BEFORE** mod\_fastcgi, then the server will fail to authenticate the user.
+**Note** It's very important the order on which server.modules are loaded, if mod\_auth is not loaded **BEFORE** mod\_fastcgi, then the server will fail to authenticate the user.
 
-For authentication you should enable mod\_auth in lighttpd.conf \'server.modules\', select auth.backend and auth rules:
+For authentication you should enable mod\_auth in lighttpd.conf 'server.modules', select auth.backend and auth rules:
 
     server.modules              = (
     ...
@@ -200,9 +200,9 @@ For authentication you should enable mod\_auth in lighttpd.conf \'server.modules
                     )
                    )
 
-Note that lighttpd (I use version 1.4.3) stopped if password file doesn\'t exist.
+Note that lighttpd (I use version 1.4.3) stopped if password file doesn't exist.
 
-Note that lighttpd doesn\'t support \'valid-user\' in versions prior to 1.3.16.
+Note that lighttpd doesn't support 'valid-user' in versions prior to 1.3.16.
 
 Conditional configuration is also useful for mapping static resources, i.e. serving out images and CSS directly instead of through FastCGI:
 
@@ -228,7 +228,7 @@ Conditional configuration is also useful for mapping static resources, i.e. serv
                      )
     }
 
-The technique can be easily adapted for use with multiple projects by creating aliases for each of them, and wrapping the fastcgi.server declarations inside conditional configuration blocks. Also there is another way to handle multiple projects and it\'s to use TRAC\_ENV\_PARENT\_DIR instead of TRAC\_ENV and use global auth, let\'s see an example:
+The technique can be easily adapted for use with multiple projects by creating aliases for each of them, and wrapping the fastcgi.server declarations inside conditional configuration blocks. Also there is another way to handle multiple projects and it's to use TRAC\_ENV\_PARENT\_DIR instead of TRAC\_ENV and use global auth, let's see an example:
 
     #  This is for handling multiple projects
       alias.url       = ( "/trac/" => "/path/to/trac/htdocs/" )
@@ -273,13 +273,13 @@ Changing date/time format also supported by lighttpd over environment variable L
 
 For details about languages specification see [​TracFaq](http://trac.edgewall.org/intertrac/TracFaq "TracFaq in Trac project trac") question 2.13.
 
-Other important information like the [mapping static resources advices](TracInstall#MappingStaticResources) are useful for non-fastcgi specific installation aspects. \]
+Other important information like the [mapping static resources advices]{} are useful for non-fastcgi specific installation aspects. \]
 
 Relaunch lighttpd, and browse to `     http://yourhost.example.org/trac    ` to access Trac.
 
 Note about running lighttpd with reduced permissions:
 
-If nothing else helps and trac.fcgi doesn\'t start with lighttpd settings `     server.username = "www-data"    ` , `     server.groupname = "www-data"    ` , then in the `     bin-environment    ` section set `     PYTHON_EGG_CACHE    ` to the home directory of `     www-data    ` or some other directory accessible to this account for writing.
+If nothing else helps and trac.fcgi doesn't start with lighttpd settings `     server.username = "www-data"    ` , `     server.groupname = "www-data"    ` , then in the `     bin-environment    ` section set `     PYTHON_EGG_CACHE    ` to the home directory of `     www-data    ` or some other directory accessible to this account for writing.
 
 Simple LiteSpeed Configuration
 ------------------------------
@@ -288,7 +288,7 @@ The FastCGI front-end was developed primarily for use with alternative webserver
 
 LiteSpeed web server is an event-driven asynchronous Apache replacement designed from the ground-up to be secure, scalable, and operate with minimal resources. LiteSpeed can operate directly from an Apache config file and is targeted for business-critical environments.
 
-1.  Please make sure you have first have a working install of a Trac project. Test install with "tracd" first.
+1.  Please make sure you have first have a working install of a Trac project. Test install with “tracd” first.
 
 <!-- -->
 
@@ -298,7 +298,7 @@ LiteSpeed web server is an event-driven asynchronous Apache replacement designed
 
     http://yourdomain.com/trac/
 
-1.  Go "TracVhost → External Apps" tab and create a new "External Application".
+1.  Go “TracVhost → External Apps” tab and create a new “External Application”.
 
 <!-- -->
 
@@ -316,7 +316,7 @@ LiteSpeed web server is an event-driven asynchronous Apache replacement designed
     Back Log: 50
     Instances: 10
 
-1.  Optional. If you need to use htpasswd based authentication. Go to "TracVhost → Security" tab and create a new security "Realm".
+1.  Optional. If you need to use htpasswd based authentication. Go to “TracVhost → Security” tab and create a new security “Realm”.
 
 <!-- -->
 
@@ -324,9 +324,9 @@ LiteSpeed web server is an event-driven asynchronous Apache replacement designed
     Realm Name: MyTracUserDB               <--- any name you wish and referenced later
     User DB Location: /fullpathto/htpasswd <--- path to your htpasswd file
 
-If you don't have a htpasswd file or don't know how to create the entries within one, go to [​http://sherylcanter.com/encrypt.php](http://sherylcanter.com/encrypt.php) , to generate the user:password combos.
+If you don’t have a htpasswd file or don’t know how to create the entries within one, go to [​http://sherylcanter.com/encrypt.php](http://sherylcanter.com/encrypt.php) , to generate the user:password combos.
 
-1.  Go to "PythonVhost → Contexts" and create a new "FCGI Context".
+1.  Go to “PythonVhost → Contexts” and create a new “FCGI Context”.
 
 <!-- -->
 
@@ -343,7 +343,7 @@ If you don't have a htpasswd file or don't know how to create the entries within
     url = http://yourdomain.com/trac/      <--- link of project
     link = http://yourdomain.com/trac/     <--- link of graphic logo
 
-1.  Restart LiteSpeed, "lswsctrl restart", and access your new Trac project at:
+1.  Restart LiteSpeed, “lswsctrl restart”, and access your new Trac project at:
 
 <!-- -->
 
@@ -465,12 +465,12 @@ Nginx is able to communicate with FastCGI processes, but can not spawn them. So 
 
 The above assumes that:
 
--   There is a user named \'trac\' for running trac instances and keeping trac environments in its home directory.
+-   There is a user named 'trac' for running trac instances and keeping trac environments in its home directory.
 -   `      /home/trac/instance     ` contains a trac environment
 -   `      /home/trac/htpasswd     ` contains authentication information
 -   `      /home/trac/run     ` is owned by the same group the nginx runs under
     -   and if your system is Linux the `        /home/trac/run       ` has setgid bit set ( `        chmod g+s run       ` )
-    -   and patch from ticket \#T7239 is applied, or you\'ll have to fix the socket file permissions every time
+    -   and patch from ticket \#T7239 is applied, or you'll have to fix the socket file permissions every time
 
 Unfortunately nginx does not support variable expansion in fastcgi\_pass directive. Thus it is not possible to serve multiple trac instances from one server block.
 

@@ -25,7 +25,7 @@ Tasks - **ALL DONE**
 -   copy all model documentation to ReST files - **Steve King: DONE**
 -   copy all remaining documentation into ReST files (except for PDF tutorial for now which will need rewriting) - **Steve King (lead) and Paul Butler: DONE**
 -   convert eqations from images to TeX - Peter Parker to do first then **Paul Kienzle: DONE**
--   Split the models documentation --- wait to see how new model structure works. - **DONE**
+-   Split the models documentation — wait to see how new model structure works. - **DONE**
 -   Integrate into GUI - **Paul Kienzle Plus all developers: DONE**
 -   For models make example/test data/output self generate from the model itself. This will be a *forever* ongoing maintenance task. However the initial restructuring and implementation is - **DONE**
 

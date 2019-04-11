@@ -1,13 +1,13 @@
 KEMM37 Lab 1B - SANS Data Analysis using SasView
 ================================================
 
-| **Table of Contents**                                                           |
-|---------------------------------------------------------------------------------|
-| [5. Fitting SANS data](Tutorials_Swedness_Lab1C#section5)                       |
-| [5.1 Background Information](Tutorials_Swedness_Lab1C#section51)                |
-| [5.2 Calculating Scattering Length Density](Tutorials_Swedness_Lab1C#section52) |
-| [5.3 Fitting the data](Tutorials_Swedness_Lab1C#section53)                      |
-| [Resources](Tutorials_Swedness_Lab1C#resources)                                 |
+| **Table of Contents**                                                                                          |
+|----------------------------------------------------------------------------------------------------------------|
+| [5. Fitting SANS data](Tutorials_Swedness_Lab1C#5-Fitting-SANS-data)                                           |
+| [5.1 Background Information](Tutorials_Swedness_Lab1C#51-Background-Information)                               |
+| [5.2 Calculating Scattering Length Density](Tutorials_Swedness_Lab1C#52-Calculating-Scattering-Length-Density) |
+| [5.3 Fitting the data]{}                                                                                       |
+| [Resources](Tutorials_Swedness_Lab1C#Resources)                                                                |
 
 5. Fitting SANS data
 --------------------
@@ -29,9 +29,9 @@ Here we will examine the self-assembly of a [​surfactant](https://en.wikipedia
 | Sodium Dodecyl Sulfate                                                                                          | Choline Chloride                                                                                                        | Urea                                                                                                              |
 | [![](attachments/Tutorials_Swedness_Lab1C_kemm37_sds.png)](attachments/Tutorials_Swedness_Lab1C_kemm37_sds.png) | [![](attachments/Tutorials_Swedness_Lab1C_kemm37_choline.png)](attachments/Tutorials_Swedness_Lab1C_kemm37_choline.png) | [![](attachments/Tutorials_Swedness_Lab1C_kemm37_urea.png)](attachments/Tutorials_Swedness_Lab1C_kemm37_urea.png) |
 
-**TASK 11:** If you haven\'t already done so download the SANS data : [SwednessSasViewTutorialData.zip](attachments/Tutorials_Swedness_Lab1C_SwednessSasViewTutorialData.zip "Attachment 'SwednessSasViewTutorialData.zip' in Tutorials/Swedness/Lab1C") [​](attachments/Tutorials_Swedness_Lab1C_SwednessSasViewTutorialData.zip "Download") and unzip the file in a known location on your filesystem. Note where you have placed the data.
+**TASK 11:** If you haven't already done so download the SANS data : [SwednessSasViewTutorialData.zip](attachments/Tutorials_Swedness_Lab1C_SwednessSasViewTutorialData.zip "Attachment 'SwednessSasViewTutorialData.zip' in Tutorials/Swedness/Lab1C") [​](attachments/Tutorials_Swedness_Lab1C_SwednessSasViewTutorialData.zip "Download") and unzip the file in a known location on your filesystem. Note where you have placed the data.
 
-You should now have a folder called \"Subtracted\" containing a set of files named as follows:
+You should now have a folder called "Subtracted" containing a set of files named as follows:
 
 [![](attachments/Tutorials_Swedness_Lab1C_kemm37_datafileslist.png)](attachments/Tutorials_Swedness_Lab1C_kemm37_datafileslist.png)
 
@@ -50,7 +50,7 @@ The data are SANS curves collected on SANS2D at ISIS and D22 at ILL for samples 
 
 All the data files have been processed to 1D scattering curves with the solvent background subtracted to leave only the coherent scattering signal on absolute scale.
 
-Additionally there is a folder called \"Not subtracted\" containing the data for task 14.
+Additionally there is a folder called "Not subtracted" containing the data for task 14.
 
 ### 5.2 Calculating Scattering Length Density
 
@@ -95,12 +95,12 @@ Remember that in mixtures, we use the volume fraction of each component to calcu
 
 **TASK 19:** Fitting the lowest concentration data.
 
-Select the lowest concentration data only in the data explorer by ensuring only 0p2hSDS\_dChCldUrea\_sub.txt has a check mark next to it and click "Send to\" fitting.
+Select the lowest concentration data only in the data explorer by ensuring only 0p2hSDS\_dChCldUrea\_sub.txt has a check mark next to it and click “Send to" fitting.
 
 -   Select the model for the structure you predicted for this dataset.
     -   How does it compare to the data?
 -   Fill in parameters you know and adjust the others to see how close you get to the data.
--   Select parameters to fit and run the fit by clicking \"Fit\" at the bottom of the fitting panel.
+-   Select parameters to fit and run the fit by clicking "Fit" at the bottom of the fitting panel.
     -   Do you get a good fit?
     -   Are the parameters you get physically reasonable?
 

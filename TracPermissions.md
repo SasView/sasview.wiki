@@ -28,13 +28,13 @@ Table of Contents
 -   [RSS Support](TracRss)
 -   [Notification](TracNotification)
 
-Trac uses a simple, case sensitive, permission system to control what users can and can\'t access.
+Trac uses a simple, case sensitive, permission system to control what users can and can't access.
 
 Permission privileges are managed using the [trac-admin](TracAdmin) tool or (new in version 0.11) the *General / Permissions* panel in the *Admin* tab of the web interface.
 
 In addition to the default permission policy described in this page, it is possible to activate additional permission policies by enabling plugins and listing them in the `     [trac] permission_policies    ` configuration entry in the [TracIni](TracIni) . See [TracFineGrainedPermissions](TracFineGrainedPermissions) for more details.
 
-Non-authenticated users accessing the system are assigned the name \"anonymous\". Assign permissions to the \"anonymous\" user to set privileges for anonymous/guest users. The parts of Trac that a user does not have the privileges for will not be displayed in the navigation. In addition to these privileges, users can be granted additional individual rights in effect when authenticated and logged into the system. All logged in users belong to the virtual group \"authenticated\", which inherits permissions from \"anonymous\".
+Non-authenticated users accessing the system are assigned the name "anonymous". Assign permissions to the "anonymous" user to set privileges for anonymous/guest users. The parts of Trac that a user does not have the privileges for will not be displayed in the navigation. In addition to these privileges, users can be granted additional individual rights in effect when authenticated and logged into the system. All logged in users belong to the virtual group "authenticated", which inherits permissions from "anonymous".
 
 Graphical Admin Tab
 -------------------
@@ -71,20 +71,20 @@ Otherwise, individual privileges can be assigned to users for the various differ
 
 ### Ticket System
 
-|                                        |                                                                                                                                                                                                                                                                                                                               |
-|----------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `       TICKET_VIEW      `             | View existing [tickets](TracTickets) and perform [ticket queries](TracQuery)                                                                                                                                                                                                                                                  |
-| `       TICKET_CREATE      `           | Create new [tickets](TracTickets)                                                                                                                                                                                                                                                                                             |
-| `       TICKET_APPEND      `           | Add comments or attachments to [tickets](TracTickets)                                                                                                                                                                                                                                                                         |
-| `       TICKET_CHGPROP      `          | Modify [ticket](TracTickets) properties (priority, assignment, keywords, etc.) with the following exceptions: edit description field, add/remove other users from cc field when logged in, and set email to pref                                                                                                              |
-| `       TICKET_MODIFY      `           | Includes both `       TICKET_APPEND      ` and `       TICKET_CHGPROP      ` , and in addition allows resolving [tickets](TracTickets) . Tickets can be assigned to users through a [drop-down list](http://trac.sasview.org/wiki/TracTickets#Assign-toasDrop-DownList) when the list of possible owners has been restricted. |
-| `       TICKET_EDIT_CC      `          | Full modify cc field                                                                                                                                                                                                                                                                                                          |
-| `       TICKET_EDIT_DESCRIPTION      ` | Modify description field                                                                                                                                                                                                                                                                                                      |
-| `       TICKET_EDIT_COMMENT      `     | Modify comments                                                                                                                                                                                                                                                                                                               |
-| `       TICKET_BATCH_MODIFY      `     | [Batch modify](TracBatchModify) tickets                                                                                                                                                                                                                                                                                       |
-| `       TICKET_ADMIN      `            | All `       TICKET_*      ` permissions, plus the deletion of ticket attachments and modification of the reporter and description fields. It also allows managing ticket properties in the [WebAdmin?](WebAdmin) panel.                                                                                                       |
+|                                        |                                                                                                                                                                                                                                                                                                  |
+|----------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `       TICKET_VIEW      `             | View existing [tickets](TracTickets) and perform [ticket queries](TracQuery)                                                                                                                                                                                                                     |
+| `       TICKET_CREATE      `           | Create new [tickets](TracTickets)                                                                                                                                                                                                                                                                |
+| `       TICKET_APPEND      `           | Add comments or attachments to [tickets](TracTickets)                                                                                                                                                                                                                                            |
+| `       TICKET_CHGPROP      `          | Modify [ticket](TracTickets) properties (priority, assignment, keywords, etc.) with the following exceptions: edit description field, add/remove other users from cc field when logged in, and set email to pref                                                                                 |
+| `       TICKET_MODIFY      `           | Includes both `       TICKET_APPEND      ` and `       TICKET_CHGPROP      ` , and in addition allows resolving [tickets](TracTickets) . Tickets can be assigned to users through a [drop-down list](TracTickets#Assign-toasDrop-DownList) when the list of possible owners has been restricted. |
+| `       TICKET_EDIT_CC      `          | Full modify cc field                                                                                                                                                                                                                                                                             |
+| `       TICKET_EDIT_DESCRIPTION      ` | Modify description field                                                                                                                                                                                                                                                                         |
+| `       TICKET_EDIT_COMMENT      `     | Modify comments                                                                                                                                                                                                                                                                                  |
+| `       TICKET_BATCH_MODIFY      `     | [Batch modify](TracBatchModify) tickets                                                                                                                                                                                                                                                          |
+| `       TICKET_ADMIN      `            | All `       TICKET_*      ` permissions, plus the deletion of ticket attachments and modification of the reporter and description fields. It also allows managing ticket properties in the [WebAdmin?](WebAdmin) panel.                                                                          |
 
-Attention: the \"view tickets\" button appears with the `     REPORT_VIEW    ` permission.
+Attention: the "view tickets" button appears with the `     REPORT_VIEW    ` permission.
 
 ### Roadmap
 
@@ -100,14 +100,14 @@ Attention: the \"view tickets\" button appears with the `     REPORT_VIEW    ` p
 
 ### Reports
 
-|                                |                                                               |
-|--------------------------------|---------------------------------------------------------------|
-| `       REPORT_VIEW      `     | View [reports](TracReports) , i.e. the \"view tickets\" link. |
-| `       REPORT_SQL_VIEW      ` | View the underlying SQL query of a [report](TracReports)      |
-| `       REPORT_CREATE      `   | Create new [reports](TracReports)                             |
-| `       REPORT_MODIFY      `   | Modify existing [reports](TracReports)                        |
-| `       REPORT_DELETE      `   | Delete [reports](TracReports)                                 |
-| `       REPORT_ADMIN      `    | All `       REPORT_*      ` permissions                       |
+|                                |                                                             |
+|--------------------------------|-------------------------------------------------------------|
+| `       REPORT_VIEW      `     | View [reports](TracReports) , i.e. the "view tickets" link. |
+| `       REPORT_SQL_VIEW      ` | View the underlying SQL query of a [report](TracReports)    |
+| `       REPORT_CREATE      `   | Create new [reports](TracReports)                           |
+| `       REPORT_MODIFY      `   | Modify existing [reports](TracReports)                      |
+| `       REPORT_DELETE      `   | Delete [reports](TracReports)                               |
+| `       REPORT_ADMIN      `    | All `       REPORT_*      ` permissions                     |
 
 ### Wiki System
 
@@ -130,17 +130,17 @@ Attention: the \"view tickets\" button appears with the `     REPORT_VIEW    ` p
 
 ### Others
 
-|                              |                                                                                                                                              |
-|------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
-| `       TIMELINE_VIEW      ` | View the [timeline](TracTimeline) page                                                                                                       |
-| `       SEARCH_VIEW      `   | View and execute [search](TracSearch) queries                                                                                                |
-| `       CONFIG_VIEW      `   | Enables additional pages on *About Trac* that show the current configuration or the list of installed plugins                                |
-| `       EMAIL_VIEW      `    | Shows email addresses even if [trac show\_email\_addresses](http://trac.sasview.org/wiki/TracIni#trac-section) configuration option is false |
+|                              |                                                                                                                 |
+|------------------------------|-----------------------------------------------------------------------------------------------------------------|
+| `       TIMELINE_VIEW      ` | View the [timeline](TracTimeline) page                                                                          |
+| `       SEARCH_VIEW      `   | View and execute [search](TracSearch) queries                                                                   |
+| `       CONFIG_VIEW      `   | Enables additional pages on *About Trac* that show the current configuration or the list of installed plugins   |
+| `       EMAIL_VIEW      `    | Shows email addresses even if [trac show\_email\_addresses](TracIni#trac-section) configuration option is false |
 
 Creating New Privileges
 -----------------------
 
-To create custom permissions, for example to be used in a custom workflow, enable the optional [​tracopt.perm.config\_perm\_provider.ExtraPermissionsProvider](http://trac.edgewall.org/intertrac/ExtraPermissionsProvider "ExtraPermissionsProvider in Trac project trac") component in the \"Plugins\" admin panel, and add the desired permissions to the `     [extra-permissions]    ` section in your [trac.ini](http://trac.sasview.org/wiki/TracIni#extra-permissions-section) . For more information, please refer to the documentation of the component in the admin panel.
+To create custom permissions, for example to be used in a custom workflow, enable the optional [​tracopt.perm.config\_perm\_provider.ExtraPermissionsProvider](http://trac.edgewall.org/intertrac/ExtraPermissionsProvider "ExtraPermissionsProvider in Trac project trac") component in the "Plugins" admin panel, and add the desired permissions to the `     [extra-permissions]    ` section in your [trac.ini](TracIni#extra-permissions-section) . For more information, please refer to the documentation of the component in the admin panel.
 
 Granting Privileges
 -------------------
@@ -164,7 +164,7 @@ Or add all privileges:
 Permission Groups
 -----------------
 
-There are two built-in groups, \"authenticated\" and \"anonymous\". Any user who has not logged in is automatically in the \"anonymous\" group. Any user who has logged in is also in the \"authenticated\" group. The \"authenticated\" group inherits permissions from the \"anonymous\" group. For example, if the \"anonymous\" group has permission WIKI\_MODIFY, it is not necessary to add the WIKI\_MODIFY permission to the \"authenticated\" group as well.
+There are two built-in groups, "authenticated" and "anonymous". Any user who has not logged in is automatically in the "anonymous" group. Any user who has logged in is also in the "authenticated" group. The "authenticated" group inherits permissions from the "anonymous" group. For example, if the "anonymous" group has permission WIKI\_MODIFY, it is not necessary to add the WIKI\_MODIFY permission to the "authenticated" group as well.
 
 Custom groups may be defined that inherit permissions from the two built-in groups.
 
@@ -191,7 +191,7 @@ The following will add *bob* to the new group called *beta\_testers* and then wi
 Removing Permissions
 --------------------
 
-Permissions can be removed using the \'remove\' command. For example:
+Permissions can be removed using the 'remove' command. For example:
 
 This command will prevent the user *bob* from deleting reports:
 

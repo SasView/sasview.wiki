@@ -5,7 +5,7 @@ There are currently no packaged releases of SasView for Linux. Thus some familia
 
 ### Download source code for SasView and SasModels
 
--   To obtain the source code you need to have git running. if you haven\'t already got it, it can be obtained from Ubuntu repository
+-   To obtain the source code you need to have git running. if you haven't already got it, it can be obtained from Ubuntu repository
 
         sudo apt-get install git
 
@@ -58,7 +58,7 @@ There are currently no packaged releases of SasView for Linux. Thus some familia
 
 ### Run SasView
 
--   Then one can navigate to a SasView source directory (most likely \"cd sasview\") and simply run
+-   Then one can navigate to a SasView source directory (most likely "cd sasview") and simply run
 
         python run.py
 
@@ -67,7 +67,7 @@ There are currently no packaged releases of SasView for Linux. Thus some familia
 Compile and install SasView
 ---------------------------
 
--   Then one can navigate to a SasView source directory (most likely \"cd sasview\") and simply run
+-   Then one can navigate to a SasView source directory (most likely "cd sasview") and simply run
 
         python setup.py build      # will build the package underneath 'build/'
         python setup.py install    # will install the package

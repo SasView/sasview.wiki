@@ -1,10 +1,10 @@
-**Richard\'s page**
+**Richard's page**
 
 -   It is very tedious at present to use the same model on a different data set.
 
-Either - get the \"data source\" drop down at top of fit page to work to change data Or - change \"send to\" then \"fitting\" to instead have \"current fit page\" or \"new fit page\" - **Now [SasView/sasview\#863](/SasView/sasview/issues/863)**
+Either - get the "data source" drop down at top of fit page to work to change data Or - change "send to" then "fitting" to instead have "current fit page" or "new fit page" - **Now [SasView/sasview\#863](/SasView/sasview/issues/863)**
 
--   Could possibly save results of every fit so that \"wind back\" to previous results
+-   Could possibly save results of every fit so that "wind back" to previous results
 
 is possible - but could get very messy for simultaneous fits etc. - **Now [SasView/sasview\#861](/SasView/sasview/issues/861)**
 

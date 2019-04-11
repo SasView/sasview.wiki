@@ -28,13 +28,13 @@ Table of Contents
 -   [RSS Support](TracRss)
 -   [Notification](TracNotification)
 
-Trac supports [​mod\_python](http://www.modpython.org/) , which speeds up Trac\'s response times considerably, especially compared to [CGI](TracCgi) , and permits use of many Apache features not possible with [tracd](TracStandalone) /mod\_proxy.
+Trac supports [​mod\_python](http://www.modpython.org/) , which speeds up Trac's response times considerably, especially compared to [CGI](TracCgi) , and permits use of many Apache features not possible with [tracd](TracStandalone) /mod\_proxy.
 
 **A Word of Warning**
 
-As of 16 ^th^ June 2010, the mod\_python project is officially dead. If you are considering using mod\_python for a new installation, **please don\'t** ! There are known issues which will not be fixed and there are now better alternatives. Check out the main [TracInstall](TracInstall) pages for your target version for more information.
+As of 16 ^th^ June 2010, the mod\_python project is officially dead. If you are considering using mod\_python for a new installation, **please don't** ! There are known issues which will not be fixed and there are now better alternatives. Check out the main [TracInstall](TracInstall) pages for your target version for more information.
 
-These instructions are for Apache 2; if you are still using Apache 1.3, you may have some luck with [​TracModPython2.7](http://trac.edgewall.org/intertrac/wiki%3ATracModPython2.7 "wiki:TracModPython2.7 in Trac project trac") , but you\'ll be totally on your own.
+These instructions are for Apache 2; if you are still using Apache 1.3, you may have some luck with [​TracModPython2.7](http://trac.edgewall.org/intertrac/wiki%3ATracModPython2.7 "wiki:TracModPython2.7 in Trac project trac") , but you'll be totally on your own.
 
 Overview
 
@@ -103,7 +103,7 @@ A simple setup of Trac on mod\_python looks like this:
        Allow from all
     </Location>
 
-The option **`      TracUriRoot     `** may or may not be necessary in your setup. Try your configuration without it; if the URLs produced by Trac look wrong, if Trac does not seem to recognize URLs correctly, or you get an odd \"No handler matched request to...\" error, add the **`      TracUriRoot     `** option. You will notice that the `     Location    ` and **`      TracUriRoot     `** have the same path.
+The option **`      TracUriRoot     `** may or may not be necessary in your setup. Try your configuration without it; if the URLs produced by Trac look wrong, if Trac does not seem to recognize URLs correctly, or you get an odd "No handler matched request to…" error, add the **`      TracUriRoot     `** option. You will notice that the `     Location    ` and **`      TracUriRoot     `** have the same path.
 
 The options available are
 
@@ -127,7 +127,7 @@ The options available are
 
 ### Python Egg Cache
 
-Compressed python eggs like Genshi are normally extracted into a directory named `     .python-eggs    ` in the users home directory. Since apache\'s home usually is not writable an alternate egg cache directory can be specified like this:
+Compressed python eggs like Genshi are normally extracted into a directory named `     .python-eggs    ` in the users home directory. Since apache's home usually is not writable an alternate egg cache directory can be specified like this:
 
     PythonOption PYTHON_EGG_CACHE /var/trac/myprojects/egg-cache
 
@@ -135,14 +135,14 @@ or you can uncompress the Genshi egg to resolve problems extracting from it.
 
 ### Configuring Authentication
 
-See corresponding section in the [TracModWSGI](TracModWSGI#ConfiguringAuthentication) page.
+See corresponding section in the [TracModWSGI]{} page.
 
 Advanced Configuration
 ----------------------
 
 ### Setting the Python Egg Cache
 
-If the Egg Cache isn\'t writeable by your Web server, you\'ll either have to change the permissions, or point Python to a location where Apache can write. This can manifest itself as a *500 internal server error* and/or a complaint in the syslog.
+If the Egg Cache isn't writeable by your Web server, you'll either have to change the permissions, or point Python to a location where Apache can write. This can manifest itself as a *500 internal server error* and/or a complaint in the syslog.
 
     <Location /projects/myproject>
       ...
@@ -152,7 +152,7 @@ If the Egg Cache isn\'t writeable by your Web server, you\'ll either have to cha
 
 ### Setting the PythonPath
 
-If the Trac installation isn\'t installed in your Python path, you\'ll have to tell Apache where to find the Trac mod\_python handler using the `     PythonPath    ` directive:
+If the Trac installation isn't installed in your Python path, you'll have to tell Apache where to find the Trac mod\_python handler using the `     PythonPath    ` directive:
 
     <Location /projects/myproject>
       ...
@@ -160,11 +160,11 @@ If the Trac installation isn\'t installed in your Python path, you\'ll have to t
       ...
     </Location>
 
-Be careful about using the PythonPath directive, and *not* `     SetEnv PYTHONPATH    ` , as the latter won\'t work.
+Be careful about using the PythonPath directive, and *not* `     SetEnv PYTHONPATH    ` , as the latter won't work.
 
 ### Setting up multiple projects
 
-The Trac mod\_python handler supports a configuration option similar to Subversion\'s `     SvnParentPath    ` , called `     TracEnvParentDir    ` :
+The Trac mod\_python handler supports a configuration option similar to Subversion's `     SvnParentPath    ` , called `     TracEnvParentDir    ` :
 
     <Location /projects>
       SetHandler mod_python
@@ -176,7 +176,7 @@ The Trac mod\_python handler supports a configuration option similar to Subversi
 
 When you request the `     /projects    ` URL, you will get a listing of all subdirectories of the directory you set as `     TracEnvParentDir    ` that look like Trac environment directories. Selecting any project in the list will bring you to the corresponding Trac environment.
 
-If you don\'t want to have the subdirectory listing as your projects home page you can use a
+If you don't want to have the subdirectory listing as your projects home page you can use a
 
     <LocationMatch "/.+/">
 
@@ -216,12 +216,12 @@ Below is the sample configuration required to set up your trac as a virtual serv
 This does not seem to work in all cases. What you can do if it does not:
 
 -   Try using `      <LocationMatch>     ` instead of `      <Location>     `
--   \<Location /\> may, in your server setup, refer to the complete host instead of simple the root of the server. This means that everything (including the login directory referenced below) will be sent to python and authentication does not work (i.e. you get the infamous Authentication information missing error). If this applies to you, try using a sub-directory for trac instead of the root (i.e. /web/ and /web/login instead of / and /login).
--   Depending on apache\'s `      NameVirtualHost     ` configuration, you may need to use `      <VirtualHost *:80>     ` instead of `      <VirtualHost *>     ` .
+-   &lt;Location /&gt; may, in your server setup, refer to the complete host instead of simple the root of the server. This means that everything (including the login directory referenced below) will be sent to python and authentication does not work (i.e. you get the infamous Authentication information missing error). If this applies to you, try using a sub-directory for trac instead of the root (i.e. /web/ and /web/login instead of / and /login).
+-   Depending on apache's `      NameVirtualHost     ` configuration, you may need to use `      <VirtualHost *:80>     ` instead of `      <VirtualHost *>     ` .
 
-For a virtual host that supports multiple projects replace \" `     TracEnv    ` \" /var/trac/myproject with \" `     TracEnvParentDir    ` \" /var/trac/
+For a virtual host that supports multiple projects replace " `     TracEnv    ` " /var/trac/myproject with " `     TracEnvParentDir    ` " /var/trac/
 
-Note: DocumentRoot should not point to your Trac project env. As Asmodai wrote on \#trac: \"suppose there\'s a webserver bug that allows disclosure of DocumentRoot they could then leech the entire Trac environment\".
+Note: DocumentRoot should not point to your Trac project env. As Asmodai wrote on \#trac: "suppose there's a webserver bug that allows disclosure of DocumentRoot they could then leech the entire Trac environment".
 
 Troubleshooting
 ---------------
@@ -237,7 +237,7 @@ For multiple projects, try restarting the server as well.
 
 ### Login Not Working
 
-If you\'ve used `     <Location />    ` directive, it will override any other directives, as well as `     <Location /login>    ` . The workaround is to use negation expression as follows (for multi project setups):
+If you've used `     <Location />    ` directive, it will override any other directives, as well as `     <Location /login>    ` . The workaround is to use negation expression as follows (for multi project setups):
 
     #this one for other pages
     <Location ~ "/*(?!login)">
@@ -269,27 +269,27 @@ If you\'ve used `     <Location />    ` directive, it will override any other di
 
 This problem will most certainly hit you on Unix when using Python 2.4. In Python 2.4, some version of Expat (an XML parser library written in C) is used, and if Apache is using another version, this results in segmentation faults. As Trac 0.11 is using Genshi, which will indirectly use Expat, that problem can now hit you even if everything was working fine before with Trac 0.10.
 
-See Graham Dumpleton\'s detailed [​explanation and workarounds](http://www.dscpl.com.au/wiki/ModPython/Articles/ExpatCausingApacheCrash) for the issue.
+See Graham Dumpleton's detailed [​explanation and workarounds](http://www.dscpl.com.au/wiki/ModPython/Articles/ExpatCausingApacheCrash) for the issue.
 
 ### Form submission problems
 
-If you\'re experiencing problems submitting some of the forms in Trac (a common problem is that you get redirected to the start page after submission), check whether your `     DocumentRoot    ` contains a folder or file with the same path that you mapped the mod\_python handler to. For some reason, mod\_python gets confused when it is mapped to a location that also matches a static resource.
+If you're experiencing problems submitting some of the forms in Trac (a common problem is that you get redirected to the start page after submission), check whether your `     DocumentRoot    ` contains a folder or file with the same path that you mapped the mod\_python handler to. For some reason, mod\_python gets confused when it is mapped to a location that also matches a static resource.
 
 ### Problem with virtual host configuration
 
-If the \<Location /\> directive is used, setting the `     DocumentRoot    ` may result in a *403 (Forbidden)* error. Either remove the `     DocumentRoot    ` directive, or make sure that accessing the directory it points is allowed (in a corresponding `     <Directory>    ` block).
+If the &lt;Location /&gt; directive is used, setting the `     DocumentRoot    ` may result in a *403 (Forbidden)* error. Either remove the `     DocumentRoot    ` directive, or make sure that accessing the directory it points is allowed (in a corresponding `     <Directory>    ` block).
 
-Using \<Location /\> together with `     SetHandler    ` resulted in having everything handled by mod\_python, which leads to not being able download any CSS or images/icons. I used \<Location /trac\> `     SetHandler None    ` \</Location\> to circumvent the problem, though I do not know if this is the most elegant solution.
+Using &lt;Location /&gt; together with `     SetHandler    ` resulted in having everything handled by mod\_python, which leads to not being able download any CSS or images/icons. I used &lt;Location /trac&gt; `     SetHandler None    ` &lt;/Location&gt; to circumvent the problem, though I do not know if this is the most elegant solution.
 
 ### Problem with zipped egg
 
-It\'s possible that your version of mod\_python will not import modules from zipped eggs. If you encounter an `     ImportError: No module named trac    ` in your Apache logs but you think everything is where it should be, this might be your problem. Look in your site-packages directory; if the Trac module appears as a *file* rather than a *directory* , then this might be your problem. To rectify, try installing Trac using the `     --always-unzip    ` option, like this:
+It's possible that your version of mod\_python will not import modules from zipped eggs. If you encounter an `     ImportError: No module named trac    ` in your Apache logs but you think everything is where it should be, this might be your problem. Look in your site-packages directory; if the Trac module appears as a *file* rather than a *directory* , then this might be your problem. To rectify, try installing Trac using the `     --always-unzip    ` option, like this:
 
     easy_install --always-unzip Trac-0.12b1.zip
 
 ### Using .htaccess
 
-Although it may seem trivial to rewrite the above configuration as a directory in your document root with a `     .htaccess    ` file, this does not work. Apache will append a \"/\" to any Trac URLs, which interferes with its correct operation.
+Although it may seem trivial to rewrite the above configuration as a directory in your document root with a `     .htaccess    ` file, this does not work. Apache will append a "/" to any Trac URLs, which interferes with its correct operation.
 
 It may be possible to work around this with mod\_rewrite, but I failed to get this working. In all, it is more hassle than it is worth. Stick to the provided instructions. ![:)](http://trac.sasview.org/chrome/wikiextras-icons-16/smiley.png)
 
@@ -320,11 +320,11 @@ If you are using the .htaccess method you may have additional problems if your t
 
 Win32 Issues
 
-If you run trac with mod\_python \< 3.2 on Windows, uploading attachments will **not** work. This problem is resolved in mod\_python 3.1.4 or later, so please upgrade mod\_python to fix this.
+If you run trac with mod\_python &lt; 3.2 on Windows, uploading attachments will **not** work. This problem is resolved in mod\_python 3.1.4 or later, so please upgrade mod\_python to fix this.
 
 OS X issues
 
-When using mod\_python on OS X you will not be able to restart Apache using `     apachectl restart    ` . This is apparently fixed in mod\_python 3.2, but there\'s also a patch available for earlier versions [​here](http://www.dscpl.com.au/projects/vampire/patches.html) .
+When using mod\_python on OS X you will not be able to restart Apache using `     apachectl restart    ` . This is apparently fixed in mod\_python 3.2, but there's also a patch available for earlier versions [​here](http://www.dscpl.com.au/projects/vampire/patches.html) .
 
 SELinux issues
 
@@ -332,31 +332,31 @@ If Trac reports something like: *Cannot get shared lock on db.lock* The security
 
     chcon -R -h -t httpd_sys_content_t PATH_TO_REPOSITORY
 
-See also [​http://subversion.tigris.org/faq.html\#reposperms](http://subversion.tigris.org/faq.html#reposperms)
+See also [​http://subversion.tigris.org/faq.html\#reposperms]{}
 
 FreeBSD issues
 
-Pay attention to the version of the installed mod\_python and sqlite packages. Ports have both the new and old ones, but earlier versions of pysqlite and mod\_python won\'t integrate as the former requires threaded support in python, and the latter requires a threadless install.
+Pay attention to the version of the installed mod\_python and sqlite packages. Ports have both the new and old ones, but earlier versions of pysqlite and mod\_python won't integrate as the former requires threaded support in python, and the latter requires a threadless install.
 
-If you compiled and installed apache2, apache wouldn´t support threads (cause it doesn´t work very well on FreeBSD). You could force thread support when running ./configure for apache, using ---enable-threads, but this isn´t recommendable. The best option [​seems to be](http://modpython.org/pipermail/mod_python/2006-September/021983.html) adding to /usr/local/apache2/bin/ennvars the line
+If you compiled and installed apache2, apache wouldn´t support threads (cause it doesn´t work very well on FreeBSD). You could force thread support when running ./configure for apache, using —enable-threads, but this isn´t recommendable. The best option [​seems to be](http://modpython.org/pipermail/mod_python/2006-September/021983.html) adding to /usr/local/apache2/bin/ennvars the line
 
     export LD_PRELOAD=/usr/lib/libc_r.so
 
 Fedora 7 Issues
 
-Make sure you install the \'python-sqlite2\' package as it seems to be required for [TracModPython](TracModPython) but not for tracd
+Make sure you install the 'python-sqlite2' package as it seems to be required for [TracModPython](TracModPython) but not for tracd
 
 ### Subversion issues
 
-If you get the following Trac Error `     Unsupported version control system "svn"    ` only under mod\_python, though it works well on the command-line and even with [TracStandalone](TracStandalone) , chances are that you forgot to add the path to the Python bindings with the [PythonPath](TracModPython#ConfiguringPythonPath) directive. (The better way is to add a link to the bindings in the Python `     site-packages    ` directory, or create a `     .pth    ` file in that directory.)
+If you get the following Trac Error `     Unsupported version control system "svn"    ` only under mod\_python, though it works well on the command-line and even with [TracStandalone](TracStandalone) , chances are that you forgot to add the path to the Python bindings with the [PythonPath]{} directive. (The better way is to add a link to the bindings in the Python `     site-packages    ` directory, or create a `     .pth    ` file in that directory.)
 
-If this is not the case, it\'s possible that you\'re using Subversion libraries that are binary incompatible with the apache ones (an incompatibility of the `     apr    ` libraries is usually the cause). In that case, you also won\'t be able to use the svn modules for Apache ( `     mod_dav_svn    ` ).
+If this is not the case, it's possible that you're using Subversion libraries that are binary incompatible with the apache ones (an incompatibility of the `     apr    ` libraries is usually the cause). In that case, you also won't be able to use the svn modules for Apache ( `     mod_dav_svn    ` ).
 
-You also need a recent version of `     mod_python    ` in order to avoid a runtime error ( `     argument number 2: a 'apr_pool_t *' is expected    ` ) due to the default usage of multiple sub-interpreters. 3.2.8 *should* work, though it\'s probably better to use the workaround described in [​\#3371](http://trac.edgewall.org/intertrac/%233371 "#3371 in Trac project trac") , in order to force the use of the main interpreter:
+You also need a recent version of `     mod_python    ` in order to avoid a runtime error ( `     argument number 2: a 'apr_pool_t *' is expected    ` ) due to the default usage of multiple sub-interpreters. 3.2.8 *should* work, though it's probably better to use the workaround described in [​\#3371](http://trac.edgewall.org/intertrac/%233371 "#3371 in Trac project trac") , in order to force the use of the main interpreter:
 
     PythonInterpreter main_interpreter
 
-This is anyway the recommended workaround for other well-known issues seen when using the Python bindings for Subversion within mod\_python ( [​\#2611](http://trac.edgewall.org/intertrac/%232611 "#2611 in Trac project trac") , [​\#3455](http://trac.edgewall.org/intertrac/%233455 "#3455 in Trac project trac") ). See in particular Graham Dumpleton\'s comment in [​\#3455](http://trac.edgewall.org/intertrac/comment%3A9%3Aticket%3A3455 "comment:9:ticket:3455 in Trac project trac") explaining the issue.
+This is anyway the recommended workaround for other well-known issues seen when using the Python bindings for Subversion within mod\_python ( [​\#2611](http://trac.edgewall.org/intertrac/%232611 "#2611 in Trac project trac") , [​\#3455](http://trac.edgewall.org/intertrac/%233455 "#3455 in Trac project trac") ). See in particular Graham Dumpleton's comment in [​\#3455](http://trac.edgewall.org/intertrac/comment%3A9%3Aticket%3A3455 "comment:9:ticket:3455 in Trac project trac") explaining the issue.
 
 ### Page layout issues
 

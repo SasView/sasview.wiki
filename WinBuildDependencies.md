@@ -83,7 +83,7 @@ Windows Extra software required for developers.
 
 <!-- -->
 
--   Subversion-1.6.0 (\< 1.6.1)
+-   Subversion-1.6.0 (&lt; 1.6.1)
 
 <!-- -->
 

@@ -23,7 +23,7 @@ To make Trac available at `     http://yourhost.example.org/trac    ` add `     
 
 > *Note that this directive requires enabled `       mod_alias      ` module.*
 
-If you\'re using Trac with a single project you need to set its location using the `     TRAC_ENV    ` environment variable:
+If you're using Trac with a single project you need to set its location using the `     TRAC_ENV    ` environment variable:
 
     <Location "/trac">
       SetEnv TRAC_ENV "/path/to/projectenv"
@@ -35,7 +35,7 @@ Or to use multiple projects you can specify their common parent directory using 
       SetEnv TRAC_ENV_PARENT_DIR "/path/to/project/parent/dir"
     </Location>
 
-> *Note that the `       SetEnv      ` directive requires enabled `       mod_env      ` module. It is also possible to set TRAC\_ENV in trac.cgi. Just add the following code between \"try:\" and \"from trac.web ...\":*
+> *Note that the `       SetEnv      ` directive requires enabled `       mod_env      ` module. It is also possible to set TRAC\_ENV in trac.cgi. Just add the following code between "try:" and "from trac.web …":*
 
         import os
         os.environ['TRAC_ENV'] = "/path/to/projectenv"
@@ -51,17 +51,17 @@ On some systems, you *may* need to edit the shebang line in the `     trac.cgi  
 
 ### Using WSGI
 
-You can run a [​WSGI handler](http://henry.precheur.org/python/how_to_serve_cgi) [​under CGI](http://pythonweb.org/projects/webmodules/doc/0.5.3/html_multipage/lib/example-webserver-web-wsgi-simple-cgi.html) . You can [write your own application function](http://trac.sasview.org/wiki/TracModWSGI#Thetrac.wsgiscript) , or use the deployed trac.wsgi\'s application.
+You can run a [​WSGI handler](http://henry.precheur.org/python/how_to_serve_cgi) [​under CGI](http://pythonweb.org/projects/webmodules/doc/0.5.3/html_multipage/lib/example-webserver-web-wsgi-simple-cgi.html) . You can [write your own application function](http://trac.sasview.org/wiki/TracModWSGI#Thetrac.wsgiscript) , or use the deployed trac.wsgi's application.
 
 Mapping Static Resources
 ------------------------
 
-See [TracInstall\#MappingStaticResources](TracInstall#MappingStaticResources) .
+See [TracInstall\#MappingStaticResources]{} .
 
 Adding Authentication
 ---------------------
 
-See [TracInstall\#ConfiguringAuthentication](TracInstall#ConfiguringAuthentication) .
+See [TracInstall\#ConfiguringAuthentication]{} .
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 

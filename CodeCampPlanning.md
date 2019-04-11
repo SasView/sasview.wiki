@@ -27,14 +27,14 @@ Potential Sites
 
 Potential sites can be locations where there is an existing or potential SasView community or some other connections or it could be more remote. This latter being more suitable for focusing on the core development while the former is helpful to promote the dual purpose of advancing the development with developing and engaging the broader community.
 
--   Pasadena (Caltech was the birthplace of [SasView?](SasView) \'s precursor .. maybe nice for the Xth code camp anniversary?)
+-   Pasadena (Caltech was the birthplace of [SasView?](SasView) 's precursor .. maybe nice for the Xth code camp anniversary?)
 -   Munich (or Freisling?)
 -   Cologne (magnetic focus?)
 -   Knoxville (University of TN) - smokeys nearby. Nice renovated downtown and strip area.
 -   UMD in DC area has strong connection to NIST
--   The University of Delaware has strong links to NIST. It is a bit more "isolated" yet close to metropolitan areas for pre and post visits as well as access to international airports (phili, Dc, New York even via train etc)
+-   The University of Delaware has strong links to NIST. It is a bit more “isolated” yet close to metropolitan areas for pre and post visits as well as access to international airports (phili, Dc, New York even via train etc)
 -   Beijing (there are several facilities in China)
--   Diamond and/or Cosner\'s house in the UK
+-   Diamond and/or Cosner's house in the UK
 -   Hongkong
 -   Seattle
 -   Mineapolis MN

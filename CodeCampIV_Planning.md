@@ -11,7 +11,7 @@ Travel and Accommodation
 
 ### Hotel Suggestion
 
--   We recommend the Hotel [​Leeuwenbrug](http://www.leeuwenbrug.nl) . It is a very pleasant hotel in the centre of Delft with good connections and wifi. The best way to make a reservation is to send an e-mail to : \[sales(at)leeuwenbrug.nl\] and mention that you are coming for the "codecamp SASVIEW" to get a 10% reduction off the room price. It is important to make the reservations as soon as possible. They have plenty of rooms now, but it is a small hotel and later it will be more difficult to be sure to get a place. We could not make an collective reservation.
+-   We recommend the Hotel [​Leeuwenbrug](http://www.leeuwenbrug.nl) . It is a very pleasant hotel in the centre of Delft with good connections and wifi. The best way to make a reservation is to send an e-mail to : \[sales(at)leeuwenbrug.nl\] and mention that you are coming for the “codecamp SASVIEW” to get a 10% reduction off the room price. It is important to make the reservations as soon as possible. They have plenty of rooms now, but it is a small hotel and later it will be more difficult to be sure to get a place. We could not make an collective reservation.
 -   Or any other by your own choice.
 
 ### Getting to Hotel Leeuwenbrug
@@ -22,14 +22,38 @@ In Delft, take the main exit on the east side and walk to the hotel in 7 minutes
 
 ### Getting from the Hotel to the Reactor Institute
 
-Important: always take your passport with you. Without your passport you can not enter the building. You can rent a bicycle at the hotel or walk to the reactor. (Wojtek\'s comment: The bikes can be rented out in the store nearby called Halfords. It costs 7.50euro/day or 40euro/week. The store is open from 9:30 to 6pm). Fast walking will be some 35 minutes [​https://goo.gl/5ZXSna](https://goo.gl/5ZXSna)
+Important: always take your passport with you. Without your passport you can not enter the building. You can rent a bicycle at the hotel or walk to the reactor. (Wojtek's comment: The bikes can be rented out in the store nearby called Halfords. It costs 7.50euro/day or 40euro/week. The store is open from 9:30 to 6pm). Fast walking will be some 35 minutes [​https://goo.gl/5ZXSna](https://goo.gl/5ZXSna)
 
 You could also take bus 40, 69 or 174 from Zuidpoort (the big square some 500 m south from the hotel) to the reactor (TU Kluyverpark) in 8 minutes (5 stops). It is the most convenient and least expensive if you buy an electronic public transport card at the trainstation. You will have some money left on it in the end, but it is less expensive than buying single tickets. [​https://www.ov-chipkaart.nl/apply-1/anonymous-ovchipkaart.htm](https://www.ov-chipkaart.nl/apply-1/anonymous-ovchipkaart.htm)
 
 Contact Information
 -------------------
 
-<table><colgroup><col style="width: 33%" /><col style="width: 33%" /><col style="width: 33%" /></colgroup><tbody><tr class="odd"><td><ul><li>Reactor Instituut Delft</li><li>Mekelweg 15</li><li>2629 JB Delft</li></ul></td><td><ul><li>Wim Bouwman</li><li>Phone +31-15-27 85687</li><li>Jurrian Bakker</li></ul></td><td><ul><li>Secretaries: Ilse van der Kraaij, Trudy Beentjes and Nicole Banga</li><li>Phone: +31-15-27 86814</li></ul></td></tr></tbody></table>
+<table>
+<colgroup>
+<col width="33%" />
+<col width="33%" />
+<col width="33%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><ul>
+<li>Reactor Instituut Delft</li>
+<li>Mekelweg 15</li>
+<li>2629 JB Delft</li>
+</ul></td>
+<td><ul>
+<li>Wim Bouwman</li>
+<li>Phone +31-15-27 85687</li>
+<li>Jurrian Bakker</li>
+</ul></td>
+<td><ul>
+<li>Secretaries: Ilse van der Kraaij, Trudy Beentjes and Nicole Banga</li>
+<li>Phone: +31-15-27 86814</li>
+</ul></td>
+</tr>
+</tbody>
+</table>
 
 Confirmed participants
 ----------------------
@@ -130,7 +154,7 @@ Useful links
 
 Way to Reactor Institute Delft: [​http://www.tnw.tudelft.nl/en/cooperation/facilities/reactor-instituut-delft/accessibility/](http://www.tnw.tudelft.nl/en/cooperation/facilities/reactor-instituut-delft/accessibility/)\
 Trains: [​http://www.ns.nl/en](http://www.ns.nl/en)\
-Public transport: [​http://9292.nl/en\#](http://9292.nl/en#)\
+Public transport: [​http://9292.nl/en\#]{}\
 Delft tourism: [​http://delft.nl/delften/Tourists](http://delft.nl/delften/Tourists)\
 Precipitation forecast: [​http://www.buienradar.nl/](http://www.buienradar.nl/)
 

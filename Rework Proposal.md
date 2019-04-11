@@ -28,7 +28,7 @@ ISSUES:
 ==Documentation==
 
 -   General help documentation
-    -   Remove all reference to term perspective which confuses users --- replace with \"Analysis\" or other appropriate wording. [SasView/sasview\#646](/SasView/sasview/issues/646)
+    -   Remove all reference to term perspective which confuses users — replace with "Analysis" or other appropriate wording. [SasView/sasview\#646](/SasView/sasview/issues/646)
     -   Add a help topic on menu items (go through menu list) [SasView/sasview\#645](/SasView/sasview/issues/645)
     -   restructure tree to [SasView/sasview\#644](/SasView/sasview/issues/644)
         -   collapse tool help under a top level Tools entry
@@ -51,4 +51,4 @@ ISSUES:
                 -   Added by: name, ON: date
                 -   checked by: name, ON: date
                 -   modified by: name, ON: date
-                -   Can us name such as \"DANSE\" if old models with no name of who added, or source if imported from other package, etc.
+                -   Can us name such as "DANSE" if old models with no name of who added, or source if imported from other package, etc.

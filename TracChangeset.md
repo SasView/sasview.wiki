@@ -28,7 +28,7 @@ Table of Contents
 -   [RSS Support](TracRss)
 -   [Notification](TracNotification)
 
-Trac has a built-in functionality for visualizing "diffs" - changes to files.
+Trac has a built-in functionality for visualizing “diffs” - changes to files.
 
 There are different kinds of *change sets* . Some can correspond to revisions made in the repositories, others can aggregate changes made in several revisions, but in the end, any kind of differences can be shown.
 
@@ -39,21 +39,21 @@ Changeset Header
 
 The header shows an overview of the whole changeset. Here you will find information such as:
 
--   Timestamp --- When the changeset was commited
--   Author --- Who commited the changeset
--   Message --- A brief description from the author (the commit log message)
--   Location --- Parent directory of all files affected by this changeset
--   Files --- A list of files affected by this changeset
+-   Timestamp — When the changeset was commited
+-   Author — Who commited the changeset
+-   Message — A brief description from the author (the commit log message)
+-   Location — Parent directory of all files affected by this changeset
+-   Files — A list of files affected by this changeset
 
-If more than one revision is involved in the set of changes being displayed, the *Timestamp* , *Author* and *Message* fields won\'t be shown.
+If more than one revision is involved in the set of changes being displayed, the *Timestamp* , *Author* and *Message* fields won't be shown.
 
-In front of each listed file, you\'ll find a colored rectangle. The color indicates how the file is affected by the changeset.
+In front of each listed file, you'll find a colored rectangle. The color indicates how the file is affected by the changeset.
 
->  Green: Added\
->  Red: Removed\
->  Yellow: Modified\
->  Blue: Copied\
->  Gray: Moved\
+> ** Green: Added\
+> ** Red: Removed\
+> ** Yellow: Modified\
+> ** Blue: Copied\
+> ** Gray: Moved\
 
 The color legend is located below the header as a reminder.
 
@@ -81,13 +81,13 @@ There will be also navigation links to the *Previous Changeset* to and *Next Cha
 
 ### Examining Differences Between Revisions
 
-Often you\'ll want to look at changes made on a file or on a directory spanning multiple revisions. The easiest way to get there is from the [TracRevisionLog](TracRevisionLog) , where you can select the *old* and the *new* revisions of the file or directory, and then click the *View changes* button.
+Often you'll want to look at changes made on a file or on a directory spanning multiple revisions. The easiest way to get there is from the [TracRevisionLog](TracRevisionLog) , where you can select the *old* and the *new* revisions of the file or directory, and then click the *View changes* button.
 
 ### Examining Differences Between Branches
 
-One of the core features of version control systems is the possibility to work simultaneously on different *Lines of Developments* , commonly called "branches". Trac enables you to examine the exact differences between such branches.
+One of the core features of version control systems is the possibility to work simultaneously on different *Lines of Developments* , commonly called “branches”. Trac enables you to examine the exact differences between such branches.
 
-Using the **View changes ...** button in the [TracBrowser](TracBrowser) allows you to enter *From:* and *To:* path/revision pairs. The resulting set of differences consist of the changes that should be applied to the *From:* content in order to get to the *To:* content.
+Using the **View changes …** button in the [TracBrowser](TracBrowser) allows you to enter *From:* and *To:* path/revision pairs. The resulting set of differences consist of the changes that should be applied to the *From:* content in order to get to the *To:* content.
 
 For convenience, it is possible to invert the roles of the *old* and the *new* path/revision pairs by clicking the *Reverse Diff* link on the changeset page.
 

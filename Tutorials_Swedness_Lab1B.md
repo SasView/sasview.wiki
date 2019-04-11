@@ -1,19 +1,19 @@
 Swedness SANS Course - SANS Data Analysis using SasView
 =======================================================
 
-| **Table of Contents**                                                 |
-|-----------------------------------------------------------------------|
-| [4. Rapid Evaluation of SANS data](Tutorials_Swedness_Lab1B#section4) |
-| [4.1 Background Information](Tutorials_Swedness_Lab1B#section41)      |
-| [4.2 Evaluation of the SANS data](Tutorials_Swedness_Lab1B#section42) |
-| . [4.3 Guiner and Kratky Plots](Tutorials_Swedness_Lab1B#section43)   |
+| **Table of Contents**                                                                            |
+|--------------------------------------------------------------------------------------------------|
+| [4. Rapid Evaluation of SANS data](Tutorials_Swedness_Lab1B#5-Rapid-Evaluation-of-SANS-data)     |
+| [4.1 Background Information](Tutorials_Swedness_Lab1B#41-Background-Information)                 |
+| [4.2 Evaluation of the SANS data](Tutorials_Swedness_Lab1B#42-Evaluation-of-the-subtracted-data) |
+| . [4.3 Guiner and Kratky Plots](Tutorials_Swedness_Lab1B#43-Guiner-and-Kratky-Plots)             |
 
 5. Rapid Evaluation of SANS data
 --------------------------------
 
 This part of the exercise will use the same real SANS data as the last exercise - taken from a study of surfactant self assembly in deep eutectic solvents (DES).
 
-If you are continuing directly from the first part of the exercise - \"Familiarisation with [SasView?](Tutorials_Swedness_SasView) and Data Handling\" you can skip to TASK 17, otherwise start with TASK 10.
+If you are continuing directly from the first part of the exercise - "Familiarisation with [SasView?](Tutorials_Swedness_SasView) and Data Handling" you can skip to TASK 17, otherwise start with TASK 10.
 
 **TASK 10:** Restart SasView
 
@@ -30,9 +30,9 @@ Here we will examine the self-assembly of a [​surfactant](https://en.wikipedia
 | Sodium Dodecyl Sulfate                                                                                          | Choline Chloride                                                                                                        | Urea                                                                                                              |
 | [![](attachments/Tutorials_Swedness_Lab1B_kemm37_sds.png)](attachments/Tutorials_Swedness_Lab1B_kemm37_sds.png) | [![](attachments/Tutorials_Swedness_Lab1B_kemm37_choline.png)](attachments/Tutorials_Swedness_Lab1B_kemm37_choline.png) | [![](attachments/Tutorials_Swedness_Lab1B_kemm37_urea.png)](attachments/Tutorials_Swedness_Lab1B_kemm37_urea.png) |
 
-**TASK 11:** If you haven\'t already done so, download the SANS data : [SwednessSasViewTutorialData.zip](attachments/Tutorials_Swedness_Lab1B_SwednessSasViewTutorialData.zip "Attachment 'SwednessSasViewTutorialData.zip' in Tutorials/Swedness/Lab1B") [​](attachments/Tutorials_Swedness_Lab1B_SwednessSasViewTutorialData.zip "Download") and unzip the file in a known location on your filesystem. Note where you have placed the data.
+**TASK 11:** If you haven't already done so, download the SANS data : [SwednessSasViewTutorialData.zip](attachments/Tutorials_Swedness_Lab1B_SwednessSasViewTutorialData.zip "Attachment 'SwednessSasViewTutorialData.zip' in Tutorials/Swedness/Lab1B") [​](attachments/Tutorials_Swedness_Lab1B_SwednessSasViewTutorialData.zip "Download") and unzip the file in a known location on your filesystem. Note where you have placed the data.
 
-You should now have a folder called \"Subtracted\" containing a set of files named as follows:
+You should now have a folder called "Subtracted" containing a set of files named as follows:
 
 [![](attachments/Tutorials_Swedness_Lab1B_kemm37_datafileslist.png)](attachments/Tutorials_Swedness_Lab1B_kemm37_datafileslist.png)
 
@@ -59,9 +59,9 @@ You will now load the background subtracted data into SasView and make a plot in
 
 Before starting this part of the exercise, you should have a clean SasView instance. Quit SasView and restart it.
 
-**TASK 15:** Click on the \"Load Data\" button in the Data Explorer
+**TASK 15:** Click on the "Load Data" button in the Data Explorer
 
-Locate the folder where you placed the data, select all the files in the \"subtracted\" folder and click \"Open\" in the dialog.
+Locate the folder where you placed the data, select all the files in the "subtracted" folder and click "Open" in the dialog.
 
 The Available Data section of the Data Explorer should look something like:
 
@@ -71,7 +71,7 @@ The Available Data section of the Data Explorer should look something like:
 
 Make sure that all the datasets have check marks next to them in the Available Data section of the Data Explorer, as shown above.
 
-Click the \"New Plot\" button in the Data Explorer.
+Click the "New Plot" button in the Data Explorer.
 
 A new window should appear with a plot of the data that looks something like:
 
@@ -105,8 +105,8 @@ Select the lowest concentration data only in the data explorer by ensuring only 
 
 -   Make a Kratky plot
 
-What\'s Next?
--------------
+What's Next?
+------------
 
 You can now move on to the next exercise [SLD Calculation and Data Fitting](Tutorials_Swedness_Lab1C)
 

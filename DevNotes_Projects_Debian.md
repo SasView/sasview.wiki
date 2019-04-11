@@ -1,7 +1,7 @@
 Debian Work Package
 -------------------
 
-There is no \'official\' distribution of SasView on Linux/Unix.
+There is no 'official' distribution of SasView on Linux/Unix.
 
 However, Stuart Prescott at UNSW, Australia, and Drew Parsons are developing a distribution on Debian.
 

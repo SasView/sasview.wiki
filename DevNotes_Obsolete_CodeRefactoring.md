@@ -32,6 +32,6 @@ The following approach is thought to be the most practical given the level of ef
 
 -   Batch slicing of 2D data (slicer automation)
 -   Loading image data including conversion to q space from command line
--   Batch Guinier, and other \"quick\" linearized fits(this is an issue for pipeline mode currently because this is done as part of the gui/plotting?).
+-   Batch Guinier, and other "quick" linearized fits(this is an issue for pipeline mode currently because this is done as part of the gui/plotting?).
 -   Need to be able to launch several fit perspectives (or others) in sequence (or simultaneously). For example several constrained fits which consists of a number of fit pages and one constraints page all of which are THE active fit perspective in the gui.
 -   one would like to be able to run fits, p(r) and possibly invariant in a pipeline mode (no GUI interaction)

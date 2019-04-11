@@ -15,7 +15,7 @@ The code camp hotel is Kong Arthur [​http://www.arthurhotels.dk/dk/hotel-kong-
 
 ### Getting to ESS DMSC
 
--   The DMSC is located in Cobis at Ole Maaløes Vej 3, 2200 Copenhagen N, Denmark. **Please note: DMSC location\'s changed since the last code camp held by ESS**
+-   The DMSC is located in Cobis at Ole Maaløes Vej 3, 2200 Copenhagen N, Denmark. **Please note: DMSC location's changed since the last code camp held by ESS**
 -   You can find directions to Cobis in the PDF [​DMSC Directions](https://europeanspallationsource.se/sites/default/files/downloads/2017/09/Directions%20to%20DMSC%20in%20Copenhagen.pdf)
 
 Entrance to the Cobis
@@ -27,7 +27,7 @@ Entrance token needed during the weekend, otherwise entrance through reception d
 
 -   Unles you plan to walk to Cobis, you can buy a 7 day flex card (260DKK). With this card, you will be able to travel freely in zones 1 and 2 (central Copenhagen).
 -   You can buy flex card at the Copenhagen Airport. When you enter the arrival hall, you walk straight forward until you see the DSB ticket office on your right hand side.
--   You can also bu a flex card in "DSB Salg & Service" shops (there is one at the airport) or in 7-Eleven shops at stations
+-   You can also bu a flex card in “DSB Salg & Service” shops (there is one at the airport) or in 7-Eleven shops at stations
 -   Note that the airport is located in zone 4, you will also have to buy a single trip ticket for 2 zones (24 DKK) to get to the Hotel.
 -   Normal single trip tickets can be bought at the stations or on the bus. However, please note that you should bring coins if you plan on buying tickets from the bus driver. Single trip is 24 DKK
 -   Lastly one can use DOT Mobilbilletter app
@@ -43,7 +43,7 @@ Lunch places during weekend of 28-29 October
 -   Pizza: Dilans Pizzaria, Jagtvej 92 Open all days from 11.00
 -   Sandwiches: Royal Bagel, Tagensvej 41 Open on Saturdays and Sundays from 11.00
 
-Restaurants near Hotel Kong Arthur (No recommendations -- just a list)
+Restaurants near Hotel Kong Arthur (No recommendations – just a list)
 
 -   Kalaset Vendersgade 16
 -   La Rocca (Italian) Vendersgade 23
@@ -53,7 +53,7 @@ Restaurants near Hotel Kong Arthur (No recommendations -- just a list)
 -   Pizzeria La Fiorita Charlotte Ammundsens Plads 2
 -   Höst (Nordic cuisine) Nørre Farimagsgade 41
 -   Taco Diner (Mexican) Nørre Farimagsgade 57
--   Sticks'n'Sushi Nansensgade 59
+-   Sticks’n’Sushi Nansensgade 59
 -   Slurp Ramen Joint (Japanese) Nansensgade 90
 -   Pintxos (Spanish tapas) Nansensgade 63
 -   Bibendum Winebar Nansensgade 45

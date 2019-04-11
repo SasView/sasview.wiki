@@ -38,7 +38,7 @@ Work Plan/Tasks/Ideas
 -   Python Polydispersity - Paul - [SasView/sasview\#448](/SasView/sasview/issues/448)
 -   Default to GPU when using OpenCL - David - [SasView/sasview\#449](/SasView/sasview/issues/449)
 -   Be able to set choice of device for OpenCL - David - [SasView/sasview\#450](/SasView/sasview/issues/450)
--   Autogenerate sasmodel \"shims\" - Andrew - [SasView/sasview\#451](/SasView/sasview/issues/451)
+-   Autogenerate sasmodel "shims" - Andrew - [SasView/sasview\#451](/SasView/sasview/issues/451)
 -   Packaging of sasmodels (build scripts etc) - Andrew - [SasView/sasview\#452](/SasView/sasview/issues/452)
     -   Integration of sasmodels documentation with [SasView/sasview\#453](/SasView/sasview/issues/453)
     -   Build scripts for sasmodels package
@@ -47,9 +47,9 @@ Work Plan/Tasks/Ideas
 ### Level 2
 
 -   Migrate models - need a checklist and progress tracking for this
-    -   **Magnetic models **
-    -   Make \"template\" for a model
-    -   Make \"standard\" list of parameter names
+    -   **Magnetic models ****
+    -   Make "template" for a model
+    -   Make "standard" list of parameter names
     -   Define [attributes on model](SasmodelsAttributes) (form factor, structure factor, multiplicity etc)
     -   Move model details to python part (parameters, docs)
     -   Move scattering kernel to c part
@@ -67,7 +67,7 @@ Work Plan/Tasks/Ideas
 -   Constraints in polydispersity loop
 -   Refactor data structures (including 4 cross-section magnetic 2D)
 -   Complex scattering lengths
--   Make \"simple model\" system in sasview add a model in the new style
+-   Make "simple model" system in sasview add a model in the new style
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -101,19 +101,19 @@ Currently addition of a new model in C requires a rebuilding of the SasView GUI 
 **Design Requirements:**
 
 -   Adding a new model in C (for speed) should consist of writing only one file and may possibly require compiling of the model into a shared library file (how does one handle multiple platforms?) (Should !asView compile the models?)
--   Adding a new model in C or python consists of dropping the appropriate file into the models directory for discovery by the running application (not GUI bits at this point --- applications can send to GUI bits)
+-   Adding a new model in C or python consists of dropping the appropriate file into the models directory for discovery by the running application (not GUI bits at this point — applications can send to GUI bits)
 -   GUI must update available models while running
 -   Polydispersity treated properly for constrained/simultaneous
 -   Accessible Attributes for S(Q), multiplicity, etc
 -   Compatible with multiprocessing
 -   Minor requirement
-    -   All models should be treated the same (custom, python, "built-in" etc.)
+    -   All models should be treated the same (custom, python, “built-in” etc.)
 -   Optional requirement
     -   Would also be nice if python models can access polydispersity
 
 **Tasks:**
 
--   Come up with and propose design that meets these needs with minimum "intrusion"
+-   Come up with and propose design that meets these needs with minimum “intrusion”
 -   Document Tasks required to achieve full integration with above design - should be at a level that a new person could take on the tasks including code snippets as necessary.
 -   Decision
 -   Implementation

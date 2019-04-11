@@ -32,7 +32,7 @@ Expanding on the work completed during Code Camp III, the goals and tasks for [â
         2.  Generic editable script to load data into function and run bumps - COMPLETE
         3.  Documentation and tutorial
 3.  Testing and Validation - IN PROCESS
-4.  Scripting documentation and \'tutorial\' - Jeff Krzywon
+4.  Scripting documentation and 'tutorial' - Jeff Krzywon
 5.  Design for GUI Integration
     1.  Determine commonalities found in SESANS scripts from 2.a. and integrate into the design
         1.  Design: Modify fit window to include a check box indicating the data is SESANS data. If SESANS data is loaded, the box will automatically get checked. If SANS data is loaded, the box wil automatically be unchecked. Once data is loaded, the box will be fixed.

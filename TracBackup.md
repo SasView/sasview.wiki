@@ -39,7 +39,7 @@ To create a backup of a live [TracEnvironment](TracEnvironment) , simply run:
 
       $ trac-admin /path/to/projenv hotcopy /path/to/backupdir
 
-[trac-admin](TracAdmin) will lock the database while copying.
+[trac-admin](TracAdmin) will lock the database while copying. **
 
 The resulting backup directory is safe to handle using standard file-based backup tools like `     tar    ` or `     dump    ` / `     restore    ` .
 

@@ -7,7 +7,7 @@ Creating New Models in SasView
 
 This document provides an introduction for creating new scattering models in the software SasView (originallyl known as SansView). For the project homepage visit [​http://sourceforge.net/projects/sasview](http://sourceforge.net/projects/sasview) .
 
-Some information on developing models is given below. Other more recently written resources can be found at: [​http://danse.chem.utk.edu/lecture\_html/model\_les1.html](http://danse.chem.utk.edu/lecture_html/model_les1.html) . The developer\'s corner page [Developing SasView with Eclipse](DevNotes_Obsolete_Development) may also be of interest.
+Some information on developing models is given below. Other more recently written resources can be found at: [​http://danse.chem.utk.edu/lecture\_html/model\_les1.html](http://danse.chem.utk.edu/lecture_html/model_les1.html) . The developer's corner page [Developing SasView with Eclipse](DevNotes_Obsolete_Development) may also be of interest.
 
 Architecture
 ------------
@@ -29,7 +29,7 @@ To check this has worked worked, or indeed at any time run your own version of s
 
 Our C++ model takes the form of a class that naturally has a a header file and body. Here we call our model testModel that correspondingly has testModel.h and *testModel.cpp* . We place the header file in \~/sansmodels/include/ and the source file in \~/sansmodels/src/c\_models/ .
 
-We begin with the preprocessor directives for *testModel.h* . The usual \#ifndef....\#define....\#endif are of course required as usual for header files.
+We begin with the preprocessor directives for *testModel.h* . The usual \#ifndef….\#define….\#endif are of course required as usual for header files.
 
 `     #include "parameters.hh"    `
 
@@ -39,7 +39,7 @@ Parameters.hh holds the class definition for the Parameter class, the basic repr
     //[DISP_PARAMS] = myparam
     //[DESCRIPTION] =<text> test class for sansview </text>
 
-PYTHONCLASS and DESCRIPTION are both self explanatory. The DISP\_PARAMS section should include a list of the parameters your model uses. Here we define one -- myparam.
+PYTHONCLASS and DESCRIPTION are both self explanatory. The DISP\_PARAMS section should include a list of the parameters your model uses. Here we define one – myparam.
 
 Next comes the class declaration itself.
 
@@ -62,7 +62,7 @@ Next comes the class declaration itself.
 
 As you will see we have the declaration of our parameter, followed by the constructor. Next are the 5 methods required by the wrapper function in order to generate a proper model. The first two operators represent the one and two dimensional form factor functions respectively. Next come the methods for evaluating the rphi function and calculating the effective radius.
 
-Next onto *testModel.cpp* implementing these functions. First of course comes the includes (don\'t forget *testModel.h* .
+Next onto *testModel.cpp* implementing these functions. First of course comes the includes (don't forget *testModel.h* .
 
     #include <math.h>
     #include "parameters.hh"
@@ -99,7 +99,7 @@ Now we have all the code we need to create a flat line across our screen at 1.0 
 Incorporating your Model in SasView
 -----------------------------------
 
-The wrapper for python will create 3 separate chunks of code -- *CtestModel.cpp, CtestModel.py and testModel.py* -- this being what is actually called from Sansview. Make sure your *testModel.cpp* is placed correctly in sansmodels/src/c\_models/ and the Sansview installation process will pick it up and do all the wrapping automatically.
+The wrapper for python will create 3 separate chunks of code – *CtestModel.cpp, CtestModel.py and testModel.py* – this being what is actually called from Sansview. Make sure your *testModel.cpp* is placed correctly in sansmodels/src/c\_models/ and the Sansview installation process will pick it up and do all the wrapping automatically.
 
 Next, head over to the file
 
@@ -111,4 +111,4 @@ This is where the model is actually added to the selection list for modelling an
     self.shape_list.append(testModel)
     self.model_name_list.append(testModel.__name__)
 
-And that\'s it! A model called testModel should appear in the drop down menu in fittingview under \'Shapes\'. Change the middle line above suitably if you would prefer it to appear under a different category.
+And that's it! A model called testModel should appear in the drop down menu in fittingview under 'Shapes'. Change the middle line above suitably if you would prefer it to appear under a different category.

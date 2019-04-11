@@ -1,14 +1,14 @@
 KEMM37 Lab 1B - SANS Data Analysis using SasView
 ================================================
 
-| **Table of Contents**                                               |
-|---------------------------------------------------------------------|
-| [3. Fitting SANS data](KEMM37_Lab1B#section3)                       |
-| [3.1 Background Information](KEMM37_Lab1B#section31)                |
-| [3.2 Calculating Scattering Length Density](KEMM37_Lab1B#section32) |
-| [3.3 Loading and Plotting the data](KEMM37_Lab1B#section33)         |
-| [3.4 Fitting the data](KEMM37_Lab1B#section34)                      |
-| [Resources](KEMM37_Lab1B#resources)                                 |
+| **Table of Contents**                                                                                  |
+|--------------------------------------------------------------------------------------------------------|
+| [3. Fitting SANS data](KEMM37_Lab1B#3-Fitting-SANS-data)                                               |
+| [3.1 Background Information](KEMM37_Lab1B#31-Background-Information)                                   |
+| [3.2 Calculating Scattering Length Density](KEMM37_Lab1B#32-Calculating-Scattering-Length-Density)     |
+| [3.3 Loading and Plotting the data](KEMM37_Lab1B#35-Loading-data-and-Subtracting-a-Solvent-Background) |
+| [3.4 Fitting the data](KEMM37_Lab1B#34-Loading-and-Plotting-the-subtracted-data)                       |
+| [Resources](KEMM37_Lab1B#Resources)                                                                    |
 
 3. Fitting SANS data
 --------------------
@@ -32,7 +32,7 @@ Here we will examine the self-assembly of a [​surfactant](https://en.wikipedia
 
 **TASK 11:** Download the SANS data : [KEMM37SasViewTutorialData.zip](attachments/KEMM37_Lab1B_KEMM37SasViewTutorialData.zip "Attachment 'KEMM37SasViewTutorialData.zip' in KEMM37/Lab1B") [​](attachments/KEMM37_Lab1B_KEMM37SasViewTutorialData.zip "Download") and unzip the file in a known location on your filesystem. Note where you have placed the data.
 
-You should now have a folder called \"Subtracted\" containing a set of files named as follows:
+You should now have a folder called "Subtracted" containing a set of files named as follows:
 
 [![](attachments/KEMM37_Lab1B_kemm37_datafileslist.png)](attachments/KEMM37_Lab1B_kemm37_datafileslist.png)
 
@@ -51,7 +51,7 @@ The data are SANS curves collected on SANS2D at ISIS and D22 at ILL for samples 
 
 All the data files have been processed to 1D scattering curves with the solvent background subtracted to leave only the coherent scattering signal on absolute scale.
 
-Additionally there is a folder called \"Not subtracted\" containing the data for task 14.
+Additionally there is a folder called "Not subtracted" containing the data for task 14.
 
 ### 3.2 Calculating Scattering Length Density
 
@@ -92,31 +92,31 @@ Try calculating by hand and one or more of the other ways and see if you get the
 
 You will now load in the original reduced data for the 0.5 wt% concentration of SDS and subtract the solvent background from it.
 
-**TASK 13:** Click on the \"Load Data\" button in the Data Explorer
+**TASK 13:** Click on the "Load Data" button in the Data Explorer
 
-Locate the folder where you placed the data, select all the files in the \"Not subtracted\" folder and click \"Open\" in the dialog.
+Locate the folder where you placed the data, select all the files in the "Not subtracted" folder and click "Open" in the dialog.
 
-**TASK 14:** Subtract the solvent background using the \"Data Operation\" Tool
+**TASK 14:** Subtract the solvent background using the "Data Operation" Tool
 
-From the \"Tools\" menu, select \"Data Operation\".
+From the "Tools" menu, select "Data Operation".
 
 You should have a window that looks something like this:
 
 [![](attachments/KEMM37_Lab1B_kemm37_dataoperation.png)](attachments/KEMM37_Lab1B_kemm37_dataoperation.png)
 
-Give your output data set a name of your choosing in the \"Output Data Name\" box
+Give your output data set a name of your choosing in the "Output Data Name" box
 
-In the \"Data 1\" drop down, select the sample data set \"0p5hSDS\_dChCldUrea.txt\".
+In the "Data 1" drop down, select the sample data set "0p5hSDS\_dChCldUrea.txt".
 
-In the \"Operator\" drop down, choose \"-\" (minus)
+In the "Operator" drop down, choose "-" (minus)
 
-In the \"Data 2\" drop down, select the solvent data set \"dChCldUrea.txt\".
+In the "Data 2" drop down, select the solvent data set "dChCldUrea.txt".
 
-Click \"Apply\", then \"Close\"
+Click "Apply", then "Close"
 
 In the data explorer, there should now be a data set with the name you chose above.
 
-Make a plot of the original data sets and your subtracted one to compare them and check you did the subtraction correctly. Make sure that there are check marks next to \"0p5hSDS\_dChCldUrea.txt\", \"dChCldUrea.txt\", and the dataset with the name you chose. Click on \"New Plot\" at the bottom of the Data Explorer.
+Make a plot of the original data sets and your subtracted one to compare them and check you did the subtraction correctly. Make sure that there are check marks next to "0p5hSDS\_dChCldUrea.txt", "dChCldUrea.txt", and the dataset with the name you chose. Click on "New Plot" at the bottom of the Data Explorer.
 
 Does the result look reasonable? What effects have subtracting the solvent scattering from the sample scattering had on the scattering curve? What are possible sources of the background signal that you are removing?
 
@@ -128,9 +128,9 @@ You will now load the background subtracted data into SasView and make a plot in
 
 Before starting this part of the exercise, you should have a clean SasView instance. Quit SasView and restart it.
 
-**TASK 16:** Click on the \"Load Data\" button in the Data Explorer
+**TASK 16:** Click on the "Load Data" button in the Data Explorer
 
-Locate the folder where you placed the data, select all the files in the \"subtracted\" folder and click \"Open\" in the dialog.
+Locate the folder where you placed the data, select all the files in the "subtracted" folder and click "Open" in the dialog.
 
 The Available Data section of the Data Explorer should look something like:
 
@@ -140,7 +140,7 @@ The Available Data section of the Data Explorer should look something like:
 
 Make sure that all the datasets have check marks next to them in the Available Data section of the Data Explorer, as shown above.
 
-Click the \"New Plot\" button in the Data Explorer.
+Click the "New Plot" button in the Data Explorer.
 
 A new window should appear with a plot of the data that looks something like:
 
@@ -157,12 +157,12 @@ Visually inspect the data, zooming in and making additional plots as needed.
 
 **TASK 19:** Fitting the lowest concentration data.
 
-Select the lowest concentration data only in the data explorer by ensuring only 0p2hSDS\_dChCldUrea\_sub.txt has a check mark next to it and click "Send to\" fitting.
+Select the lowest concentration data only in the data explorer by ensuring only 0p2hSDS\_dChCldUrea\_sub.txt has a check mark next to it and click “Send to" fitting.
 
 -   Select the model for the structure you predicted for this dataset.
     -   How does it compare to the data?
 -   Fill in parameters you know and adjust the others to see how close you get to the data.
--   Select parameters to fit and run the fit by clicking \"Fit\" at the bottom of the fitting panel.
+-   Select parameters to fit and run the fit by clicking "Fit" at the bottom of the fitting panel.
     -   Do you get a good fit?
     -   Are the parameters you get physically reasonable?
 
@@ -177,8 +177,8 @@ Repeat for other concentrations
 
 Having fitted all the data sets you can now summarise the results and comment on the trends you observe.
 
-What\'s Next?
--------------
+What's Next?
+------------
 
 You can now move on to finishing your lab report - details are here : [KEMM37 Lab 1 Report](KEMM37_Report)
 

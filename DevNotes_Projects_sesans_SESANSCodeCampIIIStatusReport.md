@@ -1,7 +1,7 @@
 Status report on inclusion of SESANS data analysis in SASVIEW during Sasview Code Camp III (February 2015)
 ==========================================================================================================
 
-> Jurrian Bakker ( [​j.h.bakker\@tudelft.nl](mailto:j.h.bakker@tudelft.nl) ), Wim Bouwman ( [​w.g.bouwman\@tudelft.nl](mailto:w.g.bouwman@tudelft.nl) )
+> Jurrian Bakker ( [​j.h.bakker@tudelft.nl](mailto:j.h.bakker@tudelft.nl) ), Wim Bouwman ( [​w.g.bouwman@tudelft.nl](mailto:w.g.bouwman@tudelft.nl) )
 
 > April 10, 2015
 
@@ -25,7 +25,7 @@ So in conclusion: we have now the possibility to use the models available in sas
 2. Data format
 --------------
 
-The current file extension is .ses or .sesans (not case sensitive). Our preliminary suggestion for the file format is to have a list of name-value pairs as a header at the top of the file, detailing general experimental parameters necessary for fitting and analyzing data. This list should contain all information necessary for the file to be 'portable' between users.
+The current file extension is .ses or .sesans (not case sensitive). Our preliminary suggestion for the file format is to have a list of name-value pairs as a header at the top of the file, detailing general experimental parameters necessary for fitting and analyzing data. This list should contain all information necessary for the file to be ’portable’ between users.
 
 Following that is a 6 column list of instrument experimental variables:
 
@@ -80,7 +80,7 @@ At the moment, the data file is a tab-separated text file. Using tab as a separa
 
 > 116.95 5.8475 0.211 0.01055 0.99512 0.0048106
 
-> etc....
+> etc….
 
 3. Dataloader
 -------------
@@ -131,15 +131,15 @@ Two new files were created for fitting the SESANS data:
 
 Install the sasview and sasmodels source code (description in Section 6 Make sure you have a Git Bash prompt open and that your path is in the sasmodels folder.
 
-Now it's time to use BUMPS for SESANS fitting: Place the .ses (or .sesans) file that you wish to fit into the 'sasmodels/example/' folder and enter the following into the command-line:
+Now it’s time to use BUMPS for SESANS fitting: Place the .ses (or .sesans) file that you wish to fit into the ’sasmodels/example/’ folder and enter the following into the command-line:
 
-> ./bumps.sh example/sesansfit.py ---preview (for a quick preview of the fit) (something should appear on your screen if the installation was successful)
+> ./bumps.sh example/sesansfit.py —preview (for a quick preview of the fit) (something should appear on your screen if the installation was successful)
 
 Figure 1: a window showing a plot of SESANS data in the current version of Sasview
 
-> ./bumps.sh example/sesansfit.py ---edit (for interactive GUI mode).
+> ./bumps.sh example/sesansfit.py —edit (for interactive GUI mode).
 
-> ./bumps.sh example/sesansfit.py ---fit=amoeba -edit (a very good fitting algorithm).
+> ./bumps.sh example/sesansfit.py —fit=amoeba -edit (a very good fitting algorithm).
 
 Note that you can also call up a help menu using the -help option, we give no guarantees that any of the options given by help, other than those listed above, will work though: BUMPS is still a work in progress. Best of luck with your SESANS fitting!
 

@@ -1,12 +1,12 @@
 The Trac Environment
 ====================
 
-Trac uses a directory structure and a database for storing project data. The directory is referred to as the "environment".
+Trac uses a directory structure and a database for storing project data. The directory is referred to as the “environment”.
 
 Creating an Environment
 -----------------------
 
-A new Trac environment is created using [trac-admin\'s initenv](TracAdmin#initenv) :
+A new Trac environment is created using [trac-admin's initenv]{} :
 
     $ trac-admin /path/to/myproject initenv
 
@@ -14,23 +14,19 @@ A new Trac environment is created using [trac-admin\'s initenv](TracAdmin#initen
 
 ### Some Useful Tips
 
--   The user under which the web server runs will require file system write permission to the environment directory and all the files inside. Please remember to set the appropriate permissions. The same applies to the source code repository, although the user under which Trac runs will only require write access to a Subversion repository created with the BDB file system; for other repository types, check the corresponding plugin\'s documentation.
+-   The user under which the web server runs will require file system write permission to the environment directory and all the files inside. Please remember to set the appropriate permissions. The same applies to the source code repository, although the user under which Trac runs will only require write access to a Subversion repository created with the BDB file system; for other repository types, check the corresponding plugin's documentation.
 
-<!-- -->
-
--   `      initenv     ` , when using an svn repository, does not imply that trac-admin will perform `      svnadmin create     ` for the specified repository path. You need to perform the `      svnadmin create     ` prior to `      trac-admin initenv     ` if you\'re creating a new svn repository altogether with a new trac environment, otherwise you will see a message \"Warning: couldn\'t index the repository\" when initializing the environment.
+-   `      initenv     ` , when using an svn repository, does not imply that trac-admin will perform `      svnadmin create     ` for the specified repository path. You need to perform the `      svnadmin create     ` prior to `      trac-admin initenv     ` if you're creating a new svn repository altogether with a new trac environment, otherwise you will see a message "Warning: couldn't index the repository" when initializing the environment.
 
 <!-- -->
 
 -   Non-ascii environment paths are not supported
 
-<!-- -->
-
 -   Also, it seems that project names with spaces can be problematic for authentication (see [​\#7163](http://trac.edgewall.org/intertrac/%237163 "#7163 in Trac project trac") ).
 
 <!-- -->
 
--   [TracPlugins](TracPlugins) located in a [shared plugins folder](http://trac.sasview.org/wiki/TracIni#inherit-section) that is defined in an [inherited configuration](TracIni#GlobalConfiguration) are currently not loaded during creation, and hence, if they need to create extra tables for example, you\'ll need to [upgrade the environment](TracUpgrade#UpgradetheTracEnvironment) before being able to use it.
+-   [TracPlugins](TracPlugins) located in a [shared plugins folder](TracIni#inherit-section) that is defined in an [inherited configuration]{} are currently not loaded during creation, and hence, if they need to create extra tables for example, you'll need to [upgrade the environment]{} before being able to use it.
 
 Database Connection Strings
 ---------------------------
@@ -47,11 +43,11 @@ where `     db/trac.db    ` is the path to the database file within the Trac env
 
 ### PostgreSQL Connection String
 
-If you want to use PostgreSQL or MySQL instead, you\'ll have to use a different connection string. For example, to connect to a PostgreSQL database on the same machine called `     trac    ` , that allows access to the user `     johndoe    ` with the password `     letmein    ` , use:
+If you want to use PostgreSQL or MySQL instead, you'll have to use a different connection string. For example, to connect to a PostgreSQL database on the same machine called `     trac    ` , that allows access to the user `     johndoe    ` with the password `     letmein    ` , use:
 
     postgres://johndoe:letmein@localhost/trac
 
-*Note that due to the way the above string is parsed, the \"/\" and \"@\" characters cannot be part of the password.*
+*Note that due to the way the above string is parsed, the "/" and "@" characters cannot be part of the password.*
 
 If PostgreSQL is running on a non-standard port (for example 9342), use:
 
@@ -72,7 +68,7 @@ See the [​PostgreSQL documentation](http://www.postgresql.org/docs/) for detai
     createuser -U postgres -E -P tracuser
     createdb -U postgres -O tracuser -E UTF8 trac
 
-When running `     createuser    ` you will be prompted for the password for the user \'tracuser\'. This new user will not be a superuser, will not be allowed to create other databases and will not be allowed to create other roles. These privileges are not needed to run a trac instance. If no password is desired for the user, simply remove the `     -P    ` and `     -E    ` options from the `     createuser    ` command. Also note that the database should be created as UTF8. LATIN1 encoding causes errors trac\'s use of unicode in trac. SQL\_ASCII also seems to work.
+When running `     createuser    ` you will be prompted for the password for the user 'tracuser'. This new user will not be a superuser, will not be allowed to create other databases and will not be allowed to create other roles. These privileges are not needed to run a trac instance. If no password is desired for the user, simply remove the `     -P    ` and `     -E    ` options from the `     createuser    ` command. Also note that the database should be created as UTF8. LATIN1 encoding causes errors trac's use of unicode in trac. SQL\_ASCII also seems to work.
 
 Under some default configurations (debian) one will have run the `     createuser    ` and `     createdb    ` scripts as the `     postgres    ` user. For example:
 
@@ -85,7 +81,7 @@ Trac uses the `     public    ` schema by default but you can specify a differen
 
 ### MySQL Connection String
 
-If you want to use MySQL instead, you\'ll have to use a different connection string. For example, to connect to a MySQL database on the same machine called `     trac    ` , that allows access to the user `     johndoe    ` with the password `     letmein    ` , the mysql connection string is:
+If you want to use MySQL instead, you'll have to use a different connection string. For example, to connect to a MySQL database on the same machine called `     trac    ` , that allows access to the user `     johndoe    ` with the password `     letmein    ` , the mysql connection string is:
 
     mysql://johndoe:letmein@localhost:3306/trac
 
@@ -99,7 +95,7 @@ In Trac 0.12 `     trac-admin    ` no longer asks questions related to repositor
     [components]
     trac.versioncontrol.* = disabled
 
-For some version control systems, it is possible to specify not only the path to the repository, but also a *scope* within the repository. Trac will then only show information related to the files and changesets below that scope. The Subversion backend for Trac supports this; for other types, check the corresponding plugin\'s documentation.
+For some version control systems, it is possible to specify not only the path to the repository, but also a *scope* within the repository. Trac will then only show information related to the files and changesets below that scope. The Subversion backend for Trac supports this; for other types, check the corresponding plugin's documentation.
 
 Example of a configuration for a Subversion repository used as the default repository:
 
@@ -124,16 +120,16 @@ An environment directory will usually consist of the following files and directo
 -   `      conf     `
     -   `        trac.ini       ` - Main configuration file. See [TracIni](TracIni) .
 -   `      db     `
-    -   `        trac.db       ` - The SQLite database (if you\'re using SQLite).
+    -   `        trac.db       ` - The SQLite database (if you're using SQLite).
 -   `      htdocs     ` - directory containing web resources, which can be referenced in Genshi templates using `      /htdocs/site/...     ` URLs. *(since 0.11)*
 -   `      log     ` - default directory for log files, if logging is turned on and a relative path is given.
 -   `      plugins     ` - Environment-specific [plugins](TracPlugins) (Python eggs or single file plugins, since [​0.10](http://trac.edgewall.org/intertrac/milestone%3A0.10 "milestone:0.10 in Trac project trac") )
 -   `      templates     ` - Custom Genshi environment-specific templates. *(since 0.11)*
-    -   `        site.html       ` - method to customize header, footer, and style, described in [TracInterfaceCustomization\#SiteAppearance](TracInterfaceCustomization#SiteAppearance)
+    -   `        site.html       ` - method to customize header, footer, and style, described in [TracInterfaceCustomization\#SiteAppearance]{}
 
-### Caveat: don\'t confuse a *Trac environment directory* with the *source code repository directory*
+### Caveat: don't confuse a *Trac environment directory* with the *source code repository directory*
 
-This is a common beginners\' mistake. It happens that the structure for a Trac environment is loosely modelled after the Subversion repository directory structure, but those are two disjoint entities and they are not and *must not* be located at the same place.
+This is a common beginners' mistake. It happens that the structure for a Trac environment is loosely modelled after the Subversion repository directory structure, but those are two disjoint entities and they are not and *must not* be located at the same place.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 

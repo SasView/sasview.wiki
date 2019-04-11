@@ -1,15 +1,15 @@
 Exercise 9 - SANS Data Analysis using SasView
 =============================================
 
-| **Table of Contents**                                    |
-|----------------------------------------------------------|
-| [Introduction](KEMM37_Lab1A#intro)                       |
-| [1. Familiarisation with SasView](KEMM37_Lab1A#section1) |
-| [2. Exploring geometrical models](KEMM37_Lab1A#section2) |
-| [2.1 Spheres](KEMM37_Lab1A#section21)                    |
-| [2.2 Cylinders](KEMM37_Lab1A#section22)                  |
-| [2.3 Polydispersity](KEMM37_Lab1A#section23)             |
-| [2.4 Resolution](KEMM37_Lab1A#section24)                 |
+| **Table of Contents**                                                           |
+|---------------------------------------------------------------------------------|
+| [Introduction](KEMM37_Lab1A#Introduction)                                       |
+| [1. Familiarisation with SasView](KEMM37_Lab1A#1-Familiarisation-with-SasView)  |
+| [2. Exploring geometrical models](KEMM37_Lab1A#2--Exploring-geometrical-models) |
+| [2.1 Spheres](KEMM37_Lab1A#21-Spheres)                                          |
+| [2.2 Cylinders](KEMM37_Lab1A#22-Cylinders)                                      |
+| [2.3 Polydispersity](KEMM37_Lab1A#23-Polydispersity)                            |
+| [2.4 Resolution](KEMM37_Lab1A#24-Resolution)                                    |
 
 Introduction
 ------------
@@ -18,8 +18,8 @@ This exercise will introduce you to analysing SANS data using geometrical models
 
 This first exercise is divided into 2 sections:
 
-1.  [Familiarisation with SasView](KEMM37_Lab1A#section1)
-2.  [Exploring geometrical models](KEMM37_Lab1A#section2)
+1.  [Familiarisation with SasView](KEMM37_Lab1A#1-Familiarisation-with-SasView)
+2.  [Exploring geometrical models](KEMM37_Lab1A#2--Exploring-geometrical-models)
 
 Before beginning the exercise, you must first ensure that SasView is installed. If you have not done so already, follow [these installation instructions](KEMM37_InstallSasView) .
 
@@ -41,7 +41,7 @@ The SasView user interface contains 4 main areas:
 
 -   The Data Explorer
     -   This is where data is loaded and can then be plotted or sent to the various types of analysis.
-    -   Models not associated with data (called \"Theories\" in SasView) can be plotted and converted to datasets.
+    -   Models not associated with data (called "Theories" in SasView) can be plotted and converted to datasets.
 -   The Analysis Panel (which defaults to showing Fitting)
     -   This is where you do the work of analysing data or generating theories
     -   SasView currently supports four analysis tools:
@@ -52,7 +52,7 @@ The SasView user interface contains 4 main areas:
 -   The plot windows (which appear when something is plotted)
 -   The menus, toolbar, and status area.
 
-The capabilities of SasView are described in more detail in the [​application documentation](http://www.sasview.org/docs/user/user.html) with links to the relevant parts of the documentation available as \"Help\" buttons in each part of the GUI.
+The capabilities of SasView are described in more detail in the [​application documentation](http://www.sasview.org/docs/user/user.html) with links to the relevant parts of the documentation available as "Help" buttons in each part of the GUI.
 
 **TASK 2:** Briefly familiarise yourself with SasView panels, menus and documentation. Try changing to different analysis tools.
 
@@ -69,7 +69,7 @@ Before starting this part of the exercise, you should have a clean SasView insta
 
 **TASK 4:** Plot the scattering from a collection of spherical particles
 
-In the Fit Panel, there should be a single tab labelled \"Fitpage1\". In that tab, choose the model category \"Sphere\" and the model \"sphere\".
+In the Fit Panel, there should be a single tab labelled "Fitpage1". In that tab, choose the model category "Sphere" and the model "sphere".
 
 The fit panel and a plot panel that appears should look like the following:
 
@@ -77,12 +77,12 @@ The fit panel and a plot panel that appears should look like the following:
 
 **TASK 5:** Change the parameters and note the changes in the scattering pattern.
 
-In the \"Fitpage1\" tab, scroll down to the bottom and:
+In the "Fitpage1" tab, scroll down to the bottom and:
 
--   Increase \"Npts\" to 200
--   Check the \"Log\" box
+-   Increase "Npts" to 200
+-   Check the "Log" box
 
-Next, click \"Compute\"
+Next, click "Compute"
 
 This will improve the fidelity of the modelled curve.
 
@@ -99,9 +99,9 @@ What effect do the each of the parameters have on the scattering curve?
 
 **TASK 6:** Plot the scattering from a collection of cylindrical particles
 
-From the \"Fitting\" menu, select \"New Fit Page\".
+From the "Fitting" menu, select "New Fit Page".
 
-In the Fit panel, a new tab labelled \"Fitpage2\" should appear. In that tab, choose the model category \"Cylinder\" and the model \"cylinder\".
+In the Fit panel, a new tab labelled "Fitpage2" should appear. In that tab, choose the model category "Cylinder" and the model "cylinder".
 
 The fit panel and a plot panel that appears should look like the following:
 
@@ -109,12 +109,12 @@ The fit panel and a plot panel that appears should look like the following:
 
 **TASK 7:** Change the parameters and note the changes in the scattering pattern.
 
-In the \"Fitpage2\" tab, scroll down to the bottom and:
+In the "Fitpage2" tab, scroll down to the bottom and:
 
--   Increase \"Npts\" to 200
--   Check the \"Log\" box
+-   Increase "Npts" to 200
+-   Check the "Log" box
 
-Next, click \"Compute\"
+Next, click "Compute"
 
 This will improve the fidelity of the modelled curve.
 
@@ -132,33 +132,33 @@ What effect do the each of the parameters have on the scattering curve?
 
 **TASK 8:** Apply polydispersity to model parameters
 
-Select the \"Fitpage1\" tab that contains the sphere model.
+Select the "Fitpage1" tab that contains the sphere model.
 
-Find the section labelled \"Polydispersity and Orientational Distribution\"
+Find the section labelled "Polydispersity and Orientational Distribution"
 
--   Click the \"On\" radio button and a new section should appear labelled \"Distribution of radius\".
+-   Click the "On" radio button and a new section should appear labelled "Distribution of radius".
 
 <!-- -->
 
--   Enter a value for \"PD\[ratio\]\" between 0.0 and 1.0 - this is the polydispersity defined as sigma\_r/r.
+-   Enter a value for "PD\[ratio\]" between 0.0 and 1.0 - this is the polydispersity defined as sigma\_r/r.
 
 What effect does varying the polydispersity have on the scattering curve?
 
-Repeat the exercise for the cylinder model in \"Fitpage2\"
+Repeat the exercise for the cylinder model in "Fitpage2"
 
 ### 2.4 Resolution
 
 **TASK 9:** Apply resolution functions to your model
 
-Select the \"Fitpage1\" tab that contains the sphere model.
+Select the "Fitpage1" tab that contains the sphere model.
 
-Find the section labelled \"Polydispersity and Orientational Distribution\"
+Find the section labelled "Polydispersity and Orientational Distribution"
 
--   Click the \"Off\" radio button and the polydispersity section should disappear
+-   Click the "Off" radio button and the polydispersity section should disappear
 
-Find the section labelled \"Set Instrumental Smearing\"
+Find the section labelled "Set Instrumental Smearing"
 
--   Click on the \"Custom Pinhole Smear\" radio button and a data entry box should appear.
+-   Click on the "Custom Pinhole Smear" radio button and a data entry box should appear.
 
 <!-- -->
 
@@ -170,7 +170,7 @@ Find the section labelled \"Set Instrumental Smearing\"
 
 What effect does this have on the scattering curve?
 
-What\'s Next?
--------------
+What's Next?
+------------
 
 You can now move on to the second lab session looking at fitting of data : [Lab 1B Data Fitting](KEMM37_Lab1B)

@@ -11,7 +11,7 @@ The new `     [mainnav]    ` and `     [metanav]    ` configuration sections can
 
 **Example**
 
-In the following example, we rename the link to the Wiki start \"Home\", and make the \"View Tickets\" entry link to a specific report. The second example (below) also hides the \"Help/Guide\" link.
+In the following example, we rename the link to the Wiki start "Home", and make the "View Tickets" entry link to a specific report. The second example (below) also hides the "Help/Guide" link.
 
 Relevant excerpt from the [TracIni](TracIni) :
 
@@ -55,7 +55,7 @@ Relevant excerpt from the [TracIni](TracIni) :
     [trac]
     mainnav = wiki,tickets,newticket,timeline,roadmap,browser,search,admin
 
-The default order and item names can be viewed in the [trac section of TracIni](http://trac.sasview.org/wiki/TracIni#trac-section) .
+The default order and item names can be viewed in the [trac section of TracIni](TracIni#trac-section) .
 
 ### Context Navigation
 

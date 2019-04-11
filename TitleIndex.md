@@ -1,4 +1,4 @@
-**Index by Title** \| **[Index by Date](RecentChanges)**
+**Index by Title** | **[Index by Date](RecentChanges)**
 
 -   [BootCamp](BootCamp)
 -   [BoothCamp](BoothCamp)

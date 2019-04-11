@@ -14,14 +14,14 @@ Planning a new major release
 
 -   Releases are discussed at the bi-weekly meeting. As a release date approaches the team agrees on what changes/pull requests will be included and which will not.
 -   **Only approved changes should be merged into master from this point till the release.** All other changes should remain in their branches till after the release.
--   Completed approved changes should be reviewed and then merged to master. NOTE: don\'t forget to close the relevant tickets upon merging either with the `      closes #ticketno     ` key phrase in the merge notes or manually.
+-   Completed approved changes should be reviewed and then merged to master. NOTE: don't forget to close the relevant tickets upon merging either with the `      closes #ticketno     ` key phrase in the merge notes or manually.
 -   Once all approved changes have been merged into master (or is clearly imminent), the release should be discussed at the following conference call.
--   During that call, a \" **release manager** \" will be appointed for that release. That person is responsible for following the release process below and communicating progress to the team. The release manager will need to have release privileges on the repository and on Jenkins.
+-   During that call, a " **release manager** " will be appointed for that release. That person is responsible for following the release process below and communicating progress to the team. The release manager will need to have release privileges on the repository and on Jenkins.
 
 Testing a new major release
 ---------------------------
 
-Besides the ongoing testing with every pull request, extra care in testing should be taken for a major release. A first step should be for the developers (and any identified \"friendly users\") to install the master build from Jenkins and thoroughly test. It is recommended that an actual beta pre-release be published on github to broaden the number of testers.
+Besides the ongoing testing with every pull request, extra care in testing should be taken for a major release. A first step should be for the developers (and any identified "friendly users") to install the master build from Jenkins and thoroughly test. It is recommended that an actual beta pre-release be published on github to broaden the number of testers.
 
 > All bugs and issues identified during this testing phase will be ticketed and either fixed or discussed on the conference call to ascertain if they must be fixed (blockers) or can remain known issues to be reported in release notes and fixed in a future release.
 
@@ -62,7 +62,7 @@ We should only be using tagged version of sasmodels in a SasView release unless 
 
 ### Create the Jenkins release builds
 
--   Log into the Jenkins server, navigate to the releases tab and for each platform use \"configure\" to edit the configuration to use the appropriate sasmodels and SasView tags for the build.
+-   Log into the Jenkins server, navigate to the releases tab and for each platform use "configure" to edit the configuration to use the appropriate sasmodels and SasView tags for the build.
 -   Next, manually launch the Jenkins build processes for each platform being supported.
 
 ### Final update of the github release page
@@ -70,7 +70,7 @@ We should only be using tagged version of sasmodels in a SasView release unless 
 -   Once the build process is complete, download the mac and windows builds from the Jenkins release build tab and upload the binaries to the releases page. Note that the mac and windows builds will need to be renamed appropriately. Current naming convention is:
     -   Windows: `        setupSasView-V.v.v-x64.exe       `
     -   mac: `        SasView-V.v.v-MacOSX.dmg       `
--   The portion of the release notes in the RELEASE.rst for this new release version should be entered in the Release Description section (i.e do not copy the full release notes which includes notes for ALL previous versions as well). Also a copy of the *Acknowledgment and citation* and *Bug Reporting* sections should be included at the end of the Release Description section... with the correct DOI and version numbers of course.
+-   The portion of the release notes in the RELEASE.rst for this new release version should be entered in the Release Description section (i.e do not copy the full release notes which includes notes for ALL previous versions as well). Also a copy of the *Acknowledgment and citation* and *Bug Reporting* sections should be included at the end of the Release Description section… with the correct DOI and version numbers of course.
 
 Final release steps
 -------------------
@@ -125,4 +125,4 @@ Currently patch releases follow the same process as major releases but the cycle
 Pre releases (alpha and beta releases)
 --------------------------------------
 
-Pre-releases follow a much less formal acceptance process but otherwise follows the same technical process - make sure to click \"This is a pre-release\" check box when drafting a new release on GitHub.
+Pre-releases follow a much less formal acceptance process but otherwise follows the same technical process - make sure to click "This is a pre-release" check box when drafting a new release on GitHub.

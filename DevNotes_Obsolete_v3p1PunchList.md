@@ -9,31 +9,23 @@ This is a running list of things to address for release 3.1
 
 ### Outstanding Questions (mostly from Richard)
 
-1.  "report" button does nothing (nor for Steve King on build 83)
+1.  “report” button does nothing (nor for Steve King on build 83)
 
     > **FIXED**
 
-<!-- -->
-
-1.  The very nice help documentation works fine for me (apart from the previously mentioned irritating lack of "back" button on screen, though there is one if you right click, or use ALT/leftArrow; whilst ALT/rightArrow is forward.). However the section on the optimizers is not rendering equations so has \$n\$, \$1-sigma\$ etc. \[PAK: the main issue is that the dollarmath extension was not included in sphinx, so \$n\$, etc, were not being parsed as latex expressions. This is now fixed, but the \$1-\\sigma\$ markup is wrong, and should instead be 1-\\ \$\\sigma\$. .\]
+1.  The very nice help documentation works fine for me (apart from the previously mentioned irritating lack of “back” button on screen, though there is one if you right click, or use ALT/leftArrow; whilst ALT/rightArrow is forward.). However the section on the optimizers is not rendering equations so has \$n\$, \$1-sigma\$ etc. \[PAK: the main issue is that the dollarmath extension was not included in sphinx, so \$n\$, etc, were not being parsed as latex expressions. This is now fixed, but the \$1-\\sigma\$ markup is wrong, and should instead be 1-\\ \$\\sigma\$. .\]
 
     > **FIX PENDING - NEXT RELEASE** awaiting the next bumps release; may still be an issue connecting to https Mathjax CDN over proxy, which may mean we need to include mathjax in distributable.
 
-<!-- -->
-
-1.  I think, from experiment with data rather than looking at the code, the docs for the Hayter MSA structure factor needs to note that even if no salt has been specifically added to the sample, the "salt conc" may need to be non-zero to allow for counterions that have come off say a micelle as it charges up. One day I will code up a version of the Hayter MSA where the Debye length is explicitly entered. NOTE added by PDB: I\'m not sure that is true. The implication fromt the documentation (again without delving deeply into the code) is that the counterions are accounted for (assumed to be monovalent one per charge on colloid). The documentation already indicates that currently the ionic strength cannot be directly entered and that the counterions and salts are all assumed mono-valent.
+1.  I think, from experiment with data rather than looking at the code, the docs for the Hayter MSA structure factor needs to note that even if no salt has been specifically added to the sample, the “salt conc” may need to be non-zero to allow for counterions that have come off say a micelle as it charges up. One day I will code up a version of the Hayter MSA where the Debye length is explicitly entered. NOTE added by PDB: I'm not sure that is true. The implication fromt the documentation (again without delving deeply into the code) is that the counterions are accounted for (assumed to be monovalent one per charge on colloid). The documentation already indicates that currently the ionic strength cannot be directly entered and that the counterions and salts are all assumed mono-valent.
 
     > **TICKET FOR NEXT RELEASE** [SasView/sasview\#573](/SasView/sasview/issues/573)
 
-<!-- -->
-
-1.  The "help about" box does not report the exact build number, just has 1\>
+1.  The “help about” box does not report the exact build number, just has 1&gt;
 
     > **KNOWN ISSUE - NEXT RELEASE** [SasView/sasview\#553](/SasView/sasview/issues/553)
 
-<!-- -->
-
-1.  Why are the parameter errors now appearing in red? (Which we usually keep around here for "fault" messages, so is giving me unnecessary stress.) - NOTE added by PDB: Vaguely remember adding red when something was wrong. Also limits sometimes show up prepopulated. QUESTION: are we accidentally using the new sasmodels? ANSWER: No.
+1.  Why are the parameter errors now appearing in red? (Which we usually keep around here for “fault” messages, so is giving me unnecessary stress.) - NOTE added by PDB: Vaguely remember adding red when something was wrong. Also limits sometimes show up prepopulated. QUESTION: are we accidentally using the new sasmodels? ANSWER: No.
 
     > **FIXED**
 
@@ -59,13 +51,13 @@ This is a running list of things to address for release 3.1
          
          None
 
-    OK the work around for this is to also fix M2.radius etc manually. However if I do that and then hit Fit on constraints page, nothing happens not even an error message. So if I "Remove" the constraints on M2.radius and M3.radius, "Fit" now attempts to work but comes back with same error message as above in red, presumably because it now has an issue with radius.width which is still constrained and fitting. Indeed if I remove the constraints on radius.width the fit now works, but with independent values for the polydispersity.
+    OK the work around for this is to also fix M2.radius etc manually. However if I do that and then hit Fit on constraints page, nothing happens not even an error message. So if I “Remove” the constraints on M2.radius and M3.radius, “Fit” now attempts to work but comes back with same error message as above in red, presumably because it now has an issue with radius.width which is still constrained and fitting. Indeed if I remove the constraints on radius.width the fit now works, but with independent values for the polydispersity.
 
 > I would expect the constraints to work regardless of whether the base parameters in them are fixed or adjusting.
 
-> Meanwhile perhaps there can be a quick fix in this release to put up a message that "constrained parameters must all be adjusting" ?
+> Meanwhile perhaps there can be a quick fix in this release to put up a message that “constrained parameters must all be adjusting” ?
 
-> If anyone wants a simple 3 contrast core/shell microemulsion project, with real SANS data, to test the above just ask. I am grateful that "Save project" does now actually save all 3 data sets and models. (It would be nice if it also remembered which parameters are on/off, and in the +1 release, saved the constraints also, so that a fully working project could be emailed to someone else, as setting up the constraints etc is still non-trivial.)
+> If anyone wants a simple 3 contrast core/shell microemulsion project, with real SANS data, to test the above just ask. I am grateful that “Save project” does now actually save all 3 data sets and models. (It would be nice if it also remembered which parameters are on/off, and in the +1 release, saved the constraints also, so that a fully working project could be emailed to someone else, as setting up the constraints etc is still non-trivial.)
 >
 > > **TICKETED FOR NEXT RELEASE IF NOT FOUND** [SasView/sasview\#575](/SasView/sasview/issues/575)
 
@@ -79,13 +71,9 @@ This is a running list of things to address for release 3.1
 
     > **FIXED**
 
-<!-- -->
-
-1.  Might be useful if the "fit option" type was display on screen somewhere.
+1.  Might be useful if the “fit option” type was display on screen somewhere.
 
     > **TICKET FOR NEXT RELEASE** [SasView/sasview\#568](/SasView/sasview/issues/568)
-
-<!-- -->
 
 1.  though there may be some good underlying reason, can we do away with the top level menu of the documentation? Model documentation is duplicated in User documentation, so just put Developer documentation at the bottom of the main menu and save clicks for everyone except developers (who get one more). NOTE added by PDB: this was discussed briefly at code camp. My personal feeling was similar (go directly to user docs) but would argue that developer docs do not need to be included in the GUI application. They should be available from command line or from a web page (do we push the docs yet to the web page?).
 
@@ -93,13 +81,11 @@ This is a running list of things to address for release 3.1
 
 <!-- -->
 
-1.  A "compute" button on the "const & simul fit" tab for a forward calculation only but with all the constraints applied would be useful.
+1.  A “compute” button on the “const & simul fit” tab for a forward calculation only but with all the constraints applied would be useful.
 
     > **TICKET FOR NEXT RELEASE** [SasView/sasview\#569](/SasView/sasview/issues/569)
 
-<!-- -->
-
-1.  In the DREAM parameter 2d correlation plots are very good but don't actually quantify how large the correlation is. It might be useful to have some scale markers on the axes. The 2d plots are of course very small, so normal axis labels would likely look a mess, perhaps try sticks on the sides at 0 and say +-3sigma. (Normal correlation coefficients as I recall say how many standard deviations parameter A moves if parameter B moves one standard deviation.) \[PAK: yes, I left off the labels because the plots would be too busy. Since the points used on the correlations are the same 95% interval as used on the 1-D variable plots, you can use those plots to read off the actual values, or look on the console log to get a parameter table. I created a ticket to print the correlation coefficient on the 2-D plots.\]
+1.  In the DREAM parameter 2d correlation plots are very good but don’t actually quantify how large the correlation is. It might be useful to have some scale markers on the axes. The 2d plots are of course very small, so normal axis labels would likely look a mess, perhaps try sticks on the sides at 0 and say +-3sigma. (Normal correlation coefficients as I recall say how many standard deviations parameter A moves if parameter B moves one standard deviation.) \[PAK: yes, I left off the labels because the plots would be too busy. Since the points used on the correlations are the same 95% interval as used on the 1-D variable plots, you can use those plots to read off the actual values, or look on the console log to get a parameter table. I created a ticket to print the correlation coefficient on the 2-D plots.\]
 
     > **TICKET FOR NEXT RELEASE** [SasView/sasview\#571](/SasView/sasview/issues/571)
 

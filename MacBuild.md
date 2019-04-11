@@ -89,7 +89,7 @@ If Matplotlib complains about UTF-8 format, the simple solution includes adding 
     export LC_ALL=en_US.UTF-8
     export LANG=en_US.UTF-8
 
-However, if there is a problem with wxPython installation, namely cococa or carbon pacakges don\'t work, one can get away with these problems by installing wx through brew:
+However, if there is a problem with wxPython installation, namely cococa or carbon pacakges don't work, one can get away with these problems by installing wx through brew:
 
     brew install wxpython --framework
 

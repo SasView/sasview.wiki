@@ -49,7 +49,7 @@ Roadmap Administration
 
 With appropriate permissions it is possible to add, modify and remove milestones using either the web interface (roadmap and milestone pages), web administration interface or by using `     trac-admin    ` .
 
-**Note:** Milestone descriptions can not currently be edited using \'trac-admin\'.
+**Note:** Milestone descriptions can not currently be edited using 'trac-admin'.
 
 iCalendar Support
 -----------------
@@ -64,7 +64,7 @@ The Roadmap supports the [​iCalendar](http://www.ietf.org/rfc/rfc2445.txt) for
 -   [​Microsoft Outlook](http://office.microsoft.com/en-us/outlook/) can also read iCalendar files (it appears as a new static calendar in Outlook)
 -   [​Google Calendar](https://www.google.com/calendar/)
 
-To subscribe to the roadmap, copy the iCalendar link from the roadmap (found at the bottom of the page) and choose the \"Subscribe to remote calendar\" action (or similar) of your calendar application, and insert the URL just copied.
+To subscribe to the roadmap, copy the iCalendar link from the roadmap (found at the bottom of the page) and choose the "Subscribe to remote calendar" action (or similar) of your calendar application, and insert the URL just copied.
 
 **Note:** For tickets to be included in the calendar as tasks, you need to be logged in when copying the link. You will only see tickets assigned to yourself, and associated with a milestone.
 

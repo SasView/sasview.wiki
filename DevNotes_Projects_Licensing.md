@@ -6,7 +6,7 @@ Package Licenses
 
 -   Python - PSF [​https://docs.python.org/2/license.html](https://docs.python.org/2/license.html)
 -   wxPython (wxWidgets, wxWindows) - L-GPL with exception that user can do whatever on redistribute [​http://www.wxwidgets.org/about/licence/](http://www.wxwidgets.org/about/licence/)
--   matplot lib "uses BSD compatible code, and its license is based on the PSF license"
+-   matplot lib “uses BSD compatible code, and its license is based on the PSF license”
 -   SciPy - Free to do as we like as long as copyright is included [​http://www.scipy.org/scipylib/license.html](http://www.scipy.org/scipylib/license.html)
 -   lxml - BSD
 -   NumPy - Free to do as we like as long as copyright is included [​http://docs.scipy.org/doc/numpy/license.html](http://docs.scipy.org/doc/numpy/license.html)
@@ -36,7 +36,7 @@ Package Licenses
     -   tinycc - LGPL
     -   xmlrunner - BSD
     -   cephes - BSD, depending on where we get it [​https://lists.debian.org/debian-legal/2004/12/msg00295.html](https://lists.debian.org/debian-legal/2004/12/msg00295.html)
-    -   numerical ... - Henrik Vestermark License [​http://hvks.com](http://hvks.com) - free for non-commercial use (used in models/c\_extension/libigor/2Y\_cpoly.cpp)
+    -   numerical … - Henrik Vestermark License [​http://hvks.com](http://hvks.com) - free for non-commercial use (used in models/c\_extension/libigor/2Y\_cpoly.cpp)
 -   bumps - Public Domain
     -   numpy, scipy, matplotlib, six
     -   mpi4py - two clause BSD

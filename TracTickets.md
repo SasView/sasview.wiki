@@ -36,26 +36,26 @@ As with the [TracWiki](TracWiki) , this subsystem has been designed with the goa
 
 An issue is assigned to a person who must resolve it or reassign the ticket to someone else. All tickets can be edited, annotated, assigned, prioritized and discussed at any time.
 
-However, some Trac installations may put restrictions in place about who can change what. For example, the default installation doesn\'t permit to non-authenticated users (\"anonymous\" users) to change anything, even to comment on an issue, for obvious spam prevention reasons. Check the local contributing policy, which you can usually find on the front page [WikiStart](WikiStart) , or contact your local Trac administrator.
+However, some Trac installations may put restrictions in place about who can change what. For example, the default installation doesn't permit to non-authenticated users ("anonymous" users) to change anything, even to comment on an issue, for obvious spam prevention reasons. Check the local contributing policy, which you can usually find on the front page [WikiStart](WikiStart) , or contact your local Trac administrator.
 
 Ticket Fields
 -------------
 
 A ticket contains the following information attributes:
 
--   **Reporter** --- The author of the ticket.
--   **Type** --- The nature of the ticket (for example, defect or enhancement request). See [TicketTypes?](TicketTypes) for more details.
--   **Component** --- The project module or subsystem this ticket concerns.
--   **Version** --- Version of the project that this ticket pertains to.
--   **Keywords** --- Keywords that a ticket is marked with. Useful for searching and report generation.
--   **Priority** --- The importance of this issue, ranging from *trivial* to *blocker* . A pull-down if different priorities where defined.
--   **Milestone** --- When this issue should be resolved at the latest. A pull-down menu containing a list of milestones.
--   **Assigned to/Owner** --- Principal person responsible for handling the issue.
--   **Cc** --- A comma-separated list of other users or E-Mail addresses to notify. *Note that this does not imply responsiblity or any other policy.*
--   **Resolution** --- Reason for why a ticket was closed. One of `      fixed     ` , `      invalid     ` , `      wontfix     ` , `      duplicate     ` , `      worksforme     ` .
--   **Status** --- What is the current status? One of `      new     ` , `      assigned     ` , `      closed     ` , `      reopened     ` .
--   **Summary** --- A brief description summarizing the problem or issue. Simple text without [WikiFormatting](WikiFormatting) .
--   **Description** --- The body of the ticket. A good description should be specific, descriptive and to the point. Accepts [WikiFormatting](WikiFormatting) .
+-   **Reporter** — The author of the ticket.
+-   **Type** — The nature of the ticket (for example, defect or enhancement request). See [TicketTypes?](TicketTypes) for more details.
+-   **Component** — The project module or subsystem this ticket concerns.
+-   **Version** — Version of the project that this ticket pertains to.
+-   **Keywords** — Keywords that a ticket is marked with. Useful for searching and report generation.
+-   **Priority** — The importance of this issue, ranging from *trivial* to *blocker* . A pull-down if different priorities where defined.
+-   **Milestone** — When this issue should be resolved at the latest. A pull-down menu containing a list of milestones.
+-   **Assigned to/Owner** — Principal person responsible for handling the issue.
+-   **Cc** — A comma-separated list of other users or E-Mail addresses to notify. *Note that this does not imply responsiblity or any other policy.*
+-   **Resolution** — Reason for why a ticket was closed. One of `      fixed     ` , `      invalid     ` , `      wontfix     ` , `      duplicate     ` , `      worksforme     ` .
+-   **Status** — What is the current status? One of `      new     ` , `      assigned     ` , `      closed     ` , `      reopened     ` .
+-   **Summary** — A brief description summarizing the problem or issue. Simple text without [WikiFormatting](WikiFormatting) .
+-   **Description** — The body of the ticket. A good description should be specific, descriptive and to the point. Accepts [WikiFormatting](WikiFormatting) .
 
 **Notes:**
 
@@ -72,13 +72,13 @@ A ticket contains the following information attributes:
 Changing and Commenting Tickets
 -------------------------------
 
-With appropriate permissions, as already mentioned [above](http://trac.sasview.org/wiki/TracTickets#edit-permissions) , a ticket entered into Trac can at any time be modified by **annotating** .
+With appropriate permissions, as already mentioned [above](TracTickets#edit-permissions) , a ticket entered into Trac can at any time be modified by **annotating** .
 
 Then, annotations like changes and comments to the ticket are logged as a part of the ticket itself. When viewing a ticket, the history of changes will appear below the main ticket area.
 
 Comment editing (available since 0.12) is meant to be used to make small corrections to comments, like fixing formatting, forgotten [WikiFormatting](WikiFormatting) or spelling errors, not major edits. For longer edits, you should be adding a new comment instead. Editing a comment will not produce a new entry on [timeline](http://trac.sasview.org/timeline) while entering a new comment or other changes will do.
 
-All edits (field changes, new comments, comment edits) update the \"last changed\" time of the ticket.
+All edits (field changes, new comments, comment edits) update the "last changed" time of the ticket.
 
 **Notes:**
 
@@ -103,9 +103,9 @@ The option selected by default for the various drop-down fields can be set in [t
 -   `      default_severity     ` : Default severity value
 -   `      default_type     ` : Default ticket type
 -   `      default_version     ` : Name of the default version
--   `      default_owner     ` : Name of the default owner. If set to the text \"\< default \>\" (the default value), the component owner is used.
+-   `      default_owner     ` : Name of the default owner. If set to the text "&lt; default &gt;" (the default value), the component owner is used.
 
-If any of these options are omitted, the default value will either be the first in the list, or an empty value, depending on whether the field in question is required to be set. Some of these can be chosen through the [​WebAdmin](http://trac.edgewall.org/intertrac/WebAdmin "WebAdmin in Trac project trac") plugin in the \"Ticket System\" section (others in the [\[ticket\]](http://trac.sasview.org/wiki/TracIni#ticket-section) section in `     trac.ini    ` ).
+If any of these options are omitted, the default value will either be the first in the list, or an empty value, depending on whether the field in question is required to be set. Some of these can be chosen through the [​WebAdmin](http://trac.edgewall.org/intertrac/WebAdmin "WebAdmin in Trac project trac") plugin in the "Ticket System" section (others in the [\[ticket\]](TracIni#ticket-section) section in `     trac.ini    ` ).
 
 Hiding Fields and Adding Custom Fields
 --------------------------------------
@@ -117,9 +117,9 @@ Trac also lets you add your own custom ticket fields. See [TracTicketsCustomFiel
 Assign-to as Drop-Down List
 ---------------------------
 
-If the list of possible ticket owners is finite, you can change the *assign-to* ticket field from a text input to a drop-down list. This is done by setting the `     restrict_owner    ` option of the `     [ticket]    ` section in [trac.ini](TracIni) to "true". In that case, Trac will use the list of all users who have accessed the project to populate the drop-down field.
+If the list of possible ticket owners is finite, you can change the *assign-to* ticket field from a text input to a drop-down list. This is done by setting the `     restrict_owner    ` option of the `     [ticket]    ` section in [trac.ini](TracIni) to “true”. In that case, Trac will use the list of all users who have accessed the project to populate the drop-down field.
 
-To appear in the dropdown list, a user needs be registered with the project, *i.e.* a user session should exist in the database. Such an entry is automatically created in the database the first time the user submits a change in the project, for example when editing the user\'s details in the *Settings* page, or simply by authenticating if the user has a login. Also, the user must have `     TICKET_MODIFY    ` [permissions](TracPermissions) .
+To appear in the dropdown list, a user needs be registered with the project, *i.e.* a user session should exist in the database. Such an entry is automatically created in the database the first time the user submits a change in the project, for example when editing the user's details in the *Settings* page, or simply by authenticating if the user has a login. Also, the user must have `     TICKET_MODIFY    ` [permissions](TracPermissions) .
 
 **Notes:**
 
@@ -127,7 +127,7 @@ To appear in the dropdown list, a user needs be registered with the project, *i.
 
 <!-- -->
 
--   If you need serious flexibility and aren\'t afraid of a little plugin coding of your own, see [​FlexibleAssignTo](http://trac-hacks.org/wiki/FlexibleAssignToPlugin) (disclosure: I\'m the author)
+-   If you need serious flexibility and aren't afraid of a little plugin coding of your own, see [​FlexibleAssignTo](http://trac-hacks.org/wiki/FlexibleAssignToPlugin) (disclosure: I'm the author)
 
 <!-- -->
 
@@ -140,18 +140,18 @@ To create a link to the new-ticket form filled with preset values, you need to c
 
 Possible variables are :
 
--   **type** --- The type droplist
--   **reporter** --- Name or email of the reporter
--   **summary** --- Summary line for the ticket
--   **description** --- Long description of the ticket
--   **component** --- The component droplist
--   **version** --- The version droplist
--   **severity** --- The severity droplist
--   **keywords** --- The keywords
--   **priority** --- The priority droplist
--   **milestone** --- The milestone droplist
--   **owner** --- The person responsible for the ticket
--   **cc** --- The list of emails for notifying about the ticket change
+-   **type** — The type droplist
+-   **reporter** — Name or email of the reporter
+-   **summary** — Summary line for the ticket
+-   **description** — Long description of the ticket
+-   **component** — The component droplist
+-   **version** — The version droplist
+-   **severity** — The severity droplist
+-   **keywords** — The keywords
+-   **priority** — The priority droplist
+-   **milestone** — The milestone droplist
+-   **owner** — The person responsible for the ticket
+-   **cc** — The list of emails for notifying about the ticket change
 
 Example: *`      [/newticket?summary=Compile%20Error&version=1.0&component=gui]     `*\
 

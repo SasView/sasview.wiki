@@ -12,8 +12,6 @@ Lower entry barrier for new developers. Teach python basics, introduce to sasvie
         -   Implement sphere model using sasmodels
         -   Compare solutions from exercise 1 and 2
 
-<!-- -->
-
 -   Day 2
     -   Introduction to GitHub, branching, pull request 1h
     -   SasView code overview 30min

@@ -11,9 +11,9 @@ Trac Macros
         1.  [Macro without arguments](#Macrowithoutarguments)
         2.  [Macro with arguments](#Macrowitharguments)
 
-Trac macros are plugins to extend the Trac engine with custom \'functions\' written in Python. A macro inserts dynamic HTML data in any context supporting [WikiFormatting](WikiFormatting) . Its syntax is `     [[macro-name(optional-arguments)]]    ` .
+Trac macros are plugins to extend the Trac engine with custom 'functions' written in Python. A macro inserts dynamic HTML data in any context supporting [WikiFormatting](WikiFormatting) . Its syntax is `     [[macro-name(optional-arguments)]]    ` .
 
-The [WikiProcessors](WikiProcessors) are another kind of macros. They typically deal with alternate markup formats and transformation of larger \"blocks\" of information (like source code highlighting). They are used for processing the multiline `     {{{#!wiki-processor-name ... }}}    ` blocks.
+The [WikiProcessors](WikiProcessors) are another kind of macros. They typically deal with alternate markup formats and transformation of larger "blocks" of information (like source code highlighting). They are used for processing the multiline `     {{{#!wiki-processor-name ... }}}    ` blocks.
 
 Using Macros
 ------------
@@ -22,22 +22,79 @@ Macro calls are enclosed in two *square brackets* . Like Python functions, macro
 
 ### Getting Detailed Help
 
-The list of available macros and the full help can be obtained using the MacroList macro, as seen [below](WikiMacros#AvailableMacros) .
+The list of available macros and the full help can be obtained using the MacroList macro, as seen [below]{} .
 
 A brief list can be obtained via `     [[MacroList(*)]]    ` or `     [[?]]    ` .
 
-Detailed help on a specific macro can be obtained by passing it as an argument to MacroList, e.g. `     [[MacroList(MacroList)]]    ` , or, more conveniently, by appending a question mark ( `     ?    ` ) to the macro\'s name, like in `     [[MacroList?]]    ` .
+Detailed help on a specific macro can be obtained by passing it as an argument to MacroList, e.g. `     [[MacroList(MacroList)]]    ` , or, more conveniently, by appending a question mark ( `     ?    ` ) to the macro's name, like in `     [[MacroList?]]    ` .
 
 ### Example
 
-A list of 3 most recently changed wiki pages starting with \'Trac\':
+A list of 3 most recently changed wiki pages starting with 'Trac':
 
-<table><colgroup><col style="width: 50%" /><col style="width: 50%" /></colgroup><thead><tr class="header"><th>Wiki Markup</th><th>Display</th></tr></thead><tbody><tr class="odd"><td><pre><code>[[RecentChanges(Trac,3)]]</code></pre></td><td><h3 id="oct-5-2016">Oct 5, 2016</h3><ul><li><a href="TracNavigation">TracNavigation</a> ( <a href="http://trac.sasview.org/wiki/TracNavigation?action=diff&amp;version=4">diff</a> )</li><li><a href="TracIni">TracIni</a> ( <a href="http://trac.sasview.org/wiki/TracIni?action=diff&amp;version=4">diff</a> )</li><li><a href="TracModPython">TracModPython</a> ( <a href="http://trac.sasview.org/wiki/TracModPython?action=diff&amp;version=3">diff</a> )</li></ul></td></tr><tr class="even"><td><pre><code>[[RecentChanges?(Trac,3)]]</code></pre></td><td><h3 id="recentchanges"><code>        [[RecentChanges]]       </code></h3><p>List all pages that have recently been modified, ordered by the time they were last modified.</p><p>This macro accepts two ordered arguments and a named argument. The named argument can be placed in any position within the argument list.</p><p>The first parameter is a prefix string: if provided, only pages with names that start with the prefix are included in the resulting list. If this parameter is omitted, all pages are included in the list.</p><p>The second parameter is the maximum number of pages to include in the list.</p><p>The <code>        group       </code> parameter determines how the list is presented:</p><dl><dt> <code>         group=date        </code> </dt><dd>The pages are presented in bulleted lists that are grouped by date (default).</dd><dt> <code>         group=none        </code> </dt><dd>The pages are presented in a single bulleted list.</dd></dl><p>Tip: if you only want to specify a maximum number of entries and don't want to filter by prefix, specify an empty first parameter, e.g. <code>        [[RecentChanges(,10,group=none)]]       </code> .</p></td></tr><tr class="odd"><td><pre><code>[[?]]</code></pre></td><td><h3 id="image"><code>        [[Image]]       </code></h3>Embed an image in wiki-formatted text. The first argument is the file …<h3 id="intertrac"><code>        [[InterTrac]]       </code></h3>Provide a list of known <a href="/wiki/InterTrac">InterTrac</a> prefixes.<h3 id="interwiki"><code>        [[InterWiki]]       </code></h3>Provide a description list for the known <a href="/wiki/InterWiki">InterWiki</a> prefixes.<h3 id="knownmimetypes"><code>        [[KnownMimeTypes]]       </code></h3>List all known mime-types which can be used as <a href="/wiki/WikiProcessors">WikiProcessors</a> . Can be …<p>etc.</p></td></tr></tbody></table>
+<table>
+<colgroup>
+<col width="50%" />
+<col width="50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Wiki Markup</th>
+<th>Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><pre><code>[[RecentChanges(Trac,3)]]</code></pre></td>
+<td><p></p>
+<h3 id="oct-5-2016">Oct 5, 2016</h3>
+<ul>
+<li><a href="TracNavigation" class="uri">TracNavigation</a> ( <a href="http://trac.sasview.org/wiki/TracNavigation?action=diff&amp;version=4">diff</a> )</li>
+<li><a href="TracIni" class="uri">TracIni</a> ( <a href="http://trac.sasview.org/wiki/TracIni?action=diff&amp;version=4">diff</a> )</li>
+<li><a href="TracModPython" class="uri">TracModPython</a> ( <a href="http://trac.sasview.org/wiki/TracModPython?action=diff&amp;version=3">diff</a> )</li>
+</ul>
+<p></p></td>
+</tr>
+<tr class="even">
+<td><pre><code>[[RecentChanges?(Trac,3)]]</code></pre></td>
+<td><p></p>
+<h3 id="recentchanges"><code>        [[RecentChanges]]       </code></h3>
+<p>List all pages that have recently been modified, ordered by the time they were last modified.</p>
+<p>This macro accepts two ordered arguments and a named argument. The named argument can be placed in any position within the argument list.</p>
+<p>The first parameter is a prefix string: if provided, only pages with names that start with the prefix are included in the resulting list. If this parameter is omitted, all pages are included in the list.</p>
+<p>The second parameter is the maximum number of pages to include in the list.</p>
+<p>The <code>        group       </code> parameter determines how the list is presented:</p>
+<dl>
+<dt> <code>         group=date        </code> </dt>
+<dd>The pages are presented in bulleted lists that are grouped by date (default).
+</dd>
+<dt> <code>         group=none        </code> </dt>
+<dd><p>The pages are presented in a single bulleted list.</p>
+<p></p>
+</dd>
+</dl>
+<p>Tip: if you only want to specify a maximum number of entries and don't want to filter by prefix, specify an empty first parameter, e.g. <code>        [[RecentChanges(,10,group=none)]]       </code> .</p>
+<p></p></td>
+</tr>
+<tr class="odd">
+<td><pre><code>[[?]]</code></pre></td>
+<td><h3 id="image"><code>        [[Image]]       </code></h3>
+Embed an image in wiki-formatted text. The first argument is the file …
+<h3 id="intertrac"><code>        [[InterTrac]]       </code></h3>
+Provide a list of known <a href="/wiki/InterTrac">InterTrac</a> prefixes.
+<h3 id="interwiki"><code>        [[InterWiki]]       </code></h3>
+Provide a description list for the known <a href="/wiki/InterWiki">InterWiki</a> prefixes.
+<h3 id="knownmimetypes"><code>        [[KnownMimeTypes]]       </code></h3>
+List all known mime-types which can be used as <a href="/wiki/WikiProcessors">WikiProcessors</a> . Can be …
+<p>etc.</p></td>
+</tr>
+</tbody>
+</table>
 
 Available Macros
 ----------------
 
-*Note that the following list will only contain the macro documentation if you\'ve not enabled `      -OO     ` optimizations, or not set the `      PythonOptimize     ` option for [mod\_python](TracModPython) .*
+*Note that the following list will only contain the macro documentation if you've not enabled `      -OO     ` optimizations, or not set the `      PythonOptimize     ` option for [mod\_python](TracModPython) .*
 
 ### `     [[AboutWikiBoxes]]    `
 
@@ -124,7 +181,7 @@ Following wiki markup is equivalent to using this macro:
 
     (|name, size|)
 
-### `     [[Image]]    ` {#image-1}
+### `     [[Image]]    `
 
 Embed an image in wiki-formatted text.
 
@@ -132,7 +189,7 @@ The first argument is the file specification. The file specification may referen
 
 -   `      module:id:file     ` , where module can be either **wiki** or **ticket** , to refer to the attachment named *file* of the specified wiki page or ticket.
 -   `      id:file     ` : same as above, but id is either a ticket shorthand or a Wiki page name.
--   `      file     ` to refer to a local attachment named \'file\'. This only works from within that wiki page or a ticket.
+-   `      file     ` to refer to a local attachment named 'file'. This only works from within that wiki page or a ticket.
 
 Also, the file specification may refer to repository files, using the `     source:file    ` syntax ( `     source:file@rev    ` works also).
 
@@ -166,17 +223,17 @@ You can use image from other page, other ticket or other module.
         [[Image(source:/images/bee.jpg)]] # straight from the repository!
         [[Image(htdocs:foo/bar.png)]]   # image file in project htdocs dir.
 
-*Adapted from the Image.py macro created by Shun-ichi Goto \< [​gotoh\@taiyo.co.jp](mailto:gotoh@taiyo.co.jp) \>*
+*Adapted from the Image.py macro created by Shun-ichi Goto &lt; [​gotoh@taiyo.co.jp](mailto:gotoh@taiyo.co.jp) &gt;*
 
-### `     [[InterTrac]]    ` {#intertrac-1}
+### `     [[InterTrac]]    `
 
 Provide a list of known [InterTrac](InterTrac) prefixes.
 
-### `     [[InterWiki]]    ` {#interwiki-1}
+### `     [[InterWiki]]    `
 
 Provide a description list for the known [InterWiki](InterWiki) prefixes.
 
-### `     [[KnownMimeTypes]]    ` {#knownmimetypes-1}
+### `     [[KnownMimeTypes]]    `
 
 List all known mime-types which can be used as [WikiProcessors](WikiProcessors) .
 
@@ -206,12 +263,12 @@ Display a structural outline of the current wiki page, each item in the outline 
 
 This macro accepts four optional parameters:
 
--   The first is a number or range that allows configuring the minimum and maximum level of headings that should be included in the outline. For example, specifying \"1\" here will result in only the top-level headings being included in the outline. Specifying \"2-3\" will make the outline include all headings of level 2 and 3, as a nested list. The default is to include all heading levels.
+-   The first is a number or range that allows configuring the minimum and maximum level of headings that should be included in the outline. For example, specifying "1" here will result in only the top-level headings being included in the outline. Specifying "2-3" will make the outline include all headings of level 2 and 3, as a nested list. The default is to include all heading levels.
 -   The second parameter can be used to specify a custom title (the default is no title).
 -   The third parameter selects the style of the outline. This can be either `      inline     ` or `      pullout     ` (the latter being the default). The `      inline     ` style renders the outline as normal part of the content, while `      pullout     ` causes the outline to be rendered in a box that is by default floated to the right side of the other content.
 -   The fourth parameter specifies whether the outline is numbered or not. It can be either `      numbered     ` or `      unnumbered     ` (the former being the default). This parameter only has an effect in `      inline     ` style.
 
-### `     [[RecentChanges]]    ` {#recentchanges-1}
+### `     [[RecentChanges]]    `
 
 List all pages that have recently been modified, ordered by the time they were last modified.
 
@@ -227,9 +284,10 @@ The `     group    ` parameter determines how the list is presented:
 :   The pages are presented in bulleted lists that are grouped by date (default).
 
  `      group=none     ` 
+
 :   The pages are presented in a single bulleted list.
 
-Tip: if you only want to specify a maximum number of entries and don\'t want to filter by prefix, specify an empty first parameter, e.g. `     [[RecentChanges(,10,group=none)]]    ` .
+Tip: if you only want to specify a maximum number of entries and don't want to filter by prefix, specify an empty first parameter, e.g. `     [[RecentChanges(,10,group=none)]]    ` .
 
 ### `     [[RepositoryIndex]]    `
 
@@ -244,10 +302,10 @@ Can be given the following named arguments:
     -   *table* produces a table view, similar to the one visible in the *Browse View* page
 
  *glob* 
-:   Do a glob-style filtering on the repository names (defaults to \'\*\')
+:   Do a glob-style filtering on the repository names (defaults to '\*')
 
  *order* 
-:   Order repositories by the given column (one of \"name\", \"date\" or \"author\")
+:   Order repositories by the given column (one of "name", "date" or "author")
 
  *desc* 
 :   When set to 1, order by descending order
@@ -322,9 +380,9 @@ Display a tag cloud.
 
 Wiki macro listing tickets that match certain criteria.
 
-This macro accepts a comma-separated list of keyed parameters, in the form \"key=value\".
+This macro accepts a comma-separated list of keyed parameters, in the form "key=value".
 
-If the key is the name of a field, the value must use the syntax of a filter specifier as defined in [TracQuery\#QueryLanguage](TracQuery#QueryLanguage) . Note that this is *not* the same as the simplified URL syntax used for `     query:    ` links starting with a `     ?    ` character. Commas ( `     ,    ` ) can be included in field values by escaping them with a backslash ( `     \    ` ).
+If the key is the name of a field, the value must use the syntax of a filter specifier as defined in [TracQuery\#QueryLanguage]{} . Note that this is *not* the same as the simplified URL syntax used for `     query:    ` links starting with a `     ?    ` character. Commas ( `     ,    ` ) can be included in field values by escaping them with a backslash ( `     \    ` ).
 
 Groups of field constraints to be OR-ed together can be separated by a litteral `     or    ` argument.
 
@@ -332,11 +390,11 @@ In addition to filters, several other named parameters can be used to control ho
 
 The `     format    ` parameter determines how the list of tickets is presented:
 
--   **list** --- the default presentation is to list the ticket ID next to the summary, with each ticket on a separate line.
--   **compact** --- the tickets are presented as a comma-separated list of ticket IDs.
--   **count** --- only the count of matching tickets is displayed
--   **table** --- a view similar to the custom query view (but without the controls)
--   **progress** --- a view similar to the milestone progress bars
+-   **list** — the default presentation is to list the ticket ID next to the summary, with each ticket on a separate line.
+-   **compact** — the tickets are presented as a comma-separated list of ticket IDs.
+-   **count** — only the count of matching tickets is displayed
+-   **table** — a view similar to the custom query view (but without the controls)
+-   **progress** — a view similar to the milestone progress bars
 
 The `     max    ` parameter can be used to limit the number of tickets shown (defaults to **0** , i.e. no maximum).
 
@@ -352,7 +410,7 @@ The `     verbose    ` parameter can be set to a true value in order to get the 
 
 The `     rows    ` parameter can be used to specify which field(s) should be viewed as a row, e.g. `     rows=description|summary    `
 
-For compatibility with Trac 0.10, if there\'s a last positional parameter given to the macro, it will be used to specify the `     format    ` . Also, using \"&\" as a field separator still works (except for `     order    ` ) but is deprecated.
+For compatibility with Trac 0.10, if there's a last positional parameter given to the macro, it will be used to specify the `     format    ` . Also, using "&" as a field separator still works (except for `     order    ` ) but is deprecated.
 
 ### `     [[TitleIndex]]    `
 
@@ -386,7 +444,7 @@ Examples:
 
 Display a table of content for the Trac guide.
 
-This macro shows a quick and dirty way to make a table-of-contents for the [Help/Guide?](Help_Guide) . The table of contents will contain the Trac\* and [WikiFormatting](WikiFormatting) pages, and can\'t be customized. Search for [TocMacro?](TocMacro) for a a more customizable table of contents.
+This macro shows a quick and dirty way to make a table-of-contents for the [Help/Guide?](Help_Guide) . The table of contents will contain the Trac\* and [WikiFormatting](WikiFormatting) pages, and can't be customized. Search for [TocMacro?](TocMacro) for a a more customizable table of contents.
 
 ### `     [[TracIni]]    `
 
@@ -495,9 +553,9 @@ Note that the `     size    ` parameter of the `     Image    ` macro may not be
 
 The following parameters are also accepted:
 
--   `      align     ` --- One of `      right     ` , `      left     ` or `      center     ` (defaults `      center     ` ).
--   `      width     ` --- Set the width of the box (defaults `      auto     ` except for right aligned boxes which defaults a fixed width).
--   `      style     ` --- Custom styling of the box.
+-   `      align     ` — One of `      right     ` , `      left     ` or `      center     ` (defaults `      center     ` ).
+-   `      width     ` — Set the width of the box (defaults `      auto     ` except for right aligned boxes which defaults a fixed width).
+-   `      style     ` — Custom styling of the box.
 
 See also the `     box    ` , `     rbox    ` and `     newsbox    ` macros (processors).
 
@@ -569,8 +627,8 @@ Syntax:
 
 The following parameters are also accepted:
 
--   `      width     ` --- Set the width of the box (defaults a fixed width).
--   `      style     ` --- Custom styling of the box.
+-   `      width     ` — Set the width of the box (defaults a fixed width).
+-   `      style     ` — Custom styling of the box.
 
 See also the `     box    ` , `     rbox    ` and `     imagebox    ` macros (processors). *(Comment: This box corresponds to the well-known* `     NewsFlash    ` *macro.)*
 
@@ -618,7 +676,7 @@ A `     style    ` parameter is also accepted, to allow for custom styling of th
 Macros from around the world
 ----------------------------
 
-The [​Trac Hacks](http://trac-hacks.org/) site provides a wide collection of macros and other Trac [plugins](TracPlugins) contributed by the Trac community. If you\'re looking for new macros, or have written one that you\'d like to share with the world, please don\'t hesitate to visit that site.
+The [​Trac Hacks](http://trac-hacks.org/) site provides a wide collection of macros and other Trac [plugins](TracPlugins) contributed by the Trac community. If you're looking for new macros, or have written one that you'd like to share with the world, please don't hesitate to visit that site.
 
 Developing Custom Macros
 ------------------------
@@ -633,7 +691,7 @@ Also, have a look at [​Timestamp.py](http://trac.edgewall.org/intertrac/source
 
 ### Macro without arguments
 
-To test the following code, you should saved it in a `     timestamp_sample.py    ` file located in the [TracEnvironment](TracEnvironment) \'s `     plugins/    ` directory.
+To test the following code, you should saved it in a `     timestamp_sample.py    ` file located in the [TracEnvironment](TracEnvironment) 's `     plugins/    ` directory.
 
     from datetime import datetime
     # Note: since Trac 0.11, datetime objects are used internally
@@ -655,7 +713,7 @@ To test the following code, you should saved it in a `     timestamp_sample.py  
 
 ### Macro with arguments
 
-To test the following code, you should saved it in a `     helloworld_sample.py    ` file located in the [TracEnvironment](TracEnvironment) \'s `     plugins/    ` directory.
+To test the following code, you should saved it in a `     helloworld_sample.py    ` file located in the [TracEnvironment](TracEnvironment) 's `     plugins/    ` directory.
 
     from genshi.core import Markup
 
@@ -690,7 +748,7 @@ To test the following code, you should saved it in a `     helloworld_sample.py 
             return 'Hello World, text = %s, args = %s' % \
                 (Markup.escape(text), Markup.escape(repr(args)))
 
-Note that `     expand_macro    ` optionally takes a 4 ^th^ parameter *`      args     `* . When the macro is called as a [WikiProcessor](WikiProcessors) , it\'s also possible to pass `     key=value    ` [processor parameters](WikiProcessors#UsingProcessors) . If given, those are stored in a dictionary and passed in this extra `     args    ` parameter. On the contrary, when called as a macro, `     args    ` is `     None    ` . ( *since 0.12* ).
+Note that `     expand_macro    ` optionally takes a 4 ^th^ parameter *`      args     `* . When the macro is called as a [WikiProcessor](WikiProcessors) , it's also possible to pass `     key=value    ` [processor parameters]{} . If given, those are stored in a dictionary and passed in this extra `     args    ` parameter. On the contrary, when called as a macro, `     args    ` is `     None    ` . ( *since 0.12* ).
 
 For example, when writing:
 

@@ -8,7 +8,7 @@ Check out web pages from from svn.code.sf.net/p/sasview/code/web. This can be do
 Once the changes are made the changes must be checked back in (this requires having write access). It can be done either with
 
 -   Eclipse
--   svn using the update command (svn info will give you information about the working copy) --- the following will automatically commit back to where it was checked out from)
+-   svn using the update command (svn info will give you information about the working copy) — the following will automatically commit back to where it was checked out from)
 
         svn ci
 

@@ -59,7 +59,7 @@ Typically, there are seven steps involved in upgrading to a newer version of Tra
 
 ### 1. Bring your server off-line
 
-It is not a good idea to update a running server: the server processes may have parts of the current packages cached in memory, and updating the code will likely trigger [internal errors](TracUpgrade#ZipImportError) .
+It is not a good idea to update a running server: the server processes may have parts of the current packages cached in memory, and updating the code will likely trigger [internal errors]{} .
 
 ### 2. Update the Trac Code
 
@@ -69,7 +69,7 @@ If you already have a 0.11 version of Trac installed via `     easy_install    `
 
     # easy_install --upgrade Trac==0.12
 
-If you do a manual (not operating system-specific) upgrade, you should also stop any running Trac servers before the installation. Doing \"hot\" upgrades is not advised, especially on Windows ( [​\#7265](http://trac.edgewall.org/intertrac/%237265 "#7265 in Trac project trac") ).
+If you do a manual (not operating system-specific) upgrade, you should also stop any running Trac servers before the installation. Doing "hot" upgrades is not advised, especially on Windows ( [​\#7265](http://trac.edgewall.org/intertrac/%237265 "#7265 in Trac project trac") ).
 
 You may also want to remove the pre-existing Trac code by deleting the `     trac    ` directory from the Python `     lib/site-packages    ` directory, or remove Trac `     .egg    ` files from former versions. The location of the site-packages directory depends on the operating system and the location in which Python was installed. However, the following locations are typical:
 
@@ -79,7 +79,7 @@ You may also want to remove the pre-existing Trac code by deleting the `     tra
 
 You may also want to remove the Trac `     cgi-bin    ` , `     htdocs    ` , `     templates    ` and `     wiki-default    ` directories that are commonly found in a directory called `     share/trac    ` . (The exact location depends on your platform.)
 
-This cleanup is not mandatory, but makes it easier to troubleshoot issues later on, as you won\'t waste your time looking at code or templates from a previous release that are not being used anymore... As usual, make a backup before actually deleting things.
+This cleanup is not mandatory, but makes it easier to troubleshoot issues later on, as you won't waste your time looking at code or templates from a previous release that are not being used anymore… As usual, make a backup before actually deleting things.
 
 ### 3. Upgrade the Trac Environment
 
@@ -111,7 +111,7 @@ If you have set up a web server to give out static resources directly (accessed 
 
 this will extract static resources and CGI scripts ( `     trac.wsgi    ` , etc) from new Trac version and its plugins into `     /deploy/path    ` .
 
-Some web browsers (IE, Opera) cache CSS and Javascript files aggressively, so you may need to instruct your users to manually erase the contents of their browser\'s cache, a forced refreshed ( `     <F5>    ` ) should be enough.
+Some web browsers (IE, Opera) cache CSS and Javascript files aggressively, so you may need to instruct your users to manually erase the contents of their browser's cache, a forced refreshed ( `     <F5>    ` ) should be enough.
 
 ### 6. Steps specific to a given Trac version
 
@@ -124,7 +124,7 @@ The Trac components for Subversion support are no longer enabled by default. To 
 
 The upgrade procedure should take care of this and change the [TracIni](TracIni) appropriately, unless you already had the svn components explicitly disabled.
 
-Another step in the automatic upgrade will change the way the attachments are stored. If you\'re a bit paranoid, you might want to take a backup of the `     attachments    ` directory before upgrading (but if you are, you already did a full copy of the environment, no?). In case the `     attachments    ` directory contains some files which are *not* attachments, the last step of the migration to the new layout will fail: the deletion of the now unused `     attachments    ` directory can\'t be done if there are still files and folders in it. You may ignore this error, but better go have a look to these files, move them elsewhere and remove the `     attachments    ` directory manually to cleanup the environment. The attachments themselves are now all located in your environment below the `     files/attachments    ` directory.
+Another step in the automatic upgrade will change the way the attachments are stored. If you're a bit paranoid, you might want to take a backup of the `     attachments    ` directory before upgrading (but if you are, you already did a full copy of the environment, no?). In case the `     attachments    ` directory contains some files which are *not* attachments, the last step of the migration to the new layout will fail: the deletion of the now unused `     attachments    ` directory can't be done if there are still files and folders in it. You may ignore this error, but better go have a look to these files, move them elsewhere and remove the `     attachments    ` directory manually to cleanup the environment. The attachments themselves are now all located in your environment below the `     files/attachments    ` directory.
 
 Upgrading from Trac 0.11 to Trac 0.12 Python 2.3 no longer supported
 
@@ -132,21 +132,21 @@ The minimum supported version of python is now 2.4
 
 SQLite v3.x required
 
-SQLite v2.x is no longer supported. If you still use a Trac database of this format, you\'ll need to convert it to SQLite v3.x first. See [​PySqlite\#UpgradingSQLitefrom2.xto3.x](http://trac.edgewall.org/intertrac/PySqlite%23UpgradingSQLitefrom2.xto3.x "PySqlite#UpgradingSQLitefrom2.xto3.x in Trac project trac") for details.
+SQLite v2.x is no longer supported. If you still use a Trac database of this format, you'll need to convert it to SQLite v3.x first. See [​PySqlite\#UpgradingSQLitefrom2.xto3.x](http://trac.edgewall.org/intertrac/PySqlite%23UpgradingSQLitefrom2.xto3.x "PySqlite#UpgradingSQLitefrom2.xto3.x in Trac project trac") for details.
 
 [PySqlite?](PySqlite) 2 required
 
-[PySqlite?](PySqlite) 1.1.x is no longer supported. Please install 2.5.5 or later if possible (see [Trac database upgrade](TracUpgrade#Tracdatabaseupgrade) below).
+[PySqlite?](PySqlite) 1.1.x is no longer supported. Please install 2.5.5 or later if possible (see [Trac database upgrade]{} below).
 
 Multiple Repository Support
 
-The latest version includes support for multiple repositories. If you plan to add more repositories to your Trac instance, please refer to [TracRepositoryAdmin\#Migration](TracRepositoryAdmin#Migration) .
+The latest version includes support for multiple repositories. If you plan to add more repositories to your Trac instance, please refer to [TracRepositoryAdmin\#Migration]{} .
 
-This may be of interest to users with only one repository, since there\'s now a way to avoid the potentially costly resync check at every request.
+This may be of interest to users with only one repository, since there's now a way to avoid the potentially costly resync check at every request.
 
 Resynchronize the Trac Environment Against the Source Code Repository
 
-Each [Trac environment](TracEnvironment) must be resynchronized against the source code repository in order to avoid errors such as \" [​No changeset ??? in the repository](http://trac.edgewall.org/ticket/6120) \" while browsing the source through the Trac interface:
+Each [Trac environment](TracEnvironment) must be resynchronized against the source code repository in order to avoid errors such as " [​No changeset ??? in the repository](http://trac.edgewall.org/ticket/6120) " while browsing the source through the Trac interface:
 
     trac-admin /path/to/projenv repository resync '*'
 
@@ -154,23 +154,23 @@ Improved repository synchronization
 
 In addition to supporting multiple repositories, there is now a more efficient method for synchronizing Trac and your repositories.
 
-While you can keep the same synchronization as in 0.11 adding the post-commit hook as outlined in [TracRepositoryAdmin\#Synchronization](TracRepositoryAdmin#Synchronization) and [TracRepositoryAdmin\#ExplicitSync](TracRepositoryAdmin#ExplicitSync) will allow more efficient synchronization and is more or less required for multiple repositories.
+While you can keep the same synchronization as in 0.11 adding the post-commit hook as outlined in [TracRepositoryAdmin\#Synchronization]{} and [TracRepositoryAdmin\#ExplicitSync]{} will allow more efficient synchronization and is more or less required for multiple repositories.
 
-Note that if you were using the `     trac-post-commit-hook    ` , *you\'re strongly advised to upgrade it* to the new hook documented in the above references and [here](http://trac.sasview.org/wiki/TracWorkflow#Howtocombinethetracopt.ticket.commit_updaterwiththetestingworkflow) , as the old hook will not work with anything else than the default repository and even for this case, it won\'t trigger the appropriate notifications.
+Note that if you were using the `     trac-post-commit-hook    ` , *you're strongly advised to upgrade it* to the new hook documented in the above references and [here](http://trac.sasview.org/wiki/TracWorkflow#Howtocombinethetracopt.ticket.commit_updaterwiththetestingworkflow) , as the old hook will not work with anything else than the default repository and even for this case, it won't trigger the appropriate notifications.
 
 Authz permission checking
 
-The authz permission checking has been migrated to a fine-grained permission policy. If you use authz permissions (aka `     [trac] authz_file    ` and `     authz_module_name    ` ), you must add `     AuthzSourcePolicy    ` in front of your permission policies in `     [trac] permission_policies    ` . You must also remove `     BROWSER_VIEW    ` , `     CHANGESET_VIEW    ` , `     FILE_VIEW    ` and `     LOG_VIEW    ` from your global permissions (with `     trac-admin $ENV permission remove    ` or the \"Permissions\" admin panel).
+The authz permission checking has been migrated to a fine-grained permission policy. If you use authz permissions (aka `     [trac] authz_file    ` and `     authz_module_name    ` ), you must add `     AuthzSourcePolicy    ` in front of your permission policies in `     [trac] permission_policies    ` . You must also remove `     BROWSER_VIEW    ` , `     CHANGESET_VIEW    ` , `     FILE_VIEW    ` and `     LOG_VIEW    ` from your global permissions (with `     trac-admin $ENV permission remove    ` or the "Permissions" admin panel).
 
 Microsecond timestamps
 
-All timestamps in database tables (except the `     session    ` table) have been changed from \"seconds since epoch\" to \"microseconds since epoch\" values. This change should be transparent to most users, except for custom reports. If any of your reports use date/time columns in calculations (e.g. to pass them to `     datetime()    ` ), you must divide the values retrieved from the database by 1\'000\'000. Similarly, if a report provides a calculated value to be displayed as a date/time (i.e. with a column named \"time\", \"datetime\", \"changetime\", \"date\", \"created\" or \"modified\"), you must provide a microsecond timestamp, that is, multiply your previous calculation with 1\'000\'000.
+All timestamps in database tables (except the `     session    ` table) have been changed from "seconds since epoch" to "microseconds since epoch" values. This change should be transparent to most users, except for custom reports. If any of your reports use date/time columns in calculations (e.g. to pass them to `     datetime()    ` ), you must divide the values retrieved from the database by 1'000'000. Similarly, if a report provides a calculated value to be displayed as a date/time (i.e. with a column named "time", "datetime", "changetime", "date", "created" or "modified"), you must provide a microsecond timestamp, that is, multiply your previous calculation with 1'000'000.
 
 Upgrading from Trac 0.10 to Trac 0.11 Site Templates and Styles
 
 The templating engine has changed in 0.11 to Genshi, please look at [TracInterfaceCustomization](TracInterfaceCustomization) for more information.
 
-If you are using custom CSS styles or modified templates in the `     templates    ` directory of the [TracEnvironment](TracEnvironment) , you will need to convert them to the Genshi way of doing things. To continue to use your style sheet, follow the instructions at [TracInterfaceCustomization\#SiteAppearance](TracInterfaceCustomization#SiteAppearance) .
+If you are using custom CSS styles or modified templates in the `     templates    ` directory of the [TracEnvironment](TracEnvironment) , you will need to convert them to the Genshi way of doing things. To continue to use your style sheet, follow the instructions at [TracInterfaceCustomization\#SiteAppearance]{} .
 
 Trac Macros, Plugins
 
@@ -199,13 +199,13 @@ Things you should pay attention to, while upgrading.
 
 ### Customized Templates
 
-Trac supports customization of its Genshi templates by placing copies of the templates in the `     <env>/templates    ` folder of your [environment](TracEnvironment) or in a common location specified in the [\[inherit\] templates\_dir](TracIni#GlobalConfiguration) configuration setting. If you choose to do so, be wary that you will need to repeat your changes manually on a copy of the new templates when you upgrade to a new release of Trac (even a minor one), as the templates will likely evolve. So keep a diff around ![;-)](http://trac.sasview.org/chrome/wikiextras-icons-16/smiley-wink.png)
+Trac supports customization of its Genshi templates by placing copies of the templates in the `     <env>/templates    ` folder of your [environment](TracEnvironment) or in a common location specified in the [\[inherit\] templates\_dir]{} configuration setting. If you choose to do so, be wary that you will need to repeat your changes manually on a copy of the new templates when you upgrade to a new release of Trac (even a minor one), as the templates will likely evolve. So keep a diff around ![;-)](http://trac.sasview.org/chrome/wikiextras-icons-16/smiley-wink.png)
 
-The preferred way to perform [TracInterfaceCustomization](TracInterfaceCustomization) is to write a custom plugin doing an appropriate `     ITemplateStreamFilter    ` transformation, as this is more robust in case of changes: we usually won\'t modify element `     id    ` s or change CSS `     class    ` es, and if we have to do so, this will be documented in the [TracDev/ApiChanges?](TracDev_ApiChanges) pages.
+The preferred way to perform [TracInterfaceCustomization](TracInterfaceCustomization) is to write a custom plugin doing an appropriate `     ITemplateStreamFilter    ` transformation, as this is more robust in case of changes: we usually won't modify element `     id    ` s or change CSS `     class    ` es, and if we have to do so, this will be documented in the [TracDev/ApiChanges?](TracDev_ApiChanges) pages.
 
 ### ZipImportError
 
-Due to internal caching of zipped packages, whenever the content of the packages change on disk, the in-memory zip index will no longer match and you\'ll get irrecoverable ZipImportError errors. Better anticipate and bring your server down for maintenance before upgrading. See [​\#7014](http://trac.edgewall.org/intertrac/%237014 "#7014 in Trac project trac") for details.
+Due to internal caching of zipped packages, whenever the content of the packages change on disk, the in-memory zip index will no longer match and you'll get irrecoverable ZipImportError errors. Better anticipate and bring your server down for maintenance before upgrading. See [​\#7014](http://trac.edgewall.org/intertrac/%237014 "#7014 in Trac project trac") for details.
 
 ### Wiki Upgrade
 
@@ -224,11 +224,11 @@ Related topics
 
 ### Upgrading Python
 
-Upgrading Python to a newer version will require reinstallation of Python packages: Trac of course; also [​easy\_install](http://pypi.python.org/pypi/setuptools) , if you\'ve been using that. Assuming you\'re using Subversion, you\'ll also need to upgrade the Python bindings for svn.
+Upgrading Python to a newer version will require reinstallation of Python packages: Trac of course; also [​easy\_install](http://pypi.python.org/pypi/setuptools) , if you've been using that. Assuming you're using Subversion, you'll also need to upgrade the Python bindings for svn.
 
 Windows and Python 2.6
 
-If you\'ve been using CollabNet\'s Subversion package, you may need to uninstall that in favor of [​Alagazam](http://alagazam.net/) , which has the Python bindings readily available (see [TracSubversion?](TracSubversion) ). The good news is, that works with no tweaking.
+If you've been using CollabNet's Subversion package, you may need to uninstall that in favor of [​Alagazam](http://alagazam.net/) , which has the Python bindings readily available (see [TracSubversion?](TracSubversion) ). The good news is, that works with no tweaking.
 
 ### Changing Database Backend
 

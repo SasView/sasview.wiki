@@ -93,11 +93,11 @@ The hotel is near the train station. The rate is 65.90 euros/night, breakfast in
 
 We have a pre-reservation of 9 rooms for 8 nights (3-11 April) + 5 rooms for 9 nights (2-11 April).
 
-Please confirm your reservation individually by emailing the hotel (info(at)royalhotelgrenoble.com, mention \"SASVIEW\" in the subject) as soon as possible, in particular if your incoming or departure dates are different, and in any case no later than March 15th.
+Please confirm your reservation individually by emailing the hotel (info(at)royalhotelgrenoble.com, mention "SASVIEW" in the subject) as soon as possible, in particular if your incoming or departure dates are different, and in any case no later than March 15th.
 
 ### Getting to/from the Hotel and the Polygone Scientifique
 
-The hotel is situated at 2 rue Gabriel Peri, just 20 meters from the Avenue Alsace-Lorraine. The easiest way to get to the ILL is to take the tramway B at the Alsace-Lorraine stop (situated at the crossing between Alsace-Lorraine and Jean Jaures avenues) in the direction Grenoble - Presqu\'ile. You get off at the last stop and walk about 500 m heading North along the Avenue des Martyrs until reaching the entrance of the EPN (ILL-ESRF-EMBL-IBS) campus to your left.
+The hotel is situated at 2 rue Gabriel Peri, just 20 meters from the Avenue Alsace-Lorraine. The easiest way to get to the ILL is to take the tramway B at the Alsace-Lorraine stop (situated at the crossing between Alsace-Lorraine and Jean Jaures avenues) in the direction Grenoble - Presqu'ile. You get off at the last stop and walk about 500 m heading North along the Avenue des Martyrs until reaching the entrance of the EPN (ILL-ESRF-EMBL-IBS) campus to your left.
 
 Contact Information
 -------------------

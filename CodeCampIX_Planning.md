@@ -28,7 +28,7 @@ As the Guesthouse is closed as will the canteen for dinners, we will once again 
 -   Deadline: March 11, 2019
 -   reservation code: SASVIEW
 -   website: [​https://www.hoteleuropole.com/](https://www.hoteleuropole.com/)
--   you can register individually by email to resa at hoteleuropole.com. You will need a credit card (but you can cancel your reservation freely up to 24 h before arriving). Don\'t forget to use the reservation code SASVIEW when writing.
+-   you can register individually by email to resa at hoteleuropole.com. You will need a credit card (but you can cancel your reservation freely up to 24 h before arriving). Don't forget to use the reservation code SASVIEW when writing.
 
 If you need a really cheap accomodations, the Marie Curie residence is a good option with a rate of 41.50 euro/night, breakfast included. Link: [​https://www.sejours-affaires.com/residence-hoteliere-aparthotel-grenoble-7.html](https://www.sejours-affaires.com/residence-hoteliere-aparthotel-grenoble-7.html)
 
@@ -42,7 +42,7 @@ If you miss the deadline and cannot get a room at the Europole, other possibilit
 
 A few other options recommended by the ILL at our last user meeting can be found here: [​http://www.neutrons4europe.com/index.php?langue=en&onglet=5&acces=&idUser=&emailUser=&messageConfirmation=](http://www.neutrons4europe.com/index.php?langue=en&onglet=5&acces=&idUser=&emailUser=&messageConfirmation=)
 
-### Getting to the Presqu\'île
+### Getting to the Presqu'île
 
 See [​https://www.ill.eu/about-ill/travelling-to-the-ill/](https://www.ill.eu/about-ill/travelling-to-the-ill/)
 
@@ -87,6 +87,6 @@ Lunches from Monday to Friday will be taken on the onsite canteen. As both the I
 
 If we want to eat together in town in the evenings then many places will need a booking for the number we have. Suggestions will be added here in due time.
 
--   In 2016, I ate at the \'À la Fortune du Pot\' which was very good (a local couple running the restaurant), but it might need a reservation beforehand. Editing note: the aforementioned couple have retired. Apparently it has now been taken over by younger relatives? so still open but somewhat different menu. I hear it is still pretty good but definitely not the same.
--   La Ferme a Dede ---nice option for Raclette for example
+-   In 2016, I ate at the 'À la Fortune du Pot' which was very good (a local couple running the restaurant), but it might need a reservation beforehand. Editing note: the aforementioned couple have retired. Apparently it has now been taken over by younger relatives? so still open but somewhat different menu. I hear it is still pretty good but definitely not the same.
+-   La Ferme a Dede —nice option for Raclette for example
 -   La Table Ronde - very nice traditional place

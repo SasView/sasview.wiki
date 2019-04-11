@@ -19,7 +19,7 @@ The link is composed by the targeted Wiki (or system) name, followed by a colon 
 
 The target Wiki URL is looked up in the `     [interwiki]    ` section of [TracIni](TracIni) or in the [InterMapTxt](InterMapTxt) wiki page, modeled after [​MeatBall:InterMapTxt](http://www.usemod.com/cgi-bin/mb.pl?InterMapTxt "InterMapTxt in MeatBall") . If a prefix is defined in both the `     [interwiki]    ` section and [InterMapTxt](InterMapTxt) , the `     [interwiki]    ` section takes precedence.
 
-In addition to traditional [InterWiki](InterWiki) links, where the target is simply *appended* to the URL, Trac supports parametric [InterWiki](InterWiki) URLs: identifiers `     $1    ` , `     $2    ` , ... in the URL will be replaced by corresponding arguments. The argument list is formed by splitting the page identifier using the \":\" separator.
+In addition to traditional [InterWiki](InterWiki) links, where the target is simply *appended* to the URL, Trac supports parametric [InterWiki](InterWiki) URLs: identifiers `     $1    ` , `     $2    ` , … in the URL will be replaced by corresponding arguments. The argument list is formed by splitting the page identifier using the ":" separator.
 
 ### \[interwiki\]
 
@@ -60,8 +60,8 @@ If the following is an excerpt of the [InterMapTxt](InterMapTxt) page:
 
 Then,
 
--   `      MoinMoin:InterWikiMap     ` should be rendered as [​MoinMoin:InterWikiMap](http://moinmoin.wikiwikiweb.de/InterWikiMap "InterWikiMap in MoinMoin") and the *title* for that link would be \"InterWikiMap in MoinMoin\"
--   `      Trac-ML:4346     ` should be rendered as [​Trac-ML:4346](http://thread.gmane.org/gmane.comp.version-control.subversion.trac.general/4346 "Message 4346 in Trac Mailing List") and the *title* for that link would be \"Message 4346 in Trac Mailing List\"
+-   `      MoinMoin:InterWikiMap     ` should be rendered as [​MoinMoin:InterWikiMap](http://moinmoin.wikiwikiweb.de/InterWikiMap "InterWikiMap in MoinMoin") and the *title* for that link would be "InterWikiMap in MoinMoin"
+-   `      Trac-ML:4346     ` should be rendered as [​Trac-ML:4346](http://thread.gmane.org/gmane.comp.version-control.subversion.trac.general/4346 "Message 4346 in Trac Mailing List") and the *title* for that link would be "Message 4346 in Trac Mailing List"
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 

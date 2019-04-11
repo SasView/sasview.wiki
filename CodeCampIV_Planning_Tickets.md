@@ -1,7 +1,7 @@
 Work Plan for Code Camp IV
 ==========================
 
-The primary work plan consists of the tickets that the team have [marked as blocker or critical for release](http://trac.sasview.org/wiki/CodeCampIV/Planning/Tickets#TicketsMarkedCriticalorBlockerforRelease4.0) and [SESANS sub-project tasks](CodeCampIV_Planning_Tickets#SESANSIntegrationTickets) .
+The primary work plan consists of the tickets that the team have [marked as blocker or critical for release](http://trac.sasview.org/wiki/CodeCampIV/Planning/Tickets#TicketsMarkedCriticalorBlockerforRelease4.0) and [SESANS sub-project tasks]{} .
 
 Once all the [critical/blocker tickets](http://trac.sasview.org/wiki/CodeCampIV/Planning/Tickets#TicketsMarkedCriticalorBlockerforRelease4.0) have been addressed, [other issues](http://trac.sasview.org/wiki/CodeCampIV/Planning/Tickets#OtherTicketsforRelease4.0) can be looked at.
 

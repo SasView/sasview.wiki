@@ -15,11 +15,11 @@ Overview
     2.  [Using Digest Authentication](#UsingDigestAuthentication)
     3.  [Using LDAP Authentication](#UsingLDAPAuthentication)
     4.  [Using SSPI Authentication](#UsingSSPIAuthentication)
-    5.  [Using Apache authentication with the Account Manager plugin\'s Login form](#UsingApacheauthenticationwiththeAccountManagerpluginsLoginform)
+    5.  [Using Apache authentication with the Account Manager plugin's Login form](#UsingApacheauthenticationwiththeAccountManagerpluginsLoginform)
     6.  [Example: Apache/mod\_wsgi with Basic Authentication, Trac being at the root of a virtual host](#Example:Apachemod_wsgiwithBasicAuthenticationTracbeingattherootofavirtualhost)
 4.  [Troubleshooting](#Troubleshooting)
     1.  [Use a recent version](#Usearecentversion)
-    2.  [Getting Trac to work nicely with SSPI and \'Require Group\'](#GettingTractoworknicelywithSSPIandRequireGroup)
+    2.  [Getting Trac to work nicely with SSPI and 'Require Group'](#GettingTractoworknicelywithSSPIandRequireGroup)
     3.  [Trac with PostgreSQL](#TracwithPostgreSQL)
     4.  [Other resources](#Otherresources)
 
@@ -44,7 +44,7 @@ The `     TRAC_ENV    ` variable should naturally be the directory for your Trac
 
 ### A more elaborate script
 
-If you\'re using multiple `     .wsgi    ` files (for example one per Trac environment) you must *not* use `     os.environ['TRAC_ENV']    ` to set the path to the Trac environment. Using this method may lead to Trac delivering the content of another Trac environment, as the variable may be filled with the path of a previously viewed Trac environment.
+If you're using multiple `     .wsgi    ` files (for example one per Trac environment) you must *not* use `     os.environ['TRAC_ENV']    ` to set the path to the Trac environment. Using this method may lead to Trac delivering the content of another Trac environment, as the variable may be filled with the path of a previously viewed Trac environment.
 
 To solve this problem, use the following `     .wsgi    ` file instead:
 
@@ -68,12 +68,12 @@ Change it according to the path you installed the Trac libs at.
 
 ### Recommended `     trac.wsgi    ` script
 
-A somewhat robust and generic version of this file can be created using the `     trac-admin <env> deploy <dir>    ` command which automatically substitutes the required paths (see [TracInstall\#cgi-bin](http://trac.sasview.org/wiki/TracInstall#cgi-bin) ).
+A somewhat robust and generic version of this file can be created using the `     trac-admin <env> deploy <dir>    ` command which automatically substitutes the required paths (see [TracInstall\#cgi-bin](TracInstall#cgi-bin) ).
 
 Mapping requests to the script
 ------------------------------
 
-After you\'ve done preparing your .wsgi script, add the following to your Apache configuration file ( `     httpd.conf    ` for example).
+After you've done preparing your .wsgi script, add the following to your Apache configuration file ( `     httpd.conf    ` for example).
 
     WSGIScriptAlias /trac /usr/local/trac/mysite/apache/mysite.wsgi
 
@@ -95,7 +95,7 @@ If you followed the directions [​Generating the Trac cgi-bin directory](http:/
         Allow from all
     </Directory>
 
-In order to let Apache run the script, access to the directory in which the script resides is opened up to all of Apache. Additionally, the `     WSGIApplicationGroup    ` directive ensures that Trac is always run in the first Python interpreter created by mod\_wsgi; this is necessary because the Subversion Python bindings, which are used by Trac, don\'t always work in other sub-interpreters and may cause requests to hang or cause Apache to crash as a result. After adding this configuration, restart Apache, and then it should work.
+In order to let Apache run the script, access to the directory in which the script resides is opened up to all of Apache. Additionally, the `     WSGIApplicationGroup    ` directive ensures that Trac is always run in the first Python interpreter created by mod\_wsgi; this is necessary because the Subversion Python bindings, which are used by Trac, don't always work in other sub-interpreters and may cause requests to hang or cause Apache to crash as a result. After adding this configuration, restart Apache, and then it should work.
 
 To test the setup of Apache, mod\_wsgi and Python itself (ie. without involving Trac and dependencies), this simple wsgi application can be used to make sure that requests gets served (use as only content in your `     .wsgi    ` script):
 
@@ -103,7 +103,7 @@ To test the setup of Apache, mod\_wsgi and Python itself (ie. without involving 
             start_response('200 OK',[('Content-type','text/html')])
             return ['<html><body>Hello World!</body></html>']
 
-For more information about using the mod\_wsgi specific directives, see the [​mod\_wsgi\'s wiki](http://code.google.com/p/modwsgi/wiki/) and more specifically the [​IntegrationWithTrac](http://code.google.com/p/modwsgi/wiki/IntegrationWithTrac) page.
+For more information about using the mod\_wsgi specific directives, see the [​mod\_wsgi's wiki](http://code.google.com/p/modwsgi/wiki/) and more specifically the [​IntegrationWithTrac](http://code.google.com/p/modwsgi/wiki/IntegrationWithTrac) page.
 
 Configuring Authentication
 --------------------------
@@ -121,7 +121,7 @@ The simplest way to enable authentication with Apache is to create a password fi
     Re-type new password: <type password again>
     Adding password for user admin
 
-After the first user, you dont need the \"-c\" option anymore:
+After the first user, you dont need the "-c" option anymore:
 
     $ htpasswd /somewhere/trac.htpasswd john
     New password: <type password>
@@ -130,9 +130,9 @@ After the first user, you dont need the \"-c\" option anymore:
 
 > *See the man page for `       htpasswd      ` for full documentation.*
 
-After you\'ve created the users, you can set their permissions using [TracPermissions](TracPermissions) .
+After you've created the users, you can set their permissions using [TracPermissions](TracPermissions) .
 
-Now, you\'ll need to enable authentication against the password file in the Apache configuration:
+Now, you'll need to enable authentication against the password file in the Apache configuration:
 
     <Location "/trac/login">
       AuthType Basic
@@ -141,7 +141,7 @@ Now, you\'ll need to enable authentication against the password file in the Apac
       Require valid-user
     </Location>
 
-If you\'re hosting multiple projects you can use the same password file for all of them:
+If you're hosting multiple projects you can use the same password file for all of them:
 
     <LocationMatch "/trac/[^/]+/login">
       AuthType Basic
@@ -150,18 +150,18 @@ If you\'re hosting multiple projects you can use the same password file for all 
       Require valid-user
     </LocationMatch>
 
-Note that neither a file nor a directory named \'login\' needs to exist.\
+Note that neither a file nor a directory named 'login' needs to exist.\
 See also the [​mod\_auth\_basic](http://httpd.apache.org/docs/2.2/mod/mod_auth_basic.html) documentation.
 
 ### Using Digest Authentication
 
-For better security, it is recommended that you either enable SSL or at least use the "digest" authentication scheme instead of "Basic".
+For better security, it is recommended that you either enable SSL or at least use the “digest” authentication scheme instead of “Basic”.
 
-You\'ll have to create your `     .htpasswd    ` file with the `     htdigest    ` command instead of `     htpasswd    ` , as follows:
+You'll have to create your `     .htpasswd    ` file with the `     htdigest    ` command instead of `     htpasswd    ` , as follows:
 
     # htdigest -c /somewhere/trac.htpasswd trac admin
 
-The \"trac\" parameter above is the \"realm\", and will have to be reused in the Apache configuration in the AuthName directive:
+The "trac" parameter above is the "realm", and will have to be reused in the Apache configuration in the AuthName directive:
 
     <Location "/trac/login">
 
@@ -174,7 +174,7 @@ The \"trac\" parameter above is the \"realm\", and will have to be reused in the
 
 For multiple environments, you can use the same `     LocationMatch    ` as described with the previous method.
 
-Don\'t forget to activate the mod\_auth\_digest. For example, on a Debian 4.0r1 (etch) system:
+Don't forget to activate the mod\_auth\_digest. For example, on a Debian 4.0r1 (etch) system:
 
         LoadModule auth_digest_module /usr/lib/apache2/modules/mod_auth_digest.so
 
@@ -237,7 +237,7 @@ The whole section looks like:
       require ldap-group CN=Trac Users,CN=Users,DC=company,DC=com
     </Location>
 
-Note 1: This is the case where the LDAP search will get around the multiple OUs, conecting to Global Catalog Server portion of AD (Notice the port is 3268, not the normal LDAP 389). The GCS is basically a \"flattened\" tree which allows searching for a user without knowing to which OU they belong.
+Note 1: This is the case where the LDAP search will get around the multiple OUs, conecting to Global Catalog Server portion of AD (Notice the port is 3268, not the normal LDAP 389). The GCS is basically a "flattened" tree which allows searching for a user without knowing to which OU they belong.
 
 Note 2: You can also require the user be a member of a certain LDAP group, instead of just having a valid login:
 
@@ -246,8 +246,6 @@ Note 2: You can also require the user be a member of a certain LDAP group, inste
 See also:
 
 -   [​mod\_authnz\_ldap](http://httpd.apache.org/docs/2.2/mod/mod_authnz_ldap.html) , documentation for mod\_authnz\_ldap
-
-<!-- -->
 
 -   [​mod\_ldap](http://httpd.apache.org/docs/2.2/mod/mod_ldap.html) , documentation for mod\_ldap, which provides connection pooling and a shared cache.
 -   [​TracHacks:LdapPlugin](http://trac-hacks.org/wiki/LdapPlugin) for storing [TracPermissions](TracPermissions) in LDAP.
@@ -274,9 +272,9 @@ Some common problems with SSPI authentication: [​\#1055](http://trac.edgewall.
 
 See also [​TracOnWindows/Advanced](http://trac.edgewall.org/intertrac/TracOnWindows/Advanced "TracOnWindows/Advanced in Trac project trac") .
 
-### Using Apache authentication with the Account Manager plugin\'s Login form
+### Using Apache authentication with the Account Manager plugin's Login form
 
-To begin with, see the basic instructions for using the Account Manager plugin\'s [​Login module](http://trac-hacks.org/wiki/AccountManagerPlugin/Modules#LoginModule) and its [​HttpAuthStore authentication module](http://trac-hacks.org/wiki/AccountManagerPlugin/AuthStores#HttpAuthStore) .
+To begin with, see the basic instructions for using the Account Manager plugin's [​Login module](http://trac-hacks.org/wiki/AccountManagerPlugin/Modules#LoginModule) and its [​HttpAuthStore authentication module](http://trac-hacks.org/wiki/AccountManagerPlugin/AuthStores#HttpAuthStore) .
 
 **Note:** If is difficult to get HttpAuthStore to work with WSGI when using any Account Manager version prior to acct\_mgr-0.4. Upgrading is recommended.
 
@@ -335,7 +333,7 @@ Create this file e.g. (ubuntu) `     /etc/apache2/sites-enabled/trac.my-proj.my-
       </Location>
     </VirtualHost>
 
-Note: for subdomains to work you would probably also need to alter `     /etc/hosts    ` and add A-Records to your host\'s DNS.
+Note: for subdomains to work you would probably also need to alter `     /etc/hosts    ` and add A-Records to your host's DNS.
 
 Troubleshooting
 ---------------
@@ -345,15 +343,15 @@ Troubleshooting
 Please use either version 1.6, 2.4 or later of `     mod_wsgi    ` . Versions prior to 2.4 in the 2.X branch have problems with some Apache configurations that use WSGI file wrapper extension. This extension is used in Trac to serve up attachments and static media files such as style sheets. If you are affected by this problem attachments will appear to be empty and formatting of HTML pages will appear not to work due to style sheet files not loading properly. Another frequent symptom is that binary attachment downloads are truncated. See mod\_wsgi tickets [​\#100](http://code.google.com/p/modwsgi/issues/detail?id=100) and [​\#132](http://code.google.com/p/modwsgi/issues/detail?id=132) .
 
 *Note: using mod\_wsgi 2.5 and Python 2.6.1 gave an Internal Server Error on my system (Apache 2.2.11 and Trac 0.11.2.1). Upgrading to Python 2.6.2 (as suggested [​here](http://www.mail-archive.com/modwsgi@googlegroups.com/msg01917.html) ) solved this for me\
---- Graham Shanks*
+— Graham Shanks*
 
-If you plan to use `     mod_wsgi    ` in embedded mode on Windows or with the MPM worker on Linux, then you\'ll even need version 0.3.4 or greater (see [​\#10675](http://trac.edgewall.org/intertrac/%2310675 "#10675 in Trac project trac") for details).
+If you plan to use `     mod_wsgi    ` in embedded mode on Windows or with the MPM worker on Linux, then you'll even need version 0.3.4 or greater (see [​\#10675](http://trac.edgewall.org/intertrac/%2310675 "#10675 in Trac project trac") for details).
 
-### Getting Trac to work nicely with SSPI and \'Require Group\'
+### Getting Trac to work nicely with SSPI and 'Require Group'
 
-If like me you\'ve set Trac up on Apache, Win32 and configured SSPI, but added a \'Require group\' option to your apache configuration, then the SSPIOmitDomain option is probably not working. If its not working your usernames in trac are probably looking like \'DOMAIN\\user\' rather than \'user\'.
+If like me you've set Trac up on Apache, Win32 and configured SSPI, but added a 'Require group' option to your apache configuration, then the SSPIOmitDomain option is probably not working. If its not working your usernames in trac are probably looking like 'DOMAIN\\user' rather than 'user'.
 
-This WSGI script \'fixes\' things, hope it helps:
+This WSGI script 'fixes' things, hope it helps:
 
     import os
     import trac.web.main
@@ -372,7 +370,7 @@ When using the mod\_wsgi adapter with multiple Trac instances and PostgreSQL (or
 
 A somewhat brutal workaround is to disabled connection pooling in Trac. This is done by setting `     poolable = False    ` in `     trac.db.postgres_backend    ` on the `     PostgreSQLConnection    ` class.
 
-But it\'s not necessary to edit the source of Trac, the following lines in `     trac.wsgi    ` will also work:
+But it's not necessary to edit the source of Trac, the following lines in `     trac.wsgi    ` will also work:
 
     import trac.db.postgres_backend
     trac.db.postgres_backend.PostgreSQLConnection.poolable = False
@@ -384,11 +382,11 @@ or
 
 Now Trac drops the connection after serving a page and the connection count on the database will be kept minimal.
 
-*This is not a recommended approach though. See also the notes at the bottom of the [​mod\_wsgi\'s IntegrationWithTrac](http://code.google.com/p/modwsgi/wiki/IntegrationWithTrac) wiki page.*
+*This is not a recommended approach though. See also the notes at the bottom of the [​mod\_wsgi's IntegrationWithTrac](http://code.google.com/p/modwsgi/wiki/IntegrationWithTrac) wiki page.*
 
 ### Other resources
 
-For more troubleshooting tips, see also the [mod\_python troubleshooting](TracModPython#Troubleshooting) section, as most Apache-related issues are quite similar, plus discussion of potential [​application issues](http://code.google.com/p/modwsgi/wiki/ApplicationIssues) when using mod\_wsgi. The wsgi page also has a [​Integration With Trac](http://code.google.com/p/modwsgi/wiki/IntegrationWithTrac) document.
+For more troubleshooting tips, see also the [mod\_python troubleshooting]{} section, as most Apache-related issues are quite similar, plus discussion of potential [​application issues](http://code.google.com/p/modwsgi/wiki/ApplicationIssues) when using mod\_wsgi. The wsgi page also has a [​Integration With Trac](http://code.google.com/p/modwsgi/wiki/IntegrationWithTrac) document.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 

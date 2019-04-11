@@ -15,7 +15,7 @@ Code Camp-II will be held at the [​Rutherford Appleton Laboratory](http://www.
 
 The Camp will *formally* run from the **morning of Monday 31 March until lunchtime on Sunday 6 April 2014** but, by prior arrangement, participants are welcome to ask to arrive earlier or stay on into the following week.
 
-It is planned that there will be a \'meet-and-greet\' over dinner on the evening of Sunday 30 March.
+It is planned that there will be a 'meet-and-greet' over dinner on the evening of Sunday 30 March.
 
 \
 
@@ -43,7 +43,7 @@ Star Cars Of Didcot [​www.taxi-didcot.co.uk](http://www.taxi-didcot.co.uk) 077
 
 Go Green Taxis Ltd [​www.gogreentaxisltd.co.uk](http://www.gogreentaxisltd.co.uk) 01235 811100
 
-Harold\'s Cars [​www.haroldstaxis.co.uk](http://www.haroldstaxis.co.uk) 01235 512345
+Harold's Cars [​www.haroldstaxis.co.uk](http://www.haroldstaxis.co.uk) 01235 512345
 
 Huggies Taxis Didcot 07837 457730
 
@@ -77,9 +77,9 @@ There is no registration fee for the Camp. Participants will be responsible for 
 
 **Formalities**
 
-**All external (non-STFC/non-Diamond/non-RC\@H) participants will need to be pre-registered by the Local Organiser in order to get a Site Pass and wireless network access.** Please email the Local Organiser your arrival and departure dates.
+**All external (non-STFC/non-Diamond/non-RC@H) participants will need to be pre-registered by the Local Organiser in order to get a Site Pass and wireless network access.** Please email the Local Organiser your arrival and departure dates.
 
-A Site Pass is not necessary to access the Visitor [Guesthouse](CodeCampII_Proposal#anchor1) , but is necessary to access the RAL Restaurant!
+A Site Pass is not necessary to access the Visitor [Guesthouse]{} , but is necessary to access the RAL Restaurant!
 
 **The registration deadline is March 1 2014.**
 
@@ -89,9 +89,9 @@ A Site Pass is not necessary to access the Visitor [Guesthouse](CodeCampII_Propo
 
 **Accommodation**
 
-There is only limited accommodation in the immediate vicinity of RAL and so if participants *do not* wish to commute each day they are strongly encouraged to use the RAL Visitor Guesthouse, [​\'Ridgeway House\'](http://www.stfc.ac.uk/1442.aspx) . **Please note: Ridgeway is now fully booked (17 Dec).**
+There is only limited accommodation in the immediate vicinity of RAL and so if participants *do not* wish to commute each day they are strongly encouraged to use the RAL Visitor Guesthouse, [​'Ridgeway House'](http://www.stfc.ac.uk/1442.aspx) . **Please note: Ridgeway is now fully booked (17 Dec).**
 
-The suggested alternative accommodation is at the [​\'Premier Inn\'](http://www.premierinn.com/en/checkHotel/DIDAPP/oxford-south-didcot) (a chain motel) at the Milton Interchange, Milton, Nr Didcot, Oxon OX14 4TX. This is 4 miles from RAL and 2 miles from the centre of Didcot (but does have its own 'pub'/restaurant -- and even a [​MacDonalds](http://www.mcdonalds.co.uk/ukhome/Restaurants/restaurant_locator.html) next door for our North American participants!).
+The suggested alternative accommodation is at the [​'Premier Inn'](http://www.premierinn.com/en/checkHotel/DIDAPP/oxford-south-didcot) (a chain motel) at the Milton Interchange, Milton, Nr Didcot, Oxon OX14 4TX. This is 4 miles from RAL and 2 miles from the centre of Didcot (but does have its own ‘pub’/restaurant – and even a [​MacDonalds](http://www.mcdonalds.co.uk/ukhome/Restaurants/restaurant_locator.html) next door for our North American participants!).
 
 At least one participant has chosen to stay at the [​Four Pillars Hotel](http://oxford-abingdon-hotel.four-pillars.co.uk/) in Abingdon. This is 8 miles from RAL and 1 mile from the centre of Abingdon. This option really requires a hire car (there is a bus but the journey is \~1 hour). *NOTE: There is also a Four Pillars Hotel in Oxford; you DO NOT want that one* !
 

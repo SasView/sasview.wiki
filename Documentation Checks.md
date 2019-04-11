@@ -13,7 +13,7 @@ a **model name** :
     -   all in *lower* case
     -   without spaces (use underscores to separate words instead)
     -   without any capitalization or CamelCase
-    -   without incorporating the word \'model\'
+    -   without incorporating the word 'model'
     -   examples: *barbell* **not** *BarBell* ; *broad\_peak* **not** *BroadPeak* ; *barbell* **not** *BarBellModel*
 
 a **short description** :
@@ -48,7 +48,7 @@ a model **parameter table** :
 
 a **long description** :
 
--   this is the RST text enclosed between the r\"\"\" and \"\"\" delimiters in the *.py* file
+-   this is the RST text enclosed between the r""" and """ delimiters in the *.py* file
 
 a **definition** of the model:
 
@@ -62,7 +62,7 @@ a **formula** defining the function the model calculates:
 
 -   images of math functions should be replaced with Latex equivalents:
     -   use the live demo Mathjax page ( [​http://www.mathjax.org/](http://www.mathjax.org/) ) to make sure the equation looks as expected
-    -   or copy the Latex code from Paul Kienzle\'s document ( [​http://sasview.org/attachment/wiki/SasModels%20Work%20Package/Equations.docx.pdf](http://sasview.org/attachment/wiki/SasModels%20Work%20Package/Equations.docx.pdf) )
+    -   or copy the Latex code from Paul Kienzle's document ( [​http://sasview.org/attachment/wiki/SasModels%20Work%20Package/Equations.docx.pdf](http://sasview.org/attachment/wiki/SasModels%20Work%20Package/Equations.docx.pdf) )
 
 an **explanation of the parameters** :
 
@@ -83,7 +83,7 @@ at least one **reference** :
 -   as part of the **long description**
 -   specifying where the reader can obtain more information about the model
 
-the **name of the author **
+the **name of the author ****
 
 -   as part of the **long description**
 

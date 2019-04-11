@@ -2,8 +2,8 @@
 
 Become aware of and familiar with all aspects of contributing and developing to the SasView project
 
--   Lower the "fear of the unknown" barrier to getting started (by knowing rather than guessing at what is involved)
--   A basic understanding of "what/how I might be able to contribute"
+-   Lower the “fear of the unknown” barrier to getting started (by knowing rather than guessing at what is involved)
+-   A basic understanding of “what/how I might be able to contribute”
 -   Where to go to get started. Where to find information, who to talk to etc.
 
 ### OUTLINE
@@ -12,14 +12,14 @@ Become aware of and familiar with all aspects of contributing and developing to 
 
 Paul Butler - 25 min + 5 min questions
 
--   Welcome and intro = All the areas are important (hard core coding, documentation, checking math, testing that we get the right answers, testing usability and against crashes, responding to help requests)...
+-   Welcome and intro = All the areas are important (hard core coding, documentation, checking math, testing that we get the right answers, testing usability and against crashes, responding to help requests)…
 -   goals and outline
 -   Demo of existing functionality - going through all the menu items and buttons
 -   Questions/discussion
 
 Andrew Jackson - 20 min + 5 min questions
 
--   Getting Help and Bug reporting --- tickets (user list, help@) - **Needs:** *reporting bugs and responders to queries (from "how do i" to "why does my model not fit my data")*
+-   Getting Help and Bug reporting — tickets (user list, help@) - **Needs:** *reporting bugs and responders to queries (from “how do i” to “why does my model not fit my data”)*
 -   How to write and distribute a model and the model marketplace. **Needs:** *contributing models*
 -   Questions/discussion
 
@@ -40,28 +40,28 @@ Stephen King and Paul Butler - 20 min + 5 min questions
         -   Use Sphinx to build both dev and user
         -   Uses RST and Latex - currently builds html but plan for a pdf also
     -   Dev - **Needs:** *lots of doc strings still missing*
-        -   docstrings at the start of "each" class and method
+        -   docstrings at the start of “each” class and method
     -   User - **Needs:** *never finished*
         -   Each section has an RST file (and images as appropriate)
         -   Models = the first doc string in the file is scraped to go into model documentation
-        -   1 min - Tutorial .... Need a new one - **Needs:** *help developing tutorial materials*
+        -   1 min - Tutorial …. Need a new one - **Needs:** *help developing tutorial materials*
 -   Questions/discussion
 
 Andrew Jackson and Wojciech Potrzebowski - 40 min + 5 min questions
 
--   "Dev ops"
+-   “Dev ops”
     -   Basic concepts in version control - **EVERYTHING** is under version control!!
     -   Git code hosting
         -   Concepts in version control (repos, cloning, branching (vs. forking - baaaad), committing (with comments),pull requests, code review
         -   Setting notifications etc
-    -   "show me the code"- **Needs:** *developers of all stripes = architecture, GPU, math whiz, sysadmins, ...*
-        -   Git code repos (all of them), branches, stats... and CODE
+    -   “show me the code”- **Needs:** *developers of all stripes = architecture, GPU, math whiz, sysadmins, …*
+        -   Git code repos (all of them), branches, stats… and CODE
         -   Compiling/run.py and local environment
         -   Py2exe and Ino → installer
         -   CI - eventually NOT local environment - real test is final build
             -   Travis
             -   Jenkins
-        -   Progress ---\>trac → ticket → work
+        -   Progress —&gt;trac → ticket → work
             -   Trac wiki
             -   Trac tickets, milestones, workpackages, roadmap (trac version)
 -   Questions/discussion
@@ -79,6 +79,6 @@ FEEDBACK FROM AUDIENCE
 -   Generate PDF file from sasmodels docs **- WIP**
 -   For some applications one needs to use the complex contrast **- NOT CURRENTLY SUPPORTED - in discussion**
 -   q vector out of detector plane (out of Ewald sphere): is this treated correctly? **- NOT CURRENTLY SUPPORTED**
--   Perform all operations where the value is independent of the q values before going into the loop computing Iqs - **A LOT IS DONE --- more could be**
+-   Perform all operations where the value is independent of the q values before going into the loop computing Iqs - **A LOT IS DONE — more could be**
 -   Simulation code to be removed **- TO BE DONE .. not top priority**
 -   Supply ascii file of test date used in the sasmodel documentation png file as part of model documentation. **- SHOULD BE LOW HANGING FRUIT?**

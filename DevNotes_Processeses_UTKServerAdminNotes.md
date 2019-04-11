@@ -20,8 +20,8 @@ Admin Activity
 
 ### 2017-10-27
 
--   At Code Camp in Copenhagen ...
--   Almost certainly has been admin activity since a year ago ... probably should have been documented.
+-   At Code Camp in Copenhagen …
+-   Almost certainly has been admin activity since a year ago … probably should have been documented.
 
 <!-- -->
 
@@ -37,7 +37,7 @@ Admin Activity
 -   Upgrade of danse from Ubuntu 10.04
     -   First had to upgrade to 12.04
         -   Since 10.04 well outside EOL, had to fiddle with repository settings in /etc/apt/source.list
-        -   Problem with \"unauthenticated packages\" - fix as per [​https://bugs.launchpad.net/ubuntu/+source/update-manager/+bug/1513232](https://bugs.launchpad.net/ubuntu/+source/update-manager/+bug/1513232)
+        -   Problem with "unauthenticated packages" - fix as per [​https://bugs.launchpad.net/ubuntu/+source/update-manager/+bug/1513232](https://bugs.launchpad.net/ubuntu/+source/update-manager/+bug/1513232)
 
 ### 2016-07-03
 
@@ -54,8 +54,8 @@ Admin Activity
 
 ### 2015-01-26
 
--   First commit requiring build in a month had same problem of getting stuck on \"archiving artifacts\". Stopped and restarted build manually from Jenkins and new failure: Slave not starting
-    -   Jenkins would log into VM and sart slave but then \"waiting for Phase 2\" retries timed out (max of 11 it seems)
+-   First commit requiring build in a month had same problem of getting stuck on "archiving artifacts". Stopped and restarted build manually from Jenkins and new failure: Slave not starting
+    -   Jenkins would log into VM and sart slave but then "waiting for Phase 2" retries timed out (max of 11 it seems)
     -   rebooted VM machine did not fix problem
     -   Looking at event logs a warning was being raised regularly on starting a child java process but could not tell what the problem was
     -   Looking at loaded services slave was loaded but no running. started it but it stopped immediately
@@ -64,8 +64,8 @@ Admin Activity
 
 ### 2014-11-01
 
--   Ongoing problem with windows builds via jenkins getting stuck on \"archiving artifacts\"
-    -   tried to update slave-agent.jnlp and that didn\'t work
+-   Ongoing problem with windows builds via jenkins getting stuck on "archiving artifacts"
+    -   tried to update slave-agent.jnlp and that didn't work
     -   renamed C:\\Jenkins to C:\\jenkins-old
     -   deleted slave from jenkins master
     -   re-installed java on slave

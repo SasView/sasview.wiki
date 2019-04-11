@@ -14,7 +14,7 @@ DONE
 -   Install Ubuntu 18.04 LTS, released on April 26, 2018 with end of life April 2023, on sda of danse2
     -   Used minimal install option (no games etc?)
     -   installed ssh server
-    -   used apt-get update and upgrade ... also ran upgrade from GUI when asked
+    -   used apt-get update and upgrade … also ran upgrade from GUI when asked
     -   set ssh config file to not allow root login
     -   Installed ufw firewall and enabled only ssh. Not sure we want to keep that?
 
@@ -42,6 +42,6 @@ Phase IV - tentative
 --------------------
 
 -   Install mirrors
-    -   Potential locations/funding - estimate \<\$3000 each
+    -   Potential locations/funding - estimate &lt;\$3000 each
         -   UMD or UD (NIST)
         -   Bristol/Diamond?

@@ -32,7 +32,7 @@ Trac stores all text using UTF-8 encoding, including text in tickets and wiki pa
 
 As such, it supports most (all?) commonly used character encodings.
 
-If the default encoding in your source code repository is not UTF-8, you can specify it in the [trac.ini](http://trac.sasview.org/wiki/TracIni#trac-section) , for example:
+If the default encoding in your source code repository is not UTF-8, you can specify it in the [trac.ini](TracIni#trac-section) , for example:
 
     default_charset = gbk
 
@@ -70,7 +70,7 @@ Yes indeed, Trac supports English. Fully.
 
 ### Français
 
-Il est possible d\'écrire en Français : à, ç, û, ...
+Il est possible d'écrire en Français : à, ç, û, …
 
 ### German
 
@@ -124,11 +124,11 @@ Pchnąć w tę łódź jeża lub osiem skrzyń fig; Nocna gżegżółka zawsze d
 
 ### Portuguese
 
-É possível guardar caracteres especias da língua portuguesa, incluindo o símbolo da moeda européia \'€\', trema \'ü\', crase \'à\', agudos \'áéíóú\', circunflexos \'âêô\', til \'ãõ\', cedilha \'ç\', ordinais \'ªº\', grau \'°¹²³\'.
+É possível guardar caracteres especias da língua portuguesa, incluindo o símbolo da moeda européia '€', trema 'ü', crase 'à', agudos 'áéíóú', circunflexos 'âêô', til 'ãõ', cedilha 'ç', ordinais 'ªº', grau '°¹²³'.
 
 ### Russian
 
-Проверка русского языка: кажется работает... И буква \"ё\" есть...
+Проверка русского языка: кажется работает… И буква "ё" есть…
 
 ### Serbian
 
@@ -152,7 +152,7 @@ Trac แสดงภาษาไทยได้อย่างถูกต้อ
 
 ### Ukrainian
 
-Перевірка української мови...
+Перевірка української мови…
 
 ### Urdu
 

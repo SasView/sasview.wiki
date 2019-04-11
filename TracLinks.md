@@ -28,7 +28,7 @@ Table of Contents
 -   [RSS Support](TracRss)
 -   [Notification](TracNotification)
 
-[TracLinks](TracLinks) are a fundamental feature of Trac, because they allow easy hyperlinking between the various entities in the system---such as tickets, reports, changesets, Wiki pages, milestones, and source files---from anywhere [WikiFormatting](WikiFormatting) is used.
+[TracLinks](TracLinks) are a fundamental feature of Trac, because they allow easy hyperlinking between the various entities in the system—such as tickets, reports, changesets, Wiki pages, milestones, and source files—from anywhere [WikiFormatting](WikiFormatting) is used.
 
 [TracLinks](TracLinks) are generally of the form **type:id** (where *id* represents the number, name or path of the item) though some frequently used kinds of items also have short-hand notations.
 
@@ -46,62 +46,177 @@ and any other text fields explicitly marked as supporting [WikiFormatting](WikiF
 Overview
 --------
 
-<table><colgroup><col style="width: 50%" /><col style="width: 50%" /></colgroup><thead><tr class="header"><th>Wiki Markup</th><th>Display</th></tr></thead><tbody><tr class="odd"><td><dl><dt> Wiki pages </dt><dd><code>         CamelCase        </code> or <code>         wiki:CamelCase        </code></dd><dt> Parent page </dt><dd><code>         [..]        </code></dd><dt> Tickets </dt><dd><code>         #1        </code> or <code>         ticket:1        </code></dd><dt> Ticket comments </dt><dd><code>         comment:1:ticket:2        </code></dd><dt> Reports </dt><dd><code>         {1}        </code> or <code>         report:1        </code></dd><dt> Milestones </dt><dd><code>         milestone:1.0        </code></dd><dt> Attachment </dt><dd><code>         attachment:example.tgz        </code> (for current page attachment), <code>         attachment:attachment.1073.diff:ticket:944        </code> (absolute path)</dd><dt> Changesets </dt><dd><code>         r1        </code> , <code>         [1]        </code> , <code>         changeset:1        </code> or (restricted) <code>         [1/trunk]        </code> , <code>         changeset:1/trunk        </code></dd><dt> Revision log </dt><dd><code>         r1:3        </code> , <code>         [1:3]        </code> or <code>         log:@1:3        </code> , <code>         log:trunk@1:3        </code> , <code>         [2:5/trunk]        </code></dd><dt> Diffs </dt><dd><code>         diff:@1:3        </code> , <code>         diff:plugins/0.12/mercurial-plugin@9128:9953        </code> , <code>         diff:tags/trac-0.9.2/wiki-default//tags/trac-0.9.3/wiki-default        </code> or <code>         diff:trunk/trac@3538//sandbox/vc-refactoring@3539        </code></dd><dt> Files </dt><dd><code>         source:trunk/COPYING        </code> , <code>         source:/trunk/COPYING@200        </code> (at version 200), <code>         source:/trunk/COPYING@200#L25        </code> (at version 200, line 25)</dd></dl></td><td><dl><dt> Wiki pages </dt><dd><a href="CamelCase">CamelCase</a> or <a href="CamelCase">wiki:CamelCase</a></dd><dt> Parent page </dt><dd><a href="http://trac.sasview.org/wiki">..</a></dd><dt> Tickets </dt><dd><a href="/SasView/sasview/issues/230">ticket:1</a></dd><dt> Ticket comments </dt><dd><a href="http://trac.sasview.org/ticket/2#comment:1" title="Comment 1 for Ticket #2">comment:1:ticket:2</a></dd><dt> Reports </dt><dd><a href="http://trac.sasview.org/report/1">{1}</a> or <a href="http://trac.sasview.org/report/1">report:1</a></dd><dt> Milestones </dt><dd><a href="http://trac.sasview.org/milestone/1.0">milestone:1.0</a></dd><dt> Attachment </dt><dd><span>attachment:example.tgz</span> (for current page attachment), <span>attachment:attachment.1073.diff:ticket:944</span> (absolute path)</dd><dt> Changesets </dt><dd><span>r1</span> , <span>[1]</span> , <span>changeset:1</span> or (restricted) <span>[1/trunk]</span> , <span>changeset:1/trunk</span></dd><dt> Revision log </dt><dd><a href="http://trac.sasview.org/log/sasview/?revs=1-3">r1:3</a> , <a href="http://trac.sasview.org/log/sasview/?revs=1-3">[1:3]</a> or <a href="http://trac.sasview.org/log/sasview/?revs=1-3">log:@1:3</a> , <a href="http://trac.sasview.org/log/sasview/trunk?revs=1-3">log:trunk@1:3</a> , <a href="http://trac.sasview.org/log/sasview/trunk?revs=2-5">[2:5/trunk]</a></dd><dt> Diffs </dt><dd><a href="http://trac.sasview.org/changeset?new=3&amp;old=1" title="Diff [1:3] for /">diff:@1:3</a> , <a href="http://trac.sasview.org/changeset?new=9953&amp;new_path=plugins%2F0.12%2Fmercurial-plugin&amp;old=9128&amp;old_path=plugins%2F0.12%2Fmercurial-plugin" title="Diff [9128:9953] for plugins/0.12/mercurial-plugin">diff:plugins/0.12/mercurial-plugin@9128:9953</a> , <a href="http://trac.sasview.org/changeset?new_path=tags%2Ftrac-0.9.3%2Fwiki-default&amp;old_path=tags%2Ftrac-0.9.2%2Fwiki-default" title="Diff from tags/trac-0.9.2/wiki-default@latest to tags/trac-0.9.3/wiki-default@latest">diff:tags/trac-0.9.2/wiki-default//tags/trac-0.9.3/wiki-default</a> or <a href="http://trac.sasview.org/changeset?new=3539&amp;new_path=sandbox%2Fvc-refactoring&amp;old=3538&amp;old_path=trunk%2Ftrac" title="Diff from trunk/trac@3538 to sandbox/vc-refactoring@3539">diff:trunk/trac@3538//sandbox/vc-refactoring@3539</a></dd><dt> Files </dt><dd><span>source:trunk/COPYING</span> , <span>source:/trunk/COPYING@200</span> (at version 200), <span>source:/trunk/COPYING@200#L25</span> (at version 200, line 25)</dd></dl></td></tr></tbody></table>
+<table>
+<colgroup>
+<col width="50%" />
+<col width="50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Wiki Markup</th>
+<th>Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><dl>
+<dt> Wiki pages </dt>
+<dd><code>         CamelCase        </code> or <code>         wiki:CamelCase        </code>
+</dd>
+<dt> Parent page </dt>
+<dd><code>         [..]        </code>
+</dd>
+<dt> Tickets </dt>
+<dd><code>         #1        </code> or <code>         ticket:1        </code>
+</dd>
+<dt> Ticket comments </dt>
+<dd><code>         comment:1:ticket:2        </code>
+</dd>
+<dt> Reports </dt>
+<dd><code>         {1}        </code> or <code>         report:1        </code>
+</dd>
+<dt> Milestones </dt>
+<dd><code>         milestone:1.0        </code>
+</dd>
+<dt> Attachment </dt>
+<dd><code>         attachment:example.tgz        </code> (for current page attachment), <code>         attachment:attachment.1073.diff:ticket:944        </code> (absolute path)
+</dd>
+<dt> Changesets </dt>
+<dd><code>         r1        </code> , <code>         [1]        </code> , <code>         changeset:1        </code> or (restricted) <code>         [1/trunk]        </code> , <code>         changeset:1/trunk        </code>
+</dd>
+<dt> Revision log </dt>
+<dd><code>         r1:3        </code> , <code>         [1:3]        </code> or <code>         log:@1:3        </code> , <code>         log:trunk@1:3        </code> , <code>         [2:5/trunk]        </code>
+</dd>
+<dt> Diffs </dt>
+<dd><code>         diff:@1:3        </code> , <code>         diff:plugins/0.12/mercurial-plugin@9128:9953        </code> , <code>         diff:tags/trac-0.9.2/wiki-default//tags/trac-0.9.3/wiki-default        </code> or <code>         diff:trunk/trac@3538//sandbox/vc-refactoring@3539        </code>
+</dd>
+<dt> Files </dt>
+<dd><code>         source:trunk/COPYING        </code> , <code>         source:/trunk/COPYING@200        </code> (at version 200), <code>         source:/trunk/COPYING@200#L25        </code> (at version 200, line 25)
+</dd>
+</dl></td>
+<td><dl>
+<dt> Wiki pages </dt>
+<dd><a href="CamelCase" class="uri">CamelCase</a> or <a href="CamelCase">wiki:CamelCase</a>
+</dd>
+<dt> Parent page </dt>
+<dd><a href="http://trac.sasview.org/wiki">..</a>
+</dd>
+<dt> Tickets </dt>
+<dd><a href="/SasView/sasview/issues/230">ticket:1</a>
+</dd>
+<dt> Ticket comments </dt>
+<dd><a href="http://trac.sasview.org/ticket/2#comment:1" title="Comment 1 for Ticket #2">comment:1:ticket:2</a>
+</dd>
+<dt> Reports </dt>
+<dd><a href="http://trac.sasview.org/report/1">{1}</a> or <a href="http://trac.sasview.org/report/1">report:1</a>
+</dd>
+<dt> Milestones </dt>
+<dd><a href="http://trac.sasview.org/milestone/1.0">milestone:1.0</a>
+</dd>
+<dt> Attachment </dt>
+<dd><span>attachment:example.tgz</span> (for current page attachment), <span>attachment:attachment.1073.diff:ticket:944</span> (absolute path)
+</dd>
+<dt> Changesets </dt>
+<dd><span>r1</span> , <span>[1]</span> , <span>changeset:1</span> or (restricted) <span>[1/trunk]</span> , <span>changeset:1/trunk</span>
+</dd>
+<dt> Revision log </dt>
+<dd><a href="http://trac.sasview.org/log/sasview/?revs=1-3">r1:3</a> , <a href="http://trac.sasview.org/log/sasview/?revs=1-3">[1:3]</a> or <a href="http://trac.sasview.org/log/sasview/?revs=1-3">log:@1:3</a> , <a href="http://trac.sasview.org/log/sasview/trunk?revs=1-3">log:trunk@1:3</a> , <a href="http://trac.sasview.org/log/sasview/trunk?revs=2-5">[2:5/trunk]</a>
+</dd>
+<dt> Diffs </dt>
+<dd><a href="http://trac.sasview.org/changeset?new=3&amp;old=1" title="Diff [1:3] for /">diff:@1:3</a> , <a href="http://trac.sasview.org/changeset?new=9953&amp;new_path=plugins%2F0.12%2Fmercurial-plugin&amp;old=9128&amp;old_path=plugins%2F0.12%2Fmercurial-plugin" title="Diff [9128:9953] for plugins/0.12/mercurial-plugin">diff:plugins/0.12/mercurial-plugin@9128:9953</a> , <a href="http://trac.sasview.org/changeset?new_path=tags%2Ftrac-0.9.3%2Fwiki-default&amp;old_path=tags%2Ftrac-0.9.2%2Fwiki-default" title="Diff from tags/trac-0.9.2/wiki-default@latest to tags/trac-0.9.3/wiki-default@latest">diff:tags/trac-0.9.2/wiki-default//tags/trac-0.9.3/wiki-default</a> or <a href="http://trac.sasview.org/changeset?new=3539&amp;new_path=sandbox%2Fvc-refactoring&amp;old=3538&amp;old_path=trunk%2Ftrac" title="Diff from trunk/trac@3538 to sandbox/vc-refactoring@3539">diff:trunk/trac@3538//sandbox/vc-refactoring@3539</a>
+</dd>
+<dt> Files </dt>
+<dd><span>source:trunk/COPYING</span> , <span>source:/trunk/COPYING@200</span> (at version 200), <span>source:/trunk/COPYING@200#L25</span> (at version 200, line 25)
+</dd>
+</dl></td>
+</tr>
+</tbody>
+</table>
 
 **Note:** The [wiki:CamelCase](CamelCase) form is rarely used, but it can be convenient to refer to pages whose names do not follow [WikiPageNames](WikiPageNames) rules, i.e., single words, non-alphabetic characters, etc. See [WikiPageNames](WikiPageNames) for more about features specific to links to Wiki page names.
 
-<table><colgroup><col style="width: 50%" /><col style="width: 50%" /></colgroup><tbody><tr class="odd"><td>Trac links using the full (non-shorthand) notation can also be given a custom link title like this:</td><td></td></tr><tr class="even"><td><pre><code>[ticket:1 This is a link to ticket number one] or
-[[ticket:1|This is another link to ticket number one]].</code></pre></td><td><p><a href="/SasView/sasview/issues/230">This is a link to ticket number one</a> or <a href="/SasView/sasview/issues/230">This is another link to ticket number one</a> .</p></td></tr><tr class="odd"><td>If the title is omitted, only the id (the part after the colon) is displayed:</td><td></td></tr><tr class="even"><td><pre><code>[ticket:1] or [[ticket:2]]</code></pre></td><td><p><a href="/SasView/sasview/issues/231">2</a></p></td></tr><tr class="odd"><td><code>       wiki      </code> is the default if the namespace part of a full link is omitted:</td><td></td></tr><tr class="even"><td><pre><code>[SandBox the sandbox] or
-[[SandBox|the sandbox]]</code></pre></td><td><p><a href="SandBox">the sandbox</a> or <a href="SandBox">the sandbox</a></p></td></tr><tr class="odd"><td>The short form <em>realm:target</em> can also be wrapped within a &lt;…&gt; pair,<br />
-which allow for arbitrary characters (i.e. anything but &gt;)</td><td></td></tr><tr class="even"><td><pre><code>&lt;wiki:Strange(page@!)&gt;</code></pre></td><td><p>&lt; <a href="http://trac.sasview.org/wiki/Strange(page?version=!)">wiki:Strange(page@!)?</a> &gt;</p></td></tr></tbody></table>
+<table>
+<colgroup>
+<col width="100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td>Trac links using the full (non-shorthand) notation can also be given a custom link title like this:</td>
+</tr>
+<tr class="even">
+<td><pre><code>[ticket:1 This is a link to ticket number one] or
+[[ticket:1|This is another link to ticket number one]].</code></pre></td>
+</tr>
+<tr class="odd">
+<td>If the title is omitted, only the id (the part after the colon) is displayed:</td>
+</tr>
+<tr class="even">
+<td><pre><code>[ticket:1] or [[ticket:2]]</code></pre></td>
+</tr>
+<tr class="odd">
+<td><code>       wiki      </code> is the default if the namespace part of a full link is omitted:</td>
+</tr>
+<tr class="even">
+<td><pre><code>[SandBox the sandbox] or
+[[SandBox|the sandbox]]</code></pre></td>
+</tr>
+<tr class="odd">
+<td>The short form <em>realm:target</em> can also be wrapped within a &lt;…&gt; pair,<br />
+which allow for arbitrary characters (i.e. anything but &gt;)</td>
+</tr>
+<tr class="even">
+<td><pre><code>&lt;wiki:Strange(page@!)&gt;</code></pre></td>
+</tr>
+</tbody>
+</table>
 
-[TracLinks](TracLinks) are a very simple idea, but actually allow quite a complex network of information. In practice, it\'s very intuitive and simple to use, and we\'ve found the \"link trail\" extremely helpful to better understand what\'s happening in a project or why a particular change was made.
+[TracLinks](TracLinks) are a very simple idea, but actually allow quite a complex network of information. In practice, it's very intuitive and simple to use, and we've found the "link trail" extremely helpful to better understand what's happening in a project or why a particular change was made.
 
 Advanced use of [TracLinks](TracLinks)
 --------------------------------------
 
 ### Relative links
 
-To create a link to a [​SubWiki](http://trac.edgewall.org/intertrac/SubWiki "SubWiki in Trac project trac") -page just use a \'/\':
+To create a link to a [​SubWiki](http://trac.edgewall.org/intertrac/SubWiki "SubWiki in Trac project trac") -page just use a '/':
 
      WikiPage/SubWikiPage or ./SubWikiPage
 
-To link from a [​SubWiki](http://trac.edgewall.org/intertrac/SubWiki "SubWiki in Trac project trac") page to a parent, simply use a \'..\':
+To link from a [​SubWiki](http://trac.edgewall.org/intertrac/SubWiki "SubWiki in Trac project trac") page to a parent, simply use a '..':
 
       [..] or [[..]]
 
 > [..](http://trac.sasview.org/wiki) or [..](http://trac.sasview.org/wiki)
 
-To link from a [​SubWiki](http://trac.edgewall.org/intertrac/SubWiki "SubWiki in Trac project trac") page to a sibling page, use a \'../\':
+To link from a [​SubWiki](http://trac.edgewall.org/intertrac/SubWiki "SubWiki in Trac project trac") page to a sibling page, use a '../':
 
       [../Sibling see next sibling] or [[../Sibling|see next sibling]]
 
 > [see next sibling?](Sibling) or [see next sibling?](Sibling)
 
-But in practice you often won\'t need to add the `     ../    ` prefix to link to a sibling page. For resolving the location of a wiki link, it\'s the target page closest in the hierarchy to the page where the link is written which will be selected. So for example, within a sub-hierarchy, a sibling page will be targeted in preference to a toplevel page. This makes it easy to copy or move pages to a sub-hierarchy by [renaming](WikiNewPage#renaming) without having to adapt the links.
+But in practice you often won't need to add the `     ../    ` prefix to link to a sibling page. For resolving the location of a wiki link, it's the target page closest in the hierarchy to the page where the link is written which will be selected. So for example, within a sub-hierarchy, a sibling page will be targeted in preference to a toplevel page. This makes it easy to copy or move pages to a sub-hierarchy by [renaming]{} without having to adapt the links.
 
-In order to link explicitly to a toplevel Wiki page, use the `     wiki:/    ` prefix. Be careful **not** to use the `     /    ` prefix alone, as this corresponds to the [\#Server-relativelinks](http://trac.sasview.org/wiki/TracLinks#Server-relativelinks) syntax and with such a link you will lack the `     /wiki/    ` part in the resulting URL.
+In order to link explicitly to a toplevel Wiki page, use the `     wiki:/    ` prefix. Be careful **not** to use the `     /    ` prefix alone, as this corresponds to the [\#Server-relativelinks](TracLinks#Server-relativelinks) syntax and with such a link you will lack the `     /wiki/    ` part in the resulting URL.
 
-*(Changed in 0.11)* Note that in Trac 0.10, using e.g. `     [../newticket]    ` may have worked for linking to the `     /newticket    ` top-level URL, but since 0.11, such a link will stay in the wiki namespace and therefore link to a sibling page. See [\#Server-relativelinks](http://trac.sasview.org/wiki/TracLinks#Server-relativelinks) for the new syntax.
+*(Changed in 0.11)* Note that in Trac 0.10, using e.g. `     [../newticket]    ` may have worked for linking to the `     /newticket    ` top-level URL, but since 0.11, such a link will stay in the wiki namespace and therefore link to a sibling page. See [\#Server-relativelinks](TracLinks#Server-relativelinks) for the new syntax.
 
 ### Link anchors
 
-To create a link to a specific anchor in a page, use \'\#\':
+To create a link to a specific anchor in a page, use '\#':
 
      [#Linkanchors Link anchors] or [[#Linkanchors|Link anchors]]
 
-> [Link anchors](TracLinks#Linkanchors) or [Link anchors](TracLinks#Linkanchors)
+> [Link anchors]{} or [Link anchors]{}
 
-Hint: when you move your mouse over the title of a section, a \'¶\' character will be displayed. This is a link to that specific section and you can use this to copy the `     #...    ` part inside a relative link to an anchor.
+Hint: when you move your mouse over the title of a section, a '¶' character will be displayed. This is a link to that specific section and you can use this to copy the `     #...    ` part inside a relative link to an anchor.
 
-To create a link to the first or last occurrence of a term on a page, use a *pseudo anchor* starting with \'\#/\' or \'\#?\':
+To create a link to the first or last occurrence of a term on a page, use a *pseudo anchor* starting with '\#/' or '\#?':
 
      [#/Milestone first occurrence of Milestone] or
      [#?Milestone last occurrence of Milestone]
 
 > [first occurrence of Milestone](http://trac.sasview.org/wiki/TracLinks#/Milestone) or [last occurrence of Milestone](http://trac.sasview.org/wiki/TracLinks#?Milestone)
 
-This will also highlight all other matches on the linked page. By default only case sensitive matches are considered. To include case insensitive matches append \'/i\':
+This will also highlight all other matches on the linked page. By default only case sensitive matches are considered. To include case insensitive matches append '/i':
 
      [#/Milestone/i first occurrence of Milestone or milestone] or
      [#?Milestone/i last occurrence of Milestone or milestone]
@@ -119,7 +234,7 @@ Such anchors can be very useful for linking to specific lines in a file in the s
 
 (Hint: The line numbers displayed in the source browser are links to anchors on the respective lines.)
 
-Since such links become outdated when the file changes, it can be useful to link using a \'\#/\' pseudo anchor instead:
+Since such links become outdated when the file changes, it can be useful to link using a '\#/' pseudo anchor instead:
 
      [trac:source:trunk/trac/wiki/api.py#/IWikiSyntaxProvider IWikiSyntaxProvider] or
      [trac:source:trunk/trac/env.py#/ISystemInfoProvider ISystemInfoProvider]
@@ -128,7 +243,7 @@ Since such links become outdated when the file changes, it can be useful to link
 
 ### [InterWiki](InterWiki) links
 
-Other prefixes can be defined freely and made to point to resources in other Web applications. The definition of those prefixes as well as the URLs of the corresponding Web applications is defined in a special Wiki page, the [InterMapTxt](InterMapTxt) page. Note that while this could be used to create links to other Trac environments, there\'s a more specialized way to register other Trac environments which offers greater flexibility.
+Other prefixes can be defined freely and made to point to resources in other Web applications. The definition of those prefixes as well as the URLs of the corresponding Web applications is defined in a special Wiki page, the [InterMapTxt](InterMapTxt) page. Note that while this could be used to create links to other Trac environments, there's a more specialized way to register other Trac environments which offers greater flexibility.
 
 ### [InterTrac](InterTrac) links
 
@@ -159,19 +274,19 @@ Display: [Register Here](/register) or [Register Here](/register)
 
 Immediately after a [TracLinks](TracLinks) prefix, targets containing space characters should be enclosed in a pair of quotes or double quotes. Examples:
 
--   wiki:\"The whitespace convention\"
--   attachment:\'the file.txt\' or
--   attachment:\"the file.txt\"
--   attachment:\"the file.txt:ticket:123\"
+-   wiki:"The whitespace convention"
+-   attachment:'the file.txt' or
+-   attachment:"the file.txt"
+-   attachment:"the file.txt:ticket:123"
 
-Note that by using [​WikiCreole](http://trac.edgewall.org/intertrac/WikiCreole "WikiCreole in Trac project trac") style links, it\'s quite natural to write links containing spaces:
+Note that by using [​WikiCreole](http://trac.edgewall.org/intertrac/WikiCreole "WikiCreole in Trac project trac") style links, it's quite natural to write links containing spaces:
 
 -   \[\[The whitespace convention\]\]
 -   \[\[attachment:the file.txt\]\]
 
 ### Escaping Links
 
-To prevent parsing of a TracLink, you can escape it by preceding it with a \'!\' (exclamation mark).
+To prevent parsing of a TracLink, you can escape it by preceding it with a '!' (exclamation mark).
 
      !NoLinkHere.
      ![42] is not a link either.
@@ -206,20 +321,20 @@ The link syntax for attachments is as follows:
 
 Note that the older way, putting the filename at the end, is still supported: attachment:ticket:753:the\_file.txt.
 
-If you\'d like to create a direct link to the content of the attached file instead of a link to the attachment page, simply use `     raw-attachment:    ` instead of `     attachment:    ` .
+If you'd like to create a direct link to the content of the attached file instead of a link to the attachment page, simply use `     raw-attachment:    ` instead of `     attachment:    ` .
 
-This can be useful for pointing directly to an HTML document, for example. Note that for this use case, you\'d have to allow the web browser to render the content by setting `     [attachment] render_unsafe_content = yes    ` (see [TracIni\#attachment-section](http://trac.sasview.org/wiki/TracIni#attachment-section) ). Caveat: only do that in environments for which you\'re 100% confident you can trust the people who are able to attach files, as otherwise this would open up your site to [​cross-site scripting](http://en.wikipedia.org/wiki/Cross-site_scripting "Cross-site_scripting in WikiPedia") attacks.
+This can be useful for pointing directly to an HTML document, for example. Note that for this use case, you'd have to allow the web browser to render the content by setting `     [attachment] render_unsafe_content = yes    ` (see [TracIni\#attachment-section](TracIni#attachment-section) ). Caveat: only do that in environments for which you're 100% confident you can trust the people who are able to attach files, as otherwise this would open up your site to [​cross-site scripting](http://en.wikipedia.org/wiki/Cross-site_scripting "Cross-site_scripting in WikiPedia") attacks.
 
 See also [\#export:links](http://trac.sasview.org/wiki/TracLinks#export:links) .
 
 ### comment: links
 
-When you\'re inside a given ticket, you can simply write e.g. comment:3 to link to the third change comment. It is possible to link to a comment of a specific ticket from anywhere using one of the following syntax:
+When you're inside a given ticket, you can simply write e.g. comment:3 to link to the third change comment. It is possible to link to a comment of a specific ticket from anywhere using one of the following syntax:
 
 -   `      comment:3:ticket:123     `
--   `      ticket:123#comment:3     ` (note that you can\'t write `      #123#!comment:3     ` !)
+-   `      ticket:123#comment:3     ` (note that you can't write `      #123#!comment:3     ` !)
 
-It is also possible to link to the ticket\'s description using one of the following syntax:
+It is also possible to link to the ticket's description using one of the following syntax:
 
 -   `      comment:description     ` (within the ticket)
 -   `      comment:description:ticket:123     `
@@ -227,15 +342,15 @@ It is also possible to link to the ticket\'s description using one of the follow
 
 ### htdocs: links
 
-Use `     htdocs:path/to/file    ` to reference files in the `     htdocs    ` directory of the Trac environment, the [web resource directory](TracEnvironment#DirectoryStructure) .
+Use `     htdocs:path/to/file    ` to reference files in the `     htdocs    ` directory of the Trac environment, the [web resource directory]{} .
 
 ### query: links
 
-See [TracQuery\#UsingTracLinks](TracQuery#UsingTracLinks) and [\#ticket:links](http://trac.sasview.org/wiki/TracLinks#ticket:links) .
+See [TracQuery\#UsingTracLinks]{} and [\#ticket:links](http://trac.sasview.org/wiki/TracLinks#ticket:links) .
 
 ### search: links
 
-See [TracSearch\#SearchLinks](TracSearch#SearchLinks)
+See [TracSearch\#SearchLinks]{}
 
 ### ticket: links
 
@@ -252,7 +367,7 @@ Example:
 
 ### timeline: links
 
-Links to the timeline can be created by specifying a date in the [​ISO:8601](http://en.wikipedia.org/wiki/ISO_8601 "ISO Standard 8601 in Wikipedia") format. The date can be optionally followed by a time specification. The time is interpreted as being UTC time, but alternatively you can specify your local time, followed by your timezone if you don\'t want to compute the UTC time.
+Links to the timeline can be created by specifying a date in the [​ISO:8601](http://en.wikipedia.org/wiki/ISO_8601 "ISO Standard 8601 in Wikipedia") format. The date can be optionally followed by a time specification. The time is interpreted as being UTC time, but alternatively you can specify your local time, followed by your timezone if you don't want to compute the UTC time.
 
 Examples:
 
@@ -265,11 +380,11 @@ Examples:
 
 ### wiki: links
 
-See [WikiPageNames](WikiPageNames) and [quoting space in TracLinks](TracLinks#QuotingspaceinTracLinks) above. It is possible to create a link to a specific page revision using the syntax [WikiStart\@1](http://trac.sasview.org/wiki/WikiStart?version=1) .
+See [WikiPageNames](WikiPageNames) and [quoting space in TracLinks]{} above. It is possible to create a link to a specific page revision using the syntax [WikiStart@1](http://trac.sasview.org/wiki/WikiStart?version=1) .
 
 ### Version Control related links
 
-It should be noted that multiple repository support works by creating a kind of virtual namespace for versioned files in which the toplevel folders correspond to the repository names. Therefore, in presence of multiple repositories, a */path* specification in the syntax of links detailed below should start with the name of the repository. If omitted, the default repository is used. In case a toplevel folder of the default repository has the same name as a repository, the latter \"wins\". One can always access such folder by fully qualifying it (the default repository can be an alias of a named repository, or conversely, it is always possible to create an alias for the default repository, ask your Trac administrator).
+It should be noted that multiple repository support works by creating a kind of virtual namespace for versioned files in which the toplevel folders correspond to the repository names. Therefore, in presence of multiple repositories, a */path* specification in the syntax of links detailed below should start with the name of the repository. If omitted, the default repository is used. In case a toplevel folder of the default repository has the same name as a repository, the latter "wins". One can always access such folder by fully qualifying it (the default repository can be an alias of a named repository, or conversely, it is always possible to create an alias for the default repository, ask your Trac administrator).
 
 For example, `     source:/trunk/COPYING    ` targets the path `     /trunk/COPYING    ` in the default repository, whereas `     source:/projectA/trunk/COPYING    ` targets the path `     /trunk/COPYING    ` in the repository named `     projectA    ` . This can be the same file if `     'projectA'    ` is an alias to the default repository or if `     ''    ` (the default repository) is an alias to `     'projectA'    ` .
 
@@ -277,11 +392,11 @@ source: links
 
 > *aliases:* `      browser:     ` , `      repos:     `
 
-The default behavior for a source:/some/path link is to open the browser in that directory directory if the path points to a directory or to show the latest content of the file.
+The default behavior for a [source:/some/path]{} link is to open the browser in that directory directory if the path points to a directory or to show the latest content of the file.
 
-It\'s also possible to link directly to a specific revision of a file like this:
+It's also possible to link directly to a specific revision of a file like this:
 
--   `      source:/some/file@123     ` - link to the file\'s revision 123
+-   `      source:/some/file@123     ` - link to the file's revision 123
 -   `      source:/some/file@head     ` - link explicitly to the latest revision of the file
 
 If the revision is specified, one can even link to a specific line number:
@@ -303,7 +418,7 @@ To force the download of a file in the repository, as opposed to displaying it i
 -   `      export:123:/some/file     ` - get revision 123 of the specified file
 -   `      export:/some/file@123     ` - get revision 123 of the specified file
 
-This can be very useful for displaying XML or HTML documentation with correct stylesheets and images, in case that has been checked in into the repository. Note that for this use case, you\'d have to allow the web browser to render the content by setting `     [browser] render_unsafe_content = yes    ` (see [TracIni\#browser-section](http://trac.sasview.org/wiki/TracIni#browser-section) ), otherwise Trac will force the files to be downloaded as attachments for security concerns.
+This can be very useful for displaying XML or HTML documentation with correct stylesheets and images, in case that has been checked in into the repository. Note that for this use case, you'd have to allow the web browser to render the content by setting `     [browser] render_unsafe_content = yes    ` (see [TracIni\#browser-section](TracIni#browser-section) ), otherwise Trac will force the files to be downloaded as attachments for security concerns.
 
 If the path is to a directory in the repository instead of a specific file, the source browser will be used to display the directory (identical to the result of `     source:/some/dir    ` ).
 

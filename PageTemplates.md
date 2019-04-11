@@ -11,7 +11,7 @@ To create a new template, simply create a new page having a name starting with *
 
 (Hint: one could even create a *PageTemplates/Template* for facilitating the creation of new templates!)
 
-After the first template has been created, a drop-down selection box will automatically appear on any new wiki pages that are created. By default it is located on the right side of the \'Create this page\' button. The default selection will be *blank page* , or *DefaultPage* if *PageTemplates/DefaultPage* exists.
+After the first template has been created, a drop-down selection box will automatically appear on any new wiki pages that are created. By default it is located on the right side of the 'Create this page' button. The default selection will be *blank page* , or *DefaultPage* if *PageTemplates/DefaultPage* exists.
 
 Available templates:
 

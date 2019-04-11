@@ -6,7 +6,7 @@ Step 1 - Install Anaconda
 
 Download the latest **64-Bit** Python **2.7** Installer from [​https://repo.continuum.io/archive/](https://repo.continuum.io/archive/) and run it.
 
--   The recommended destination folder is as good as any. If you deviate from this then it\'s probably worthwhile to make sure the path is short and contains no spaces, and is not the same as any previous installation (one reader installed 64 bit on top of previous 32 bit, not a good idea).
+-   The recommended destination folder is as good as any. If you deviate from this then it's probably worthwhile to make sure the path is short and contains no spaces, and is not the same as any previous installation (one reader installed 64 bit on top of previous 32 bit, not a good idea).
 
 <!-- -->
 
@@ -14,13 +14,13 @@ Download the latest **64-Bit** Python **2.7** Installer from [​https://repo.co
 
 <!-- -->
 
--   By default of Windows anaconda is installed for single user and not \"everyone\", which means you cannot run the conda command from an arbitrary command window. If you proceeded with default installation, you need to open Anaconda Prompt from Menu Start. Otherwise you can install anaconda for everyone, which requires root privileges. If \"conda\" is not a recognised command then add the install directory to your Windows user Path variable.\
--   If you have a failing reference to a \"conda.binstar.org/PeterParker/win-64/repodata.json\" file, then edit this out of the anaconda start up file at users/username/.condarc as you may still have left it there from an older sasview installation system.
+-   By default of Windows anaconda is installed for single user and not "everyone", which means you cannot run the conda command from an arbitrary command window. If you proceeded with default installation, you need to open Anaconda Prompt from Menu Start. Otherwise you can install anaconda for everyone, which requires root privileges. If "conda" is not a recognised command then add the install directory to your Windows user Path variable.\
+-   If you have a failing reference to a "conda.binstar.org/PeterParker/win-64/repodata.json" file, then edit this out of the anaconda start up file at users/username/.condarc as you may still have left it there from an older sasview installation system.
 
 Step 2 - Download SasView and sasmodels from github
 ---------------------------------------------------
 
-If you don\'t have git installed, go to the GIT section below ( [Step 7](DevNotes_DevGuide_CondaDevSetup#anchor1) ) for instructions, otherwise simply run
+If you don't have git installed, go to the GIT section below ( [Step 7](DevNotes_DevGuide_CondaDevSetup#Step-6---try-the-new-sasview-5-with-qt-gui) ) for instructions, otherwise simply run
 
     git clone https://github.com/SasView/sasview.git sasview
     git clone https://github.com/SasView/sasmodels.git sasmodels
@@ -124,7 +124,7 @@ or else do \[is there any difference?\]:
 
     source activate qt5
 
-On Windows, as of July 2018, you will need to install Build Tools for Visual Studio 2015. This is found under the 2017 label, confusingly: [​https://visualstudio.microsoft.com/downloads/\#build-tools-for-visual-studio-2017](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2017) Download the installer and run it. Find \"Visual Studio Build Tools 2017\" and click Install. In the window that appears, navigate to \"Individual components\" and ensure that \"VC++ 2015.3 v14.00 (v140) toolset for desktop\" and a relevant Windows SDK (e.g. Windows 10 SDK, if you are using Windows 10) are selected. Finally, click Install.
+On Windows, as of July 2018, you will need to install Build Tools for Visual Studio 2015. This is found under the 2017 label, confusingly: [​https://visualstudio.microsoft.com/downloads/\#build-tools-for-visual-studio-2017](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2017) Download the installer and run it. Find "Visual Studio Build Tools 2017" and click Install. In the window that appears, navigate to "Individual components" and ensure that "VC++ 2015.3 v14.00 (v140) toolset for desktop" and a relevant Windows SDK (e.g. Windows 10 SDK, if you are using Windows 10) are selected. Finally, click Install.
 
 You can now run `     python run.py    ` as usual to start the application.
 
@@ -144,7 +144,7 @@ You can now run `     python run.py    ` as usual to start the application.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-If something fails part way through creating an environment, such as not removing the pip install for sasview & sasmodels, then \"update\" will be faster (though is not generally recommended, stick to \"create\") e.g.
+If something fails part way through creating an environment, such as not removing the pip install for sasview & sasmodels, then "update" will be faster (though is not generally recommended, stick to "create") e.g.
 
 `     conda env update -f=/path to file/conda_py3_qt5_env.yml --name qt5    `
 
@@ -157,7 +157,7 @@ Install Git for your platform by following instructions:
 
     https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
 
-When installing on Windows, it may be worthwhile to make sure \"Use Git from the Windows Command Prompt\" is selected, rather than \"Use Git from Bash only\". This way you can use git from the same command line as you will use Anaconda.
+When installing on Windows, it may be worthwhile to make sure "Use Git from the Windows Command Prompt" is selected, rather than "Use Git from Bash only". This way you can use git from the same command line as you will use Anaconda.
 
 Set up your credentials:
 

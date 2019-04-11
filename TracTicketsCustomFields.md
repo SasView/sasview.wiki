@@ -33,12 +33,12 @@ The example below should help to explain the syntax.
     -   order: Sort order placement.
 -   **select** : Drop-down select box. Uses a list of values.
     -   label: Descriptive label.
-    -   options: List of values, separated by **\|** (vertical pipe).
+    -   options: List of values, separated by **|** (vertical pipe).
     -   value: Default value (one of the values from options).
     -   order: Sort order placement.
 -   **radio** : Radio buttons. Essentially the same as **select** .
     -   label: Descriptive label.
-    -   options: List of values, separated by **\|** (vertical pipe).
+    -   options: List of values, separated by **|** (vertical pipe).
     -   value: Default value (one of the values from options).
     -   order: Sort order placement.
 -   **textarea** : Multi-line text area.
@@ -85,7 +85,7 @@ The example below should help to explain the syntax.
 
 ### Reports Involving Custom Fields
 
-Custom ticket fields are stored in the `     ticket_custom    ` table, not in the `     ticket    ` table. So to display the values from custom fields in a report, you will need a join on the 2 tables. Let\'s use an example with a custom ticket field called `     progress    ` .
+Custom ticket fields are stored in the `     ticket_custom    ` table, not in the `     ticket    ` table. So to display the values from custom fields in a report, you will need a join on the 2 tables. Let's use an example with a custom ticket field called `     progress    ` .
 
     SELECT p.value AS __color__,
        id AS ticket, summary, owner, c.value AS progress
@@ -94,7 +94,7 @@ Custom ticket fields are stored in the `     ticket_custom    ` table, not in th
     AND p.name = t.priority AND p.type = 'priority'
       ORDER BY p.value
 
-**Note** that this will only show tickets that have progress set in them, which is **not the same as showing all tickets** . If you created this custom ticket field *after* you have already created some tickets, they will not have that field defined, and thus they will never show up on this ticket query. If you go back and modify those tickets, the field will be defined, and they will appear in the query. If that\'s all you want, you\'re set.
+**Note** that this will only show tickets that have progress set in them, which is **not the same as showing all tickets** . If you created this custom ticket field *after* you have already created some tickets, they will not have that field defined, and thus they will never show up on this ticket query. If you go back and modify those tickets, the field will be defined, and they will appear in the query. If that's all you want, you're set.
 
 However, if you want to show all ticket entries (with progress defined and without), you need to use a `     JOIN    ` for every custom field that is in the query.
 
@@ -115,7 +115,7 @@ Note in particular the `     LEFT OUTER JOIN    ` statement here.
 
 ### Updating the database
 
-As noted above, any tickets created before a custom field has been defined will not have a value for that field. Here\'s a bit of SQL (tested with SQLite) that you can run directly on the Trac database to set an initial value for custom ticket fields. Inserts the default value of \'None\' into a custom field called \'request\_source\' for all tickets that have no existing value:
+As noted above, any tickets created before a custom field has been defined will not have a value for that field. Here's a bit of SQL (tested with SQLite) that you can run directly on the Trac database to set an initial value for custom ticket fields. Inserts the default value of 'None' into a custom field called 'request\_source' for all tickets that have no existing value:
 
     INSERT INTO ticket_custom
        (ticket, name, value)

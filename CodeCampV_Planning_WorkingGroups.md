@@ -19,7 +19,7 @@ New GUI
 
 -   Addressing sasmodels issues and tickets
 -   Key enhancements from ticket list
--   Sasfit \"integration\" - how to implement key features
+-   Sasfit "integration" - how to implement key features
 -   Sasmodels API and pipeline integration
 -   Execution model on remote resources - multi-CPU, multi-GPU
 
@@ -62,7 +62,7 @@ Documentation & Training
 ------------------------
 
 -   Tutorial - what style? How to write?
--   Creating a \"manual\"
+-   Creating a "manual"
 -   Dealing with documentation tickets
 
 ### Team

@@ -1,14 +1,14 @@
 SasView Tutorials: The Next Generation - Author Instructions
 ============================================================
 
-Click [here](TutorialsTNGForAuthors#Tutorials) to jump straight to the current list of Tutorials.
+Click [here]{} to jump straight to the current list of Tutorials.
 
 Software
 --------
 
 You will need to install [​LibreOffice Writer](https://www.libreoffice.org/) if you do not already have it installed.
 
-LibreOffice is what used to be Open Office and is free to download and use! We have also chosen this program because it offers an \'open\' document format that our version control system can recognise, and because it allows us to generate several different types of document format from this (eg, PDF, etc).
+LibreOffice is what used to be Open Office and is free to download and use! We have also chosen this program because it offers an 'open' document format that our version control system can recognise, and because it allows us to generate several different types of document format from this (eg, PDF, etc).
 
 Tutorial Template
 -----------------
@@ -48,20 +48,20 @@ Here are some simple steps to contributing a *new* Tutorial:
 What you do next depends on whether you think you will need to edit your Tutorial (or any other Tutorials) in the future:
 
 -   I do *not* want to edit Tutorials:
-    -   simply email the Tutorial to [​tutorials\@sasview.org](mailto:tutorials@sasview.org) - if it is a rather large file it might be an idea to zip it first!
+    -   simply email the Tutorial to [​tutorials@sasview.org](mailto:tutorials@sasview.org) - if it is a rather large file it might be an idea to zip it first!
 
 <!-- -->
 
 -   I do want to edit Tutorials:
     -   if you do not already have one, create yourself a [​GitHub](https://github.com/join?source=header-home) account
     -   login to GitHub
-    -   in the search box at the top of the window type \'SasView/tutorials\' (without the quotes!) and press return
-        -   you should now be looking at the Tutorials repository; there will be a file called README.md and a green button above it which says \'Clone or download\'
-    -   click on the button marked \'Upload files\' to the left of the green button
+    -   in the search box at the top of the window type 'SasView/tutorials' (without the quotes!) and press return
+        -   you should now be looking at the Tutorials repository; there will be a file called README.md and a green button above it which says 'Clone or download'
+    -   click on the button marked 'Upload files' to the left of the green button
     -   drag-over or choose the Tutorial file you want to upload
-    -   in the narrow box under the heading \'Commit changes\' add a *short* title for your upload; eg, \'Added tutorial on X\'
+    -   in the narrow box under the heading 'Commit changes' add a *short* title for your upload; eg, 'Added tutorial on X'
     -   *(optional) if you want you can add a more detailed description of what you are uploading in the bigger box*
-    -   click the green button marked \'Commit changes\' to add your Tutorial file to the repository
+    -   click the green button marked 'Commit changes' to add your Tutorial file to the repository
 
 Editing an EXISTING Tutorial
 ----------------------------
@@ -70,12 +70,12 @@ IMPORTANT! Once a Tutorial file is in the repository it is available for anyone 
 
 -   To *pull* a Tutorial file from the repository:
     -   login to GitHub
-    -   navigate to the \'SasView/tutorials\' repository
+    -   navigate to the 'SasView/tutorials' repository
     -   click on the Tutorial file you wish to edit
         -   the document contents will be displayed; in the case of a Tutorial file this will be a lot of XML!
-    -   click the button on the right marked \'Raw\'
-    -   right-click anywhere on the page and choose \'Save as...\'
-    -   save the Tutorial file (as type \'OpenDocument Text\', nothing else please!)
+    -   click the button on the right marked 'Raw'
+    -   right-click anywhere on the page and choose 'Save as…'
+    -   save the Tutorial file (as type 'OpenDocument Text', nothing else please!)
 
 *Warning: Unless you really are a [​steely-eyed missile man/woman](https://en.wiktionary.org/wiki/steely-eyed_missile_man) we do not advise that you edit the XML directly* !!!
 
@@ -89,12 +89,12 @@ IMPORTANT! Once a Tutorial file is in the repository it is available for anyone 
 
 -   To *push* the Tutorial file back to the repository:
     -   login to GitHub
-    -   navigate to the \'SasView/tutorials\' repository
-    -   click on the button marked \'Upload files\' to the left of the green button
+    -   navigate to the 'SasView/tutorials' repository
+    -   click on the button marked 'Upload files' to the left of the green button
     -   drag-over or choose the Tutorial file you want to upload
-    -   in the narrow box under the heading \'Commit changes\' add a *short* title for your upload; eg, \'Changed/added X to the tutorial on Y\'
+    -   in the narrow box under the heading 'Commit changes' add a *short* title for your upload; eg, 'Changed/added X to the tutorial on Y'
     -   *(optional) if you want you can add a more detailed description of what you have changed in the bigger box*
-    -   click the green button marked \'Commit changes\' to add your Tutorial file to the repository
+    -   click the green button marked 'Commit changes' to add your Tutorial file to the repository
 
 Tutorials & Authors
 -------------------

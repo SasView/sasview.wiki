@@ -4,7 +4,7 @@ Easy Developer Setup on Windows Using Anaconda
 Current Issues
 --------------
 
--   For now this is Windows only, though you may try other operating systems if you\'re happy to use the current versions of all packages.
+-   For now this is Windows only, though you may try other operating systems if you're happy to use the current versions of all packages.
 
 <!-- -->
 
@@ -15,7 +15,7 @@ Step 1 - Install Anaconda
 
 Download the latest Windows **32-Bit** Python **2.7** Installer from [​http://continuum.io/downloads](http://continuum.io/downloads) and run it.
 
--   The recommended destination folder is as good as any. If you deviate from this then it\'s probably worthwhile to make sure the path is short and contains no spaces.
+-   The recommended destination folder is as good as any. If you deviate from this then it's probably worthwhile to make sure the path is short and contains no spaces.
 
 <!-- -->
 
@@ -66,7 +66,7 @@ Step 3 - Install Git (or optionally stay with SVN)
 
 Download: [​http://git-scm.com/download/win](http://git-scm.com/download/win)
 
-When installing, it may be worthwhile to make sure \"Use Git from the Windows Command Prompt\" is selected, rather than \"Use Git from Bash only\". This way you can use git from the same command line as you will use Anaconda.
+When installing, it may be worthwhile to make sure "Use Git from the Windows Command Prompt" is selected, rather than "Use Git from Bash only". This way you can use git from the same command line as you will use Anaconda.
 
 Set up your credentials:
 
@@ -119,13 +119,13 @@ Hopefully, the first python installation in the list is the recently-installed A
 
 <!-- -->
 
-1.  Reorder your PATH/Path environment variables so that the Anaconda installation of Python appears BEFORE all the others. Environment variables can be modified by pressing the windows key, typing \"edit the system environment variables\" and hitting Enter. The built-in Windows way of doing this is not very nice. An easier way to edit environment variables is by installing [​RapidEE](http://www.rapidee.com/en/download) .
+1.  Reorder your PATH/Path environment variables so that the Anaconda installation of Python appears BEFORE all the others. Environment variables can be modified by pressing the windows key, typing "edit the system environment variables" and hitting Enter. The built-in Windows way of doing this is not very nice. An easier way to edit environment variables is by installing [​RapidEE](http://www.rapidee.com/en/download) .
 
 Some things to consider:
 
 -   Installations of McStas might cause problems. If the installation of Python that comes bundled with McStas appears in the PATH before Anaconda, then the solution is the same as above.
--   Installations of Mantid \*should\* play nice with Anaconda. Let somebody know if it\'s causing a problem, though again, just make sure your PATH gives preferential treatment to Anaconda.
--   If you have an old SasView development environment set up, then you may have an installation of Python2.6 that doesn\'t play nice with Anaconda. Uninstall it using the Control Panel and it should clear everything up.
+-   Installations of Mantid \*should\* play nice with Anaconda. Let somebody know if it's causing a problem, though again, just make sure your PATH gives preferential treatment to Anaconda.
+-   If you have an old SasView development environment set up, then you may have an installation of Python2.6 that doesn't play nice with Anaconda. Uninstall it using the Control Panel and it should clear everything up.
 
 Step 7 - Install the Optimiser Package & Periodic Table Package
 ---------------------------------------------------------------
@@ -153,14 +153,14 @@ Compile the code:
 
     python setup.py disable_openmp build -cmingw32
 
-This may end up failing with a large, obscure-looking \" `     ...failed with exit status 1    ` \" error, which when you scroll up actually ends up being \" `     The command line is too long.    ` \"
+This may end up failing with a large, obscure-looking " `     ...failed with exit status 1    ` " error, which when you scroll up actually ends up being " `     The command line is too long.    ` "
 
-If so, there are a couple of things you can try. First, make sure the `     C:/AnacondaInstallDir/MinGW/bin    ` folder is at the beginning of your Path environment variable. If that doesn\'t cure the problem you will need to shorten folder path names (by actually renaming your working folders, or even by moving MinGW out of the Anaconda tree altogether - in which case remember to change your Path environment variable accordingly). Alternatively try adding the command switch -t t after the -cmingw32.
+If so, there are a couple of things you can try. First, make sure the `     C:/AnacondaInstallDir/MinGW/bin    ` folder is at the beginning of your Path environment variable. If that doesn't cure the problem you will need to shorten folder path names (by actually renaming your working folders, or even by moving MinGW out of the Anaconda tree altogether - in which case remember to change your Path environment variable accordingly). Alternatively try adding the command switch -t t after the -cmingw32.
 
 Step 9 - Run SasView from the Code
 ----------------------------------
 
-You should then be able to run SasView "in-place" from the code, using:
+You should then be able to run SasView “in-place” from the code, using:
 
     python run.py
 

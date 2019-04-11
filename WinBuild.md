@@ -26,4 +26,4 @@ Other Guides
 
 <!-- -->
 
--   [​How to add C models to the SasView source code](http://danse.chem.utk.edu/lecture_html/model_les1.html) (NB: Applies to SasView versions \<4.x)
+-   [​How to add C models to the SasView source code](http://danse.chem.utk.edu/lecture_html/model_les1.html) (NB: Applies to SasView versions &lt;4.x)

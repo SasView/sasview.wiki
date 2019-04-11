@@ -39,15 +39,15 @@ Rather than have its own report definition format, [TracReports](TracReports) re
 >     [components]
 >     trac.ticket.report.* = disabled
 >
-> *This will make the query module the default handler for the "View Tickets" navigation item. We encourage you to try this configuration and report back what kind of features of reports you are missing, if any.*
+> *This will make the query module the default handler for the “View Tickets” navigation item. We encourage you to try this configuration and report back what kind of features of reports you are missing, if any.*
 
 A report consists of these basic parts:
 
--   **ID** --- Unique (sequential) identifier
--   **Title** --- Descriptive title
--   **Description** --- A brief description of the report, in [WikiFormatting](WikiFormatting) text.
--   **Report Body** --- List of results from report query, formatted according to the methods described below.
--   **Footer** --- Links to alternative download formats for this report.
+-   **ID** — Unique (sequential) identifier
+-   **Title** — Descriptive title
+-   **Description** — A brief description of the report, in [WikiFormatting](WikiFormatting) text.
+-   **Report Body** — List of results from report query, formatted according to the methods described below.
+-   **Footer** — Links to alternative download formats for this report.
 
 Changing Sort Order
 -------------------
@@ -67,11 +67,11 @@ There may be instances where you need to change the ID of the report, perhaps to
 -   query text
 -   description text
 
-Changing the ID changes the shown order and number in the *Available Reports* list and the report\'s perma-link. This is done by running something like:
+Changing the ID changes the shown order and number in the *Available Reports* list and the report's perma-link. This is done by running something like:
 
     update report set id=5 where id=3;
 
-Keep in mind that the integrity has to be maintained (i.e., ID has to be unique, and you don\'t want to exceed the max, since that\'s managed by SQLite someplace).
+Keep in mind that the integrity has to be maintained (i.e., ID has to be unique, and you don't want to exceed the max, since that's managed by SQLite someplace).
 
 You may also need to update or remove the report number stored in the report or query.
 
@@ -80,7 +80,7 @@ Navigating Tickets
 
 Clicking on one of the report results will take you to that ticket. You can navigate through the results by clicking the *Next Ticket* or *Previous Ticket* links just below the main menu bar, or click the *Back to Report* link to return to the report page.
 
-You can safely edit any of the tickets and continue to navigate through the results using the *Next/Previous/Back to Report* links after saving your results, but when you return to the report, there will be no hint about what has changed, as would happen if you were navigating a list of tickets obtained from a query (see [TracQuery\#NavigatingTickets](TracQuery#NavigatingTickets) ). *(since 0.11)*
+You can safely edit any of the tickets and continue to navigate through the results using the *Next/Previous/Back to Report* links after saving your results, but when you return to the report, there will be no hint about what has changed, as would happen if you were navigating a list of tickets obtained from a query (see [TracQuery\#NavigatingTickets]{} ). *(since 0.11)*
 
 Alternative Download Formats
 ----------------------------
@@ -89,7 +89,7 @@ Aside from the default HTML view, reports can also be exported in a number of al
 
 ### Comma-delimited - CSV (Comma Separated Values)
 
-Export the report as plain text, each row on its own line, columns separated by a single comma (\',\'). **Note:** The output is fully escaped so carriage returns, line feeds, and commas will be preserved in the output.
+Export the report as plain text, each row on its own line, columns separated by a single comma (','). **Note:** The output is fully escaped so carriage returns, line feeds, and commas will be preserved in the output.
 
 ### Tab-delimited
 
@@ -97,7 +97,7 @@ Like above, but uses tabs (\\t) instead of comma.
 
 ### RSS - XML Content Syndication
 
-All reports support syndication using XML/RSS 2.0. To subscribe to an RSS feed, click the orange \'XML\' icon at the bottom of the page. See [TracRss](TracRss) for general information on RSS support in Trac.
+All reports support syndication using XML/RSS 2.0. To subscribe to an RSS feed, click the orange 'XML' icon at the bottom of the page. See [TracRss](TracRss) for general information on RSS support in Trac.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -106,11 +106,11 @@ Creating Custom Reports
 
 *Creating a custom report requires a comfortable knowledge of SQL.*
 
-**Note that you need to set up [permissions](TracPermissions#Reports) in order to see the buttons for adding or editing reports.**
+**Note that you need to set up [permissions]{} in order to see the buttons for adding or editing reports.**
 
 A report is basically a single named SQL query, executed and presented by Trac. Reports can be viewed and created from a custom SQL expression directly in the web interface.
 
-Typically, a report consists of a SELECT-expression from the \'ticket\' table, using the available columns and sorting the way you want it.
+Typically, a report consists of a SELECT-expression from the 'ticket' table, using the available columns and sorting the way you want it.
 
 Ticket columns
 --------------
@@ -151,19 +151,19 @@ For more flexible reports, Trac supports the use of *dynamic variables* in repor
 
 ### Using Variables in a Query
 
-The syntax for dynamic variables is simple, any upper case word beginning with \'\$\' is considered a variable.
+The syntax for dynamic variables is simple, any upper case word beginning with '\$' is considered a variable.
 
 Example:
 
     SELECT id AS ticket,summary FROM ticket WHERE priority=$PRIORITY
 
-To assign a value to \$PRIORITY when viewing the report, you must define it as an argument in the report URL, leaving out the leading \'\$\'.
+To assign a value to \$PRIORITY when viewing the report, you must define it as an argument in the report URL, leaving out the leading '\$'.
 
 Example:
 
      http://trac.edgewall.org/reports/14?PRIORITY=high
 
-To use multiple variables, separate them with an \'&\'.
+To use multiple variables, separate them with an '&'.
 
 Example:
 
@@ -175,7 +175,7 @@ Dynamic variables can also be used in the report title and description (since 1.
 
 There is one dynamic variable whose value is set automatically (the URL does not have to be changed) to allow practical reports.
 
--   \$USER --- Username of logged in user.
+-   \$USER — Username of logged in user.
 
 Example ( *List all tickets assigned to me* ):
 
@@ -184,25 +184,25 @@ Example ( *List all tickets assigned to me* ):
 Advanced Reports: Custom Formatting
 -----------------------------------
 
-Trac is also capable of more advanced reports, including custom layouts, result grouping and user-defined CSS styles. To create such reports, we\'ll use specialized SQL statements to control the output of the Trac report engine.
+Trac is also capable of more advanced reports, including custom layouts, result grouping and user-defined CSS styles. To create such reports, we'll use specialized SQL statements to control the output of the Trac report engine.
 
 ### Special Columns
 
-To format reports, [TracReports](TracReports) looks for \'magic\' column names in the query result. These \'magic\' names are processed and affect the layout and style of the final report.
+To format reports, [TracReports](TracReports) looks for 'magic' column names in the query result. These 'magic' names are processed and affect the layout and style of the final report.
 
 ### Automatically formatted columns
 
--   **ticket** --- Ticket ID number. Becomes a hyperlink to that ticket.
--   **id** --- same as **ticket** above when **realm** is not set
--   **realm** --- together with **id** , can be used to create links to other resources than tickets (e.g. a realm of *wiki* and an *id* to a page name will create a link to that wiki page)
--   **created, modified, date, time** --- Format cell as a date and/or time.
--   **description** --- Ticket description field, parsed through the wiki engine.
+-   **ticket** — Ticket ID number. Becomes a hyperlink to that ticket.
+-   **id** — same as **ticket** above when **realm** is not set
+-   **realm** — together with **id** , can be used to create links to other resources than tickets (e.g. a realm of *wiki* and an *id* to a page name will create a link to that wiki page)
+-   **created, modified, date, time** — Format cell as a date and/or time.
+-   **description** — Ticket description field, parsed through the wiki engine.
 
 **Example:**
 
     SELECT id AS ticket, created, status, summary FROM ticket 
 
-Those columns can also be defined but marked as hidden, see [below](http://trac.sasview.org/wiki/TracReports#column-syntax) .
+Those columns can also be defined but marked as hidden, see [below](TracReports#column-syntax) .
 
 See [​trac:wiki/CookBook/Configuration/Reports](http://trac.edgewall.org/intertrac/wiki/CookBook/Configuration/Reports "wiki/CookBook/Configuration/Reports in Trac project trac") for some example of creating reports for realms other than *ticket* .
 
@@ -210,11 +210,11 @@ See [​trac:wiki/CookBook/Configuration/Reports](http://trac.edgewall.org/inter
 
 Columns whose names begin and end with 2 underscores (Example: **`      __color__     `** ) are assumed to be *formatting hints* , affecting the appearance of the row.
 
--   **`       __group__      `** --- Group results based on values in this column. Each group will have its own header and table.
--   **`       __grouplink__      `** --- Make the header of each group a link to the specified URL. The URL is taken from the first row of each group.
--   **`       __color__      `** --- Should be a numeric value ranging from 1 to 5 to select a pre-defined row color. Typically used to color rows by issue priority. Defaults: Color 1 Color 2 Color 3 Color 4 Color 5
--   **`       __style__      `** --- A custom CSS style expression to use on the `      <tr>     ` element of the current row.
--   **`       __class__      `** --- Zero or more space-separated CSS class names to be set on the `      <tr>     ` element of the current row. These classes are added to the class name derived from `      __color__     ` and the odd / even indicator.
+-   **`       __group__      `** — Group results based on values in this column. Each group will have its own header and table.
+-   **`       __grouplink__      `** — Make the header of each group a link to the specified URL. The URL is taken from the first row of each group.
+-   **`       __color__      `** — Should be a numeric value ranging from 1 to 5 to select a pre-defined row color. Typically used to color rows by issue priority. Defaults: Color 1 Color 2 Color 3 Color 4 Color 5
+-   **`       __style__      `** — A custom CSS style expression to use on the `      <tr>     ` element of the current row.
+-   **`       __class__      `** — Zero or more space-separated CSS class names to be set on the `      <tr>     ` element of the current row. These classes are added to the class name derived from `      __color__     ` and the odd / even indicator.
 
 **Example:** *List active tickets, grouped by milestone, group header linked to milestone page, colored by priority*
 
@@ -232,17 +232,17 @@ Columns whose names begin and end with 2 underscores (Example: **`      __color_
 
 ### Changing layout of report rows
 
-By default, all columns on each row are display on a single row in the HTML report, possibly formatted according to the descriptions above. However, it\'s also possible to create multi-line report entries.
+By default, all columns on each row are display on a single row in the HTML report, possibly formatted according to the descriptions above. However, it's also possible to create multi-line report entries.
 
--   **`       column_      `** --- *Break row after this* . By appending an underscore (\'\_\') to the column name, the remaining columns will be continued on a second line.
-
-<!-- -->
-
--   **`       _column_      `** --- *Full row* . By adding an underscore (\'\_\') both at the beginning and the end of a column name, the data will be shown on a separate row.
+-   **`       column_      `** — *Break row after this* . By appending an underscore ('\_') to the column name, the remaining columns will be continued on a second line.
 
 <!-- -->
 
--   **`       _column      `** --- *Hide data* . Prepending an underscore (\'\_\') to a column name instructs Trac to hide the contents from the HTML output. This is useful for information to be visible only if downloaded in other formats (like CSV or RSS/XML). This can be used to hide any kind of column, even important ones required for identifying the resource, e.g. `      id as _id     ` will hide the **Id** column but the link to the ticket will be present.
+-   **`       _column_      `** — *Full row* . By adding an underscore ('\_') both at the beginning and the end of a column name, the data will be shown on a separate row.
+
+<!-- -->
+
+-   **`       _column      `** — *Hide data* . Prepending an underscore ('\_') to a column name instructs Trac to hide the contents from the HTML output. This is useful for information to be visible only if downloaded in other formats (like CSV or RSS/XML). This can be used to hide any kind of column, even important ones required for identifying the resource, e.g. `      id as _id     ` will hide the **Id** column but the link to the ticket will be present.
 
 **Example:** *List active tickets, grouped by milestone, colored by priority, with description and multi-line layout*
 
@@ -263,15 +263,15 @@ By default, all columns on each row are display on a single row in the HTML repo
 
 ### Reporting on custom fields
 
-If you have added custom fields to your tickets (a feature since v0.8, see [TracTicketsCustomFields](TracTicketsCustomFields) ), you can write a SQL query to cover them. You\'ll need to make a join on the ticket\_custom table, but this isn\'t especially easy.
+If you have added custom fields to your tickets (a feature since v0.8, see [TracTicketsCustomFields](TracTicketsCustomFields) ), you can write a SQL query to cover them. You'll need to make a join on the ticket\_custom table, but this isn't especially easy.
 
-If you have tickets in the database *before* you declare the extra fields in trac.ini, there will be no associated data in the ticket\_custom table. To get around this, use SQL\'s \"LEFT OUTER JOIN\" clauses. See [​TracIniReportCustomFieldSample](http://trac.edgewall.org/intertrac/TracIniReportCustomFieldSample "TracIniReportCustomFieldSample in Trac project trac") for some examples.
+If you have tickets in the database *before* you declare the extra fields in trac.ini, there will be no associated data in the ticket\_custom table. To get around this, use SQL's "LEFT OUTER JOIN" clauses. See [​TracIniReportCustomFieldSample](http://trac.edgewall.org/intertrac/TracIniReportCustomFieldSample "TracIniReportCustomFieldSample in Trac project trac") for some examples.
 
 ### A note about SQL rewriting
 
 Beyond the relatively trivial replacement of dynamic variables, the SQL query is also altered in order to support two features of the reports:
 
-1.  [changing the sort order](http://trac.sasview.org/wiki/TracReports#sort-order)
+1.  [changing the sort order](TracReports#sort-order)
 2.  pagination support (limitation of the number of result rows displayed on each page)
 
 In order to support the first feature, the sort column is inserted in the `     ORDER BY    ` clause in the first position or in the second position if a `     __group__    ` column is specified (an `     ORDER BY    ` clause is created if needed). In order to support pagination, a `     LIMIT ... OFFSET ...    ` clause is appended. The query might be too complex for the automatic rewrite to work correctly, resulting in an erroneous query. In this case you still have the possibility to control exactly how the rewrite is done by manually inserting the following tokens:
@@ -279,9 +279,9 @@ In order to support the first feature, the sort column is inserted in the `     
 -   `      @SORT_COLUMN@     ` , the place where the name of the selected sort column will be inserted,
 -   `      @LIMIT_OFFSET@     ` , the place where the pagination support clause will be added
 
-Note that if you write them after an SQL comment, `     --    ` , you\'ll effectively disable rewriting if this is what you want!
+Note that if you write them after an SQL comment, `     --    ` , you'll effectively disable rewriting if this is what you want!
 
-Let\'s take an example, consider the following SQL query:
+Let's take an example, consider the following SQL query:
 
     -- ## 4: Assigned, Active Tickets by Owner ## --
 

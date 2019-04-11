@@ -30,9 +30,9 @@ Table of Contents
 
 Trac is written in the Python programming language and needs a database, [​SQLite](http://sqlite.org/) , [​PostgreSQL](http://www.postgresql.org/) , or [​MySQL](http://mysql.com/) . For HTML rendering, Trac uses the [​Genshi](http://genshi.edgewall.org) templating system.
 
-Since version 0.12, Trac can also be localized, and there\'s probably a translation available for your language. If you want to be able to use the Trac interface in other languages, then make sure you have installed the optional package [Babel](TracInstall#OtherPythonPackages) . Pay attention to the extra steps for localization support in the [Installing Trac](TracInstall#InstallingTrac) section below. Lacking Babel, you will only get the default english version, as usual.
+Since version 0.12, Trac can also be localized, and there's probably a translation available for your language. If you want to be able to use the Trac interface in other languages, then make sure you have installed the optional package [Babel]{} . Pay attention to the extra steps for localization support in the [Installing Trac]{} section below. Lacking Babel, you will only get the default english version, as usual.
 
-If you\'re interested in contributing new translations for other languages or enhance the existing translations, then please have a look at [​TracL10N](http://trac.edgewall.org/intertrac/TracL10N "TracL10N in Trac project trac") .
+If you're interested in contributing new translations for other languages or enhance the existing translations, then please have a look at [​TracL10N](http://trac.edgewall.org/intertrac/TracL10N "TracL10N in Trac project trac") .
 
 What follows are generic instructions for installing and setting up Trac and its requirements. While you may find instructions for installing Trac on specific systems at [​TracInstallPlatforms](http://trac.edgewall.org/intertrac/TracInstallPlatforms "TracInstallPlatforms in Trac project trac") on the main Trac site, please be sure to **first read through these general instructions** to get a good understanding of the tasks involved.
 
@@ -63,7 +63,7 @@ Dependencies
 
 To install Trac, the following software packages must be installed:
 
--   [​Python](http://www.python.org/) , version ≥ 2.5 and \< 3.0 (note that we dropped the support for Python 2.4 in this release)
+-   [​Python](http://www.python.org/) , version ≥ 2.5 and &lt; 3.0 (note that we dropped the support for Python 2.4 in this release)
 -   [​setuptools](http://peak.telecommunity.com/DevCenter/setuptools) , version ≥ 0.6, or better yet, [​distribute](http://pypi.python.org/pypi/distribute)
 -   [​Genshi](http://genshi.edgewall.org/wiki/Download) , version ≥ 0.6 (unreleased version 0.7dev should work as well)
 
@@ -73,7 +73,7 @@ For the SQLite database
 
 As you must be using Python 2.5, 2.6 or 2.7, you already have the SQLite database bindings bundled with the standard distribution of Python (the `     sqlite3    ` module).
 
-However, if you\'d like, you can download the latest and greatest version of [​Pysqlite](http://trac.edgewall.org/intertrac/Pysqlite "Pysqlite in Trac project trac") from [​google code](http://code.google.com/p/pysqlite/downloads/list) , where you\'ll find the Windows installers or the `     tar.gz    ` archive for building from source:
+However, if you'd like, you can download the latest and greatest version of [​Pysqlite](http://trac.edgewall.org/intertrac/Pysqlite "Pysqlite in Trac project trac") from [​google code](http://code.google.com/p/pysqlite/downloads/list) , where you'll find the Windows installers or the `     tar.gz    ` archive for building from source:
 
     $ tar xvfz <version>.tar.gz 
     $ cd <version> 
@@ -83,7 +83,7 @@ This will download the latest SQLite code and build the bindings.
 
 SQLite 2.x is no longer supported.
 
-A known bug [PySqlite?](PySqlite) versions 2.5.2-4 prohibits upgrade of trac databases from 0.11.x to 0.12. Please use versions 2.5.5 and newer or 2.5.1 and older. See \#9434 for more detail.
+A known bug [PySqlite?](PySqlite) versions 2.5.2-4 prohibits upgrade of trac databases from 0.11.x to 0.12. Please use versions 2.5.5 and newer or 2.5.1 and older. See [\#9434]{} for more detail.
 
 See additional information in [​PySqlite](http://trac.edgewall.org/intertrac/PySqlite "PySqlite in Trac project trac") .
 
@@ -113,7 +113,7 @@ Version Control System Subversion
 
 There are [​pre-compiled SWIG bindings](http://subversion.apache.org/packages.html) available for various platforms. (Good luck finding precompiled SWIG bindings for any Windows package at that listing. [TracSubversion?](TracSubversion) points you to [​Algazam](http://alagazam.net) , which works for me under Python 2.6.)
 
-Note that Trac **doesn\'t** use [​PySVN](http://pysvn.tigris.org/) , neither does it work yet with the newer `     ctype    ` -style bindings.
+Note that Trac **doesn't** use [​PySVN](http://pysvn.tigris.org/) , neither does it work yet with the newer `     ctype    ` -style bindings.
 
 **Please note:** if using Subversion, Trac must be installed on the **same machine** . Remote repositories are currently [​not supported](http://trac.edgewall.org/intertrac/ticket%3A493 "ticket:493 in Trac project trac") .
 
@@ -123,7 +123,7 @@ Support for other version control systems is provided via third-parties. See [�
 
 Web Server
 
-A web server is optional because Trac is shipped with a server included, see the [Running the Standalone Server](TracInstall#RunningtheStandaloneServer) section below.
+A web server is optional because Trac is shipped with a server included, see the [Running the Standalone Server]{} section below.
 
 Alternatively you configure Trac to run in any of the following environments.
 
@@ -143,7 +143,7 @@ Other Python Packages
 
 **Attention** : The various available versions of these dependencies are not necessarily interchangable, so please pay attention to the version numbers above. If you are having trouble getting Trac to work please double-check all the dependencies before asking for help on the [​MailingList](http://trac.edgewall.org/intertrac/MailingList "MailingList in Trac project trac") or [​IrcChannel](http://trac.edgewall.org/intertrac/IrcChannel "IrcChannel in Trac project trac") .
 
-Please refer to the documentation of these packages to find out how they are best installed. In addition, most of the [​platform-specific instructions](http://trac.edgewall.org/intertrac/TracInstallPlatforms "TracInstallPlatforms in Trac project trac") also describe the installation of the dependencies. Keep in mind however that the information there *probably concern older versions of Trac than the one you\'re installing* (there are even some pages that are still talking about Trac 0.8!).
+Please refer to the documentation of these packages to find out how they are best installed. In addition, most of the [​platform-specific instructions](http://trac.edgewall.org/intertrac/TracInstallPlatforms "TracInstallPlatforms in Trac project trac") also describe the installation of the dependencies. Keep in mind however that the information there *probably concern older versions of Trac than the one you're installing* (there are even some pages that are still talking about Trac 0.8!).
 
 Installing Trac
 ---------------
@@ -164,11 +164,11 @@ A few examples:
 
         easy_install Trac==dev
 
-    Note that in this case you won\'t have the possibility to run a localized version of Trac; either use a released version or install from source
+    Note that in this case you won't have the possibility to run a localized version of Trac; either use a released version or install from source
 
 ### Using `     pip    `
 
-\'pip\' is an easy\_install replacement that is very useful to quickly install python packages. To get a trac installation up and running in less than 5 minutes:
+'pip' is an easy\_install replacement that is very useful to quickly install python packages. To get a trac installation up and running in less than 5 minutes:
 
 Assuming you want to have your entire pip installation in `     /opt/user/trac    `
 
@@ -194,7 +194,7 @@ You can obtain the source for a .tar.gz or .zip file corresponding to a release 
 
     $ python ./setup.py install
 
-*You\'ll need root permissions or equivalent for this step.*
+*You'll need root permissions or equivalent for this step.*
 
 This will byte-compile the python source code and install it as an .egg file or folder in the `     site-packages    ` directory of your Python installation. The .egg will also contain all other resources needed by standard Trac, such as htdocs and templates.
 
@@ -224,7 +224,7 @@ or, if installing Trac to a Mac OS X system:
 
 Note: If installing on Mac OS X 10.6 running `     easy_install http://svn.edgewall.org/repos/trac/trunk    ` will install into `     /usr/local    ` and `     /Library/Python/2.6/site-packages    ` by default
 
-The above will place your `     tracd    ` and `     trac-admin    ` commands into `     /usr/local/bin    ` and will install the Trac libraries and dependencies into `     /Library/Python/2.5/site-packages    ` , which is Apple\'s preferred location for third-party Python application installations.
+The above will place your `     tracd    ` and `     trac-admin    ` commands into `     /usr/local/bin    ` and will install the Trac libraries and dependencies into `     /Library/Python/2.5/site-packages    ` , which is Apple's preferred location for third-party Python application installations.
 
 Creating a Project Environment
 ------------------------------
@@ -235,11 +235,11 @@ A new environment is created using [trac-admin](TracAdmin) :
 
     $ trac-admin /path/to/myproject initenv
 
-[trac-admin](TracAdmin) will prompt you for the information it needs to create the environment, such as the name of the project and the [database connection string](TracEnvironment#DatabaseConnectionStrings) . If you\'re not sure what to specify for one of these options, just press `     <Enter>    ` to use the default value.
+[trac-admin](TracAdmin) will prompt you for the information it needs to create the environment, such as the name of the project and the [database connection string]{} . If you're not sure what to specify for one of these options, just press `     <Enter>    ` to use the default value.
 
 Using the default database connection string in particular will always work as long as you have SQLite installed. For the other [database backends?](DatabaseBackend) you should plan ahead and already have a database ready to use at this point.
 
-Since 0.12, Trac doesn\'t ask for a [source code repository](TracEnvironment#SourceCodeRepository) anymore when creating an environment. Repositories can be [added](TracRepositoryAdmin) afterward, or the version control support can be disabled completely if you don\'t need it.
+Since 0.12, Trac doesn't ask for a [source code repository]{} anymore when creating an environment. Repositories can be [added](TracRepositoryAdmin) afterward, or the version control support can be disabled completely if you don't need it.
 
 Also note that the values you specify here can be changed later by directly editing the [conf/trac.ini](TracIni) configuration file.
 
@@ -264,7 +264,7 @@ Then, fire up a browser and visit `     http://localhost:8000/    ` . You should
 
 ### Running Trac on a Web Server
 
-Trac provides various options for connecting to a \"real\" web server:
+Trac provides various options for connecting to a "real" web server:
 
 -   [FastCGI](TracFastCgi)
 -   [mod\_wsgi](TracModWSGI)
@@ -288,7 +288,7 @@ Mapping Static Resources
 
 Out of the box, Trac will pass static resources such as style sheets or images through itself. For anything but a tracd only based deployment, this is far from optimal as the web server could be set up to directly serve those static resources (for CGI setup, this is **highly undesirable** and will cause abysmal performance).
 
-Web servers such as [​Apache](http://httpd.apache.org/) allow you to create "Aliases" to resources, giving them a virtual URL that doesn\'t necessarily reflect the layout of the servers file system. We also can map requests for static resources directly to the directory on the file system, avoiding processing these requests by Trac itself.
+Web servers such as [​Apache](http://httpd.apache.org/) allow you to create “Aliases” to resources, giving them a virtual URL that doesn't necessarily reflect the layout of the servers file system. We also can map requests for static resources directly to the directory on the file system, avoiding processing these requests by Trac itself.
 
 There are two primary URL paths for static resources - `     /chrome/common    ` and `     /chrome/site    ` . Plugins can add their own resources, usually accessible by `     /chrome/<plugin>    ` path, so its important to override only known paths and not try to make universal `     /chrome    ` alias for everything.
 
@@ -300,7 +300,7 @@ Note that in order to get those static resources on the filesystem, you need fir
 
 The target `     <directory>    ` will then contain an `     htdocs    ` directory with:
 
--   `      site/     ` - a copy of the environment\'s directory `      htdocs/     `
+-   `      site/     ` - a copy of the environment's directory `      htdocs/     `
 -   `      common/     ` - the static resources of Trac itself
 -   `      <plugins>/     ` - one directory for each resource directory managed by the plugins enabled for this environment
 
@@ -328,7 +328,7 @@ If using mod\_python, you might want to add this too (otherwise, the alias will 
 
 Note that we mapped `     /trac    ` part of the URL to the `     trac.*cgi    ` script, and the path `     /trac/chrome/common    ` is the path you have to append to that location to intercept requests to the static resources.
 
-Similarly, if you have static resources in a project\'s `     htdocs    ` directory (which is referenced by `     /trac/chrome/site    ` URL in themes), you can configure Apache to serve those resources (again, put this *before* the `     ScriptAlias    ` or `     WSGIScriptAlias    ` for the .\*cgi scripts, and adjust names and locations to match your installation):
+Similarly, if you have static resources in a project's `     htdocs    ` directory (which is referenced by `     /trac/chrome/site    ` URL in themes), you can configure Apache to serve those resources (again, put this *before* the `     ScriptAlias    ` or `     WSGIScriptAlias    ` for the .\*cgi scripts, and adjust names and locations to match your installation):
 
     Alias /trac/chrome/site /path/to/projectenv/htdocs
 
@@ -337,7 +337,7 @@ Similarly, if you have static resources in a project\'s `     htdocs    ` direct
       Allow from all
     </Directory>
 
-Alternatively to aliasing `     /trac/chrome/common    ` , you can tell Trac to generate direct links for those static resources (and only those), using the [\[trac\] htdocs\_location](http://trac.sasview.org/wiki/TracIni#trac-section) configuration setting:
+Alternatively to aliasing `     /trac/chrome/common    ` , you can tell Trac to generate direct links for those static resources (and only those), using the [\[trac\] htdocs\_location](TracIni#trac-section) configuration setting:
 
     [trac]
     htdocs_location = http://static.example.org/trac-common/
@@ -355,15 +355,15 @@ Some Python plugins need to be extracted to a cache directory. By default the ca
 Configuring Authentication
 --------------------------
 
-Trac uses HTTP authentication. You\'ll need to configure your webserver to request authentication when the `     .../login    ` URL is hit (the virtual path of the \"login\" button). Trac will automatically pick the REMOTE\_USER variable up after you provide your credentials. Therefore, all user management goes through your web server configuration. Please consult the documentation of your web server for more info.
+Trac uses HTTP authentication. You'll need to configure your webserver to request authentication when the `     .../login    ` URL is hit (the virtual path of the "login" button). Trac will automatically pick the REMOTE\_USER variable up after you provide your credentials. Therefore, all user management goes through your web server configuration. Please consult the documentation of your web server for more info.
 
 The process of adding, removing, and configuring user accounts for authentication depends on the specific way you run Trac.
 
 Please refer to one of the following sections:
 
--   [TracStandalone\#UsingAuthentication](TracStandalone#UsingAuthentication) if you use the standalone server, `      tracd     ` .
--   [TracModWSGI\#ConfiguringAuthentication](TracModWSGI#ConfiguringAuthentication) if you use the Apache web server, with any of its front end: `      mod_wsgi     ` of course, but the same instructions applies also for `      mod_python     ` , `      mod_fcgi     ` or `      mod_fastcgi     ` .
--   [TracFastCgi](TracFastCgi) if you\'re using another web server with FCGI support (Cherokee, Lighttpd, LiteSpeed, nginx)
+-   [TracStandalone\#UsingAuthentication]{} if you use the standalone server, `      tracd     ` .
+-   [TracModWSGI\#ConfiguringAuthentication]{} if you use the Apache web server, with any of its front end: `      mod_wsgi     ` of course, but the same instructions applies also for `      mod_python     ` , `      mod_fcgi     ` or `      mod_fastcgi     ` .
+-   [TracFastCgi](TracFastCgi) if you're using another web server with FCGI support (Cherokee, Lighttpd, LiteSpeed, nginx)
 
 Granting admin rights to the admin user
 ---------------------------------------
@@ -372,7 +372,7 @@ Grant admin rights to user admin:
 
     $ trac-admin /path/to/myproject permission add admin TRAC_ADMIN
 
-This user will have an \"Admin\" entry menu that will allow you to admin your trac project.
+This user will have an "Admin" entry menu that will allow you to admin your trac project.
 
 Finishing the install
 ---------------------
@@ -384,11 +384,11 @@ You can configure SVN to automatically add a reference to the changeset into the
 -   **`       Refs #123      `** - to reference this changeset in `      #123     ` ticket
 -   **`       Fixes #123      `** - to reference this changeset and close `      #123     ` ticket with the default status *fixed*
 
-This functionality requires a post-commit hook to be installed as described in [TracRepositoryAdmin](TracRepositoryAdmin#ExplicitSync) , and enabling the optional commit updater components by adding the following line to the `     [components]    ` section of your [trac.ini](http://trac.sasview.org/wiki/TracIni#components-section) , or enabling the components in the \"Plugins\" admin panel.
+This functionality requires a post-commit hook to be installed as described in [TracRepositoryAdmin]{} , and enabling the optional commit updater components by adding the following line to the `     [components]    ` section of your [trac.ini](TracIni#components-section) , or enabling the components in the "Plugins" admin panel.
 
     tracopt.ticket.commit_updater.* = enabled
 
-For more information, see the documentation of the `     CommitTicketUpdater    ` component in the \"Plugins\" admin panel.
+For more information, see the documentation of the `     CommitTicketUpdater    ` component in the "Plugins" admin panel.
 
 ### Using Trac
 

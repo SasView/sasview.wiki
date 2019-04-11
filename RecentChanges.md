@@ -1,4 +1,4 @@
-**[Index by Title](TitleIndex)** \| **Index by Date**
+**[Index by Title](TitleIndex)** | **Index by Date**
 
 ### Apr 3, 2019
 

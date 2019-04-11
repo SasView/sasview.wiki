@@ -9,17 +9,17 @@ Apart from the [Search module](http://trac.sasview.org/search) , you will also f
 
 The search results show the most recent modifications ranked first in the results rather than the most relevant result.
 
-\"Quickjump\" searches
-----------------------
+"Quickjump" searches
+--------------------
 
 For quick access to various project resources, the quick-search field at the top of every page can be used to enter a [wiki link](TracLinks) , which will take you directly to the resource identified by that link.
 
 For example:
 
--   \[42\] --- Opens change set 42
--   \#42 --- Opens ticket number 42
--   {1} --- Opens report 1
--   /trunk --- Opens the browser for the `      trunk     ` directory
+-   \[42\] — Opens change set 42
+-   \#42 — Opens ticket number 42
+-   {1} — Opens report 1
+-   /trunk — Opens the browser for the `      trunk     ` directory
 
 Advanced
 --------
@@ -32,8 +32,8 @@ To disable the quickjump feature for a search keyword - for example when searchi
 
 From the Wiki, it is possible to link to a specific search, using `     search:    ` links:
 
--   `      search:?q=crash     ` will search for the string \"crash\"
--   `      search:?q=trac+link&wiki=on     ` will search for \"trac\" and \"link\" in wiki pages only
+-   `      search:?q=crash     ` will search for the string "crash"
+-   `      search:?q=trac+link&wiki=on     ` will search for "trac" and "link" in wiki pages only
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 

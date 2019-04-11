@@ -21,7 +21,7 @@ Worskhop agenda:
     -   Distributing models on SasView marketplace
 -   Break 15min
 -   SasView CLI 25min
-    -   SasCalc example -- e.g. P(r) inversion
+    -   SasCalc example – e.g. P(r) inversion
     -   Calculating form factor from sasmodels
     -   1D fitting using sasmodels and bumps
     -   2D fitting

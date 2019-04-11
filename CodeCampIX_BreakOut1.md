@@ -37,7 +37,7 @@ Minutes
     -   Examples of complicated things from Sylvain and Richard e.g. micelles with charge and molecular constraints
 -   How to implement?
     -   Make lots of models and use categories to manage. Each parameterization of a model is now its own model
-    -   Provide a \"workflow\" that uses the contraints system to create on the fly
+    -   Provide a "workflow" that uses the contraints system to create on the fly
     -   Create new infrastructure to add calculated parameters on the fly
 -   How do we do this?
     -   Can we make a good interface for the user to do parameter mapping
@@ -45,17 +45,17 @@ Minutes
     -   RKH: Would need non-fittable (static) parameters
         -   PDB: this is also been needed with constraints
         -   AJJ: Also been needed in calculated outputs
-        -   \"There is a ticket for that\"
+        -   "There is a ticket for that"
         -   Also other static output plots (see SLD profiles, see 3D shape) would be nice .. though off-topic here.
     -   Narayan: Make sure that all constrained parameters (fitable or not) are visible and that it is clear that they are constrained.
-    -   PDB: Actually should be easy to provide an on the fly reparameterization: Use a GUI tool like the Add Model Editor to provide parameters, any constraints and their relationship to the existing parameters. Then \"create the code\" by editing the model file: adding the conversion math at the beginning of the function. Essentially the infrastructure and a first order proof of concept already.
+    -   PDB: Actually should be easy to provide an on the fly reparameterization: Use a GUI tool like the Add Model Editor to provide parameters, any constraints and their relationship to the existing parameters. Then "create the code" by editing the model file: adding the conversion math at the beginning of the function. Essentially the infrastructure and a first order proof of concept already.
 
 AGREED - Start with a simple test, then maybe talk to Paul Kienzle
 
 ### Include more complex structure factors
 
 -   Discussion of the implementation of F(Q)
-    -   We don't have complex amplitudes
+    -   We don’t have complex amplitudes
         -   Use case : Janus particles - but can cheat it with end capped cylinder
 -   Discussion of SasFit / SasView
     -   More ways of dealing with structure factors
@@ -96,7 +96,7 @@ AGREED - Aim for next Code Camp to have BornAgain team integrate their code. Als
     -   Or use existing 2D models and just pull out appropriate cuts
 -   Using 2D would be better because
     -   Code exists and keeps us moving in the direction of full use of the data
-    -   Can in fact properly match \"smearing\" from integrating over some angular range (e.g. 90 ± 10 deg)
+    -   Can in fact properly match "smearing" from integrating over some angular range (e.g. 90 ± 10 deg)
     -   BUT need to check if speed is fast enough this way
 -   How to present to the user (UI)
     -   Probably use existing slicer infrastructure
@@ -124,7 +124,7 @@ AGREED - Wojciech will try to get a better understanding of exactly what the Sas
 -   Ingo : Suggestion - Can we improve the integrations inside models.
     -   Goal: to get rid of nested integrals
         -   Need to ensure that solution works with GPUs, multi cpu and headless modes of operatoin and is compatible with our BSD license so may be balancing competing requirements?
-        -   Testing already ... some models have numerical integration problems. Work underway.
+        -   Testing already … some models have numerical integration problems. Work underway.
     -   Richard - will always have convergence issues for large particles. Or at least with particles that have one dimension that is massively larger than the other.
     -   Use lebchev(?) Integrals? - some unrolled already- but other would require
     -   Hypergeometric functions (see Scatter discussion above) in principle can help with very fast integration but are they generic enough a solution to be implemented in models of SasView?

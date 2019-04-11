@@ -7,34 +7,34 @@ In addition to working on personal SasView projects, facility or user requests o
 
 The following schedule provides a framework for code camp activities but is meant to be flexible and responsive changing needs
 
--   February 11 ---- Arrival
+-   February 11 —- Arrival
     -   19:30 Dinner in Copenhagen
--   February 12 ---- Code day 1
+-   February 12 —- Code day 1
     -   09:00 - 09:30 Coffee and Welcome
     -   09:30 - 10:00 Code Camp III: Goals, overview and work packages description
     -   10:30 - 12:30 Developer systems setup and checking
     -   12:30 - 13:30 Lunch
     -   13:30 - 17:30 Work on individual work packages
     -   19:30 - Dinner in Copenhagen
--   February 13 ---- Code day 2
+-   February 13 —- Code day 2
     -   09:00 - 12:30 Work on individual work packages
     -   12:30 - 13:30 Lunch
     -   13:30 - 14:00 Report progress & problems for individual work packages
     -   14:00 - 17:30 Work on individual work packages
     -   19:30 - Dinner in Copenhagen
--   February 14 ---- Code day 3
+-   February 14 —- Code day 3
     -   09:00 - 12:30 Work on individual work packages
     -   12:30 - 13:30 Lunch
     -   13:30 - 14:00 Report progress & problems for individual work packages
     -   14:00 - 17:30 Work on individual work packages
     -   19:30 - Dinner in Copenhagen
--   February 15 ---- Code and brainstorming day
+-   February 15 —- Code and brainstorming day
     -   09:00 - 12:30 Group excursion in Copenhagen
     -   12:30 - 13:30 Lunch
     -   13:30 - 17:00
         -   Work package brainstorming session
         -   Work on individual work packages
--   February 16 ---- Visit to ESS Lund and long term SasView planning
+-   February 16 —- Visit to ESS Lund and long term SasView planning
     -   08:30 - 09:45 Bus trip to Lund - Departing from Hotel Kong Arthur
     -   09:45 - 12:30 Visit ESS new construction site
     -   12:30 - 13:30 Lunch in Lund
@@ -44,25 +44,25 @@ The following schedule provides a framework for code camp activities but is mean
         -   Work on individual work packages
     -   17:00 - 18:30 Bust back to Copenhagen - Departing from ESS Lund
     -   19:30 - Dinner in Copenhagen
--   February 17 ---- Code day 5
+-   February 17 —- Code day 5
     -   09:00 - 12:30 Work on individual work packages
     -   12:30 - 13:30 Lunch
     -   13:30 - 14:00 Report progress & problems for individual work packages
     -   14:00 - 17:30 Work on individual work packages
     -   19:30 - Dinner in Copenhagen
--   February 18 ---- Code day 6
+-   February 18 —- Code day 6
     -   09:00 - 12:30 Work on individual work packages
     -   12:30 - 13:30 Lunch
     -   13:30 - 14:00 Report progress & problems for individual work packages
     -   14:00 - 17:30 Work on individual work packages
     -   19:30 - Dinner in Copenhagen
--   February 19 ---- Code day 7
+-   February 19 —- Code day 7
     -   09:00 - 12:30 Work on individual work packages
     -   12:30 - 13:30 Lunch
     -   13:30 - 14:00 Report progress & problems for individual work packages
     -   14:00 - 17:30 Work on individual work packages
     -   18:00 - 20:15 [​Workshop Dinner](http://cofoco.dk/en/restaurants/hoest/) in copenhagen
--   February 20 ---- Wrap up / Departure
+-   February 20 —- Wrap up / Departure
     -   09:00 - 12:00 Final status reports from work packages
     -   12:00 - 12:30 Wrap-up and next steps. Plan for the next code camp
     -   12:30 - 13:30 Lunch

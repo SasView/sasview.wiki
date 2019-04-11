@@ -1,16 +1,16 @@
 Swedness SANS Course - SANS Data Analysis using SasView
 =======================================================
 
-| **Table of Contents**                                                |
-|----------------------------------------------------------------------|
-| [Introduction](Tutorials_Swedness_Lab1A#intro)                       |
-| [1. Familiarisation with SasView](Tutorials_Swedness_Lab1A#section1) |
-| [2. Exploring geometrical models](Tutorials_Swedness_Lab1A#section2) |
-| [2.1 Spheres](Tutorials_Swedness_Lab1A#section21)                    |
-| [2.2 Cylinders](Tutorials_Swedness_Lab1A#section22)                  |
-| [2.3 Polydispersity](Tutorials_Swedness_Lab1A#section23)             |
-| [2.4 Resolution](Tutorials_Swedness_Lab1A#section24)                 |
-| [3. Handling SANS Data](Tutorials_Swedness_Lab1A#section3)           |
+| **Table of Contents**                                                                       |
+|---------------------------------------------------------------------------------------------|
+| [Introduction](Tutorials_Swedness_Lab1A#Introduction)                                       |
+| [1. Familiarisation with SasView](Tutorials_Swedness_Lab1A#1-Familiarisation-with-SasView)  |
+| [2. Exploring geometrical models](Tutorials_Swedness_Lab1A#2--Exploring-geometrical-models) |
+| [2.1 Spheres](Tutorials_Swedness_Lab1A#21-Spheres)                                          |
+| [2.2 Cylinders](Tutorials_Swedness_Lab1A#22-Cylinders)                                      |
+| [2.3 Polydispersity](Tutorials_Swedness_Lab1A#23-Polydispersity)                            |
+| [2.4 Resolution](Tutorials_Swedness_Lab1A#24-Resolution)                                    |
+| [3. Handling SANS Data](Tutorials_Swedness_Lab1A#3-Handling-SANS-data)                      |
 
 Introduction
 ------------
@@ -19,9 +19,9 @@ This exercise will introduce you to analysing SANS data using geometrical models
 
 This first exercise is divided into 3 sections:
 
-1.  [Familiarisation with SasView](Tutorials_Swedness_Lab1A#section1)
-2.  [Exploring geometrical models](Tutorials_Swedness_Lab1A#section2)
-3.  [Handling SANS Data](Tutorials_Swedness_Lab1A#section3)
+1.  [Familiarisation with SasView](Tutorials_Swedness_Lab1A#1-Familiarisation-with-SasView)
+2.  [Exploring geometrical models](Tutorials_Swedness_Lab1A#2--Exploring-geometrical-models)
+3.  [Handling SANS Data](Tutorials_Swedness_Lab1A#3-Handling-SANS-data)
 
 Before beginning the exercise, you must first ensure that SasView is installed. If you have not done so already, follow [these installation instructions](KEMM37_InstallSasView) .
 
@@ -43,7 +43,7 @@ The SasView user interface contains 4 main areas:
 
 -   The Data Explorer
     -   This is where data is loaded and can then be plotted or sent to the various types of analysis.
-    -   Models not associated with data (called \"Theories\" in SasView) can be plotted and converted to datasets.
+    -   Models not associated with data (called "Theories" in SasView) can be plotted and converted to datasets.
 -   The Analysis Panel (which defaults to showing Fitting)
     -   This is where you do the work of analysing data or generating theories
     -   SasView currently supports four analysis tools:
@@ -54,7 +54,7 @@ The SasView user interface contains 4 main areas:
 -   The plot windows (which appear when something is plotted)
 -   The menus, toolbar, and status area.
 
-The capabilities of SasView are described in more detail in the [​application documentation](http://www.sasview.org/docs/user/user.html) with links to the relevant parts of the documentation available as \"Help\" buttons in each part of the GUI.
+The capabilities of SasView are described in more detail in the [​application documentation](http://www.sasview.org/docs/user/user.html) with links to the relevant parts of the documentation available as "Help" buttons in each part of the GUI.
 
 **TASK 2:** Briefly familiarise yourself with SasView panels, menus and documentation. Try changing to different analysis tools.
 
@@ -71,7 +71,7 @@ Before starting this part of the exercise, you should have a clean SasView insta
 
 **TASK 4:** Plot the scattering from a collection of spherical particles
 
-In the Fit Panel, there should be a single tab labelled \"Fitpage1\". In that tab, choose the model category \"Sphere\" and the model \"sphere\".
+In the Fit Panel, there should be a single tab labelled "Fitpage1". In that tab, choose the model category "Sphere" and the model "sphere".
 
 The fit panel and a plot panel that appears should look like the following:
 
@@ -79,12 +79,12 @@ The fit panel and a plot panel that appears should look like the following:
 
 **TASK 5:** Change the parameters and note the changes in the scattering pattern.
 
-In the \"Fitpage1\" tab, scroll down to the bottom and:
+In the "Fitpage1" tab, scroll down to the bottom and:
 
--   Increase \"Npts\" to 200
--   Check the \"Log\" box
+-   Increase "Npts" to 200
+-   Check the "Log" box
 
-Next, click \"Compute\"
+Next, click "Compute"
 
 This will improve the fidelity of the modelled curve.
 
@@ -101,9 +101,9 @@ What effect do the each of the parameters have on the scattering curve?
 
 **TASK 6:** Plot the scattering from a collection of cylindrical particles
 
-From the \"Fitting\" menu, select \"New Fit Page\".
+From the "Fitting" menu, select "New Fit Page".
 
-In the Fit panel, a new tab labelled \"Fitpage2\" should appear. In that tab, choose the model category \"Cylinder\" and the model \"cylinder\".
+In the Fit panel, a new tab labelled "Fitpage2" should appear. In that tab, choose the model category "Cylinder" and the model "cylinder".
 
 The fit panel and a plot panel that appears should look like the following:
 
@@ -111,12 +111,12 @@ The fit panel and a plot panel that appears should look like the following:
 
 **TASK 7:** Change the parameters and note the changes in the scattering pattern.
 
-In the \"Fitpage2\" tab, scroll down to the bottom and:
+In the "Fitpage2" tab, scroll down to the bottom and:
 
--   Increase \"Npts\" to 200
--   Check the \"Log\" box
+-   Increase "Npts" to 200
+-   Check the "Log" box
 
-Next, click \"Compute\"
+Next, click "Compute"
 
 This will improve the fidelity of the modelled curve.
 
@@ -134,33 +134,33 @@ What effect do the each of the parameters have on the scattering curve?
 
 **TASK 8:** Apply polydispersity to model parameters
 
-Select the \"Fitpage1\" tab that contains the sphere model.
+Select the "Fitpage1" tab that contains the sphere model.
 
-Find the section labelled \"Polydispersity and Orientational Distribution\"
+Find the section labelled "Polydispersity and Orientational Distribution"
 
--   Click the \"On\" radio button and a new section should appear labelled \"Distribution of radius\".
+-   Click the "On" radio button and a new section should appear labelled "Distribution of radius".
 
 <!-- -->
 
--   Enter a value for \"PD\[ratio\]\" between 0.0 and 1.0 - this is the polydispersity defined as sigma\_r/r.
+-   Enter a value for "PD\[ratio\]" between 0.0 and 1.0 - this is the polydispersity defined as sigma\_r/r.
 
 What effect does varying the polydispersity have on the scattering curve?
 
-Repeat the exercise for the cylinder model in \"Fitpage2\"
+Repeat the exercise for the cylinder model in "Fitpage2"
 
 ### 2.4 Resolution
 
 **TASK 9:** Apply resolution functions to your model
 
-Select the \"Fitpage1\" tab that contains the sphere model.
+Select the "Fitpage1" tab that contains the sphere model.
 
-Find the section labelled \"Polydispersity and Orientational Distribution\"
+Find the section labelled "Polydispersity and Orientational Distribution"
 
--   Click the \"Off\" radio button and the polydispersity section should disappear
+-   Click the "Off" radio button and the polydispersity section should disappear
 
-Find the section labelled \"Set Instrumental Smearing\"
+Find the section labelled "Set Instrumental Smearing"
 
--   Click on the \"Custom Pinhole Smear\" radio button and a data entry box should appear.
+-   Click on the "Custom Pinhole Smear" radio button and a data entry box should appear.
 
 <!-- -->
 
@@ -194,7 +194,7 @@ Here we will examine the self-assembly of a [​surfactant](https://en.wikipedia
 
 **TASK 11:** Download the SANS data : [SwednessSasViewTutorialData.zip](attachments/Tutorials_Swedness_Lab1A_SwednessSasViewTutorialData.zip "Attachment 'SwednessSasViewTutorialData.zip' in Tutorials/Swedness/Lab1A") [​](attachments/Tutorials_Swedness_Lab1A_SwednessSasViewTutorialData.zip "Download") and unzip the file in a known location on your filesystem. Note where you have placed the data.
 
-You should now have a folder called \"Subtracted\" containing a set of files named as follows:
+You should now have a folder called "Subtracted" containing a set of files named as follows:
 
 [![](attachments/Tutorials_Swedness_Lab1A_kemm37_datafileslist.png)](attachments/Tutorials_Swedness_Lab1A_kemm37_datafileslist.png)
 
@@ -213,37 +213,37 @@ The data are SANS curves collected on SANS2D at ISIS and D22 at ILL for samples 
 
 All the data files have been processed to 1D scattering curves with the solvent background subtracted to leave only the coherent scattering signal on absolute scale.
 
-Additionally there is a folder called \"Not subtracted\" containing the data for TASKS 12 and 13.
+Additionally there is a folder called "Not subtracted" containing the data for TASKS 12 and 13.
 
 ### 3.2 Loading data and Subtracting a Solvent Background
 
 You will now load in the original reduced data for the 0.5 wt% concentration of SDS and subtract the solvent background from it.
 
-**TASK 12:** Click on the \"Load Data\" button in the Data Explorer
+**TASK 12:** Click on the "Load Data" button in the Data Explorer
 
-Locate the folder where you placed the data, select all the files in the \"Not subtracted\" folder and click \"Open\" in the dialog.
+Locate the folder where you placed the data, select all the files in the "Not subtracted" folder and click "Open" in the dialog.
 
-**TASK 13:** Subtract the solvent background using the \"Data Operation\" Tool
+**TASK 13:** Subtract the solvent background using the "Data Operation" Tool
 
-From the \"Tools\" menu, select \"Data Operation\".
+From the "Tools" menu, select "Data Operation".
 
 You should have a window that looks something like this:
 
 [![](attachments/Tutorials_Swedness_Lab1A_kemm37_dataoperation.png)](attachments/Tutorials_Swedness_Lab1A_kemm37_dataoperation.png)
 
-Give your output data set a name of your choosing in the \"Output Data Name\" box
+Give your output data set a name of your choosing in the "Output Data Name" box
 
-In the \"Data 1\" drop down, select the sample data set \"0p5hSDS\_dChCldUrea.txt\".
+In the "Data 1" drop down, select the sample data set "0p5hSDS\_dChCldUrea.txt".
 
-In the \"Operator\" drop down, choose \"-\" (minus)
+In the "Operator" drop down, choose "-" (minus)
 
-In the \"Data 2\" drop down, select the solvent data set \"dChCldUrea.txt\".
+In the "Data 2" drop down, select the solvent data set "dChCldUrea.txt".
 
-Click \"Apply\", then \"Close\"
+Click "Apply", then "Close"
 
 In the data explorer, there should now be a data set with the name you chose above.
 
-Make a plot of the original data sets and your subtracted one to compare them and check you did the subtraction correctly. Make sure that there are check marks next to \"0p5hSDS\_dChCldUrea.txt\", \"dChCldUrea.txt\", and the dataset with the name you chose. Click on \"New Plot\" at the bottom of the Data Explorer.
+Make a plot of the original data sets and your subtracted one to compare them and check you did the subtraction correctly. Make sure that there are check marks next to "0p5hSDS\_dChCldUrea.txt", "dChCldUrea.txt", and the dataset with the name you chose. Click on "New Plot" at the bottom of the Data Explorer.
 
 Does the result look reasonable? What effects have subtracting the solvent scattering from the sample scattering had on the scattering curve? What are possible sources of the background signal that you are removing?
 
@@ -255,9 +255,9 @@ You will now load the background subtracted data into SasView and make a plot in
 
 Before starting this part of the exercise, you should have a clean SasView instance. Quit SasView and restart it.
 
-**TASK 15:** Click on the \"Load Data\" button in the Data Explorer
+**TASK 15:** Click on the "Load Data" button in the Data Explorer
 
-Locate the folder where you placed the data, select all the files in the \"subtracted\" folder and click \"Open\" in the dialog.
+Locate the folder where you placed the data, select all the files in the "subtracted" folder and click "Open" in the dialog.
 
 The Available Data section of the Data Explorer should look something like:
 
@@ -267,13 +267,13 @@ The Available Data section of the Data Explorer should look something like:
 
 Make sure that all the datasets have check marks next to them in the Available Data section of the Data Explorer, as shown above.
 
-Click the \"New Plot\" button in the Data Explorer.
+Click the "New Plot" button in the Data Explorer.
 
 A new window should appear with a plot of the data that looks something like:
 
 [![](attachments/Tutorials_Swedness_Lab1A_kemm37_dataplot.png)](attachments/Tutorials_Swedness_Lab1A_kemm37_dataplot.png)
 
-What\'s Next?
--------------
+What's Next?
+------------
 
 You can now move on to the second lab session looking at evaluation of data : [Data Analysis II Rapid Evaluation](Tutorials_Swedness_Lab1B)
