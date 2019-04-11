@@ -1,21 +1,21 @@
 Exercise 9 - SANS Data Analysis using SasView
 =============================================
 
-| **Table of Contents**                                                                                                                   |
-|-----------------------------------------------------------------------------------------------------------------------------------------|
-| [Introduction](Tutorials_KU_SAS#Introduction)                                                                                           |
-| [1. Familiarisation with SasView](http://trac.sasview.org/wiki/Tutorials/KU/SAS#1-Familiarisation-with-SasView)                         |
-| [2. Exploring geometrical models](http://trac.sasview.org/wiki/Tutorials/KU/SAS#2--Exploring-geometrical-models)                        |
-| [2.1 Spheres](http://trac.sasview.org/wiki/Tutorials/KU/SAS#21-Spheres)                                                                 |
-| [2.2 Cylinders](http://trac.sasview.org/wiki/Tutorials/KU/SAS#22-Cylinders)                                                             |
-| [2.3 Polydispersity](http://trac.sasview.org/wiki/Tutorials/KU/SAS#23-Polydispersity)                                                   |
-| [2.4 Resolution](http://trac.sasview.org/wiki/Tutorials/KU/SAS#24-Resolution)                                                           |
-| [3. Fitting SANS data](http://trac.sasview.org/wiki/Tutorials/KU/SAS#3-Fitting-SANS-data)                                               |
-| [3.1 Background Information](http://trac.sasview.org/wiki/Tutorials/KU/SAS#31-Background-Information)                                   |
-| [3.2 Calculating Scattering Length Density](http://trac.sasview.org/wiki/Tutorials/KU/SAS#32-Calculating-Scattering-Length-Density)     |
-| [3.3 Loading and Plotting the data](http://trac.sasview.org/wiki/Tutorials/KU/SAS#35-Loading-data-and-Subtracting-a-Solvent-Background) |
-| [3.4 Fitting the data](http://trac.sasview.org/wiki/Tutorials/KU/SAS#34-Loading-and-Plotting-the-subtracted-data)                       |
-| [Resources](Tutorials_KU_SAS#Resources)                                                                                                 |
+| **Table of Contents**                                                                                      |
+|------------------------------------------------------------------------------------------------------------|
+| [Introduction](Tutorials_KU_SAS#Introduction)                                                              |
+| [1. Familiarisation with SasView](Tutorials_KU_SAS#1-Familiarisation-with-SasView)                         |
+| [2. Exploring geometrical models](Tutorials_KU_SAS#2--Exploring-geometrical-models)                        |
+| [2.1 Spheres](Tutorials_KU_SAS#21-Spheres)                                                                 |
+| [2.2 Cylinders](Tutorials_KU_SAS#22-Cylinders)                                                             |
+| [2.3 Polydispersity](Tutorials_KU_SAS#23-Polydispersity)                                                   |
+| [2.4 Resolution](Tutorials_KU_SAS#24-Resolution)                                                           |
+| [3. Fitting SANS data](Tutorials_KU_SAS#3-Fitting-SANS-data)                                               |
+| [3.1 Background Information](Tutorials_KU_SAS#31-Background-Information)                                   |
+| [3.2 Calculating Scattering Length Density](Tutorials_KU_SAS#32-Calculating-Scattering-Length-Density)     |
+| [3.3 Loading and Plotting the data](Tutorials_KU_SAS#35-Loading-data-and-Subtracting-a-Solvent-Background) |
+| [3.4 Fitting the data](Tutorials_KU_SAS#34-Loading-and-Plotting-the-subtracted-data)                       |
+| [Resources](Tutorials_KU_SAS#Resources)                                                                    |
 
 Introduction
 ------------
@@ -24,8 +24,8 @@ This exercise will introduce you to analysing SANS data using geometrical models
 
 This first exercise is divided into 2 sections:
 
-1.  [Familiarisation with SasView](http://trac.sasview.org/wiki/Tutorials/KU/SAS#1-Familiarisation-with-SasView)
-2.  [Exploring geometrical models](http://trac.sasview.org/wiki/Tutorials/KU/SAS#2--Exploring-geometrical-models)
+1.  [Familiarisation with SasView](Tutorials_KU_SAS#1-Familiarisation-with-SasView)
+2.  [Exploring geometrical models](Tutorials_KU_SAS#2--Exploring-geometrical-models)
 
 Before beginning the exercise, you must first ensure that SasView is installed. If you have not done so already, follow [these installation instructions](KEMM37_InstallSasView) .
 
