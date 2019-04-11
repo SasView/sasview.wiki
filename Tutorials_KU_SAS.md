@@ -4,7 +4,7 @@ Exercise 9 - SANS Data Analysis using SasView
 | **Table of Contents**                                                                                |
 |------------------------------------------------------------------------------------------------------|
 | [Introduction](Tutorials_KU_SAS#Introduction)                                                        |
-| [1. Familiarisation with SasView](Tutorials_KU_SAS#1.FamiliarisationwithSasView)                     |
+| [1. Familiarisation with SasView](Tutorials_KU_SAS#1.-Familiarisation-with-SasView)                     |
 | [2. Exploring geometrical models](Tutorials_KU_SAS#2.Exploringgeometricalmodels)                     |
 | [2.1 Spheres](Tutorials_KU_SAS#2.1Spheres)                                                           |
 | [2.2 Cylinders](Tutorials_KU_SAS#2.2Cylinders)                                                       |
