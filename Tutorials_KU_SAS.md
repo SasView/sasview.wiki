@@ -8,7 +8,7 @@ Exercise 9 - SANS Data Analysis using SasView
 | [2. Exploring geometrical models](Tutorials_KU_SAS#2.Exploringgeometricalmodels)                     |
 | [2.1 Spheres](Tutorials_KU_SAS#2.1Spheres)                                                           |
 | [2.2 Cylinders](Tutorials_KU_SAS#2.2Cylinders)                                                       |
-| [2.3 Polydispersity](Tutorials_KU_SAS#2.3-Polydispersity)                                             |
+| [2.3 Polydispersity](Tutorials_KU_SAS#2.3-polydispersity)                                             |
 | [2.4 Resolution](Tutorials_KU_SAS#2.4Resolution)                                                     |
 | [3. Fitting SANS data](Tutorials_KU_SAS#3.FittingSANSdata)                                           |
 | [3.1 Background Information](Tutorials_KU_SAS#3.1BackgroundInformation)                              |
