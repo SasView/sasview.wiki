@@ -1,6 +1,3 @@
-SasView Developer Site
-======================
-
 Latest Release
 ==============
 
