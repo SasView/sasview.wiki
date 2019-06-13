@@ -111,7 +111,7 @@ PDF Version
 Uploading sasmodels to pypi
 ---------------------------
 
-sasmodels are also avaialble from pypi (sascalc should be avaialable in the future). In order to do this, one needs to checkout tagged version and then build dist in sasmodels folder: python setup.py sdist bdist\_wheel Once this is done one can upload sasmodels to pypi using twine: twine upload dist/\*.
+sasmodels are also avaialble from pypi (sascalc should be avaialable in the future). In order to do this, one needs to checkout tagged version and then build dist in sasmodels folder: python setup.py sdist bdist\_wheel Once this is done one can upload sasmodels to pypi using twine (can be pip installed): twine upload dist/\*. One needs to have a login at pypi.org and be part of sasview organization there
 
 Post release steps
 ------------------
