@@ -25,7 +25,7 @@ The current list of Next-Generation Tutorials, and instructions on how to write 
 
 Code Camps
 ==========
-[Code Camp planning page](CodeCampPlanning)
+[[Code Camp planning page|CodeCampPlanning]]
 
 * [[Code Camp-IX| CodeCampIX]] was held in Grenoble France, 25-31 March 2019.
 * [[Code Camp-VIII| CodeCampVIII]] was held at ESS in Lund, 3-9 September 2018.
