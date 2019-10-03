@@ -27,6 +27,7 @@ Potential Sites
 
 Potential sites can be locations where there is an existing or potential SasView community or some other connections or it could be more remote. This latter being more suitable for focusing on the core development while the former is helpful to promote the dual purpose of advancing the development with developing and engaging the broader community.
 
+**Potential SasView community sites:**
 -   Pasadena (Caltech was the birthplace of [SasView?](SasView) 's precursor .. maybe nice for the Xth code camp anniversary?)
 -   Munich (or Freisling?)
 -   Cologne (magnetic focus?)
@@ -42,6 +43,9 @@ Potential sites can be locations where there is an existing or potential SasView
 -   Berlin
 -   Brookhaven
 -   Berkeley
+
+**Potential more remote sites for focused work:**
+- [Hotel Jakuszyce](http://www.hoteljakuszyce.pl) Poland on Czech border
 
 ### Boot camps
 
