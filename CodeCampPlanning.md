@@ -37,6 +37,7 @@ Potential sites can be locations where there is an existing or potential SasView
 -   Beijing (there are several facilities in China)
 -   Diamond and/or Cosner's house in the UK
 -   Hongkong
+-   PSI
 -   Seattle
 -   Mineapolis MN
 -   Gainsville or Tallahassee FL (magnetic focus?)
