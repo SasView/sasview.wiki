@@ -27,6 +27,9 @@ Code Camps
 ==========
 [[Code Camp planning page|CodeCampPlanning]]
 
+* [[Code Camp-XII| CodeCampX]]
+* [[Code Camp-XI| CodeCampXI]]
+* [[Code Camp-X| CodeCampX]]
 * [[Code Camp-IX| CodeCampIX]] was held in Grenoble France, 25-31 March 2019.
 * [[Code Camp-VIII| CodeCampVIII]] was held at ESS in Lund, 3-9 September 2018.
 * [[Code Camp-VII| CodeCampVII]] was held at ESS/DMSC in Copenhagen, 23-29 October 2017
