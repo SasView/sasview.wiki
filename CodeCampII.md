@@ -67,7 +67,7 @@ There was discussion of the direction that SasView should head in, with a presen
 
 The general conclusion was that all participants had had a fruitful week and look forward to the next Code Camp. It has been suggested that we might increase the frequency to every 6 months, but we should at least plan to meet next spring.
 
-\
+
 
 **Tickets Created and Addressed During the Code Camp**
 
