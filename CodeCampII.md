@@ -3,7 +3,7 @@ SasView Code Camp-II
 
 *(Last edited: 06-Apr-2014)*
 
-\
+
 
 **Introduction**
 
@@ -11,7 +11,7 @@ Code Camp-II was held at the [​Rutherford Appleton Laboratory](http://www.stfc
 
 The local arrangements were kindly made by Steve King (ISIS) with details on the [planning page](CodeCampII_Proposal)
 
-\
+
 
 **Purpose of the Code Camp**
 
@@ -29,7 +29,7 @@ In addition, on the first day, a series of specific objectives were set:
 -   Address tasks that participants have brought (requests from home institution and personal pet projects)
 -   Address tickets on the wish list as time/skill/interest allow
 
-\
+
 
 **Participants**
 
@@ -45,13 +45,13 @@ In addition, on the first day, a series of specific objectives were set:
 -   Steve King (ISIS)
 -   Peter Parker (ISIS)
 
-\
+
 
 **Photos**
 
-Photos from the code camp can be found at: [https://photos.app.goo.gl/wMsDfsGtqzcdbHBSA](https://photos.app.goo.gl/wMsDfsGtqzcdbHBSA)
+Photos from the code camp can be [found here](https://photos.app.goo.gl/wMsDfsGtqzcdbHBSA)
 
-\
+
 
 **Progress/Outcomes**
 
