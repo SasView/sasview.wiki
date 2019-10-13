@@ -8,7 +8,7 @@ Planning details are on the [Planning Page](CodeCampIX_Planning)
 Photos
 ------
 
-All the photos from the code camp can be found on Flickr here: [​SasView Code Camp IX](https://photos.app.goo.gl/XzsUuX6c4rn2hwNQA)
+All the photos from the code camp can be found here: [​SasView Code Camp IX](https://photos.app.goo.gl/XzsUuX6c4rn2hwNQA)
 
 Workgroups/Work topics
 ----------------------
