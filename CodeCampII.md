@@ -49,7 +49,7 @@ In addition, on the first day, a series of specific objectives were set:
 
 **Photos**
 
-Photos from the code camp can be found at: [​https://flic.kr/s/aHsjWgHg7G](https://flic.kr/s/aHsjWgHg7G)
+Photos from the code camp can be found at: [https://photos.app.goo.gl/wMsDfsGtqzcdbHBSA](https://photos.app.goo.gl/wMsDfsGtqzcdbHBSA)
 
 \
 
