@@ -27,7 +27,7 @@ Pasadena is part of the greater LA area, situated to the North, North-East of LA
 Contact Information
 -------------------
 
--   Until more details are finalized, Paul Butler (butlerpd@udel.edu) or Wojciech Potrzebowski
+-   Until more details are finalized, Paul Butler (butlerpd@udel.edu) or Wojciech Potrzebowski (wojciech.potrzebowski@esss.se)
 
 Participants (current list)
 ---------------------------
