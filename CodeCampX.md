@@ -3,18 +3,23 @@ Code Camp X Planning
 
 Wifi
 ----
+Eduroam is available on the Caltech campus as is a general visitor network.  As necessary other options may be explored.
 
 Dates
 -----
 
-The Tenth SasView Code Camp, originally planned for end of January 2020 is now more likely to be between early March and Early April. Discussions are underway for the venue.
+The Tenth SasView Code Camp, Will be held at Caltech in Pasadena, CA (USA) from March 18 through 23<sup>rd</sup> 2020. The SasView community wishes to thank Professor Julia Kornfield for her generous support of this activity.
 
 Travel and Accommodation
 ------------------------
 
 ### Hotel Suggestion
+Comming soon
 
 ### Getting to the location
+Pasadena is part of the greater LA area, situated to the North, North-East of LA.  The area is served by a number of airports but most will likely be coming through LAX.  Besides renting a car for the stay (directions links to be added), Uber, regular taxis and shared ride vans are all available from LAX to Pasadena.   
+
+**NOTE:** Pasadena is quite walkable and once on location, a car should not be necessary.
 
 
 Contact Information
@@ -44,6 +49,10 @@ Participants (current list)
 |     |   |  |  |  |  |
 |     |   |  |  |  |  |
 |     |   |  |  |  |  |
+
+Agenda
+------
+Coming soon
 
 Meals
 -----
