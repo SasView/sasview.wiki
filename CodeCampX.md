@@ -10,6 +10,8 @@ Dates
 
 The Tenth SasView Code Camp, Will be held at Caltech in Pasadena, CA (USA) from March 18 through 23<sup>rd</sup> 2020. The SasView community wishes to thank Professor Julia Kornfield for her generous support of this activity.
 
+**NOTE:** We are hoping to have a pre-codecamp Bootcamp to cover things like python basics, code structures, and using the tools of collaborative development, mainly git/github.
+
 Travel and Accommodation
 ------------------------
 
