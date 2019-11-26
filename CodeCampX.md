@@ -37,7 +37,7 @@ Participants (current list)
 | Participant         | Affiliation | Arrival    | Departure  | Hotel                            | Notes                                                                                                          |
 | Paul Butler         | NIST        | TBA | TBA | TBA |  |
 | Rachel Ford         | Caltech     |     |     | N/A |  |
-| Wojtek Potrzebowski | ESS         | TBA | TBA | TBA |  |
+| Wojtek Potrzebowski | ESS         | Mar 16th | Mar 23rd | TBA |  |
 |     |   |  |  |  |  |
 |     |   |  |  |  |  |
 |     |   |  |  |  |  |
