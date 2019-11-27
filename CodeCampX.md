@@ -4,7 +4,7 @@ Code Camp X Planning
 Dates
 -----
 
-The Tenth SasView Code Camp, Will be held at Caltech in Pasadena, CA (USA) from March 18 through 23<sup>rd</sup> 2020.
+The Tenth SasView Code Camp, Will be held at [Caltech](https://www.caltech.edu/) in [Pasadena](https://www.google.com/maps/place/Pasadena,+CA,+USA/@34.184593,-118.2018489,12z/data=!3m1!4b1!4m5!3m4!1s0x80c2c2dc38330b51:0x52b41161ad18f4a!8m2!3d34.1477849!4d-118.1445155), CA (USA) from March 18 through 23<sup>rd</sup> 2020.
 The SasView community wishes to thank Professor Julia Kornfield for her generous support of this activity.
 
 **NOTE:** We are hoping to have a pre-codecamp Bootcamp to cover things like python basics, code structures, and using the tools of collaborative development, mainly git/github.
@@ -13,7 +13,7 @@ Travel and Accommodation
 ------------------------
 
 ### Getting to the location
-Pasadena is part of the greater LA area, situated to the North, North-East of LA.  The area is served by a number of airports but most will likely be coming through LAX.  Besides renting a car for the stay (directions links to be added), Uber, regular taxis and shared ride vans are all available from LAX to Pasadena.   
+[Pasadena](https://www.google.com/maps/place/Pasadena,+CA,+USA/@34.184593,-118.2018489,12z/data=!3m1!4b1!4m5!3m4!1s0x80c2c2dc38330b51:0x52b41161ad18f4a!8m2!3d34.1477849!4d-118.1445155) is part of the greater LA area, situated to the North, North-East of LA.  The area is served by a number of airports but most will likely be coming through [LAX](https://www.flylax.com/).  Besides renting a car for the stay (directions links to be added), Uber, regular taxis and shared ride vans are all available from LAX to Pasadena.   
 
 **NOTE:** Pasadena is quite walkable and once on location, a car should not be necessary.
 
