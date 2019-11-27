@@ -24,6 +24,11 @@ Wifi
 ----
 Eduroam is available on the Caltech campus as is a general visitor network.  As necessary other options may be explored.
 
+Food & Drink
+------------
+
+The Caltech campus is well-supplied with eateries and places for coffee. Click [here](http://www.tapir.caltech.edu/~pcgm27/FOODMapPasadena120810.pdf) for a map.
+
 Contact Information
 -------------------
 
