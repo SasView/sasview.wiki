@@ -44,7 +44,7 @@ Participants (current list)
 | Rachel Ford         | Caltech     |      |     | N/A |  |
 | Wojtek Potrzebowski | ESS         | Mar 16th   | Mar 23rd | TBA |  |
 | Steve King          | ISIS        | Mar 20th?* | Mar 23rd+ | TBA | *Likely teaching through 3/18 +Could stay longer |
-|     |   |  |  |  |  |
+| Piotr Rozyczko      | ESS         | Mar 17th   | Mar 23rd  |     |  |
 |     |   |  |  |  |  |
 |     |   |  |  |  |  |
 |     |   |  |  |  |  |
