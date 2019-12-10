@@ -29,7 +29,7 @@ Code Camps
 
 * [[Code Camp-XII| CodeCampXII]]
 * [[Code Camp-XI| CodeCampXI]]
-* [[Code Camp-X| CodeCampX]] will be held at Caltech, Pasadena, CA; USA 18-23 March 2020.
+* [[Code Camp-X| CodeCampX]] will be held at Caltech, Pasadena, CA; USA 18-24 March 2020.
 * [[Code Camp-IX| CodeCampIX]] was held in Grenoble France, 25-31 March 2019.
 * [[Code Camp-VIII| CodeCampVIII]] was held at ESS in Lund, 3-9 September 2018.
 * [[Code Camp-VII| CodeCampVII]] was held at ESS/DMSC in Copenhagen, 23-29 October 2017.
