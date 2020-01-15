@@ -1,0 +1,9 @@
+## Accounts
+
+### Github
+
+To get started you need a Github account. If you don’t already have one, sign up for a Github account [follow this link | https://github.com/]. Once this is done, send it to Wojciech Potrzebowski (wojciech.potrzebowski@esss.se) or Paul Butler (butlerpd@udel.edu) 
+
+### Slack
+
+Sign up for the SasView Slack channel; [follow this link | https://mantid.slack.com/] 
