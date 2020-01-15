@@ -1,6 +1,6 @@
 Developer Guides and SasView API
 ================================
--   [SasView Code of Conduct](DevNotes_DevGuide_CodeOfConduct)
+-   [Code of Conduct](DevNotes_DevGuide_CodeOfConduct)
 -   [SasView Coding Rules](DevNotes_DevGuide_CodingRules)
 -   [Easy Developer Setup Using Anaconda for SasView 4.x](http://trac.sasview.org/wiki/DevNotes/DevGuide/CondaDevSetup4.x)
 -   [Easy Developer Setup Using Anaconda for SasView 5.x](http://trac.sasview.org/wiki/DevNotes/DevGuide/CondaDevSetup5.0)
