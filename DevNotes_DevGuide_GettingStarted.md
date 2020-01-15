@@ -23,4 +23,4 @@ To set up developer environment [Follow this link](http://trac.sasview.org/wiki/
 
 ## Code overview
 
-The high level overview of SasView code base can be found in [https://github.com/SasView/documents/blob/master/CodeCamps/CodeCampIX/SasViewDevIntro.pdf](this presentation) 
+The high level overview of SasView code base can be found in [this presentation](https://github.com/SasView/documents/blob/master/CodeCamps/CodeCampIX/SasViewDevIntro.pdf) 
