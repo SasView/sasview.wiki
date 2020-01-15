@@ -19,4 +19,4 @@ Read [SasView coding rules](DevNotes_DevGuide_CodingRules)
 
 ## Setting up developers enviroment
 
-Follow this link 
+[Follow this link](http://trac.sasview.org/wiki/DevNotes/DevGuide/CondaDevSetup5.0) 
