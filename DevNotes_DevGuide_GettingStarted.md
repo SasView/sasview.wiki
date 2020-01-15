@@ -13,7 +13,10 @@ Sign up for the SasView Slack channel; [follow this link](https://sasview.slack.
 Read and accept [Code of conduct](DevNotes_DevGuide_CodeOfConduct)
 
 
-## Code of conduct
+## Coding rules
 
 Read [SasView coding rules](DevNotes_DevGuide_CodingRules)
 
+## Setting up developers enviroment
+
+Follow this link 
