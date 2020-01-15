@@ -17,6 +17,10 @@ Read and accept [Code of conduct](DevNotes_DevGuide_CodeOfConduct)
 
 Read [SasView coding rules](DevNotes_DevGuide_CodingRules)
 
-## Setting up developers enviroment
+## Developer environment
 
-[Follow this link](http://trac.sasview.org/wiki/DevNotes/DevGuide/CondaDevSetup5.0) 
+To set up developer environment [Follow this link](http://trac.sasview.org/wiki/DevNotes/DevGuide/CondaDevSetup5.0) 
+
+## Code overview
+
+The high level overview of SasView code base can be found in [https://github.com/SasView/documents/blob/master/CodeCamps/CodeCampIX/SasViewDevIntro.pdf](this presentation) 
