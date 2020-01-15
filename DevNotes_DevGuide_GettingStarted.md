@@ -7,3 +7,13 @@ To get started you need a Github account. If you don’t already have one, sign 
 ### Slack
 
 Sign up for the SasView Slack channel; [follow this link](https://sasview.slack.com/) 
+
+## Code of conduct
+
+Read and accept [Code of conduct](DevNotes_DevGuide_CodeOfConduct)
+
+
+## Code of conduct
+
+Read [SasView coding rules](DevNotes_DevGuide_CodingRules)
+
