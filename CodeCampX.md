@@ -45,7 +45,7 @@ Participants (current list)
 | Wojtek Potrzebowski | ESS         | Mar 16th   | Mar 22nd | TBA |  |
 | Steve King          | ISIS        | Mar 20th?* | Mar 23rd+ | TBA | *Likely teaching through 3/18 +Could stay longer |
 | Richard Heenan      | ISIS        | Mar 16th?  | Mar 25th? | TBA |  |
-| Piotr Rozyczko      | ESS         | Mar 17th   | Mar 23rd  |     |  |
+| Piotr Rozyczko      | ESS         | Mar 17th   | Mar 24rd  |     |  |
 | Mathieu Doucet      | ORNL        | TBA  | TBA | TBA |  |
 |     |   |  |  |  |  |
 |     |   |  |  |  |  |
