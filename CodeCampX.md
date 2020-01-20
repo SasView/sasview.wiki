@@ -47,7 +47,7 @@ Participants (current list)
 | Richard Heenan      | ISIS        | Mar 16th?  | Mar 25th? | TBA |  |
 | Piotr Rozyczko      | ESS         | Mar 17th   | Mar 24rd  |     |  |
 | Mathieu Doucet      | ORNL        | TBA  | TBA | TBA |  |
-|     |   |  |  |  |  |
+| Miguel A. Gonzalez  | ILL         | TBA  | TBA | TBA |  |
 |     |   |  |  |  |  |
 |     |   |  |  |  |  |
 |     |   |  |  |  |  |
