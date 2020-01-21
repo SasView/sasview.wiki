@@ -42,7 +42,7 @@ Participants (current list)
 | Participant         | Affiliation | Arrival    | Departure  | Hotel                            | Notes                                                                                                          |
 | Paul Butler         | NIST        | TBA  | TBA | TBA |  |
 | Rachel Ford         | Caltech     |      |     | N/A |  |
-| Wojtek Potrzebowski | ESS         | Mar 16th   | Mar 22nd | TBA |  |
+| Wojtek Potrzebowski | ESS         | Mar 16th   | Mar 24rd | TBA |  |
 | Steve King          | ISIS        | Mar 20th?* | Mar 25th+ | TBA | *Likely teaching through 3/18 +Could stay longer |
 | Richard Heenan      | ISIS        | Mar 16th?  | Mar 25th? | TBA |  |
 | Piotr Rozyczko      | ESS         | Mar 17th   | Mar 24rd  |     |  |
