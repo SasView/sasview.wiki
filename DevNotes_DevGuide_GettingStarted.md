@@ -12,6 +12,7 @@ Sign up for the SasView Slack channel; [follow this link](https://sasview.slack.
 ## Coding rules
 
 [SasView coding rules](DevNotes_DevGuide_CodingRules)
+
 For additional reference please check [EU SINE2020 WP 10 : report on guidelines and standards for data treatment software](https://epubs.stfc.ac.uk/work/43005596)
 
 ## Developer environment
