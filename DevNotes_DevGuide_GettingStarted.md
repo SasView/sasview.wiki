@@ -8,14 +8,11 @@ To get started you need a Github account. If you don’t already have one, sign 
 
 Sign up for the SasView Slack channel; [follow this link](https://sasview.slack.com/) 
 
-## Code of conduct
-
-Read and accept [Code of conduct](DevNotes_DevGuide_CodeOfConduct)
-
 
 ## Coding rules
 
-Read [SasView coding rules](DevNotes_DevGuide_CodingRules)
+[SasView coding rules](DevNotes_DevGuide_CodingRules)
+For additional reference please check [EU SINE2020 WP 10 : report on guidelines and standards for data treatment software](https://epubs.stfc.ac.uk/work/43005596)
 
 ## Developer environment
 
