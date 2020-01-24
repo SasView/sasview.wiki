@@ -48,7 +48,7 @@ Participants (current list)
 | Piotr Rozyczko      | ESS         | Mar 17th   | Mar 24rd  |     |  |
 | Mathieu Doucet      | ORNL        | TBA  | TBA | TBA |  |
 | Miguel Gonzalez     | ILL         | TBA  | TBA | TBA |  |
-|     |   |  |  |  |  |
+| Andrew Jackson      | ESS         | Mar 19th | Mar 26th | TBD | Currently subject to approval |
 |     |   |  |  |  |  |
 |     |   |  |  |  |  |
 |     |   |  |  |  |  |
