@@ -40,7 +40,7 @@ Participants (current list)
 |                     |             |            |            |                                  |                                                                                                                |
 |---------------------|-------------|------------|------------|----------------------------------|----------------------------------------------------------------------------------------------------------------|
 | Participant         | Affiliation | Arrival    | Departure  | Hotel                            | Notes                                                                                                          |
-| Paul Butler         | NIST        | March 15th*  | March 25th+ | Howard Johnson | * Not yet schedudled +Might stay an extra day |
+| Paul Butler         | NIST        | March 15th*  | March 25th+ | Howard Johnson | * Not yet scheduled +Might stay an extra day |
 | Rachel Ford         | Caltech     |      |     | N/A |  |
 | Wojtek Potrzebowski | ESS         | Mar 16th   | Mar 24rd | TBA |  |
 | Steve King          | ISIS        | Mar 20th?* | Mar 25th+ | TBA | *Likely teaching through 3/18 +Could stay longer |
@@ -50,7 +50,7 @@ Participants (current list)
 | Miguel Gonzalez     | ILL         | TBA  | TBA | TBA |  |
 | Andrew Jackson      | ESS         | Mar 19th | Mar 26th | TBD | Currently subject to approval |
 | Ryan Murphy         | NIST        | TBA | TBA  | Howard Johnson |  |
-|     |   |  |  |  |  |
+| Karolina Mothander  | Lund Uni    | March 15th* | March 25th*  | Howard Johnson |* expected - Not yet arranged  |
 |     |   |  |  |  |  |
 |     |   |  |  |  |  |
 |     |   |  |  |  |  |
