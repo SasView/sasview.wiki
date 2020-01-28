@@ -7,7 +7,7 @@ Dates
 The Tenth SasView Code Camp, Will be held at [Caltech](https://www.caltech.edu/) in [Pasadena](https://www.google.com/maps/place/Pasadena,+CA,+USA/@34.184593,-118.2018489,12z/data=!3m1!4b1!4m5!3m4!1s0x80c2c2dc38330b51:0x52b41161ad18f4a!8m2!3d34.1477849!4d-118.1445155), CA (USA) from March 18 through 24<sup>th</sup> 2020.
 The SasView community wishes to thank Professor Julia Kornfield for her generous support of this activity.
 
-**NOTE:** We are hoping to have a pre-Code Camp 'Bootcamp' to cover things like python basics, code structures, and using the tools of collaborative development, mainly git/github.
+**NOTE:** We are planning a pre-Code Camp Orientation/'Bootcamp' on March 17<sup>th</sup> to cover "everything but Python." This will start by covering the concepts and usage of collaborative development such as version control, and the implementation/usage with git/github, Continuous integration, slack etc through the variety of subprojects such as tutorial writing, the SasView youtube channel, the SasView website etc, down to the code structure and layout, the command line interface and finally the "rules of engagement" for SasView.  Installation of tools (e.g. git) will be tackled as necessary here. The organization of the day is meant to allow developers with various levels of experience to come in at later points during the day with everyone new to SasView getting an overview of the code layout and particular rules being used in the SasView development at the end.  We are hoping this separate time focused on training and orientation will make the workshop more productive and satisfying for all.
 
 Travel and Accommodation
 ------------------------
