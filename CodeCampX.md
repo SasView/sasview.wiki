@@ -18,7 +18,7 @@ Travel and Accommodation
 **NOTE:** Pasadena is quite walkable and once on location, a car should not be necessary.
 
 ### Hotel Suggestion
-Coming soon
+The primary hotel being used is the [Howard Johnson](https://www.wyndhamhotels.com/hojo/pasadena-california/howard-johnson-pasadena/overview?cid=PS:HJ:20181010:GGL:TM:HJUS:Exact_Pasadena:36872:EN-US&gclid=EAIaIQobChMIko7S_Iyl5wIVgZ6zCh3-8QhTEAAYASAAEgLyNvD_BwE&gclsrc=aw.ds) in Pasadena located at 1599 East Colorado Blvd., Pasadena, CA, 91106.  Phone +1 (626) 808-4500.
 
 Wifi
 ----
