@@ -13,7 +13,7 @@ Travel and Accommodation
 ------------------------
 
 ### Getting to the location
-[Pasadena](https://www.google.com/maps/place/Pasadena,+CA,+USA/@34.184593,-118.2018489,12z/data=!3m1!4b1!4m5!3m4!1s0x80c2c2dc38330b51:0x52b41161ad18f4a!8m2!3d34.1477849!4d-118.1445155) is part of the greater LA area, situated to the North, North-East of LA.  The area is served by a number of airports but most will likely be coming through [LAX](https://www.flylax.com/).  Besides renting a car for the stay (directions links to be added), Uber, regular taxis and shared ride vans are all available from LAX to Pasadena.   
+[Pasadena](https://www.google.com/maps/place/Pasadena,+CA,+USA/@34.184593,-118.2018489,12z/data=!3m1!4b1!4m5!3m4!1s0x80c2c2dc38330b51:0x52b41161ad18f4a!8m2!3d34.1477849!4d-118.1445155) is part of the greater LA area, situated to the North, North-East of LA.  The area is served by a number of airports but most will likely be coming through [LAX](https://www.flylax.com/).  Besides renting a car for the stay (directions links to be added), Uber, regular taxis and shared ride vans are all available from LAX to Pasadena. (Does anyone have any more specific recommendations for cheapest, safest, quickest options please? )
 
 **NOTE:** Pasadena is quite walkable and once on location, a car should not be necessary.
 
