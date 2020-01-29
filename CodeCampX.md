@@ -45,13 +45,13 @@ Participants (current list)
 | Wojtek Potrzebowski | ESS         | Mar 16th   | Mar 24rd | TBA |  |
 | Steve King          | ISIS        | Mar 20th?* | Mar 25th+ | TBA | *Likely teaching through 3/18 +Could stay longer |
 | Richard Heenan      | ISIS        | Mar 16th?  | Mar 25th? | TBA |  |
-| Piotr Rozyczko      | ESS         | Mar 17th   | Mar 24rd  |     |  |
+| Piotr Rozyczko      | ESS         | Mar 17th   | Mar 24th  |     |  |
 | Mathieu Doucet      | ORNL        | TBA  | TBA | TBA |  |
 | Miguel Gonzalez     | ILL         | TBA  | TBA | TBA |  |
 | Andrew Jackson      | ESS         | Mar 19th | Mar 26th | TBD | Currently subject to approval |
 | Ryan Murphy         | NIST        | TBA | TBA  | Howard Johnson |  |
 | Karolina Mothander  | Lund Uni    | March 15th* | March 25th*  | Howard Johnson |* expected - Not yet arrange  |
-| Nairiti Sinha       | U. Delaware | March 17th* | March 21+    | Howard Johnson |*arrive in time for orientation session +Take red eye Sat. night to give talk Sunday at ACS|
+| Nairiti Sinha       | U. Delaware | March 17th* | March 21+    | Howard Johnson |*arrive in time for orientation session <br> +Take red eye Sat. night to give talk Sunday at ACS|
 |     |   |  |  |  |  |
 |     |   |  |  |  |  |
 |     |   |  |  |  |  |
