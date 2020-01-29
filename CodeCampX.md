@@ -39,7 +39,7 @@ Participants (current list)
 
 |                     |             |            |            |                                  |                                                                                                                |
 |---------------------|-------------|------------|------------|----------------------------------|----------------------------------------------------------------------------------------------------------------|
-| Participant         | Affiliation | Arrival    | Departure  | Hotel                            | Notes                                                                                                          |
+|**Participant**         | **Affiliation** | **Arrival**    | **Departure**  | **Hotel**                            | **Notes**                                                                                                        |
 | Paul Butler         | NIST        | March 15th*  | March 25th+ | Howard Johnson | * Not yet scheduled +Might stay an extra day |
 | Rachel Ford         | Caltech     |      |     | N/A |  |
 | Wojtek Potrzebowski | ESS         | Mar 16th   | Mar 24rd | TBA |  |
