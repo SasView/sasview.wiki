@@ -51,7 +51,7 @@ Participants (current list)
 | Andrew Jackson      | ESS         | Mar 19th | Mar 26th | TBD | Currently subject to approval |
 | Ryan Murphy         | NIST        | TBA | TBA  | Howard Johnson |  |
 | Karolina Mothander  | Lund Uni    | March 15th* | March 25th*  | Howard Johnson |* expected - Not yet arrange  |
-| Nairiti Sinha       | U. Delaware | March 17th* | March 21+    | Howard Johnson |* arrive in time for orientation/training session + Take red eye Sat. night to give talk Sunday at ACS|
+| Nairiti Sinha       | U. Delaware | March 17th* | March 21+    | Howard Johnson |*arrive in time for orientation session +Take red eye Sat. night to give talk Sunday at ACS|
 |     |   |  |  |  |  |
 |     |   |  |  |  |  |
 |     |   |  |  |  |  |
