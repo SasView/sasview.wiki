@@ -44,7 +44,7 @@ Participants (current list)
 | Rachel Ford         | Caltech     |      |     | N/A |  |
 | Wojtek Potrzebowski | ESS         | Mar 16th   | Mar 24rd | TBA |  |
 | Steve King          | ISIS        | Mar 20th?* | Mar 25th+ | TBA | *Likely teaching through 3/18 +Could stay longer |
-| Richard Heenan      | ISIS        | Mar 16th?  | Mar 25th? | TBA |  |
+| Richard Heenan      | ISIS        |Tues 17th, AA109 15:55  | Weds 25th, AA108 19:30 | Howard Johnson (using 10% member discount, 8 nights $1099 incl tax of $143)|  |
 | Piotr Rozyczko      | ESS         | Mar 17th   | Mar 24th  |     |  |
 | Mathieu Doucet      | ORNL        | TBA  | TBA | TBA |  |
 | Miguel Gonzalez     | ILL         | TBA  | TBA | TBA |  |
