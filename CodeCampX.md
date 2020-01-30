@@ -43,8 +43,8 @@ Participants (current list)
 | Paul Butler         | NIST        | March 15th*  | March 25th+ | Howard Johnson | * Not yet scheduled +Might stay an extra day |
 | Rachel Ford         | Caltech     |      |     | N/A |  |
 | Wojtek Potrzebowski | ESS         | Mar 16th   | Mar 24rd | Howard Johnson |  |
-| Steve King          | ISIS        | Mar 19th, 11:25 | Mar 25th, 07:20 | TBA |  |
-| Richard Heenan      | ISIS        |Tues 17th, AA109 15:55  | Weds 25th, AA108 19:30 | Howard Johnson (using 10% member discount, 8 nights $1099 incl tax of $143)|  |
+| Steve King          | ISIS        | Mar 19th, 11:25 | Mar 25th, 07:20 | Howard Johnson (member rate $709 incl $92 taxes) | All booked |
+| Richard Heenan      | ISIS        |Tues 17th, AA109 15:55  | Weds 25th, AA108 19:30 | Howard Johnson (using 10% member discount, 8 nights $1099 incl tax of $143)| All booked |
 | Piotr Rozyczko      | ESS         | Mar 17th   | Mar 24th  |     |  |
 | Mathieu Doucet      | ORNL        | TBA  | TBA | TBA |  |
 | Miguel Gonzalez     | ILL         | TBA  | TBA | TBA |  |
