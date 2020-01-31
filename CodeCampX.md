@@ -46,7 +46,7 @@ Participants (current list)
 | Steve King          | ISIS        | Mar 19th, 11:25 | Mar 25th, 07:20 | Howard Johnson (member rate $709 incl $92 taxes); returning to LAX on the 24th | All booked |
 | Richard Heenan      | ISIS        |Tues 17th, AA109 15:55  | Weds 25th, AA108 19:30 | Howard Johnson (using 10% member discount, 8 nights $1099 incl tax of $143)| All booked |
 | Piotr Rozyczko      | ESS         | Mar 17th   | Mar 24th  |     |  |
-| Mathieu Doucet      | ORNL        | Mar 17th  | Mar 22nd | TBA |  |
+| Mathieu Doucet      | ORNL        | Mar 17th  | Mar 22nd | Howard Johnson |  |
 | Miguel Gonzalez     | ILL         | TBA  | TBA | TBA |  |
 | Andrew Jackson      | ESS         | Mar 19th | Mar 26th | TBD | Currently subject to approval |
 | Ryan Murphy         | NIST        | TBA | TBA  | Howard Johnson |  |
