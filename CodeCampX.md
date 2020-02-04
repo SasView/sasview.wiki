@@ -47,7 +47,7 @@ Participants (current list)
 | Richard Heenan      | ISIS        |Tues 17th, AA109 15:55  | Weds 25th, AA108 19:30 | Howard Johnson (using 10% member discount, 8 nights $1099 incl tax of $143)| All booked |
 | Piotr Rozyczko      | ESS         | Mar 17th   | Mar 24th  |     |  |
 | Mathieu Doucet      | ORNL        | Mar 17th  | Mar 22nd | Howard Johnson | Hotel booked, plan tickets with travel |
-| Miguel Gonzalez     | ILL         | TBA  | TBA | TBA |  |
+| Miguel Gonzalez     | ILL         | Mar 18th  | Mar 25th | Howard Johnson (intended) | Nothing booked yet |
 | Andrew Jackson      | ESS         | Mar 19th | Mar 26th | TBD | Currently subject to approval |
 | Ryan Murphy         | NIST        | TBA | TBA  | Howard Johnson |  |
 | Karolina Mothander  | Lund Uni    | March 15th* | March 25th*  | Howard Johnson |* expected - Not yet arrange  |
