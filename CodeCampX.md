@@ -9,6 +9,8 @@ The SasView community wishes to thank Professor Julia Kornfield for her generous
 
 **NOTE:** We are planning a pre-Code Camp Orientation/'Bootcamp' on March 17<sup>th</sup> to cover "everything but Python." This will start by covering the concepts and usage of collaborative development such as version control, and the implementation/usage with git/github, Continuous integration, slack etc through the variety of subprojects such as tutorial writing, the SasView youtube channel, the SasView website etc, down to the code structure and layout, the command line interface and finally the "rules of engagement" for SasView.  Installation of tools (e.g. git) will be tackled as necessary here. The organization of the day is meant to allow developers with various levels of experience to come in at later points during the day with everyone new to SasView getting an overview of the code layout and particular rules being used in the SasView development at the end.  We are hoping this separate time focused on training and orientation will make the workshop more productive and satisfying for all.
 
+A first draft proposal can be viewed at [https://indico.esss.lu.se/event/1375/](https://indico.esss.lu.se/event/1375/). We hope to be refining this significantly in the next few weeks.
+
 Travel and Accommodation
 ------------------------
 
