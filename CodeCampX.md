@@ -51,7 +51,7 @@ Participants (current list)
 | Mathieu Doucet      | ORNL        | Mar 17th  | Mar 22nd | Howard Johnson | All booked |
 | Miguel Gonzalez     | ILL         | Mar 18th  | Mar 25th | Howard Johnson (intended) | Nothing booked yet |
 | Andrew Jackson      | ESS         | Mar 19th | Mar 26th | TBD | Currently subject to approval |
-| Ryan Murphy         | NIST        | TBA | TBA  | Howard Johnson |  |
+| Ryan Murphy         | NIST        | Mar 16th | Mar 25th  | Howard Johnson | All booked |
 | Karolina Mothander  | Lund Uni    | March 15th | March 25th  | Howard Johnson |All booked  |
 | Nairiti Sinha       | U. Delaware | March 17th* | March 21+    | Howard Johnson |*arrive in time for orientation session <br> +Take red eye Sat. night to give talk Sunday at ACS|
 |     |   |  |  |  |  |
