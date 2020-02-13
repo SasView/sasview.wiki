@@ -42,7 +42,7 @@ Participants (current list)
 |                     |             |            |            |                                  |                                                                                                                |
 |---------------------|-------------|------------|------------|----------------------------------|----------------------------------------------------------------------------------------------------------------|
 |**Participant**         | **Affiliation** | **Arrival**    | **Departure**  | **Hotel**                            | **Notes**                                                                                                        |
-| Paul Butler         | NIST        | March 15th*  | March 25th+ | Howard Johnson | * Not yet scheduled +Might stay an extra day |
+| Paul Butler         | NIST        | March 15th*  | March 25th+ | Howard Johnson | *Hotel booked |
 | Rachel Ford         | Caltech     |      |     | N/A |  |
 | Wojtek Potrzebowski | ESS         | Mar 16th   | Mar 24rd | Howard Johnson |  |
 | Steve King          | ISIS        | Mar 19th, 11:25 | Mar 25th, 07:20 | Howard Johnson (member rate $709 incl $92 taxes); returning to LAX on the 24th | All booked |
@@ -52,7 +52,7 @@ Participants (current list)
 | Miguel Gonzalez     | ILL         | Mar 18th  | Mar 25th | Howard Johnson (intended) | Nothing booked yet |
 | Andrew Jackson      | ESS         | Mar 19th | Mar 26th | TBD | Currently subject to approval |
 | Ryan Murphy         | NIST        | TBA | TBA  | Howard Johnson |  |
-| Karolina Mothander  | Lund Uni    | March 15th* | March 25th*  | Howard Johnson |* expected - Not yet arrange  |
+| Karolina Mothander  | Lund Uni    | March 15th | March 25th  | Howard Johnson |All booked  |
 | Nairiti Sinha       | U. Delaware | March 17th* | March 21+    | Howard Johnson |*arrive in time for orientation session <br> +Take red eye Sat. night to give talk Sunday at ACS|
 |     |   |  |  |  |  |
 |     |   |  |  |  |  |
