@@ -22,6 +22,8 @@ Travel and Accommodation
 ### Hotel Suggestion
 The primary hotel being used is the [Howard Johnson](https://www.wyndhamhotels.com/hojo/pasadena-california/howard-johnson-pasadena/overview?cid=PS:HJ:20181010:GGL:TM:HJUS:Exact_Pasadena:36872:EN-US&gclid=EAIaIQobChMIko7S_Iyl5wIVgZ6zCh3-8QhTEAAYASAAEgLyNvD_BwE&gclsrc=aw.ds) in Pasadena located at 1599 East Colorado Blvd., Pasadena, CA, 91106.  Phone +1 (626) 808-4500.
 
+**NOTE:** If you register for the free Wyndham Rewards program, or you use your AAA membership, you should get the discount. If you cannot for some reason get the discount please let one of the contacts below know and we will work to get you the discount.
+
 Wifi
 ----
 Eduroam is available on the Caltech campus as is a general visitor network.  As necessary other options may be explored.
@@ -54,7 +56,7 @@ Participants (current list)
 | Ryan Murphy         | NIST        | Mar 16th | Mar 25th  | Howard Johnson | All booked |
 | Karolina Mothander  | Lund Uni    | March 15th | March 25th  | Howard Johnson |All booked  |
 | Nairiti Sinha       | U. Delaware | March 17th* | March 21+    | Howard Johnson |*arrive in time for orientation session <br> +Take red eye Sat. night to give talk Sunday at ACS|
-|     |   |  |  |  |  |
+| Patrick Corona      | UCSB        | TBA| TBA | TBA | Probably but needs final confirmation |
 |     |   |  |  |  |  |
 |     |   |  |  |  |  |
 |     |   |  |  |  |  |
@@ -68,7 +70,7 @@ Meals
 -----
 
 ### Lunch
-
+Lunches will be taken in the cafeteria next door
 
 ### Dinner
-
+Dinner will mostly be ad hoc, and traditionally participants . There will likely be at least one more ordanized dinner As with tradition - there will likely be one or two organized dinners in town
