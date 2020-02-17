@@ -73,4 +73,8 @@ Meals
 Lunches will be taken in the cafeteria next door
 
 ### Dinner
-Dinner will mostly be ad hoc, and traditionally participants . There will likely be at least one more ordanized dinner As with tradition - there will likely be one or two organized dinners in town
+Dinner will mostly be ad hoc, and traditionally participants use the time for continued more informal discussions.
+
+Tentative special events:
+- Saturday evening March 21st - Dinner with hosts in Pasadena TBA
+- Tuesday March 24th Lunch - PIZZA party (provided)
