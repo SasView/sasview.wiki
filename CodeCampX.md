@@ -58,7 +58,7 @@ Participants (current list)
 | Nairiti Sinha       | U. Delaware | March 17th* | March 21+    | Howard Johnson |*arrive in time for orientation session <br> +Take red eye Sat. night to give talk Sunday at ACS|
 | Patrick Corona      | UCSB        | TBA | TBA | TBA | Probably but needs final confirmation |
 | Sage Scheiwiller    | UW          | TBA | TBA |  | Arrangements not yet finalized |
-|     |   |  |  |  |  |
+| Graham Roberts      | UConn       | TBA | TBA |  | not yet finalized |
 |     |   |  |  |  |  |
 |     |   |  |  |  |  |
 
