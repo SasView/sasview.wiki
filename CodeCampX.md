@@ -44,7 +44,7 @@ Participants (current list)
 |                     |             |            |            |                                  |                                                                                                                |
 |---------------------|-------------|------------|------------|----------------------------------|----------------------------------------------------------------------------------------------------------------|
 |**Participant**         | **Affiliation** | **Arrival**    | **Departure**  | **Hotel**                            | **Notes**                                                                                                        |
-| Paul Butler         | NIST        | March 15th*  | March 25th+ | Howard Johnson | *Hotel booked |
+| Paul Butler         | NIST        | March 15th  | March 26th* | Howard Johnson | All booked<br> *on redeye |
 | Rachel Ford         | Caltech     |      |     | N/A |  |
 | Wojtek Potrzebowski | ESS         | Mar 16th   | Mar 24rd | Howard Johnson |  |
 | Steve King          | ISIS        | Mar 19th, 11:25 | Mar 25th, 07:20 | Howard Johnson (member rate $709 incl $92 taxes); returning to LAX on the 24th | All booked |
