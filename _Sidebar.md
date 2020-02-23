@@ -1,6 +1,7 @@
 ### The Developers\' Corner
 
 * [Developer Documentation](DevNotes)
+  * View/Subscribe to the [SasView Calendar](https://calendar.google.com/calendar/embed?src=sansdanse@gmail.com)
   * [Developer Guides](DevNotes_DevGuide)
   * [Admin Processes and Procedure Notes](DevNotes_Processes)
   * [Active Project Pages](DevNotes_Projects)
