@@ -1,4 +1,4 @@
-### [HOME](wiki)
+### [HOME](https://github.com/SasView/sasview/wiki)
 
 ### [The Developers\' Corner](DevNotes)
 
