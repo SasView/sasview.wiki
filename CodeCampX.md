@@ -48,7 +48,7 @@ Participants (current list)
 | Rachel Ford         | Caltech     |      |     | N/A |  |
 | Wojtek Potrzebowski | ESS         | Mar 16th   | Mar 24rd | Howard Johnson |  |
 | Steve King          | ISIS        | Mar 19th, 11:25 | Mar 25th, 07:20 | Howard Johnson (member rate $709 incl $92 taxes); returning to LAX on the 24th | All booked |
-| Richard Heenan      | ISIS        |Tues 17th, AA109 15:55  | Weds 25th, AA108 19:30 | Howard Johnson (using 10% member discount, 8 nights $1099 incl tax of $143)| All booked |
+| Richard Heenan      | ISIS        | sorry not attending in person | will work remotely|  | bookings cancelled |
 | Piotr Rozyczko      | ESS         | Mar 17th   | Mar 24th  | Howard Johnson |  |
 | Mathieu Doucet      | ORNL        | Mar 17th  | Mar 22nd | Howard Johnson | All booked |
 | Miguel Gonzalez     | ILL         | Mar 18th  | Mar 25th | Howard Johnson (intended) | Nothing booked yet |
