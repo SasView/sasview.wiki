@@ -59,7 +59,7 @@ Participants (current list)
 | Patrick Corona      | UCSB        | TBA | TBA | TBA | Probably but needs final confirmation |
 | Sage Scheiwiller    | UW          | TBA | TBA |  | Arrangements not yet finalized |
 | Graham Roberts      | UConn       | TBA | TBA |  | not yet finalized |
-|     |   |  |  |  |  |
+| Tyler Martin        | NIST        | TBA | TBA |  |  | Not finalized but expect to do so soon
 |     |   |  |  |  |  |
 
 Agenda
