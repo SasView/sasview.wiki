@@ -64,6 +64,28 @@ Participants (current list)
 
 Agenda
 ------
+
+<table>
+<colgroup>
+<col width="100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><h3 id="Tuesday March 17th">Tuesday March 17  -- Tentative Location: Spalding 113</h3></td>
+</tr>
+<tr class="even">
+<td><ul>
+<li>09:00 Arrival at Spalding</li>
+<li>09:15 Introduction/Overview of SasView Project</li>
+<li>10:10 More to come </li>
+<li>12:15 Lunch</li>
+<li>13:30 More to come </li>
+<li>15:30 exercises</li>
+<li>19:30 Dinner in Pasadena</li>
+</ul></td>
+</tr>
+</table>
+CODE CAMP AGENDA/PLAN
 Coming soon
 
 Meals
