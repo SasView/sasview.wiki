@@ -56,12 +56,12 @@ Participants (current list)
 | Ryan Murphy         | NIST        | Mar 16th | Mar 25th  | Howard Johnson | All booked |
 | Karolina Mothander  | Lund Uni    | March 15th | March 25th  | Howard Johnson |All booked  |
 | Nairiti Sinha       | U. Delaware | March 17th* | March 21+    | Howard Johnson |*arrive in time for orientation session <br> +Take red eye Sat. night to give talk Sunday at ACS|
-| Patrick Corona      | UCSB        | TBA | TBA | TBA | Probably but needs final confirmation |
+| Patrick Corona      | UCSB        | March 17th | March 21st | TBA | Booking soon |
 | Sage Scheiwiller    | UW          | TBA | TBA |  | Arrangements not yet finalized |
 | Graham Roberts      | UConn       | TBA | TBA |  | not yet finalized |
 | Tyler Martin        | NIST        | TBA | TBA |  |  | Not finalized but expect to do so soon
+| Kevin Silmore       | MIT         | March 17th | March 21st | TBA | Booking soon |
 |     |   |  |  |  |  |
-
 Agenda
 ------
 
