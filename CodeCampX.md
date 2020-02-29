@@ -62,6 +62,7 @@ Participants (current list)
 | Tyler Martin        | NIST        | TBA | TBA |  |  | Not finalized but expect to do so soon
 | Kevin Silmore       | MIT         | March 17th | March 21st | TBA | Booking soon |
 |     |   |  |  |  |  |
+
 Agenda
 ------
 
