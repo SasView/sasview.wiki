@@ -51,7 +51,7 @@ Participants (current list)
 | Richard Heenan      | ISIS        | sorry not attending in person | will work remotely|  | bookings cancelled |
 | Piotr Rozyczko      | ESS         | Mar 17th   | Mar 24th  | Howard Johnson |  |
 | Mathieu Doucet      | ORNL        | Mar 17th  | Mar 22nd | Howard Johnson | All booked |
-| Miguel Gonzalez     | ILL         | Mar 18th  | Mar 25th | Howard Johnson (intended) | Nothing booked yet |
+| Miguel Gonzalez     | ILL         | Mar 18th  | Mar 25th | Howard Johnson | All booked |
 | Andrew Jackson      | ESS         | Mar 19th | Mar 25th+ | Howard Johnson | Booked |
 | Ryan Murphy         | NIST        | Mar 16th | Mar 25th  | Howard Johnson | All booked |
 | Karolina Mothander  | Lund Uni    | March 15th | March 25th  | Howard Johnson |All booked  |
