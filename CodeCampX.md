@@ -1,5 +1,8 @@
 Code Camp X Planning
 =====================
+## BREAKING NEWS
+The growing concerns over Covid-19 to potential travelers around the globe and the growing number of institutions recommending a halt to all non-essential travel is causing us to review the wisdom and viability of holding the code camp a this time. Please watch this space for the latest information regarding the code camp.
+
 
 Dates
 -----
