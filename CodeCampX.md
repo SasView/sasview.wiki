@@ -1,7 +1,7 @@
-Code Camp X Planning CANCELLED!
+Code Camp X Planning - POSTPONED!
 =====================
-## BREAKING NEWS - CANCELLED
-Due to the growing concerns over Covid-19 to potential travelers around the globe we have decided it is best to make the decision now to cancel the code camp. Besides the potential health risks, there are also the practical considerations that a number of participants have already had to cancel due to travel restrictions being imposed by their institutions and the fact that things are likely to get more restrictive in the next two weeks rather than less.
+## BREAKING NEWS - POSTPONED
+Due to the growing concerns over Covid-19 to potential travellers around the globe we have decided it is best to make the decision now to postpone the code camp. Besides the potential health risks, there are also the practical considerations that a number of participants have already had to cancel due to travel restrictions being imposed by their institutions and the fact that things are likely to get more restrictive in the next two weeks rather than less.
 
 Needless to say we are very disappointed and sorry for the inconvenience.  But we feel it is the wisest decision at this point. Thanks for your patience and understanding
 
