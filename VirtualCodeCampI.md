@@ -18,3 +18,7 @@ Minutes from daily meetings
 
 ## Demo session 
 Will be held on Tuesday 24th of March
+
+## Notes
+
+* [[Additional notes about scope | Notes_Scope]] 
