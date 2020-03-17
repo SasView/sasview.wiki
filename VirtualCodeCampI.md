@@ -12,6 +12,6 @@
 
 ## Minutes
 Minutes from daily meetings
-[Daily meeting March 18th | Meeting_20200318]
+[[Daily meeting March 18th | Meeting_20200318]]
 ## Demo session 
 Will be held on Tuesday 24th of March
