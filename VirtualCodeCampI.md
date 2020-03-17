@@ -11,3 +11,7 @@
 * We very much encourage folks who don’t have a strong preference/need to advance a specific project to work on 5.0.2 issues to be released at the end of code camp so that we can get to the 5.1 as soon as possible
 
 ## Minutes
+Minutes from daily meetings
+
+## Demo session 
+Will be held on Tuesday 24th of March
