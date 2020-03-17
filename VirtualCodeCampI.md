@@ -24,6 +24,7 @@ Will be held on Tuesday 24th of March
 | Name          | Dates available    | Times online (and timezone) |
 | ------------- |--------------------|-----------------------------|
 | Tim Snow      | 19th-24th of March | 9AM to 5PM GMT              |
+| Jeff Krzywon  | 18th Mar           | 8:30AM-noon EDT (other times uncertain)|
 |               |                    |                             |
 
 ## Notes
