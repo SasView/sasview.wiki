@@ -9,6 +9,7 @@
 * We will have a demo session on Tuesday 24th when significant changes will we demonstrated.
 * If you have specific projects you would like to tackle (I think Richard and Miguel are looking to tackle constraints) to share them as soon as you see think of them.
 * We very much encourage folks who don’t have a strong preference/need to advance a specific project to work on 5.0.2 issues to be released at the end of code camp so that we can get to the 5.1 as soon as possible
+* sasview master, ESS_GUI branches as well as sasmodels masters are protected, please submit your changes through pull requests 
 
 ## Minutes
 Minutes from daily meetings
