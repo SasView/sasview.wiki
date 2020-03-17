@@ -42,4 +42,4 @@ Code Camps
 
 Virtual Code Camps
 ==========
-* [[Virtual Code Camp-I| VirtualCodeCampX]] 18-24 March 2020.
+* [[Virtual Code Camp-I| VirtualCodeCampI]] 18-24 March 2020.
