@@ -19,6 +19,13 @@ Minutes from daily meetings
 ## Demo session 
 Will be held on Tuesday 24th of March
 
+## Coder Availability
+
+| Name          | Days Available     | Times online (and timezone) |
+| ------------- |--------------------|-----------------------------|
+| Tim Snow      | 19th-24th of March | 9AM to 5PM GMT              |
+|               |                    |                             |
+
 ## Notes
 
 * [[Additional notes about scope | Notes_Scope]] 
