@@ -1,0 +1,1 @@
+Minutes from daily meeting on 18.03.2020
