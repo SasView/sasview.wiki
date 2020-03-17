@@ -1,0 +1,13 @@
+## Virtual code camp rules: 
+* We will use Kanban board https://github.com/orgs/SasView/projects/1
+* Everyone is welcome to suggest tasks/issues to be addressed during the code camp (One can use “Add cards” to add new issues to the board. There are a few examples already on the board)
+* SasView/Code camp managers will group tasks and add labels if necessary (for easier filtering).
+* The communication will be done through SasView slack channel and zoom (SasView account will be available all the time)
+* It would be useful if people say on slack that they start and what they plan to work on.
+* Daily meeting will be held on zoom at 8:30CA time, 11:30 EST, 3:30PM UK and 4:30 Europe (it may be adjusted as appropriate) and minutes will be taken and uploaded to Code Camp wiki
+* We will aim at closing as many pull requests as possible and therefore considerable fraction of the day should be spent on code reviews. Code camp manager may assign some reviewers
+* We will have a demo session on Tuesday 24th when significant changes will we demonstrated.
+* If you have specific projects you would like to tackle (I think Richard and Miguel are looking to tackle constraints) to share them as soon as you see think of them.
+* We very much encourage folks who don’t have a strong preference/need to advance a specific project to work on 5.0.2 issues to be released at the end of code camp so that we can get to the 5.1 as soon as possible
+
+## Minutes
