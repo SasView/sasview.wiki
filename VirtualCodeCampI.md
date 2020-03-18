@@ -31,4 +31,4 @@ Will be held on Tuesday 24th of March
 
 ## Notes
 
-* [[Additional notes about scope | Notes_Scope]] 
+* [[Additional notes about potential tasks | Notes_Scope]] 
