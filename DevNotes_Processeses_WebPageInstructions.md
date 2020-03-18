@@ -1,11 +1,11 @@
 How to update the webpages
 ==========================
 
-Check out web pages from from GitHub at [​https://github.com/SasView/sasview.github.io](https://github.com/SasView/sasview.github.io) . This can be done with
+Check out web pages from from GitHub* at [​https://github.com/SasView/sasview.github.io](https://github.com/SasView/sasview.github.io) . This can be done with
 
 -   Eclipse (or some other IDE)
 -   GUI git (like tortoiseGit for example) - this will require having valid credentials. In principle this is not required for check out but will make checking in much simpler.
--   Command line git. For this type:
+-   Command line git**. For this type:
 
         $ git clone https://github.com/SasView/sasview.github.io.git
 
@@ -23,4 +23,6 @@ Finally, the commit will need to be pushed up to GitHub from the local repo. Aga
 
 Once the GitHub repo is updated, the website changes will automatically be live.
 
-NOTE: the above command line makes a few assumptions about your setup. If they do not work you should look into git documentation.
+*If you want to edit the publications page, please read the [publications web page instructions](https://github.com/SasView/sasview/wiki/DevNotes_Processes_PublicationsWebPageInstructions).
+
+**The above command line makes a few assumptions about your setup. If they do not work you should look into git documentation.
