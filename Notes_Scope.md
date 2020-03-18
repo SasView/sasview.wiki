@@ -16,8 +16,8 @@ Issues yet to be addressed include  -
 -	Checking that we get the results that we expect when adding polydispersity.
 -	For technical reasons all the parameters that control particle volume have to be “volume” parameters, which allows them to be set as polydisperse even when that is not physically sensible (e.g for the “local fraction of solvent in shell” see notes in core_shell_ellipsoid_tied.c). 
 -	Ensuring that users really can tell what model was being used on saving results of a fit.
--	Document reparameterize if we decide it is going to be generally useful.
--	BUG with reparameterize – at least in Windows v5 sasview, the gui is not reporting the original parameters, only the new ones (as detailed by Miguel last July).
+-	Document reparameterize- this has been done!.
+-	BUG with reparameterize – at least in Windows v5 sasview, the gui is not reporting the original parameters, only the new ones (as detailed by Miguel last July). - will add a specific ticket for this.
 
 However it does occur to me that even a simple reparameterize is still going to be rather scary for the average user, and still generates a completely new model in the list. 
 
