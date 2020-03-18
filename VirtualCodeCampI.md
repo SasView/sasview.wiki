@@ -28,6 +28,7 @@ Will be held on Tuesday 24th of March
 | Jeff Krzywon  | 18th Mar           | 8:30AM-noon EDT (other times uncertain)     |
 | Wojtek        | 19th-24th of March | 6-12pm and 4-6pm CET (other times uncertain)|
 | Andrew        | 18th-20th March    | approx noon-9pm CET                         |
+| Miguel        | 18th-20th March    | approx 9am-2pm + 3-6pm                      |
 
 ## Notes
 
