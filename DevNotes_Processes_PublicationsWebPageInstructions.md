@@ -12,12 +12,16 @@ An automated process is used to edit publications.md and then push to github. An
 4. **Sit back and wait:** Once an item has been added to Zotero, the automated process will do the rest.
 
 ## Zotero Usage and Notes
+
 * [Download the client](https://www.zotero.org/download/) (available for all platforms) and install it.
+* Optionally, install the [browser connector](https://www.zotero.org/download/connectors).
 * Login to your account through the client by going to Edit > Preferences > Sync.
+* Configure your client (and connector) to disable all automatic file downloads to prevent filling up the database. Under Edit > Preferences, on the general tab of file handling, de-select all automatic file attachment settings.
 * Click the green Sync button on the main screen to download all publications to the client - this might take a few minutes.
 * Start adding publications - The easiest method is to [add an item by an ID](https://www.zotero.org/support/adding_items_to_zotero#add_item_by_identifier).
 
 ## Automatic Updates
+
 Automatic updates are handled via a shell script that is run on the DANSE server. The shell script runs a series of python scripts that check for changes to the Zotero database.
 1. **Script repository:** All python and shell scripts used in the automated process can be found at [https://github.com/SasView/saspubs](https://github.com/SasView/saspubs), administered by [@ajj](https://github.com/ajj) and [@krzywon](https://github.com/krzywon).
 2. **Shell script:** The [shell script](https://github.com/SasView/saspubs/blob/master/push_updates.sh) assumes the location of a github key file is passed as the only argument. If the key file is not valid, the script halts and an error is thrown. If the key file is valid, the latest versions of both the saspubs and sasview.github.io repositories are pulled in, then the [instrument_zotero_feed.py](https://github.com/SasView/saspubs/blob/master/instrument_zotero_feed.py) script is run. Instrument_zotero_feed checks for any changes to the Zotero database, formats and sorts the bibliography, creates a json file of all publications, and finally using the json file, generates the publications.md file. This file is copied to the local sasview.github.io and any changes are pushed to github.
