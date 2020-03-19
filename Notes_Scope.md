@@ -36,7 +36,7 @@ Related ideas -
 
 Perhaps we could have a discussion on all of this close to the start of code camp?
 
-Issues related to sum & multiply models, numerical integration etc are outlined here: https://github.com/SasView/sasview/issues/1470
+Issues related to sum & multiply models, numerical integration etc are outlined here: https://github.com/SasView/sasview/issues/1470 including the desire to pass back derived values to the user https://github.com/SasView/sasmodels/issues/182
 
 Regards to all,
 Richard
