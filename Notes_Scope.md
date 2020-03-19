@@ -21,7 +21,7 @@ Issues yet to be addressed include  -
 -	For technical reasons all the parameters that control particle volume have to be “volume” parameters, which allows them to be set as polydisperse even when that is not physically sensible (e.g for the “local fraction of solvent in shell” see notes in core_shell_ellipsoid_tied.c). 
 -	Ensuring that users really can tell what model was being used on saving results of a fit.
 -	Document reparameterize- this has been done!.
--	BUG with reparameterize – at least in Windows v5 sasview, the gui is not reporting the original parameters, only the new ones (as detailed by Miguel last July). - specific ticket for this https://github.com/SasView/sasmodels/issues/381
+-	FIXED BUG in reparameterize – at least in Windows v5 sasview, the gui is not reporting the original parameters, only the new ones (as detailed by Miguel last July). - specific ticket for this https://github.com/SasView/sasmodels/issues/381 - fixed in this PR https://github.com/SasView/sasmodels/issues/381
 
 However it does occur to me that even a simple reparameterize is still going to be rather scary for the average user, and still generates a completely new model in the list. 
 
@@ -35,6 +35,8 @@ Related ideas -
 -	Please test constraints within one data set (select one line, ctrl/click another, then right click) and between data sets in v5 (in fitting drop down, select constrained or simultaneous fit to open the tab).
 
 Perhaps we could have a discussion on all of this close to the start of code camp?
+
+Issues related to sum & multiply models, numerical integration etc are outlined here: https://github.com/SasView/sasview/issues/1470
 
 Regards to all,
 Richard
