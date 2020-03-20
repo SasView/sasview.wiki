@@ -9,26 +9,29 @@ The [sasview.org](http://sasview.org) web pages are hosted on GitHub at [​http
 ### Content editing basics
 As previously mentioned, all content is contained in a markdown file (*.md). However not all of these even should be touched as they are being auto generated. Files not to touch include publications.md and search.md. In addition README.md and CHANGELOG.md are special files and **not** part of the content. A convenient [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) can be helpful when writing content.
 
+All content Markdown files have the following format:
 
-* **images:**
+```
+---
+layout: XXX
+title: A Descriptive Title
+tags: [tag1, tagn]
+---
+
+Start of your content Here
+```
+* `layout` is required. Currently there are only two types of layout defined: page and post.
+* `title` is required and will be visible on the site as the title of the page to be displayed. An example of a title might be: `Version 4.1.1` OR `FAQ`
+* `tags` is optional bu ONLY used for `post` type layouts. there can as many tags as appropriate separated by commas but should be limited in number to stay useful. It would also best to use existing tags used on like posts so it can be easily found. An example of tags might be: [release, download]
+* **including images:**
 If you want to include images see the [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet), but place the actual image file in the img subdirectory (i.e. `sasview.github.io/img`)
-* **Downloadable file:**
+* **including Downloadable file:**
 If you want to include downloadable contend such as a PDF file again see the [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) to create the link but now place the file to download (being linked to) in the downloads subdirectory (i.e. `sasview.github.io/downloads`) 
 
 ### Adding a news item to the front page
 Items are added to the front page as news posts. These all reside in the _posts folder.  The filename starts with the date it should be posted (and where it shows up on the front page).  File names are thus yyyy-mm-dd-A_Descriptive-name.md
 Editing or creating a post starts with the following
 
-```
----
-layout: post
-title: A Descriptive Title
-tags: [tag1, tagn]
----
-```
-* An example of a title might be: e.g. Version 4.1.1
-* there can as many tags as appropriate separated by commas but should be limited in number to stay useful. It would also best to use existing tags used on like posts so it can be easily found. An example of tags might be: [release, download]
-* Add a blank line after the second set of triple dashes. Then use Markdown syntax to write your post. a cheat sheet on markdown for github can be found here: [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
 ### Adding a new page to the menu
 *To Be Updated*
