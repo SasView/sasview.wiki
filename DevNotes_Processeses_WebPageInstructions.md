@@ -1,16 +1,32 @@
-How to update the webpages
-==========================
+How to update the web pages
+===========================
 
-The first thing to understand about the SasView webpages is that while it is not strictly managed by a Content Management System such as WordPress or Drupal, it **does** operate on the same principal of separating the content editing from the site programming including layout, styling,sections etc.  For those adding content ONLY the markdown files should be touched .. and then not all of those - see below.
+The [SasView web pages](http://sasview.org) while not strictly managed by a Content Management System such as WordPress or Drupal, operate on the same principal of separating the content editing from the site programming. To add or change content, the markdown (.md) files should be modified. Any exceptions to this rule should be noted in this page.
 
 Overview
 ========
 
-Check out web pages from from GitHub* at [​https://github.com/SasView/sasview.github.io](https://github.com/SasView/sasview.github.io) . This can be done with
+The [sasview.org](http://sasview.org) web pages are hosted on GitHub at [​https://github.com/SasView/sasview.github.io](https://github.com/SasView/sasview.github.io). To edit the pages, you must be a member of the [web team](https://github.com/orgs/SasView/teams/web). Once you are given editing privileges, check out the repository like you would any other [git repository](#git-tutorial). As changes are made to GitHub, the website changes will automatically go live.
 
+### Editing a basic page
+*To Be Updated*
+
+### Adding a news item to the front page
+*To Be Updated*
+
+### Adding a new page to the menu
+*To Be Updated*
+
+### Editing the list of publications
+If you want to edit the publications page, please read the [publications web page instructions](https://github.com/SasView/sasview/wiki/DevNotes_Processes_PublicationsWebPageInstructions).
+
+Git Tutorial
+============
+
+Git tools that are available include:
 -   Eclipse (or some other IDE)
 -   GUI git (like tortoiseGit for example) - this will require having valid credentials. In principle this is not required for check out but will make checking in much simpler.
--   Command line git**. For this type:
+-   Command line git*. For this type:
 
         $ git clone https://github.com/SasView/sasview.github.io.git
 
@@ -26,8 +42,4 @@ Finally, the commit will need to be pushed up to GitHub from the local repo. Aga
 
     $ git push origin master
 
-Once the GitHub repo is updated, the website changes will automatically be live.
-
-*If you want to edit the publications page, please read the [publications web page instructions](https://github.com/SasView/sasview/wiki/DevNotes_Processes_PublicationsWebPageInstructions).
-
-**The above command line makes a few assumptions about your setup. If they do not work you should look into git documentation.
+*The command line examples shown here make a few assumptions about your setup. If they do not work you should look into your git documentation.
