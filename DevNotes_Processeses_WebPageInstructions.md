@@ -7,7 +7,7 @@ The [SasView web pages](http://sasview.org) while not strictly managed by a Cont
 The [sasview.org](http://sasview.org) web pages are hosted on GitHub at [​https://github.com/SasView/sasview.github.io](https://github.com/SasView/sasview.github.io). To edit the pages, you must be a member of the [web team](https://github.com/orgs/SasView/teams/web). Once you are given editing privileges, check out the repository like you would any other [git repository](#git-tutorial). As changes are made to GitHub, the website changes will automatically go live. **NOTE:** This page ONLY discusses editing the content.  Making more substantial changes should only be made by someone who understands how jekyll works.
 
 ### Content editing basics
-As previously mentioned, all content is contained in a markdown file (*.md). However not all of these even should be touched as they are being auto generated. Files not to touch include publications.md and search.md. In addition README.md and CHANGELOG.md are special files and **not** part of the content. A convenient [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) can be helpful when writing content.
+As previously mentioned, all content is contained in a markdown file (*.md). However not all of these even should be touched as they are being auto generated. Files not to touch include `publications.md` and `search.md`. In addition `README.md` and `CHANGELOG.md` are special files and **not** part of the content. A convenient [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) can be helpful when writing content.
 
 All content Markdown files have the following format:
 
@@ -26,11 +26,11 @@ Start of your content Here
 * **including images:**
 If you want to include images see the [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet), but place the actual image file in the img subdirectory (i.e. `sasview.github.io/img`)
 * **including Downloadable file:**
-If you want to include downloadable contend such as a PDF file again see the [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) to create the link but now place the file to download (being linked to) in the downloads subdirectory (i.e. `sasview.github.io/downloads`) 
+If you want to include downloadable contend such as a PDF file again see the [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) to create the link but now place the file to download (being linked to) in the downloads subdirectory (i.e. `sasview.github.io/downloads`)
+* To change the content of any news item (posts) or web page, go to the relevant *.md file and edit as appropriate.
 
 ### Adding a news item to the front page
-Items are added to the front page as news posts. These all reside in the _posts folder.  The filename starts with the date it should be posted (and where it shows up on the front page).  File names are thus yyyy-mm-dd-A_Descriptive-name.md
-Editing or creating a post starts with the following
+Items on the front page are treated as news posts and thus of layout type `post`. These all reside in the `_posts` folder (i.e. `sasview.github.io/_posts`).  The filename starts with the date it should be posted (and defines where it shows up on the front page).  File names are thus yyyy-mm-dd-A_Descriptive-name.md. A quick way of making sure you have the right formating would be to git copy a previous post and edit the name (giving it the right date) and changing the title, tags and content to suit. once committed and pushed back to origin (github) the **magic** in the other files will automatically pick up the new post and display it (but only if the current date is later than the date of the file name).
 
 
 ### Adding a new page to the menu
