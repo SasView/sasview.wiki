@@ -22,7 +22,7 @@ tags: [tag1, tagn]
 ```
 * An example of a title might be: e.g. Version 4.1.1
 * there can as many tags as appropriate separated by commas but should be limited in number to stay useful. It would also best to use existing tags used on like posts so it can be easily found. An example of tags might be: [release, download]
-* Add a blank line after the second set of triple dashes. Then use Markdown syntax to write your post. 
+* Add a blank line after the second set of triple dashes. Then use Markdown syntax to write your post. a cheat sheet on markdown for github can be found here: [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
 ### Adding a new page to the menu
 *To Be Updated*
