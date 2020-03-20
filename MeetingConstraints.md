@@ -20,7 +20,27 @@ Conclusion: Need to check and if needed implement an updating mechanism for the 
 
 3. Other work / needs (Richard, ISIS, etc.)
 
-3.1 Reparameterize works and it has been used by Richard to e.g. rewrite core_shell_ellipsoid to vary radius and thickness inside a single polydispersity loop (i.e. point 2.5). The bug that made that non-translated params did not appear in the UI has been solved now. To do - see also Richard's mail or [link text](https://github.com/SasView/sasview/wiki/Notes_Scope): Further testing / Simple enough for average user? / This creates multiple models. Should we have a single model with sub-levels to choose the preferred form?
+3.1 Reparameterize works and it has been used by Richard to e.g. rewrite core_shell_ellipsoid to vary radius and thickness inside a single polydispersity loop (i.e. point 2.5). The bug that made that non-translated params did not appear in the UI has been solved now. To do - see also Richard's mail or [Notes](https://github.com/SasView/sasview/wiki/Notes_Scope): Further testing / Simple enough for average user? / This creates multiple models. Should we have a single model with sub-levels to choose the preferred form? (See https://github.com/SasView/sasmodels/issues/215)
 
 3.2 S(Q), beta approximation and constraints.
+
+4. Related issues:
+
+https://github.com/SasView/sasview/issues/1376 --> Pull request (DONT MERGE) https://github.com/SasView/sasview/pull/1373
+
+https://github.com/SasView/sasmodels/pull/211 (reparameterize, done)
+
+https://github.com/SasView/sasmodels/pull/211 (pegylated vesicle model, new model, S(Q)?)
+
+https://github.com/SasView/sasmodels/issues/215 (point 3.1)
+
+https://github.com/SasView/sasview/issues/1470 (point 3.2)
+
+https://github.com/SasView/sasmodels/issues/182 (pass non-fitted params back from models)
+
+https://github.com/SasView/sasview/issues/978 (doable with reparameterize, close?)
+
+https://github.com/SasView/sasview/issues/621 (relational operator vs assignment operator, document clearly and close?)
+
+
 
