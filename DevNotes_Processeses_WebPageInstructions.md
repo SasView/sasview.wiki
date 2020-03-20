@@ -15,14 +15,16 @@ All content Markdown files have the following format:
 ---
 layout: XXX
 title: A Descriptive Title
-tags: [tag1, tagn]
+tags: [tag1, tag2, ...tagN]
+highlight: YYYY-MM-DD
 ---
 
 Start of your content Here
 ```
 * `layout` is required. Currently there are only two types of layout defined: page and post.
 * `title` is required and will be visible on the site as the title of the page to be displayed. An example of a title might be: `Version 4.1.1` OR `FAQ`
-* `tags` is optional bu ONLY used for `post` type layouts. there can as many tags as appropriate separated by commas but should be limited in number to stay useful. It would also best to use existing tags used on like posts so it can be easily found. An example of tags might be: [`release`, `download`]
+* `tags` is optional but ONLY used for `post` type layouts. there can as many tags as appropriate separated by commas but should be limited in number to stay useful. It would also best to use existing tags used on like posts so it can be easily found. An example of tags might be: [`release`, `download`]
+* `highlight` is an optional flag for posts used to pin the post to the top of the page until the date given
 * **including images:**
 If you want to include images see the [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet), but place the actual image file in the img subdirectory (i.e. `sasview.github.io/img`)
 * **including Downloadable file:**
@@ -31,7 +33,6 @@ If you want to include downloadable contend such as a PDF file again see the [Ma
 
 ### Adding a news item to the front page
 Items on the front page are treated as news posts and thus of layout type `post`. These all reside in the `_posts` folder (i.e. `sasview.github.io/_posts`).  The filename starts with the date it should be posted (and defines where it shows up on the front page).  File names are thus yyyy-mm-dd-A_Descriptive-name.md. A quick way of making sure you have the right formating would be to git copy a previous post and edit the name (giving it the right date) and changing the title, tags and content to suit. once committed and pushed back to origin (github) the **magic** in the other files will automatically pick up the new post and display it (but only if the current date is later than the date of the file name).
-
 
 ### Adding a new page to the menu
 Adding new webpages to the site consists of two parts: 
