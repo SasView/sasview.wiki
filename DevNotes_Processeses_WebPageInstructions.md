@@ -1,7 +1,7 @@
 How to update the web pages
 ===========================
 
-The [SasView web pages](http://sasview.org) while not strictly managed by a Content Management System such as WordPress or Drupal, operate on the same principal of separating the content editing from the site programming. To add or change content, the markdown (.md) files should be modified. Any exceptions to this rule should be noted in this page.
+The [SasView web pages](http://sasview.org) while not strictly managed by a Content Management System such as WordPress or Drupal, operate on the same principal of separating the content editing from the site programming. Content is stored in a series of markdown files (.md), which are then used to automatically generate the html used on the site.
 
 Overview
 ========
