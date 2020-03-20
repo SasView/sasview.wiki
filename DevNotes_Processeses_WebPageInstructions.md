@@ -34,7 +34,9 @@ Items on the front page are treated as news posts and thus of layout type `post`
 
 
 ### Adding a new page to the menu
-*To Be Updated*
+Adding new webpages to the site consists of two parts: 
+* Add a new *.md file to the root directory (i.e. `sasview.github.io`). Again, one can either create a new one from scratch or git copy an existing file and edit it.  The layout should be `page`.
+* Edit the `_config.yml` file to add this new page to the menu bar.  To do this, go down to the the `#List of links in the navigation bar` section and add it in the appropriate place in the existing menu section using `display name: "filename"` where filename does not include the `.md`
 
 ### Editing the list of publications
 If you want to edit the publications page, please read the [publications web page instructions](https://github.com/SasView/sasview/wiki/DevNotes_Processes_PublicationsWebPageInstructions).
