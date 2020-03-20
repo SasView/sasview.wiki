@@ -22,7 +22,7 @@ Start of your content Here
 ```
 * `layout` is required. Currently there are only two types of layout defined: page and post.
 * `title` is required and will be visible on the site as the title of the page to be displayed. An example of a title might be: `Version 4.1.1` OR `FAQ`
-* `tags` is optional bu ONLY used for `post` type layouts. there can as many tags as appropriate separated by commas but should be limited in number to stay useful. It would also best to use existing tags used on like posts so it can be easily found. An example of tags might be: [release, download]
+* `tags` is optional bu ONLY used for `post` type layouts. there can as many tags as appropriate separated by commas but should be limited in number to stay useful. It would also best to use existing tags used on like posts so it can be easily found. An example of tags might be: [`release`, `download`]
 * **including images:**
 If you want to include images see the [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet), but place the actual image file in the img subdirectory (i.e. `sasview.github.io/img`)
 * **including Downloadable file:**
