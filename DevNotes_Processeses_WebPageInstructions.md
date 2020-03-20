@@ -3,16 +3,26 @@ How to update the web pages
 
 The [SasView web pages](http://sasview.org) while not strictly managed by a Content Management System such as WordPress or Drupal, operate on the same principal of separating the content editing from the site programming. Content is stored in a series of markdown files (.md), which are then used to automatically generate the html used on the site.
 
-Overview
-========
-
-The [sasview.org](http://sasview.org) web pages are hosted on GitHub at [​https://github.com/SasView/sasview.github.io](https://github.com/SasView/sasview.github.io). To edit the pages, you must be a member of the [web team](https://github.com/orgs/SasView/teams/web). Once you are given editing privileges, check out the repository like you would any other [git repository](#git-tutorial). As changes are made to GitHub, the website changes will automatically go live.
+## Overview
+The [sasview.org](http://sasview.org) web pages are hosted on GitHub at [​https://github.com/SasView/sasview.github.io](https://github.com/SasView/sasview.github.io). To edit the pages, you must be a member of the [web team](https://github.com/orgs/SasView/teams/web). Once you are given editing privileges, check out the repository like you would any other [git repository](#git-tutorial). As changes are made to GitHub, the website changes will automatically go live. **NOTE:** This page ONLY discusses editing the content.  Making more substantial changes should only be made by someone who understands how jekyll works.
 
 ### Editing a basic page
 *To Be Updated*
 
 ### Adding a news item to the front page
-*To Be Updated*
+Items are added to the front page as news posts. These all reside in the _posts folder.  The filename starts with the date it should be posted (and where it shows up on the front page).  File names are thus yyyy-mm-dd-A_Descriptive-name.md
+Editing or creating a post starts with the following
+
+```
+---
+layout: post
+title: A Descriptive Title
+tags: [tag1, tagn]
+---
+```
+* An example of a title might be: e.g. Version 4.1.1
+* there can as many tags as appropriate separated by commas but should be limited in number to stay useful. It would also best to use existing tags used on like posts so it can be easily found. An example of tags might be: [release, download]
+* Add a blank line after the second set of triple dashes. Then use Markdown syntax to write your post. 
 
 ### Adding a new page to the menu
 *To Be Updated*
