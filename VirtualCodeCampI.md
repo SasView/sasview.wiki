@@ -33,3 +33,4 @@ Will be held on Tuesday 24th of March
 ## Notes
 
 * [[Additional notes about potential tasks | Notes_Scope]] 
+* [[Discussiong about constraints | MeetingConstraints]]
