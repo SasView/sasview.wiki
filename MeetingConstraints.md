@@ -1,4 +1,4 @@
-Goal: Define priorities, current status and prepare working plan for ILL internship.
+**Goal:** Define priorities, current status and prepare working plan for ILL internship.
 
 Agenda:
 
