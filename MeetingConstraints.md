@@ -17,3 +17,10 @@ Conclusion: Need to check and if needed implement an updating mechanism for the 
 2.4 Would like to have relative constraints, e.g: M2.thickness < M1.thickness * 0.9. Is this possible (with a reasonable effort)? Otherwise this can be done using the reparameterization and adding extra factors (as in lmfit). E.g: M2.thickness = M1.thickness * factor, and 0 < factor < 0.9.
 
 2.5 Would like to have several parameters ‘encompassed’ into a single global parameter to which polydispersity is applied. E.g. I have thickness1, thickness2, thickness3, but I don’t want to have 3 independent polydispersity loops. Instead I would define a total polydispersed thickness and the 3 thickness will change accordingly. Again, possibly the easiest way is to use the reparameterization.
+
+3. Other work / needs (Richard, ISIS, etc.)
+
+3.1 Reparameterize works and it has been used by Richard to e.g. rewrite core_shell_ellipsoid to vary radius and thickness inside a single polydispersity loop (i.e. point 2.5). The bug that made that non-translated params did not appear in the UI has been solved now. To do - see also Richard's mail or [link text](https://github.com/SasView/sasview/wiki/Notes_Scope): Further testing / Simple enough for average user? / This creates multiple models. Should we have a single model with sub-levels to choose the preferred form?
+
+3.2 S(Q), beta approximation and constraints.
+
