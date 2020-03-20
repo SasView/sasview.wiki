@@ -1,6 +1,11 @@
 How to update the webpages
 ==========================
 
+The first thing to understand about the SasView webpages is that while it is not strictly managed by a Content Management System such as WordPress or Drupal, it **does** operate on the same principal of separating the content editing from the site programming including layout, styling,sections etc.  For those adding content ONLY the markdown files should be touched .. and then not all of those - see below.
+
+Overview
+========
+
 Check out web pages from from GitHub* at [​https://github.com/SasView/sasview.github.io](https://github.com/SasView/sasview.github.io) . This can be done with
 
 -   Eclipse (or some other IDE)
