@@ -1,0 +1,2 @@
+The first Virtual SasView Code Camp was help between March 18th and 24th, 2020. Developers from 6 neturon and X-ray facilities gathered together to work on numerous tasks presented on the [https://github.com/orgs/SasView/projects/1](KanBan board). The coordination of work was primarily done through the slack channel and during daily video meeting. About half of the "TO DO" tasks were completed, though we allowed for extending the scope during the code camp. The list of completed tasks is presented bellow:
+ 
