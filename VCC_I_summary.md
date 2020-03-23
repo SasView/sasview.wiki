@@ -16,6 +16,7 @@ The first Virtual SasView Code Camp was help between March 18th and 24th, 2020. 
 * [ SasView 5 (Ubuntu) - Need to change colors in Data operation combobox](https://github.com/SasView/sasview/issues/1484)
 * [Create web page / section with list of publications using SasView. (Trac #483)](https://github.com/SasView/sasview/issues/617)
 * [Doc gen speedup, improved random model generation and minor fixes](https://github.com/SasView/sasmodels/issues/382)
+* [Need to update "How to edit webpages" wiki](https://github.com/SasView/sasview/issues/1488)
 
 
  
