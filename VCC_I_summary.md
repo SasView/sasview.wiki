@@ -13,9 +13,9 @@ The first Virtual SasView Code Camp was help between March 18th and 24th, 2020. 
 * [Auto update needs to migrate from a personal account to sasview](https://github.com/SasView/saspubs/issues/1) 
 * [When loading plugin model with a spurious unicode character plugin editor crashes](https://github.com/SasView/sasview/issues/1431) 
 * [Could we improve stepping through graph windows in 5.x](https://github.com/SasView/sasview/issues/1419) 
-* [ SasView 5 (Ubuntu) - Need to change colors in Data operation combobox]((https://github.com/SasView/sasview/issues/1484)
+* [ SasView 5 (Ubuntu) - Need to change colors in Data operation combobox](https://github.com/SasView/sasview/issues/1484)
 * [Create web page / section with list of publications using SasView. (Trac #483)](https://github.com/SasView/sasview/issues/617)
-* [Doc gen speedup, improved random model generation and minor fixes]((https://github.com/SasView/sasmodels/issues/382)
+* [Doc gen speedup, improved random model generation and minor fixes](https://github.com/SasView/sasmodels/issues/382)
 
 
  
