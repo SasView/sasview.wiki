@@ -17,6 +17,7 @@ Minutes from daily meetings
 * [[Daily meeting, March 19th | Meeting_20200319]]
 * [[Daily meeting, March 20th | Meeting_20200320]]
 * [[Daily meeting, March 21th | Meeting_20200321]]
+* [[Daily meeting, March 23rd | Meeting_20200323]]
 
 ## Demo session 
 Will be held on Tuesday 24th of March
