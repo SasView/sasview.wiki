@@ -12,13 +12,13 @@ The first Virtual SasView Code Camp was held between March 18th and 24th, 2020. 
 * [Ticket #1463 - linspace errors](https://github.com/SasView/sasview/pull/1479) 
 * [When loading plugin model with a spurious unicode character plugin editor crashes](https://github.com/SasView/sasview/issues/1431) 
 * [Could we improve stepping through graph windows in 5.x](https://github.com/SasView/sasview/issues/1419) (DEMO)
+* [SasView 5.0 lacks file conversion option in tool menu](https://github.com/SasView/sasview/issues/1355) (DEMO, In Review) 
 
 ## Core 
 * [resolution setting not persistent in theory mode of 5.0.1](https://github.com/SasView/sasview/issues/1460) 
 * [dy = 1 for every point of Freeze theory curves (and saved as data file) in 5.0.1](https://github.com/SasVie/sasview/issues/1459) 
 * [Reparameterize existing model. Refs SasView/sasview#501](https://github.com/SasView/sasview/issues/211) (DEMO)
 * [reparameterize has a bug ( at least in v5)](https://github.com/SasView/sasview/issues/381) (DEMO)
-* [SasView 5.0 lacks file conversion option in tool menu](https://github.com/SasView/sasview/issues/1355) (DEMO, In Review) 
 
 ## Infrastructure and Admin
 * [Remove NCNR references from repo](https://github.com/SasView/saspubs/issues/3) 
