@@ -11,7 +11,7 @@ The first Virtual SasView Code Camp was held between March 18th and 24th, 2020. 
 * [Fix for Fit Panel based Plot command for single-data/multiple fit tab](https://github.com/SasView/sasview/issues/1481) 
 * [Ticket #1463 - linspace errors](https://github.com/SasView/sasview/pull/1479) 
 * [When loading plugin model with a spurious unicode character plugin editor crashes](https://github.com/SasView/sasview/issues/1431) 
-* [Could we improve stepping through graph windows in 5.x](https://github.com/SasView/sasview/issues/1419) 
+* [Could we improve stepping through graph windows in 5.x](https://github.com/SasView/sasview/issues/1419) (DEMO)
 
 ## Core 
 * [resolution setting not persistent in theory mode of 5.0.1](https://github.com/SasView/sasview/issues/1460) 
