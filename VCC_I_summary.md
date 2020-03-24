@@ -18,6 +18,7 @@ The first Virtual SasView Code Camp was held between March 18th and 24th, 2020. 
 * [dy = 1 for every point of Freeze theory curves (and saved as data file) in 5.0.1](https://github.com/SasVie/sasview/issues/1459) 
 * [Reparameterize existing model. Refs SasView/sasview#501](https://github.com/SasView/sasview/issues/211) (DEMO)
 * [reparameterize has a bug ( at least in v5)](https://github.com/SasView/sasview/issues/381) (DEMO)
+* [SasView 5.0 lacks file conversion option in tool menu](https://github.com/SasView/sasview/issues/1355) (DEMO, In Review) 
 
 ## Infrastructure and Admin
 * [Remove NCNR references from repo](https://github.com/SasView/saspubs/issues/3) 
