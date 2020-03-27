@@ -118,7 +118,7 @@ They should be tested in some appropriate cases and if proven useful they could 
 
 **6.3** Design a procedure to give more easily the constraints (constraint editor, read an Ascii file, excel?) (contact: Lionel)
 
-**6.4** Include information about constraint in fit report.
+**6.4** Add information about constraints in fit report.
 
 **6.5** Decide how to handle inequality constraints (interface + link with bumps) (contact: Paul K)
 
