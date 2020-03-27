@@ -114,15 +114,17 @@ They should be tested in some appropriate cases and if proven useful they could 
 
 **6.1** Familiarise with code and Qt interface (contact: Piotr). Create class diagrams? (https://github.com/SasView/sasview/issues/1471)
 
-**6.2** Solve GUI issues (2.1, 2.2, https://github.com/SasView/sasview/issues/1490) (contact: Piotr).
+**6.2** Solve GUI issues (2.1, 2.2, https://github.com/SasView/sasview/issues/1490) (contact: Piotr)
 
 **6.3** Design a procedure to give more easily the constraints (constraint editor, read an Ascii file, excel?) (contact: Lionel)
 
-**6.4** Decide how to handle inequality constraints (interface + link with bumps) (contact: Paul K)
+**6.4** Include information about constraint in fit report.
 
-**6.5** General methods to change data weighting?
+**6.5** Decide how to handle inequality constraints (interface + link with bumps) (contact: Paul K)
 
-**6.6** Issues listed above
+**6.6** General methods to change data weighting?
+
+**6.7** Work on issues listed above.
 
 
 
