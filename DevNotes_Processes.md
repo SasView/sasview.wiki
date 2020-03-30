@@ -8,3 +8,4 @@ Current Processes and Procedures for the SasView Project
 -   [Instruction for updating the webpages](DevNotes_Processeses_WebPageInstructions)
 -   [UTK Server Admin notes and history](DevNotes_Processeses_UTKServerAdminNotes)
 -   download statistics (via external web site) [​http://www.somsubhra.com/github-release-stats/?username=sasview&repository=sasview](http://www.somsubhra.com/github-release-stats/?username=sasview&repository=sasview)
+-   [Mac OSX notarization](DevNotes_Processeses_Notarization) 
