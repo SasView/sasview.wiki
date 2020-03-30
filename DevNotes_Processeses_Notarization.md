@@ -18,3 +18,5 @@ Once all above are done through jenkins you should receive email with the subjec
 
 Then one needs to login to machine and do the final stapling (requires credentials from esss.dk)
 > xcrun stapler staple "SasView5.dmg"
+
+NOTE: Two packages had to be modified in the yaml file in order to perform notarization, namely clang_osx64 (added) and ligfortran (replaced with one from schrodinger channel).
