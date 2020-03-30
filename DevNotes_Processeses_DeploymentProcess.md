@@ -46,6 +46,7 @@ Penultimate release steps performed by the release manager
 -   Tag HEAD or the appropriate SasView commit point for the release. This can be done either by:
     -   Use git to tag HEAD or a commit `        $ git tag -a vx.y.z -m "SasView version x.y.z"       ` or
     -   create a pre-release from github following instructions published on GitHub [​https://help.github.com/articles/creating-releases/](https://help.github.com/articles/creating-releases/) . NOTE: creating a `        Draft release       ` will **NOT** create a tag
+    -   For release candidates create tags with "rcX" appendix (e.g. v5.0.2rc1)
         -   **NOTE** 1: It is impotant at this point to label as pre-release so that the link from the webpage continues to send people to the old version as there is no executable yet for them to download from here.
         -   **NOTE** 2: if decision is made to make a release from an old enough commit point that it is not available on the GitHub interface the tag can be generated using the local git interface
 
