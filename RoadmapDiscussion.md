@@ -39,3 +39,5 @@
 * Start work to enable GUI to launch jobs on cluster backends
 * Start including intelligent help (AI?)
 * Web UI continued
+
+# DISCUSSION of April 14, 2020
