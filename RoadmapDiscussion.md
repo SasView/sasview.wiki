@@ -49,3 +49,24 @@
 * Web UI continued
 
 # DISCUSSION of April 14, 2020
+### Items currently being worked on
+* SasView paper
+* beta approximation
+* model reparameterization
+* constrained fitting writ large
+* McSAS integration
+## Items of high importance to one or more active developers
+* separate out sascalc (seems to be getting in the way of what many people want to do)
+* P(R) and Gen Scatt (Chan Zuckerberg grant)
+* More complex structure factor support including more structure factors, times when P and S may not be strictly separable, partial structure factor approaches etc. Important among other for Hierarchichal structures and for PRISM and RISM)- (Yun may get a funded project for this)
+* Engage broader community - develop true user community involvment (started with SAS2018 and aborted CodeCampX -Hige priority for future sustainability and keen interest for Paul Butler)
+## Wish list
+* PRISM integration (Yun and/or Tyler)
+* Improve speed/efficiency of computations (Adaptive integration? Other approaches? multi carg GPU support?)
+* Futher Oriented systems work to truly make routine (will need to engage community more)
+* Magnetic system. (Proposed code camp focused on this topic but will need to truly engage that community)
+* Void size distribution workflows/algorithms (An important unsuported area but what would be needed? would McSAS integration be sufficient? or also need a PRINSAS rewrite? or a simulation approach?)
+* “Comparison” to MD and MC simulations
+* Do we move into dynamics: DLS and NSE? Is it a step to far? May need better way to read generic (not I vs Q) data.
+* Think about how to integrate more general Q resolution into fitting structure.
+
