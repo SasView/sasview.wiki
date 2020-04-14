@@ -5,7 +5,7 @@
 * Sasfit and scatter models integrated (sasfit in marketplace ...scatter?)
 * Sart on use P or S array to do P*S … or I/P?
 * Starton Oriented 1D cuts fitted
-* Advanced “how to fit my data” tutorial
+* Start Advanced “how to fit my data” tutorial
 * Start on General OZ solver
 * PRISM incorporation
 * McSAS integrated
