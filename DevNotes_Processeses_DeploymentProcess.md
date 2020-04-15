@@ -35,6 +35,12 @@ Penultimate release steps performed by the release manager
 -   Create a proposed\_release\_x\_y\_z branch
 -   Update the /sasview/docs/sphinx-docs/source/user/RELEASE.rst with the latest version of the release notes
 -   Obtain the Zenodo DOI
+    - edit build_tools/generate_zenodo_record.py 
+        - add zenodo_api_key
+        - modify 'title', 'description', 'related_identifiers'
+        - check if developers/contributor list is up-to-date
+    - execute script
+    - copy DOI from the script output
 -   Update `      src/sas/sasview/_init_.py     ` with
     -   The Zenodo link
     -   The new version number
