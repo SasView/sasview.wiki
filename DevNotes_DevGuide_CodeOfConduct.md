@@ -1,4 +1,4 @@
-At the biweekly meeting on May 12th we've  decided to postpone work on code of conduct until further notice. What you can find bellow is a proposal that may be revisited in the future. 
+At the biweekly meeting on May 12th 2020 we've  decided to postpone work on code of conduct until further notice. What you can find bellow is a proposal that may be revisited in the future. 
  
 # SasView Community Code of Conduct (Proposal)
 
