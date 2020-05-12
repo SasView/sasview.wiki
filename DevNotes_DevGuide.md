@@ -1,10 +1,10 @@
 Developer Guides and SasView API
 ================================
 -   [Getting Started](DevNotes_DevGuide_GettingStarted)
--   [Code of Conduct](DevNotes_DevGuide_CodeOfConduct)
 -   [SasView Coding Rules](DevNotes_DevGuide_CodingRules)
 -   [Easy Developer Setup Using Anaconda for SasView 4.x](http://trac.sasview.org/wiki/DevNotes/DevGuide/CondaDevSetup4.x)
 -   [Easy Developer Setup Using Anaconda for SasView 5.x](http://trac.sasview.org/wiki/DevNotes/DevGuide/CondaDevSetup5.0)
 -   [How to build the model docs from the command line](DevNotes_DevGuide_BuildDocs)
 -   [How to create an installer for a Pull Request](DevNotes_DevGuide_BuildPullRequest)
 -   [How to write Commit and pull request messages to ref and close issues](DevNotes_DevGuide_CommitMessage)
+-   [Code of Conduct](DevNotes_DevGuide_CodeOfConduct) (Proposal)
