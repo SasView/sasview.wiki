@@ -10,7 +10,7 @@ possible and aims to not only be open and harassment-free, but actively
 inviting and engaging to everyone regardless of age, visible or invisible
 disability, ethnicity, gender identity and expression, level of experience,
 education, socio-economic status, nationality, race, religion, or any other
-distinguishing characteristic that could be viewed as �different.� The SasView
+distinguishing characteristic that could be viewed as 'different'. The SasView
 community believes these differences should be recognized and celebrated not
 harassed or intimidated.
 
@@ -21,7 +21,7 @@ occur and cannot, for whatever reason, be resolved by frank dialogue between
 the parties, or as soon as any party feels unsafe, these should be brought
 to the attention of the management team. In consultation with the community,
 the management team will take whatever action is appropriate to ensure
-everyone�s comfort and safety, but will first endeavor, whenever possible,
+everyone's comfort and safety, but will first endeavor, whenever possible,
 to resolve the issues through dialogue and communication that promotes mutual
 understanding and respect. However, in egregious cases, and/or for cases where
 the offending activity continues unabated, the management team, with the
