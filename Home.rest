@@ -42,6 +42,7 @@ Code Camps
 * [[Code Camp-II| CodeCampII]] was held at ISIS, 30 March - 6 April 2014.
 * Code Camp-I was held at NIST, 3 April - 7 April 2013.
 
-Virtual Code Camps
+Virtual Code Camps and other events
 ==========
 * [[Virtual Code Camp-I| VirtualCodeCampI]] 18-24 March 2020.
+* [[Hackathon-I| HackathonI]] 27-28 May 2020.
