@@ -1,8 +1,8 @@
-## Virtual code camp rules: 
+## Hackathon rules: 
 * The main goal of this code camp is to address issues related to SasView version 5.0.3
 * We will use Kanban board https://github.com/orgs/SasView/projects/2
-* Everyone is welcome to suggest tasks/issues to be addressed during the code camp (One can use “Add cards” to add new issues to the board. There are a few examples already on the board)
-* SasView/Code camp managers will group tasks and add labels if necessary (for easier filtering).
+* Everyone is welcome to suggest tasks/issues to be addressed during the hacakathon (One can use “Add cards” to add new issues to the board. There are a few examples already on the board)
+* SasView managers will group tasks and add labels if necessary (for easier filtering).
 * The communication will be done through SasView slack channel and zoom (SasView account will be available all the time)
 * It would be useful if people say on slack that they start and what they plan to work on.
 * Daily meeting will be held on zoom at 8:30CA time, 11:30 EST, 3:30PM UK and 4:30 Europe (it may be adjusted as appropriate) and minutes will be taken and uploaded to Code Camp wiki
