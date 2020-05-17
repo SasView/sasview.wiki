@@ -37,7 +37,6 @@ Will be held on Tuesday 24th of March
 * [[Additional notes about potential tasks | Notes_Scope]] 
 * [[Discussion about constraints | MeetingConstraints]]
 * [[Roadmap planning notes | RoadmapDiscussion]]
-* [[Code of Conduct alternate suggestions | CodeOfConduct]]
 
 ## Summary
 * [[Virtual Code Camp Summary | VCC_I_summary]]
