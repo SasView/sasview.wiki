@@ -1,4 +1,6 @@
-At the biweekly meeting on May 12th 2020 we've  decided to postpone work on code of conduct until further notice. What you can find bellow is a proposal that may be revisited in the future. The relevant discussion was covered in the following PR: https://github.com/SasView/sasview/pull/1437
+After considerable discussion at the biweekly meetings of April 28th and May 12th 2020, it was decided to postpone further work on developing a SasView specific code of conduct for the time being. It was noted that anyone joining github has accepted to abide by the [Github acceptable use policies](https://help.github.com/en/github/site-policy/github-acceptable-use-policies) and the [Github Community Guidelines](https://help.github.com/en/github/site-policy/github-community-guidelines) which are both extensive and well written and already promote the inclusivity aspired and establish reasonable boundaries of conduct.  It was deemed that it would be a more productive use of the very limited current resources to work on growing and broadening the developer community, with particular regard to diversity of representation.
+
+Below are the state of proposals as of that date. These  may be used, as appropriate, as a starting point for building a more SasView specific statement in the future. The relevant discussion was covered in the following PR: https://github.com/SasView/sasview/pull/1437.
  
 # SasView Community Code of Conduct (Proposal)
 
