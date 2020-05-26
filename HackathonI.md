@@ -1,5 +1,6 @@
 ## Hackathon rules: 
 
+* New developers please check https://github.com/SasView/sasview/wiki/DevNotes_DevGuide_GettingStarted and make sure you have developers environment set up before we start.
 * We will use Kanban board https://github.com/orgs/SasView/projects/2
 * SasView/Hackathon managers will group/prioritize tasks and add labels if necessary (for easier filtering).
 * The communication will be done through SasView slack channel (code camp channel) 
