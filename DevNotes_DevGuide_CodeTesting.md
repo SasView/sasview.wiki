@@ -3,7 +3,7 @@ There are three different ways to perform code testing in SasView depending on w
 
 1. For sasview core, tests are located in sasview/test
 2. For 5.x GUI, tests are located in respective folders e.g for Fitting sasview/src/sas/qtgui/Perspectives/Fitting/UnitTesting/
-3. For sasmodels tests are part of model definition
+3. For sasmodels tests are part of model definition (see https://github.com/SasView/sasmodels/blob/master/doc/guide/plugin.rst#test-your-new-model)
 
 ## General notes about tests
 * Unit tests should test one method only. This allows you to easily identify what failed if the test fails.
