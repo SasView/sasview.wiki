@@ -7,6 +7,7 @@
 * We will aim at closing as many pull requests as possible and therefore considerable fraction of the day should be spent on code reviews. Hackathon managers may assign some reviewers
 * We very much encourage writing unit tests as well as completing QA check list (https://github.com/SasView/sasview/wiki/DevNotes_DevGuide_CodeTesting (draft) and to be provided)  
 * sasview master, ESS_GUI branches as well as sasmodels masters are protected, please submit your changes through pull requests 
+* Please remember to assign yourself to the tasks you work on
 
 ## Demo/Debriefing session 
 Will be held on Tuesday June 9th and we will invite users with specific interest
