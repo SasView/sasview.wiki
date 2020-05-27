@@ -2,8 +2,14 @@
 There are three different ways to perform code testing in SasView depending on what part of functionality we are testing: core, models, GUI
 
 1. For sasview core, tests are located in sasview/test. 
-* Tests use
-2. For 5.x GUI, tests are located in respective folders e.g for Fitting sasview/src/sas/qtgui/Perspectives/Fitting/UnitTesting/. For this part we use unit test with MagickMock (for general introduction please refer to https://www.thedigitalcatonline.com/blog/2016/03/06/python-mocks-a-gentle-introduction-part-1/ and https://aaronlelevier.github.io/python-unit-testing-with-magicmock/) 
+* Tests are stored in subdirectories of the test directory, as
+*package/test/utest_\*.py*.   
+* Other files in the test subdirectory are data, expected output and other support files.  
+* Before running any tests you must first run *setup.py build* in the root.  
+* Tests are run against the current source directory with run magic to find the compiled code, so you
+only need to rebuild between tests if you are modifying the C code.
+2. For 5.x GUI, tests are located in respective folders e.g for Fitting sasview/src/sas/qtgui/Perspectives/Fitting/UnitTesting/. 
+* For this part we use unit test with MagickMock (for general introduction please refer to https://www.thedigitalcatonline.com/blog/2016/03/06/python-mocks-a-gentle-introduction-part-1/ and https://aaronlelevier.github.io/python-unit-testing-with-magicmock/) 
 3. For sasmodels tests are part of model definition (see https://github.com/SasView/sasmodels/blob/master/doc/guide/plugin.rst#test-your-new-model)
 
 ## General notes about tests
