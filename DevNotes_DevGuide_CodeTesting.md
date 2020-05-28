@@ -1,4 +1,4 @@
-# Testing SasView code
+# Testing SasView code (Draft)
 There are three different ways to perform code testing in SasView depending on what part of functionality we are testing: core, models, GUI
 
 1. For sasview core, tests are located in sasview/test. 
