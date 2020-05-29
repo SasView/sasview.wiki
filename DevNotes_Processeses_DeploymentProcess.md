@@ -64,6 +64,7 @@ We should only be using tagged version of sasmodels in a SasView release unless 
 
 -   Make sure to update `      sasmodels.__init__.py     ` to the correct version number
 -   Manually update the copyright date in `LICENSE.txt`
+-   Manually update `CHANGES.rst`
 -   Tag HEAD, or the appropriate commit with the release number. To do so one can either:
     -   Use git to tag HEAD or a commit `        $ git tag -a vx.y.z -m "sasmodels version x.y.z"       ` or
     -   Create a release from github following instructions published at GitHub [​https://help.github.com/articles/creating-releases/](https://help.github.com/articles/creating-releases/) . NOTE: creating a `        Draft release       ` will **NOT** create a tag
