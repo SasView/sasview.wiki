@@ -24,3 +24,8 @@ This should populate the \\sasview\\docs\\build folder with an html folder conta
 To check, open the file \\sasview\\docs\\sphinx-docs\\build\\html\\index.html in a web browser.
 
 **Note: At the present time (June 2016) the *bumps* optimiser help docs are not being integrated.**
+
+**Alternatively** (April 2017) from sasview do:
+
+   python setup.py docs
+
