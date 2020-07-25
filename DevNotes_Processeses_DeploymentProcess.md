@@ -45,6 +45,8 @@ Penultimate release steps performed by the release manager
     -   The Zenodo link
     -   The new version number
     -   The year of the release (used in various copyright notices)
+-   Update  docs/sphinx-docs/source/conf.py
+    -   Update "release=x.x.x" variable
 -   Currently we also need to manually update the current year string in two places:
     -   `        LICENSE.TXT       `
     -   `        /installers/license.txt       `
