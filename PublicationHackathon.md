@@ -25,3 +25,8 @@ SasView Publication Hackathon (Oct 1-2 2020)
 5. Journal guideline for figures https://journals.iucr.org/j/services/help/artwork/guide.html
 
 ## References 
+1. We will use bibtex?
+
+## Author list 
+1. Please make sure your name and affiliation appears on the authors list
+2. Current order of authors is not final. The order will be decided at the later stage. 
