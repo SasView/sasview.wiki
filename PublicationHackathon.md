@@ -26,7 +26,7 @@ SasView Publication Hackathon (Oct 1-2 2020)
 
 ## References 
 1. Add references in bibtex format to iucr.bib file on Overleaf.
-2. Then you can cite in text by writting \cite{Moeller2017a}
+2. Then you can cite in text by writing \cite{Moeller2017a}
 
 ## Author list 
 1. Please make sure your name and affiliation appears on the authors list
