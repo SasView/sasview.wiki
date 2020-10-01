@@ -25,7 +25,8 @@ SasView Publication Hackathon (Oct 1-2 2020)
 5. Journal guideline for figures https://journals.iucr.org/j/services/help/artwork/guide.html
 
 ## References 
-1. We will use bibtex?
+1. Add references in bibtex format to iucr.bib file on Overleaf.
+2. Then you can cite in text by writting \cite{Moeller2017a}
 
 ## Author list 
 1. Please make sure your name and affiliation appears on the authors list
