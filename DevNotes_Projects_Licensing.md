@@ -50,6 +50,8 @@ Package Licenses
     -   BFGS - MIT © U. Maryland
     -   dill - MIT © CalTech
 
+Note that for bumps, sasmodels and periodictable, the "US Govt Public domain" clause (title 17 USC 105) is [potentially problematic](https://en.wikipedia.org/wiki/Copyright_status_of_works_by_the_federal_government_of_the_United_States) as that continues to assert copyright outside the US. The [explicit licence from NIST](https://www.nist.gov/topics/data/public-access-nist-research/copyright-fair-use-and-licensing-statements-srd-data-and) would be better to rely upon.
+
 Licenses in sasview code
 ------------------------
 
