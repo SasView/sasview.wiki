@@ -31,7 +31,7 @@ SasView Publication Hackathon (Oct 1-2 2020)
 4. Mark up non-variable subscripts/superscripts as being roman not italic: $Q_{max}$ → $Q_\mathrm{max}$
 5. Use our macros to easily do consistent formatting of common elements we must discuss:
   * A GUI element: \svgui{button}
-  * A Python code module: \svcode{sasview.qtgui}
+  * A Python code module: \svmodule{sas.qtgui}
   * A Python function: \svfunc{Iq}
   * A filesystem path or filename: \svpath{.sasview/config}
   * A variable that is shown in the UI: \svvar{d2}
