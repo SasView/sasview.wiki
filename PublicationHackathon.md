@@ -46,9 +46,9 @@ SasView Publication Hackathon (Oct 1-2 2020)
 
 ## Review
 1. Read the section all the way through once. 
-2 Then start back at the first paragraph - accept everything unless it is just plain wrong.  The edits tracking just gets so full it is very hard to see the comments in that forest.  
-3. Then add a comment or two if appropriate asking for fixes. Continue with the next paragraph etc. until the end. 
-4. Then post a summary on the corresponding github issue page and notify authors (since they are no longer assigned they may not see the issue pop up?). 
+2. Start back at the first paragraph - accept everything unless it is just plain wrong.  The edits tracking just gets so full it is very hard to see the comments in that forest.  
+3. Add a comment or two if appropriate asking for fixes. Continue with the next paragraph etc. until the end. 
+4. Post a summary on the corresponding github issue page and notify authors (since they are no longer assigned they may not see the issue pop up?). 
 5. Next the authors look at it and decide what to do ..just like in a PR. They can make changes which can then be further reviewed and/or reply to the comment (e.g. why they don’t think a change should be made)
 6. When all agree the issue should be closed as resolved.
 7. Once all comments are closed on the section and all changes are accepted or rejected, the REVIEWER moves it to the DONE column.
