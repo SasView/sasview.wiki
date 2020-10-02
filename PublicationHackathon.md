@@ -24,6 +24,18 @@ SasView Publication Hackathon (Oct 1-2 2020)
 4. Upload figure to the overleaf (images folder)
 5. Journal guideline for figures https://journals.iucr.org/j/services/help/artwork/guide.html
 
+## TeX Tips:
+1. Put citations before punctuation: "as Smith wrote \cite{Smith1857}."
+2. Put footnotes after punctuation (but don't overuse them!): "with his pants on.\footnote{no idea why pants are relevant}"
+3. Avoid multi-character variables as $qmax$ will look like q × m × a × x.
+4. Mark up non-variable subscripts/superscripts as being roman not italic: $Q_{max}$ → $Q_\mathrm{max}$
+5. Use our macros to easily do consistent formatting of common elements we must discuss:
+  * A GUI element: \svgui{button}
+  * A Python code module: \svcode{sasview.qtgui}
+  * A Python function: \svfunc{Iq}
+  * A filesystem path or filename: \svpath{.sasview/config}
+  * A variable that is shown in the UI: \svvar{d2}
+
 ## References 
 1. Add references in bibtex format to iucr.bib file on Overleaf.
 2. Then you can cite in text by writing \cite{Moeller2017a}
