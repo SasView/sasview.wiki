@@ -1,3 +1,7 @@
+Virtual Hackathon II: Jan 13-16O 2021
+
+## General organization:
+
 ## Hackathon rules: 
 
 * New developers please check https://github.com/SasView/sasview/wiki/DevNotes_DevGuide_GettingStarted and make sure you have developers environment set up before we start.
