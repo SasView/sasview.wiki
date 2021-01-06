@@ -52,10 +52,6 @@ source activate qt5_ubuntu
 You should be ready to run sasview. Go to sasview directory and run 
 
 ```
-#Windows
-python run.py
-
-#Mac OSX and Linux
 python run.py
 
 To build the documentation you will still first need to do:
