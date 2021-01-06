@@ -62,4 +62,17 @@ python setup.py docs
 
 ## Step 6 - Install Git (Optional)
 
-Install Git for your platform by following instructions: 
+Install Git for your platform by following instructions: https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
+
+When installing on Windows, it may be worthwhile to make sure "Use Git from the Windows Command Prompt" is selected, rather than "Use Git from Bash only". This way you can use git from the same command line as you will use Anaconda. 
+
+Set up your credentials:
+```
+git config --global user.name "John Doe"
+git config --global user.email johndoe@example.com
+``` 
+
+If you work behind proxy remmeber to configure 
+```
+e.g. git config --global http.proxy 192.168.1.1:XXXX 
+```
