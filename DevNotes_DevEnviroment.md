@@ -42,10 +42,10 @@ else if running from inside a Git Bash shell use:
 source activate qt5_ubuntu
 
 #Mac OSX
-source activate qt5_osx
+conda activate qt5_osx
 
 #Linux
-source activate qt5_ubuntu
+conda activate qt5_ubuntu
 ```
 
 ## Step 5 - run SasView
