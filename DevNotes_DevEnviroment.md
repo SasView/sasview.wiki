@@ -53,9 +53,9 @@ You should be ready to run sasview. Go to sasview directory and run
 
 ```
 python run.py
-
+```
 To build the documentation you will still first need to do:
-
+```
 python setup.py docs 
 ```
 
