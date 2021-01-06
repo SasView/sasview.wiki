@@ -8,5 +8,7 @@ Some Python packages installed later require the Microsoft Visual C++ 14 build t
 
 ## Step 2 - Download SasView and sasmodels from github 
 
-`git clone https://github.com/SasView/sasview.git sasview
-git clone https://github.com/SasView/sasmodels.git sasmodels`
+```
+git clone https://github.com/SasView/sasview.git sasview
+git clone https://github.com/SasView/sasmodels.git sasmodels
+```
