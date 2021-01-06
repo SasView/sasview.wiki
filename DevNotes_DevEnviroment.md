@@ -30,7 +30,10 @@ conda env create -f  conda_qt5_min_osx.yml
 #Linux
 conda env create -f conda_qt5_min_ubuntu.yml
 ```
-## Step 4 - activate conda enviroment ¶
+
+Note that in order to build the documentation, you will require a version of GNU Make (`make` command) (see Step 7).
+
+## Step 4 - activate conda enviroment
 ```
 #Windows
 activate qt5_win
@@ -71,8 +74,16 @@ Set up your credentials:
 git config --global user.name "John Doe"
 git config --global user.email johndoe@example.com
 ``` 
-
 If you work behind proxy remmeber to configure 
 ```
 e.g. git config --global http.proxy 192.168.1.1:XXXX 
 ```
+
+## GNU Make Installation (Optional)
+On Linux, you can obtain this with your package manager. On Windows 7, activate your new conda environment and run the following: 
+```
+conda install -c conda-forge make
+```
+On Windows 10, you may find that the `make` command does not work with the above method. You can find a Windows-compatible build of GNU Make here: ​http://gnuwin32.sourceforge.net/packages/make.htm Ensure that you add the install directory to your PATH. 
+
+
