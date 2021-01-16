@@ -14,3 +14,4 @@
   * `-z` zenodo api key (long string not shared here obviously)
   * `-u` your github username (it is required for preparing release notes as otherwise github rejects if too many requests are made)
   * `-p` password for github user (for the same reason as above)
+  * example: `python sasview/build_tools/release_automation.py -v 5.0.4 -s 1.0.5 -z ****** -u ******* -p ******* -l 1740,1738 -m 431,432`
