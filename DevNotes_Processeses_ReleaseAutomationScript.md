@@ -9,4 +9,4 @@
 * `cd SASVIEW_WORKSPACE` (folder where you have both `sasview` and `sasmodels` folders)
 * create release branches in `sasview` and `sasmodels` (script will write to these folders and you probably want to make pull requests out of them)
 * Run `python sasview/build_tools/release_automation.py` with arguments 
-> '-v' sasview version e.g. 5.0.4
+  * '-v' sasview version e.g. 5.0.4
