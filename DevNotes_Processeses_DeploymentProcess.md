@@ -27,6 +27,11 @@ Besides the ongoing testing with every pull request, extra care in testing shoul
 
 Once everyone agrees that the master build is ready, the release manager will start the final release process.
 
+Release automation script (work in progress)
+---------
+Some of the below mentioned steps can be now done with [script | https://github.com/SasView/sasview/wiki/DevNotes_Processeses_ReleaseAutomationScript] take a look on it before start editing any files 
+
+
 Penultimate release steps performed by the release manager
 ----------------------------------------------------------
 
