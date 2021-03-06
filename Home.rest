@@ -5,7 +5,7 @@ Latest Release
 
 Nightly Builds
 ==============
-v5.x using QtGui (ESS_GUI branch) - [[​Jenkins| https://jenkins.esss.dk/sasview/]]
+v5.x using QtGui (main branch) - [[​Jenkins| https://jenkins.esss.dk/sasview/]]
 
 Source Code
 ===========
