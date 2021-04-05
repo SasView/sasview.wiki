@@ -53,6 +53,7 @@ Penultimate release steps performed by the release manager
 -   Update  docs/sphinx-docs/source/conf.py
     -   Update "release=x.x.x" variable
     -   Update "copyright = u'20XX, The SasView Project' variable
+-   Update date in _copyright string variable in src/sas/qtgui/Utilities/LocalConfig.py
 -   Currently we also need to manually update the current year string in two places:
     -   `        LICENSE.TXT       `
     -   `        /installers/license.txt       `
