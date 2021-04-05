@@ -54,11 +54,9 @@ Penultimate release steps performed by the release manager
     -   Update "release=x.x.x" variable
     -   Update "copyright = u'20XX, The SasView Project' variable
 -   Update date in _copyright string variable in src/sas/qtgui/Utilities/LocalConfig.py
--   Currently we also need to manually update the current year string in four places:
+-   Currently we also need to manually update the current year string in two places:
     -   `        LICENSE.TXT`
     -   `        /installers/license.txt`
-    -   `        /docs/sphinx-docs/source/conf.py`
-    -   `        /src/sas/qtgui/Utilities/LocalConfig.py`
 -   When branch changes (mainly release notes) are approved merge the proposed release branch into master - then delete the branch.
 -   Tag HEAD or the appropriate SasView commit point for the release. This can be done either by:
     -   Use git to tag HEAD or a commit `        $ git tag -a vx.y.z -m "SasView version x.y.z"       ` or
