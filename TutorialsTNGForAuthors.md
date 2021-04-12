@@ -113,7 +113,7 @@ The following table lists required and requested tutorials, their authors, and p
 | 2D Fitting                            | required |            |            |                                              |
 | Fitting Magnetic SANS                 | required |            |            |                                              |
 | Fitting SESANS                        | required |            |            |                                              |
-| P(r) Analysis                         | required |  Doutc     | Done       | Need to check issue lodged against this      |
+| P(r) Analysis                         | required | Doutch     | Done       | Need to check issue lodged against this      |
 | Invariant Analysis                    | required |            |            |                                              |
 | Correlation Function Analysis         | required | Steve      | Done       |                                              |
 | Writing a Simple Plug-in Model        | required |            |            | Using the Plug-in Model Editor               |
