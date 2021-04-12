@@ -113,12 +113,15 @@ The following table lists required and requested tutorials, their authors, and p
 | 2D Fitting                            | required |            |            |                                              |
 | Fitting Magnetic SANS                 | required |            |            |                                              |
 | Fitting SESANS                        | required |            |            |                                              |
-| P(r) Analysis                         | required |            |            |                                              |
+| P(r) Analysis                         | required |  Doutc     | Done       | Need to check issue lodged against this      |
 | Invariant Analysis                    | required |            |            |                                              |
 | Correlation Function Analysis         | required | Steve      | Done       |                                              |
 | Writing a Simple Plug-in Model        | required |            |            | Using the Plug-in Model Editor               |
 | Writing an Advanced Plug-in Model     | required |            |            | Using Python, etc                            |
+| Writing a Reparameterized Model       | required |            |            |                                              |
 | Working with Image Data               | required |            |            | Using the Image Viewer Tool                  |
 | Simulating 2D SANS Data               | required |            |            | Using the Generic Scattering Calculator Tool |
 | Understanding Orientation Angles      | required |            |            |                                              |
+| Using Slicers                         | required |            |            | To include batch slicing                     |
+| Using Linearized Fits                 | required |            |            |                                              |
 | etc                                   |          |            |            |                                              |
