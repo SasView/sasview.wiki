@@ -31,6 +31,8 @@ conda env create -f  conda_qt5_min_osx.yml
 conda env create -f conda_qt5_min_ubuntu.yml
 ```
 
+Troubleshooting tip: The environment creation step occasionally fails during the download and installation of external packages. If you experience this issue, activate the environment (Step 4), and then try installing the failed packages using pip (`pip install <package1> <package2> ... <packageN>`).
+
 Note that in order to build the documentation, you will require a version of GNU Make (`make` command) (see Step 7).
 
 ## Step 4 - activate conda enviroment
