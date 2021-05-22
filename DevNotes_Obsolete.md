@@ -21,4 +21,6 @@ As the project advances some pages become completely obsolete and clutter up the
 -   [Easy Developer Setup Using Anaconda for SasView 4.x](http://trac.sasview.org/wiki/DevNotes/DevGuide/CondaDevSetup4.x)  **OBSOLETE**
 -   [Easy Developer Setup Using Anaconda for SasView 5.x](http://trac.sasview.org/wiki/DevNotes/DevGuide/CondaDevSetup5.0)   **OBSOLETE**
 -   [Categories in SasView (old SansView)](DevNotes_Projects_categories)  **CLOSED**
+-   build dependencies Project issue [issue #361](https://github.com/SasView/sasview/issues/361) Note: the PDF Table originally stored with ticket 213 on trac at http://trac.sasview.org/raw-attachment/ticket/213/sasview-dependencies-survey.pdf seems to no longer be available. **CLOSED**
+
 
