@@ -8,4 +8,4 @@ Currently Active Project Pages
 -   [Documenting card/machine support for our OpenCL models](OpenClTest)
 -   [SESANS Project](DevNotes_Projects_sesans)
 -   [Licensing Project](DevNotes_Projects_Licensing)
--   build dependencies Project [Table](http://trac.sasview.org/raw-attachment/ticket/213/sasview-dependencies-survey.pdf "Attachment 'sasview-dependencies-survey.pdf' in Ticket #213")
+-   build dependencies Project issue #361 [Table](http://trac.sasview.org/raw-attachment/ticket/213/sasview-dependencies-survey.pdf "Attachment 'sasview-dependencies-survey.pdf' in Ticket #213")
