@@ -133,7 +133,7 @@ sasmodels are also avaialble from pypi (sascalc should be avaialable in the futu
 Post release steps
 ------------------
 
-Once the release is completely done and out, it is recommended that the version numbers in `     src/sas/sasview/_init_.py    ` of master get updated to the next planned release version number so that developers testing can easily tell they are running a post release version.
+Once the release is completely done and out, it is recommended that the version numbers in `     src/sas/sasview/_init_.py    ` of master get updated to the next planned release version number + alpha.1 so that developers testing can easily tell they are running a post release version and of which one. Ideally mergers to main would increment the alpha number but is probably not important enough to try to enforce rigourously.
 
 Patch releases
 --------------
