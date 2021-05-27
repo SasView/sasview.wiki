@@ -1,5 +1,6 @@
 Setting up Postfix and Mailman on UTK server
 ============================================
+NOTE: these are for Mailman 2.  We are hoping to migrate to Mailman 3 soon at which point this page should be moved to the obsolete pages area.
 
 Postfix
 -------
@@ -40,6 +41,8 @@ Install PostSRSd ( [​https://github.com/roehling/postsrsd](https://github.com/
 
 Mailman
 -------
+
+Note: changes made to step 8 by PDB on May 27, 2021 based on experience with public archives being inaccessible following the instructions in step 8.  Relevant Mailman documentation can be found at [http://www.list.org/mailman-install/node9.html](http://www.list.org/mailman-install/node9.html)
 
 The default mailman does not properly support multiple domains. On the UTK server we need to have separate instances of mailman for each domain so as to have different admins and main lists etc.
 
@@ -118,13 +121,20 @@ Installed multiple copies of mailman using the script and instructions from [​
        later.
 
     8. Fix permissions (or archives won't work) - must be done after creating
-       any list!
+       any list! Note that assuming the private directory gives zero permissions
+       to "other", any public archive will render with "no permission to access"
+       unless the web server is made owner. Thus while the default suggestion
+       is to make list owner as follows:
 
           chown -R list /var/lib/mailmen/lists.example.org/archives/private/*
 
-       of to do all lists at once:
+       The correct approach for the SasView lists (and should always work anyway) would be:
 
-          chown -R list /var/lib/mailmen/*/archives/*
+          chown -R www-data:list /var/lib/mailmen/lists.example.org/archives/private/*
+
+       or to do all lists at once:
+
+          chown -R www-data:list /var/lib/mailmen/*/archives/*
 
     9. Update the aliases file for the mailer
 
