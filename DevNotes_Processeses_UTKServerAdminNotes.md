@@ -9,6 +9,17 @@ To Do
 Admin Activity
 --------------
 
+### 2018-11-05
+
+-   PDB visited UTK and with the help of Bill Gurley
+    - Removed the drives from danse2 and replaced with a new 250GB WD BLue SSD 3D NAND SATA SD as boot drive and transferred the imaged danse second 4T drive from danse to danse2 as sdb
+    - Installed Ubuntu 18.04 LTS, released on April 26, 2018 (with end of life April 2023), on sda of danse2
+      - Used minimal install option
+      - Installed ssh server
+      - Did apt-get update and apt-get upgrade
+      - Set ssh config file to not allow root login
+      - Installed ufw firewall and enabled only ssh.
+
 ### 2018-10-30
 
 -   Starting work for migration plan:
