@@ -9,6 +9,13 @@ To Do
 Admin Activity
 --------------
 
+### 2021-05-26
+
+-   Changed permissions on the mailman private directory to enable pipermail to render the public archives. Since `other` must have no privileges in order to keep the private lists private, and lists must also have access, made owner www-data and group list (already the case) 
+```
+sudo chown -R www-data /var/lib/mailmen/lists.sasview.org/archives/private
+```
+
 ### 2020-09-06
 
 -   Upgraded to Ubuntu 20.04.1 LTS and upgraded all the packages.
