@@ -18,14 +18,15 @@ DONE
     -   set ssh config file to not allow root login
     -   Installed ufw firewall and enabled only ssh. Not sure we want to keep that?
 
-TODO
+Phase II
+--------
 
 -   Verify contents of 3 ^rd^ disk on danse2 (sdc)
 -   Once copied what is needed from sdc of danse2 remove that drive
 -   Migrate all services one by one from danse1 to danse2
 
-Phase II - tentative
---------------------
+Phase III - tentative
+---------------------
 
 -   Shut down danse1
 -   Transfer danse2 drives to danse1
@@ -33,13 +34,13 @@ Phase II - tentative
     -   Upgrade memory on danse1
     -   Replace 4T disk with new one during transfer to danse1
 
-Phase III - backup plan
------------------------
+Phase IV - backup plan
+----------------------
 
 -   Crashplan with Andrew is only stopgap need a versioned backup to guard against corruption of data/hacking/ransomware etc.
 
-Phase IV - tentative
---------------------
+Phase V - tentative
+---------------------
 
 -   Install mirrors
     -   Potential locations/funding - estimate &lt;\$3000 each
