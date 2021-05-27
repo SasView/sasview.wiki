@@ -9,6 +9,17 @@ To Do
 Admin Activity
 --------------
 
+### 2020-09-06
+
+-   Upgraded to Ubuntu 20.04.1 LTS and upgraded all the packages.
+-   **NOTE**: sometime between Aug and September 2020, drupal 9 was installed and the Apache entry changed to point new.smallangles.org to this site. 
+
+### 2020-08-31
+
+-   Installed the latest full LAMP stack (Apache 2, MySQL, PHP on top of Linux)
+-   installed drupal 8 and configured MySQL, PHP and Apache to work with i
+-   Pointed DNS to new.smallangels.org on danse2 (drupal 8 site)
+
 ### 2018-11-05
 
 -   PDB visited UTK and with the help of Bill Gurley
