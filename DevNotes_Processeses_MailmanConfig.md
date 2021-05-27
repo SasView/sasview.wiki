@@ -42,11 +42,11 @@ Install PostSRSd ( [​https://github.com/roehling/postsrsd](https://github.com/
 Mailman
 -------
 
-Note: changes made to step 8 by PDB on May 27, 2021 based on experience with public archives being inaccessible following the instructions in step 8.  Relevant Mailman documentation can be found at [http://www.list.org/mailman-install/node9.html](http://www.list.org/mailman-install/node9.html)
+Note: changes made to step 8 by PDB on May 27, 2021 based on experience with public archives being inaccessible following the instructions in step 8.  Relevant Mailman documentation can be found at [http://www.list.org/mailman-install/node9.html](http://www.list.org/mailman-install/node9.html) and the problem is discussed in the following listserve thread [https://mail.python.org/pipermail/mailman-users/2012-May/073387.html](https://mail.python.org/pipermail/mailman-users/2012-May/073387.html)
 
 The default mailman does not properly support multiple domains. On the UTK server we need to have separate instances of mailman for each domain so as to have different admins and main lists etc.
 
-Installed multiple copies of mailman using the script and instructions from [​https://github.com/dpocock/mailmen](https://github.com/dpocock/mailmen) - a tarball of the code is attached to this page for posterity, and the instructions are as follows (copied from [GitHub?](DevNotes_Processeses_GitHub) and modified based on experience):
+Installed multiple copies of mailman using the script and instructions from [​https://github.com/dpocock/mailmen](https://github.com/dpocock/mailmen) - a tarball of the code is attached to this page for posterity, and the instructions are as follows (copied from an old page and modified based on experience):
 
     The aim of this script is to rapidly deploy multiple copies
     of Mailman on a single host for virtual hosting.
