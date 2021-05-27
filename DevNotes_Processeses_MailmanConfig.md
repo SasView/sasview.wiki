@@ -1,6 +1,6 @@
 Setting up Postfix and Mailman on UTK server
 ============================================
-NOTE: these are for Mailman 2.  We are hoping to migrate to Mailman 3 soon at which point this page should be moved to the obsolete pages area.
+**NOTE:** these are for Mailman 2.  We are hoping to migrate to Mailman 3 soon at which point this page should be moved to the obsolete pages area.
 
 Postfix
 -------
