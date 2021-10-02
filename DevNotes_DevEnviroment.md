@@ -19,7 +19,7 @@ Go to folder:
 ```
 sasview/build_tools/
 ```
-And create conda enviroment using yml specific for your platform (needs to be run from top-level not within a conda virtual environment)
+And create a conda environment using the yml specific to your platform (needs to be run from top-level not within a conda virtual environment)
 ```
 #Windows
 conda env create -f conda_qt5_win.yml
@@ -34,6 +34,8 @@ conda env create -f conda_qt5_min_ubuntu.yml
 Troubleshooting tip: The environment creation step occasionally fails during the download and installation of external packages. If you experience this issue, try updating your conda environment to the latest version. To do this, switch to the base conda environment (`conda deactivate`) and then update the base conda environment using `conda update conda`. Remove the failed environment installation using `conda remove --name qt5_(win|osx|ubuntu)` then retry step 3.
 
 Note that in order to build the documentation, you will require a version of GNU Make (`make` command) (see Step 7).
+
+Note 2: In time you will need to update the dependencies as they are added or changed in the yml files (see Step 8)
 
 ## Step 4 - activate conda environment
 ```
@@ -77,11 +79,33 @@ If you work behind proxy remmeber to configure
 e.g. git config --global http.proxy 192.168.1.1:XXXX 
 ```
 
-## GNU Make Installation (Optional)
+## Step 7 - GNU Make Installation (Optional)
 On Linux, you can obtain this with your package manager. On Windows 7, activate your new conda environment and run the following: 
 ```
 conda install -c conda-forge make
 ```
 On Windows 10, you may find that the `make` command does not work with the above method. You can find a Windows-compatible build of GNU Make here: ​http://gnuwin32.sourceforge.net/packages/make.htm Ensure that you add the install directory to your PATH. 
 
+## Step 8 - Keeping your dependencies up to date (Updating the depencies)
+As with the dependency installation, go to folder: 
+```
+sasview/build_tools/
+```
+Then update your conda environment using the yml file specific to your platform (again, this should be run from top-level not within a conda virtual environment. i.e.: execute `deactivate`)
+```
+#Windows
+conda env update --name qt5_win -f conda_qt5_win.yml --prune
 
+#Mac OSX
+conda env update --name qt5_min_osx -f  conda_qt5_osx.yml --prune
+
+#Linux
+conda env update --name qt5_min_ubuntu -f conda_qt5_ubuntu.yml --prune
+```
+NOTES:
+* Make sure to use the name you gave your environment if different from the above.
+* If you are not in your `build_tools` directory you can achieve the same thing by fully specifying the path in the name directive as in 
+```
+condat env update --name qt5_xx -f c:\xxx\sasview\build_tools\conda_qt5_xxx.yml --prune
+```
+* The `--prune` directive removes dependencies from the environment that are no longer in the yml file.
