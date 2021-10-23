@@ -5,6 +5,7 @@
 * [ ] canSAS
    * [x] website
    * [ ] wiki
+   * [ ] mailing lists
    * [ ] trac?
 * [ ] IGOR reduction
 * [ ] Reflectometry.org
