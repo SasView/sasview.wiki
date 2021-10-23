@@ -24,6 +24,7 @@ Phase II
 -   Verify contents of 3 ^rd^ disk on danse2 (sdc)
 -   Once copied what is needed from sdc of danse2 remove that drive
 -   Migrate all services one by one from danse1 to danse2
+-   Services to migrate can be found [here](services2migrate)
 
 Phase III - tentative
 ---------------------
