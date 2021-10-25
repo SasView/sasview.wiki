@@ -42,6 +42,7 @@ Code Camps
 
 Virtual Code Camps and other events
 ==========
+* [[Hackathon-IV| HackathonIV]] 27-29 Oct 2021.
 * [[Hackathon-III| HackathonIII]] 26-28 May 2021.
 * [[Hackathon-II| HackathonII]] 13-15 January 2021.
 * [[Publication Hackathon | PublicationHackathon]] 1-2 October 2020.
