@@ -1,7 +1,7 @@
 Virtual Hackathon III: Oct 27-29 2021
 
 ## General organization:
-During the hackathon we will try to primarily address long-standing PRs.   
+During the hackathon we will primarily address long-standing pull requests, fix documentation isssues and prepare for 5.0.5 release.    
 
 ## Hackathon rules: 
 
@@ -9,8 +9,8 @@ During the hackathon we will try to primarily address long-standing PRs.
 * We will try keep PRs on KanBan board, however new issues can also be introduced. Care needs to be taken to avoid duplications. If Issue has corresponding PR, we will keep PR only.  
 * The communication will be done through SasView slack channel (code camp channel) 
 * There will be no daily meeting
-* We will aim at closing as many pull requests as possible and therefore considerable fraction of the day should be spent on reviews. Hackathon managers may assign some reviewers
-* For coding tasks we very much encourage writing unit tests as well as completing QA check list (https://github.com/SasView/sasview/wiki/DevNotes_DevGuide_CodeTesting (draft) and https://github.com/SasView/documents/blob/master/Development/Testing/SasView_5_GUI_QA.pdf)  
+* For advice on writing unit tests it is recomended to check (https://github.com/SasView/sasview/wiki/DevNotes_DevGuide_CodeTesting (draft)
+* While for reviwing functionality one can consider: https://github.com/SasView/documents/blob/master/Development/Testing/SasView_5_GUI_QA.pdf)  
 * sasview main branch as well as sasmodels masters are protected, please submit your changes through pull requests 
 * Please remember to assign yourself to the tasks you work on
 
