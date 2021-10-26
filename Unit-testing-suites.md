@@ -1,7 +1,7 @@
 # Unit tests in SasView
 
-* [Calculation Tests](https://github.com/SasView/sasview/wiki/Unit-testing-suites/_edit#calculation-tests)
-* [GUI Tests](https://github.com/SasView/sasview/wiki/Unit-testing-suites/_edit#gui-tests)
+* [Calculation Tests](https://github.com/SasView/sasview/wiki/Unit-testing-suites#calculation-tests)
+* [GUI Tests](https://github.com/SasView/sasview/wiki/Unit-testing-suites#gui-tests)
 
 Two unit test suites exist within SasView; one to test the calculations performed in the [sascalc](https://github.com/SasView/sasview/tree/main/src/sas/sascalc) package and another to test the GUI behavior in the [qtgui](https://github.com/SasView/sasview/tree/main/src/sas/qtgui) package. The sascalc unit tests are housed in the [test package](https://github.com/SasView/sasview/tree/main/test) in the base directory of SasView. The GUI unit tests are housed within each subpackage of the qtgui package in a directory named `UnitTesting`.
 
