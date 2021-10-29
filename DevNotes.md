@@ -6,5 +6,5 @@ Developer Documentation
 -   [​meeting calendar](https://www.google.com/calendar/embed?src=sansdanse%40gmail.com)
 -   [Developer Guides and API](DevNotes_DevGuide)
 -   [Admin Processes and Procedure Notes](DevNotes_Processes)
--   [Active Project Pages](DevNotes_Projects)
+-   [Project Pages](DevNotes_Projects)
 -   [Historical Archive of Obsolete Pages](DevNotes_Obsolete)
