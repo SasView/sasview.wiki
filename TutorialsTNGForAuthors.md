@@ -31,7 +31,7 @@ Here are some simple steps to contributing a *new* Tutorial:
 
 <!-- -->
 
--   Open your Tutorial file in LibreOffice Writer
+-   Open your Tutorial file in LibreOffice Writer and edit the parts in yellow highlight
     -   on Page 1: give your Tutorial a title
     -   on Page 2: add your name and email address to the list of contributors
     -   on Page 3: state the Objective of the Tutorial
