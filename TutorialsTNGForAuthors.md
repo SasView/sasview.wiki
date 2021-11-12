@@ -1,7 +1,7 @@
 SasView Tutorials: The Next Generation - Author Instructions
 ============================================================
 
-Click [here]{} to jump straight to the current list of Tutorials.
+Click [here](https://github.com/SasView/sasview/wiki/TutorialsTNGForAuthors/#Tutorials-&-Authors) to jump straight to the current list of Tutorials.
 
 Software
 --------
@@ -13,7 +13,7 @@ LibreOffice is what used to be Open Office and is free to download and use! We h
 Tutorial Template
 -----------------
 
-Click [​here](http://www.sasview.org/tutorials/sasview_tutorial_template.fodt) to download a Tutorial template for LibreOffice Writer.
+Click [​here](http://www.sasview.org/downloads/sasview_tutorial_template_v5.fodt) to download a Tutorial template for LibreOffice Writer.
 
 Contributing a NEW Tutorial
 ---------------------------
@@ -101,27 +101,28 @@ Tutorials & Authors
 
 The following table lists required and requested tutorials, their authors, and production status:
 
-|                                       |          |            |            |                                              |
-|---------------------------------------|----------|------------|------------|----------------------------------------------|
-| **Tutorial**                          | **Type** | **Author** | **Status** | **Comment**                                  |
-| Getting Started                       | required | Steve      | Done       |                                              |
-| Simple 1D Fitting                     | required | Steve      | Done       |                                              |
-| Simultaneous 1D Fitting               | required | Steve      | Done       | Need to check issue lodged against this      |
-| Batch & Chain 1D Fitting              | required |            |            | Should include Combined Batch Fitting        |
-| Using Constraints                     | required |            |            |                                              |
-| Working with Polydispersity Functions | required |            |            |                                              |
-| 2D Fitting                            | required |            |            |                                              |
-| Fitting Magnetic SANS                 | required |            |            |                                              |
-| Fitting SESANS                        | required |            |            |                                              |
-| P(r) Analysis                         | required | Doutch     | Done       |                                              |
-| Invariant Analysis                    | required |            |            |                                              |
-| Correlation Function Analysis         | required | Steve      | Done       |                                              |
-| Writing a Simple Plug-in Model        | required |            |            | Using the Plug-in Model Editor               |
-| Writing an Advanced Plug-in Model     | required |            |            | Using Python, etc                            |
-| Writing a Reparameterized Model       | required |            |            |                                              |
-| Working with Image Data               | required |            |            | Using the Image Viewer Tool                  |
-| Simulating 2D SANS Data               | required |            |            | Using the Generic Scattering Calculator Tool |
-| Understanding Orientation Angles      | required |            |            |                                              |
-| Using Slicers                         | required |            |            | To include batch slicing                     |
-| Using Linearized Fits                 | required |            |            |                                              |
-| etc                                   |          |            |            |                                              |
+|                                           |          |            |            |                                              |
+|-------------------------------------------|----------|------------|------------|----------------------------------------------|
+| **Tutorial**                              | **Type** | **Author** | **Status** | **Comment**                                  |
+| Getting Started                           | required | SK         | Done       |                                              |
+| Simple 1D Fitting                         | required | SK         | Done       |                                              |
+| Simultaneous 1D Fitting                   | required | SK         | Done       | Need to check issue lodged against this      |
+| Batch & Chain 1D Fitting                  | required |            |            | Should include Combined Batch Fitting        |
+| Using Constraints                         | required |            |            |                                              |
+| Working with Polydispersity Functions     | required |            |            |                                              |
+| 2D Fitting                                | required |            |            |                                              |
+| Fitting Magnetic SANS                     | required |            |            |                                              |
+| Fitting SESANS                            | required |            |            |                                              |
+| P(r) Analysis                             | required | JD         | Done       |                                              |
+| Invariant Analysis                        | required |            |            |                                              |
+| Correlation Function Analysis             | required | SK         | Done       |                                              |
+| Writing a Simple Plug-in Model            | required |            |            | Using the Plug-in Model Editor               |
+| Writing an Advanced Plug-in Model         | required |            |            | Using Python, etc                            |
+| Writing a Reparameterized Model           | required |            |            |                                              |
+| Working with Image Data                   | required |            |            | Using the Image Viewer Tool                  |
+| Simulating 2D SANS Data                   | required |            |            | Using the Generic Scattering Calculator Tool |
+| Understanding Orientation Angles          | required |            |            |                                              |
+| Using Slicers                             | required |            |            | To include batch slicing                     |
+| Using Linearized Fits                     | required |            |            |                                              |
+| Subtracting a Model Calculation from Data | required | AJ/SK      |            |                                              |
+| etc                                       |          |            |            |                                              |
