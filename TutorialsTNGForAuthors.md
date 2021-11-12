@@ -13,7 +13,7 @@ LibreOffice is what used to be Open Office and is free to download and use! We h
 Tutorial Template
 -----------------
 
-Click [​here](http://www.sasview.org/downloads/sasview_tutorial_template_v5.fodt) to download a Tutorial template for LibreOffice Writer.
+Click [​here](https://www.sasview.org/downloads/sasview_tutorial_template_v5.fodt) to download a Tutorial template for LibreOffice Writer.
 
 Contributing a NEW Tutorial
 ---------------------------
