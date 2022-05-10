@@ -9,7 +9,7 @@ Finally one start sasview by running:<br>
 `sasview`<br>
 
 ## Installing OpenCl
-By default OpenCl is not installed and therefore SasView will be run using CPU only. However if you have access to GPU it may be useful to install it by running in the terminal:<br>
+By default OpenCl is not installed and therefore SasView will be run using CPU only. However if you have as many computers are equiped with quite powerful GPU card it may be useful to install it. It can be done from activated enviroment by running in the terminal:<br>
 `conda install -c conda-forge  pocl`<br>
 
 
