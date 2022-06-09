@@ -8,10 +8,10 @@ This will install all required packages and initiate environment, which can be a
 Finally one starts sasview by running:<br>
 `sasview`<br>
 
-## Installing OpenCl
-By default OpenCl is not installed and therefore SasView will be run using CPU only. However if you have a computer equipped with a GPU card it may be useful to install it in order to profit from the GPU. This can be done from the activated sasview environment by running in the terminal:<br>
-`conda install -c conda-forge  pocl`<br>
+## Using GPU
+By default GPU drivers are not installed and therefore SasView will be run using CPU only. Unfortunately there is no simple/generic way of installing GPU drivers. One can try installing: `conda install -c conda-forge  pocl`, however there is no guarantee that it would work. We are working on finding proper solution to this problem<br>
 
+## SasView packages on conda-forge repository can be found at this [link](https://anaconda.org/conda-forge/sasview/files)
 
  
 
