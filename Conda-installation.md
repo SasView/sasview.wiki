@@ -11,7 +11,7 @@ Finally one starts sasview by running:<br>
 ## Using GPU
 By default GPU drivers are not installed and therefore SasView will be run using CPU only. Unfortunately there is no simple/generic way of installing GPU drivers. One can try installing: `conda install -c conda-forge  pocl`, however there is no guarantee that it would work. We are working on finding proper solution to this problem<br>
 
-## SasView packages on conda-forge repository can be found at this [link](https://anaconda.org/conda-forge/sasview/files)
+SasView packages on conda-forge repository can be found [here](https://anaconda.org/conda-forge/sasview/files)
 
  
 
