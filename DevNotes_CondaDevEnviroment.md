@@ -1,6 +1,6 @@
-Example for setting up developers enviroment using pip from conda envioremnt.
-Note 1: This assumes that you have already installed [anaconda](https://www.anaconda.com/products/distribution)
-Note 2: All commands are executed from terminal 
+Example for setting up developers enviroment using pip from conda envioremnt.<br>
+Note 1: This assumes that you have already installed [anaconda](https://www.anaconda.com/products/distribution)<br>
+Note 2: All commands should be executed from terminal<br> 
 
 ### Setup conda enviroment:
 conda create -n sasview_dev python=3.9
