@@ -1,5 +1,5 @@
 Example for setting up developers enviroment using pip from conda envioremnt.<br>
-Note 1: This assumes that you have already installed [anaconda](https://www.anaconda.com/products/distribution)<br>
+Note 1: This assumes that you have [anaconda](https://www.anaconda.com/products/distribution) and [git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) installed<br>
 Note 3: All commands should be executed from terminal<br> 
 
 ### Setup conda enviroment:
@@ -13,4 +13,13 @@ https://github.com/SasView/sasview/blob/env_setup/build_tools/requirements.txt
 
 ### Install dependencies: 
 pip install -r build_tools/requirements.txt
+
+### Clone sasview and sasmodels repose
+git clone https://github.com/SasView/sasview.git<br>
+git clone https://github.com/SasView/sasmodels.git
+
+### Install sasmodels and sasview
+Go to sasmodels and sasview folders (separetly) and run:<br>
+python setup.py install 
+
 
