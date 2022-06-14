@@ -8,7 +8,7 @@ conda create -n sasview_dev python=3.9
 ### Activate enviroment
 conda activate sasview_dev
 
-### Download requirements file
+### Download requirements file (currently it is in the branch but will be moved to main at some point)
 https://github.com/SasView/sasview/blob/env_setup/build_tools/requirements.txt
 
 ### Install dependencies: 
