@@ -1,6 +1,6 @@
 Example for setting up developers enviroment using pip from conda envioremnt.<br>
 Note 1: This assumes that you have [anaconda](https://www.anaconda.com/products/distribution) and [git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) installed<br>
-Note 3: All commands should be executed from terminal<br> 
+Note 3: All commands should be executed from terminal (`Terminal` on OSX and Linux and `Anaconda Prompt` on Windows)<br> 
 
 ### Setup conda enviroment:
 conda create -n sasview_dev python=3.9
