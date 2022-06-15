@@ -8,7 +8,7 @@ conda create -n sasview_dev python=3.9
 ### Activate enviroment
 conda activate sasview_dev
 
-### Clone sasview and sasmodels repose
+### Clone sasview and sasmodels repositories
 git clone https://github.com/SasView/sasview.git<br>
 git clone https://github.com/SasView/sasmodels.git
 
@@ -18,9 +18,9 @@ git checkout env_setup
 ### Then install dependencies: 
 pip install -r build_tools/requirements.txt
 
-
 ### Install sasmodels and sasview
 Go to sasmodels and sasview folders (separetly) and run:<br>
 python setup.py install 
 
-
+### Eventually in the `sasview` folder run:
+python run.py
