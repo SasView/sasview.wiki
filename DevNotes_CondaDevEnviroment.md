@@ -12,11 +12,14 @@ conda activate sasview_dev
 git clone https://github.com/SasView/sasview.git<br>
 git clone https://github.com/SasView/sasmodels.git
 
-### Go to `sasview` folder and switch to the env_setup branch
+### Go to `sasview` folder and switch to the `env_setup` branch (this will be simplified in the future)
 git checkout env_setup
 
 ### Then install dependencies: 
 pip install -r build_tools/requirements.txt
+
+### Now checkout to `main` branch  
+git checkout env_setup
 
 ### Install sasmodels and sasview
 Go to sasmodels and sasview folders (separetly) and run:<br>
