@@ -19,7 +19,7 @@ git checkout env_setup
 pip install -r build_tools/requirements.txt
 
 ### Now checkout to `main` branch  
-git checkout env_setup
+git checkout main
 
 ### Install sasmodels and sasview
 Go to sasmodels and sasview folders (separetly) and run:<br>
