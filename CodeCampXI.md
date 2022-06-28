@@ -1,5 +1,5 @@
-Code Camp XI Planning
+Code Camp XI
 =====================
 
-This is a placeholder page as there is no planning started yet.
+The agenda of the code camp can be found at https://indico.esss.lu.se/event/3009/
 
