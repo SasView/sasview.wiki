@@ -1,0 +1,1 @@
+The agenda of the training hackathon can be found at https://indico.esss.lu.se/event/3009/
