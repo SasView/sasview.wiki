@@ -2,6 +2,6 @@
 * Extension of Generic Scattering Calculator
 * PullRequests
 * New Issues
-* Nex code camp:
-* Results of doodle pool
+* Next code camp:
+*  > Results of doodle pool
 * Biweekly meeting notes on GH
