@@ -69,5 +69,10 @@ NB: Please add dates/times here, but not you actual flight details!
 | Wojtek Potrzebowski | ESS         |  |  |  |
 | Paul Butler         | NIST        |  |  |  |
 | Steve King          | ISIS        |  |  |  |
-|  |  |  |  |  |
+| Dirk Honecker       | ISIS        |  |  |  |
+| Caitlyn Wolf        | NIST        |  |  |  |
+| Miguel Gonzales     | ILL         |  |  |  |
+| Tim Snow            | Diamond     |  |  |  |
+| Peter Beaucage      | NIST        |  |  |  |
+| Piotr Rozyczko      | ESS         |  |  |  |
 
