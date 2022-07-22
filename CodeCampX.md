@@ -54,7 +54,7 @@ Given the hiatus since the last in-person Code Camp it is not planned that this 
 
 Contact Information
 -------------------
-Until more details are finalized, please contact Wojciech Potrzebowski (wojciech.potrzebowski@esss.se) or Paul Butler (butlerpd@udel.edu).
+Until more details are finalized, please contact Wojciech Potrzebowski (wojciech.potrzebowski@esss.se).
 
 Agenda
 ------
