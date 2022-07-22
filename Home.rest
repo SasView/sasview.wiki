@@ -24,7 +24,7 @@ Code Camps
 ==========
 [[Code Camp planning page|CodeCampPlanning]]
 
-* [[Code Camp-XI| CodeCampXII]]
+* [[Code Camp-XI| CodeCampXI]]
 * [[Code Camp-X| CodeCampX]] 
 * [[Code Camp-X| CodeCampNotX]] was planned to be held at Caltech, March 2022 however due to coronvirus outbreak it was postponed.
 * [[Code Camp-IX| CodeCampIX]] was held in Grenoble France, 25-31 March 2019.
