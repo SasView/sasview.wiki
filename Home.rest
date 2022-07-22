@@ -25,7 +25,7 @@ Code Camps
 [[Code Camp planning page|CodeCampPlanning]]
 
 * [[Code Camp-XI| CodeCampXI]]
-* [[Code Camp-X| CodeCampX]] 
+* [[Code Camp-X| CodeCampX]] is planned to be held near Szklarska Poręba, Poland, 25 October-1 November 2022.
 * Code Camp-X [[was planned| CodeCampNotX]] to be held at Caltech, March 2022 however due to coronvirus outbreak it was postponed.
 * [[Code Camp-IX| CodeCampIX]] was held in Grenoble France, 25-31 March 2019.
 * [[Code Camp-VIII| CodeCampVIII]] was held at ESS in Lund, 3-9 September 2018.
