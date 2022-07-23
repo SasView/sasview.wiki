@@ -71,7 +71,7 @@ NB: Please add dates/times here, but not you actual flight details!
 | Steve King          | ISIS        |  |  |  |
 | Dirk Honecker       | ISIS        |  |  |  |
 | Caitlyn Wolf        | NIST        |  |  |  |
-| Miguel Gonzales     | ILL         |  |  |  |
+| Miguel Gonzales     | ILL         |  |  | Not 100% sure he can come |
 | Tim Snow            | Diamond     |  |  |  |
 | Peter Beaucage      | NIST        |  |  |  |
 | Piotr Rozyczko      | ESS         |  |  |  |
