@@ -34,9 +34,9 @@ Cost
 ----
 NB: The Polish currency is the Zloty, the international prefix for which is PLN. Poland is not part of the Eurozone.
 
-The hotel room rate is PLN 270 per person (at the time of writing about EUR 57 / GBP 49 / USD 58). But to this we need to add PLN 70 per person (about EUR 15 / GBP 13 / USD 15) for morning and afternoon refreshments.
+The hotel room rate is PLN 270 per person (at the time of writing about EUR 57 / GBP 49 / USD 58). But to this we need to add PLN 35 per person (about EUR 7 / GBP 6 / USD 8) for morning and afternoon refreshments.
 
-**Thus the individual day rate, _excluding lunch_, for the Code Camp is PLN 340 per person (about EUR 72 / GBP 61 / USD 73)**.
+**Thus the individual day rate, _excluding lunch_, for the Code Camp is PLN 305 per person (about EUR 64 / GBP 55 / USD 66)**.
 
 **The hotel requires a per person 30% deposit to secure a room. The deposit is returnable up to 1 month before arrival**.
 
