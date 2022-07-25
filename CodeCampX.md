@@ -68,7 +68,7 @@ NB: Please add dates/times here, but not you actual flight details!
 |**Participant**         | **Affiliation** | **Arrival**    | **Departure** | **Notes**                                                                                                        |
 | Wojtek Potrzebowski | ESS         |  |  |  |
 | Paul Butler         | NIST        | Oct 24 | Nov 2 | dates are expected/nominal - no travel arrangements made yet |
-| Steve King          | ISIS        |  |  |  |
+| Steve King          | ISIS        | Oct 24 | Nov 1 | dates are expected/nominal - no travel arrangements made yet |
 | Dirk Honecker       | ISIS        |  |  |  |
 | Caitlyn Wolf        | NIST        |  |  |  |
 | Miguel Gonzales     | ILL         |  |  | Not 100% sure he can come |
