@@ -40,9 +40,8 @@ The hotel room rate is PLN 270 per person (at the time of writing about EUR 57 /
 
 **The hotel requires a per person 30% deposit to secure a room. The deposit is returnable up to 1 month before arrival**.
 
-To pay the deposit please follow these instructions:
+**UPDATE: ** To pay the deposit with credit card the hotel will need to generate individual links. They will be sent by email by the hotel. 
 
-tbc
 
 Visas
 -----
