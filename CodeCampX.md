@@ -15,7 +15,7 @@ NB: The hotel is 8 km outside of the town.
 ### Transportation
 The hotel is around 2-2.5 hours by road from the nearest international airports: **Wroclaw**, Poland (IATA Code: WRO, 140 km); **Prague**, Czech Republic (IATA Code: PRG, 150 km) and **Dresden**, Germany (IATA Code: DRS, 190 km). It _is_ possible to get to Szklarska Poręba by train from Wroclaw and Dresden but due to the number of connections and the nature of the terrain the journey times are 3-4 times longer than by road!
 
-We are therefore looking in to the possibility of arranging a one-time shuttle transfer from/to Wroclaw Airport, but this will necessarily require some coordination of arrival times. **UPDATE:** It is possible to rent a van for 8 people with the driver for ~130 euros. 
+We are therefore looking in to the possibility of arranging a one-time shuttle transfer from/to Wroclaw Airport, but this will necessarily require some coordination of arrival times. **UPDATE:** It is possible to rent a van for 8 people with the driver for ~270 EUR. 
 
 Vehicle rental is possible. But if planning to arrive at Prague or Dresden, check beforehand with the rental company that vehicles may be taken across an international frontier! Similarly, if driving your own vehicle, check the geographical limitations of your insurance cover.
 
