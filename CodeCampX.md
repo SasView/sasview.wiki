@@ -17,7 +17,7 @@ The hotel is around 2-2.5 hours by road from the nearest international airports:
 
 We are therefore looking in to the possibility of arranging a one-time shuttle transfer from/to Wroclaw Airport, but this will necessarily require some coordination of arrival times. **UPDATE:** It is possible to rent a van for 8 people with the driver for ~270 EUR. 
 
-Vehicle rental is possible. But if planning to arrive at Prague or Dresden, check beforehand with the rental company that vehicles may be taken across an international frontier! Similarly, if driving your own vehicle, check the geographical limitations of your insurance cover.
+Vehicle rental is possible. But if planning to arrive at Prague or Dresden, check beforehand with the rental company that vehicles may be taken across an international frontier! Similarly, if driving your own vehicle, check the geographical limitations of your insurance cover. Prices for car rental at the Wroclaw Airport varies considerably starting from ~170EUR/8days with full insurance. 
 
 ### Food & Drink
 **The hotel has a restaurant and the room rate _includes_ breakfast and a buffet evening dinner**. But lunches will be extra and at an individuals discretion.
