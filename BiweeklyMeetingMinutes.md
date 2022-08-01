@@ -1,4 +1,12 @@
-## 2022-07-19 
+## 2022-08-02
+* Code camp updates: https://github.com/SasView/sasview/wiki/CodeCampX
+* Road map: 
+* > https://github.com/SasView/documents/pull/3
+* > https://github.com/SasView/documents/issues/7
+* > https://github.com/SasView/documents/issues/6
+* > https://github.com/SasView/documents/issues/4
+* Pull Request:
+* > Notebook for sector Phi https://github.com/SasView/documents/pull/5 
 
 
 ## 2022-07-05 
