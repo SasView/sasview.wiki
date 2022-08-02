@@ -1,6 +1,7 @@
 ## 2022-08-02
 ### Code camp updates
 *  https://github.com/SasView/sasview/wiki/CodeCampX
+
 ### Road map: 
 * Updates to road map (see PRs and issues bellow)
 * After one or more iterations it will be discussed at the call
