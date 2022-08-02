@@ -6,7 +6,7 @@
 * https://github.com/SasView/documents/issues/7
 * https://github.com/SasView/documents/issues/6
 * https://github.com/SasView/documents/issues/4
-### Pull Request:
+### Pull Requests:
 * Notebook for sector Phi https://github.com/SasView/documents/pull/5
 * SasView PRs: https://github.com/SasView/sasview/pull
 * Sasmodels PRs: https://github.com/SasView/sasmodels/pulls 
