@@ -2,10 +2,10 @@
 ### Code camp updates
 *  https://github.com/SasView/sasview/wiki/CodeCampX
 ### Road map: 
-* https://github.com/SasView/documents/pull/3
-* https://github.com/SasView/documents/issues/7
-* https://github.com/SasView/documents/issues/6
-* https://github.com/SasView/documents/issues/4
+* Updates to road map (see PRs and issues bellow)
+* After one or more iterations it will be discussed at the call
+* Subsequently it will be presented and discussed with external stakehoders
+* https://github.com/SasView/documents/pull/3, https://github.com/SasView/documents/issues/7, https://github.com/SasView/documents/issues/6, https://github.com/SasView/documents/issues/4
 ### Pull Requests:
 * Notebook for sector Phi https://github.com/SasView/documents/pull/5
 * SasView PRs: https://github.com/SasView/sasview/pull
