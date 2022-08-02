@@ -12,6 +12,9 @@
 * Notebook for sector Phi https://github.com/SasView/documents/pull/5
 * SasView PRs: https://github.com/SasView/sasview/pull
 * Sasmodels PRs: https://github.com/SasView/sasmodels/pulls 
+### Labels:
+* "stale" label introduced https://github.com/SasView/sasview/labels/Stale
+* getting rid off white colors labels
 
 
 ## 2022-07-05 
