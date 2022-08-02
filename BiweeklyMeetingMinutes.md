@@ -1,6 +1,7 @@
 ## 2022-08-02
 ### Code camp updates
-*  https://github.com/SasView/sasview/wiki/CodeCampX
+* https://github.com/SasView/sasview/wiki/CodeCampX
+* Main issue now: travel authorizations, dates, payments (card vs bank transfer)
 
 ### Road map: 
 * Updates to road map (see PRs and issues bellow)
