@@ -42,6 +42,11 @@ The hotel room rate is PLN 270 per person (at the time of writing about EUR 57 /
 
 **UPDATE:** To pay the deposit with credit card the hotel will generate individual email links to a payment gateway. But to get a link you will need to give Wojciech a firm idea of your itinerary!
 
+**Bank transfer:** To pay the deposit with bank transfer please use following details: <br>
+SWIFT/BIK: WBKPPLPP<br>
+IBAN: PL19 1090 2633 0000 0001 3094 7959<br>
+Reference: Full name and arrival and departure dates
+
 Visas
 -----
 Poland is part of the Schengen Area. See [[here| https://www.schengenvisainfo.com/who-needs-schengen-visa/]] for information on Schengen visa requirements. But also check with your own passport issuing authorities for any other restrictions that may apply to you.
