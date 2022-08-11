@@ -115,7 +115,7 @@ NB: Please add dates/times here, but not you actual flight details!
 | Paul Butler         | NIST        | Oct 24 | Nov 2 | dates are expected/nominal - no travel arrangements made yet |
 | Steve King          | ISIS        | Oct 24 | Nov 1/2 | **Travel approved** - dates are expected/nominal - no travel arrangements made yet |
 | Dirk Honecker       | ISIS        |  |  |  |
-| Caitlyn Wolf        | NIST        |  |  |  |
+| Caitlyn Wolf        | NIST        | Oct 24 | Nov 1 | estimated travel dates, working on arrangements |
 | Miguel Gonzales     | ILL         |  |  | Not 100% sure he can come |
 | Tim Snow            | Diamond     |  |  |  |
 | Peter Beaucage      | NIST        |  |  |  |
