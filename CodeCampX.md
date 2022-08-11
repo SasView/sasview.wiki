@@ -13,11 +13,53 @@ Code Camp X will take place at the [['Hotel Jakuszyce*** Sport & Spa'| https://w
 NB: The hotel is 8 km outside of the town.
 
 ### Transportation
-The hotel is around 2-2.5 hours by road from the nearest international airports: **Wroclaw**, Poland (IATA Code: WRO, 140 km); **Prague**, Czech Republic (IATA Code: PRG, 150 km) and **Dresden**, Germany (IATA Code: DRS, 190 km). It _is_ possible to get to Szklarska Poręba by train from Wroclaw and Dresden but due to the number of connections and the nature of the terrain the journey times are 3-4 times longer than by road!
+The hotel is around 2-2.5 hours by road from the nearest international airports: **Wroclaw**, Poland (IATA Code: WRO, 140 km); **Prague**, Czech Republic (IATA Code: PRG, 150 km) and **Dresden**, Germany (IATA Code: DRS, 190 km). Of these, Prague/Dresden have a wider selection of flights.
 
-We are therefore looking in to the possibility of arranging a one-time shuttle transfer from/to Wroclaw Airport, but this will necessarily require some coordination of arrival times. **UPDATE:** It is possible to rent a van for 8 people with the driver for ~270 EUR. 
+**Bus**
 
-Vehicle rental is possible. But if planning to arrive at Prague or Dresden, check beforehand with the rental company that vehicles may be taken across an international frontier! Similarly, if driving your own vehicle, check the geographical limitations of your insurance cover. Prices for car rental at the Wroclaw Airport varies considerably starting from ~170EUR/8days with full insurance. 
+It is possible to get from all three airports to the nearest town to the hotel by bus, but services are generally sparse, lengthy, and not direct from the airports (eg, you need to change). Bus/rail combinations are also possible, but see 'Rail' below.
+
+From Wroclaw - shortest journey time is 3.5 h but most are more like 4+ to 5+ h
+
+| From Wroclaw |  |  |  |  |  |  |  |
+|--|--|--|--|--|--|--|--|
+| Arrivals | 8:47AM (departs 3:30AM) | 9:54AM (departs 6:20AM) | 10:47AM (departs 6:30AM) | 2:47PM (departs 10:30AM) | 4:47PM (depart 12:30AM) | 6:47PM (depart 2:08PM) | LAST BUS 8:19PM (depart 4:38PM) |
+| Returns | 8:00AM (arrives 12:30PM) | 9:00AM (arrives 1PM) | 10:00AM (arrives 2:30PM) | 2:00PM (arrives 6:10PM) | LAST BUS 8:20PM (arrives 12:30AM!) |  |  |
+|  |  |  |  |  |  |  |  |
+
+From Prague - with good connections journey time is between 3:15 to 4 h
+
+| From Prague |  |  |
+|--|--|--|
+| Arrivals | 9:21 AM (departs ~6:00AM) | 8:36PM (departs ~5:15PM) |
+| Returns | 9:38 (arrives at 1:00PM) | 8:03PM (arrives at 11:11PM) |
+|  |  |  |
+
+From Dresden - with good connections journey time is between 5 to 6 h (very shortest is 4:59 h, longest is 8:19 h!)
+
+| From Dresden |  |  |  |  |  |  |  |
+|--|--|--|--|--|--|--|--|
+| Arrivals | 2:47PM (departs 7:48AM) | 4:47PM (departs 11:48AM) | 6:47 (departs 1:45PM) | 8:48PM  (via Szklarska Poreba Gorna) | 8:36PM (departs 2:50PM) (via Prague) | LAST BUS 8:50PM (via Poreba Gorna) (departs ~3:15PM) |
+| Returns | 8:01AM (arrives 1:40PM) | 9:38AM* (arrives 2:37PM) (via Prague) | 10:01AM (arrives 5:37PM) | 2:01PM (arrives 7:40PM) | 4:01PM (arrives 9:40PM) | 6:01PM (via Szklarska Poreba Gorna) (arrives 2:10AM!) | LAST BUS 8:20PM (through Sucha) (arrives 4:40AM!) |
+|  |  |  |  |  |  |  |  |
+
+*There is an option to combine this bus with a train through Zittau which arrives 2:37PM
+
+**Taxi/Shuttle**
+
+Looking online, a taxi from Wroclaw is estimated at EUR ~200. From Prague at EUR 185.
+
+Wojtek got a quote for a van for 8 people with the driver from Wroclaw airport for ~270 EUR. 
+
+**Vehicle Rental**
+
+Vehicle rental is certainly possible. But if planning to arrive at Prague or Dresden, check beforehand with the rental company that vehicles may be taken across an international frontier! Similarly, if driving your own vehicle, check the geographical limitations of your insurance cover.
+
+Prices for car rental at Wroclaw Airport varies considerably, starting from ~170EUR/8days with full insurance.
+
+**Train**
+
+It _is_ possible to get to Szklarska Poręba by train from Wroclaw and Dresden, but due to the number of connections and the nature of the terrain the journey times are 3-4 times longer than by road!
 
 ### Food & Drink
 **The hotel has a restaurant and the room rate _includes_ breakfast and a buffet evening dinner**. But lunches will be extra and at an individuals discretion.
