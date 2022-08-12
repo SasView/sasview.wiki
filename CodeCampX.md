@@ -77,7 +77,7 @@ Avis & Hertz say they will permit _some_ rental vehicles to cross an internation
 
 Similarly, if driving your own vehicle, check the geographical limitations of your insurance cover.
 
-The situation with driving licences is confusing because what you may need to _drive_ in Poland/Czech Republic/Germany may not necessarily be what you need to _rent_ a vehicle in those countries.
+The situation with driving licences is confusing because what you may need to _drive_ in Poland/Czech Republic/Germany may not necessarily be what you need to _rent_ a vehicle in those countries (eg, [see here](https://www.hertz.com/rentacar/reservation/reviewmodifycancel/templates/rentalTerms.jsp?KEYWORD=LICENSE&EOAG=PRGT57)).
 
 * If you have a full EU driving licence and an EU passport that should be sufficient to rent a vehicle in all three countries.
 * If you have a full UK driving licence and a UK passport that _should_ be sufficient to rent a vehicle, but there seems to be some disagreement about whether an International Driving Permit (1968) is required in the Czech Republic. It is therefore probably prudent for UK licence holders to get a 1968 IDP to be on the safe side!
