@@ -73,7 +73,7 @@ From Dresden
 * Enterprise (open 8AM - 4.30PM Mon - Sun)
 * Hertz (open 7.30AM - 6PM Mon - Fri, _closed Sat/Sun_)
 
-Avis & Hertz say they will permit _some_ rental vehicles to cross an international frontier _provided_ it is returned to the place it was hired from. But they may levy a 'frontier charge' (presumably in case they have to recover it from outside of the country it was hired from). The definition of _'some'- is understood to exclude prestige marques and commercial vehicles.
+Avis & Hertz say they will permit _some_ rental vehicles to cross an international frontier _provided_ it is returned to the place it was hired from. But they may levy a 'frontier charge' (presumably in case they have to recover it from outside of the country it was hired from). The definition of _'some'_ is understood to exclude prestige marques and commercial vehicles.
 
 Similarly, if driving your own vehicle, check the geographical limitations of your insurance cover.
 
