@@ -53,9 +53,35 @@ Wojtek got a quote for a van for 8 people with the driver from Wroclaw airport f
 
 **Vehicle Rental**
 
-Vehicle rental is certainly possible. But if planning to arrive at Prague or Dresden, check beforehand with the rental company that vehicles may be taken across an international frontier! Similarly, if driving your own vehicle, check the geographical limitations of your insurance cover.
+Vehicle rental is certainly possible. Some major rental companies are listed below as these will probably be the only ones bookable by Government employees. But prices for car rental will vary considerably, especially if you able to use local companies. For example Wojtek was quoted prices starting from ~170 EUR/8days with full insurance from Wroclaw Airport, whereas some online shopping suggests Avis/Hertz might want EUR ~950/8 days (estate car/station wagon) although there are probably discounts to be had.
 
-Prices for car rental at Wroclaw Airport varies considerably, starting from ~170EUR/8days with full insurance.
+From Wroclaw
+
+* Avis (open 8AM - 4PM, 8AM - midnight _on Mon only_, and _closed Sat/Sun_)
+* Enterprise (open 24/7 Mon - Sun)
+* Hertz (open 7AM - midnight Mon - Sun)
+
+From Prague
+
+* Avis (open 8AM - 8PM Mon - Fri, 12PM - 8PM Sun, and _closed Sat_)
+* Enterprise (open 7AM - 10PM Mon - Sun)
+* Hertz (open 8AM - 10PM Mon - Sun)
+
+From Dresden
+
+* Avis (open 7.30AM - 2.30PM Mon, 8AM - 1PM Tue & Thu, 10AM - 2.30PM Fri, _closed Wed, Sat/Sun_)
+* Enterprise (open 8AM - 4.30PM Mon - Sun)
+* Hertz (open 7.30AM - 6PM Mon - Fri, _closed Sat/Sun_)
+
+Avis & Hertz say they will permit _some_ rental vehicles to cross an international frontier _provided_ it is returned to the place it was hired from. But they may levy a 'frontier charge' (presumably in case they have to recover it from outside of the country it was hired from). The definition of _'some'- is understood to exclude prestige marques and commercial vehicles.
+
+Similarly, if driving your own vehicle, check the geographical limitations of your insurance cover.
+
+The situation with driving licences is confusing because what you may need to _drive_ in Poland/Czech Republic/Germany may not necessarily be what you need to _rent_ a vehicle in those countries.
+
+* If you have a full EU driving licence and an EU passport that should be sufficient to rent a vehicle in all three countries.
+* If you have a full UK driving licence and a UK passport that _should_ be sufficient to rent a vehicle, but there seems to be some disagreement about whether an International Driving Permit (1968) is required in the Czech Republic. It is therefore probably prudent for UK licence holders to get a 1968 IDP to be on the safe side!
+* If you have any other driving licence you will almost certainly require an IDP and should check with your Government/Consular services. Remember there are three different types of IDP (1949/1968/1991).
 
 **Train**
 
