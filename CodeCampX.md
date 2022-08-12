@@ -53,7 +53,7 @@ Wojtek got a quote for a van for 8 people with the driver from Wroclaw airport f
 
 **Vehicle Rental**
 
-Vehicle rental is certainly possible. Some major rental companies are listed below as these will probably be the only ones bookable by Government employees. But prices for car rental will vary considerably, especially if you are able to use local companies. For example Wojtek was quoted prices starting from ~170 EUR/8days with full insurance from Wroclaw Airport, whereas some online shopping suggests Avis/Hertz might want EUR ~950/8 days (estate car/station wagon) although there are probably discounts to be had.
+Vehicle rental is certainly possible. Some major rental companies are listed below as these will probably be the only ones bookable by Government employees. But prices for car rental will vary considerably, especially if you are able to use local companies. For example Wojtek was quoted prices starting from ~170 EUR/8 days with full insurance from Wroclaw Airport, whereas some online shopping suggests Avis/Hertz might want EUR ~950/8 days (estate car/station wagon) although there are probably discounts to be had.
 
 From Wroclaw
 
