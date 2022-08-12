@@ -81,7 +81,7 @@ The situation with driving licences is confusing because what you may need to _d
 
 * If you have a full EU driving licence and an EU passport that should be sufficient to rent a vehicle in all three countries.
 * If you have a full UK driving licence and a UK passport that _should_ be sufficient to rent a vehicle, but there seems to be some disagreement about whether an International Driving Permit (1968) is required in the Czech Republic. It is therefore probably prudent for UK licence holders to get a 1968 IDP to be on the safe side!
-* If you have any other driving licence you will almost certainly require an IDP and should check with your Government/Consular services. Remember there are three different types of IDP (1949/1968/1991).
+* If you have any other driving licence you will almost certainly require an IDP and should check with your Government/Consular services. Remember there are three different types of IDP (1949/1968/1991) and you have to have the right one(s) for the right country.
 
 **Train**
 
