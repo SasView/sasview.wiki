@@ -11,7 +11,10 @@
 * Status of P(R) work by Ruben Lopes
 * Pull Requests (sasmodels, sasview,sasmodels-marketplace, sasdata?)
   * Versioning going forward. Do we try to move to true semantic versioning? (sasmodels PR: https://github.com/SasView/sasmodels/pull/515)
-  * Separating out data loader -- dependency, downstream, versioning? (sasview PR: https://github.com/SasView/sasview/pull/2141)
   * yaml files/dependency files/maintainability (sasview PR: https://github.com/SasView/sasview/pull/2139)
-
+  * Notebook for sector Phi https://github.com/SasView/documents/pull/5
+  * SasView PRs: https://github.com/SasView/sasview/pulls
+  * Sasmodels PRs: https://github.com/SasView/sasmodels/pulls
+  * Marketplace PRs: https://github.com/SasView/sasmodels-maketplace/pulls
+  * Separating out data loader -- dependency, downstream, versioning? (sasview PR: https://github.com/SasView/sasview/pull/2141)
 * AOB?
