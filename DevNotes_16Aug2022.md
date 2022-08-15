@@ -17,5 +17,7 @@
   * Sasmodels PRs: https://github.com/SasView/sasmodels/pulls
   * Marketplace PRs: https://github.com/SasView/sasmodels-maketplace/pulls
   * Separating out data loader -- dependency, downstream, versioning? (sasview PR: https://github.com/SasView/sasview/pull/2141)
-    * **NOTE:** Issues raised by Stuart Prescott https://github.com/SasView/sasdata/issues/1
+    * **NOTE:** 
+      * Issues raised by Stuart Prescott https://github.com/SasView/sasdata/issues/1
+      * Issue raised by Lucas Wilkins https://github.com/SasView/sasview/issues/2144
 * AOB?
