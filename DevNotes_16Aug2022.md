@@ -1,7 +1,7 @@
 ### August 16, 2022 Meeting
 
 * October Code camp update
-  * Website updated - if coming please add your name
+  * [Website updated](https://github.com/SasView/sasview/wiki/CodeCampX) - if coming please add your name
   * Note that bank transfer info is now on site
   * If you need to use MC contact Wojciech
 * Roadmap update status
