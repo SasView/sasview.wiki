@@ -1,0 +1,17 @@
+### August 16, 2022 Meeting
+
+* October Code camp update
+  * Website updated - if coming please add your name
+  * Note that bank transfer info is now on site
+  * If you need to use MC contact Wojciech
+* Roadmap update status
+  * Branch road_map_update
+  * Remaining items to be added as new lines items or as clarification/elaboration of existing lines [issue 7](https://github.com/SasView/documents/issue/7)
+  * Items for community discussion with potential to be formulated into actionable items to be added [issue 6](https://github.com/SasView/documents/issue/7)
+* Status of P(R) work by Ruben Lopes
+* Pull Requests (sasmodels, sasview,sasmodels-marketplace, sasdata?)
+  * Versioning going forward. Do we try to move to true semantic versioning? (sasmodels PR: https://github.com/SasView/sasmodels/pull/515)
+  * Separating out data loader -- dependency, downstream, versioning? (sasview PR: https://github.com/SasView/sasview/pull/2141)
+  * yaml files/dependency files/maintainability (sasview PR: https://github.com/SasView/sasview/pull/2139)
+
+* AOB?
