@@ -6,8 +6,8 @@
   * If you need to use MC contact Wojciech
 * Roadmap update status
   * Branch road_map_update
-  * Remaining items to be added as new lines items or as clarification/elaboration of existing lines [issue 7](https://github.com/SasView/documents/issue/7)
-  * Items for community discussion with potential to be formulated into actionable items to be added [issue 6](https://github.com/SasView/documents/issue/7)
+  * Remaining items to be added as new lines items or as clarification/elaboration of existing lines [issue 7](https://github.com/SasView/documents/issues/7)
+  * Items for community discussion with potential to be formulated into actionable items to be added [issue 6](https://github.com/SasView/documents/issues/6)
 * Status of P(R) work by Ruben Lopes
 * Pull Requests (sasmodels, sasview,sasmodels-marketplace, sasdata?)
   * Versioning going forward. Do we try to move to true semantic versioning? (sasmodels PR: https://github.com/SasView/sasmodels/pull/515)
@@ -17,4 +17,5 @@
   * Sasmodels PRs: https://github.com/SasView/sasmodels/pulls
   * Marketplace PRs: https://github.com/SasView/sasmodels-maketplace/pulls
   * Separating out data loader -- dependency, downstream, versioning? (sasview PR: https://github.com/SasView/sasview/pull/2141)
+    * **NOTE:** Issues raised by Stuart Prescott https://github.com/SasView/sasdata/issues/1
 * AOB?
