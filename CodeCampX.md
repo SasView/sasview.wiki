@@ -48,8 +48,10 @@ From Dresden - with good connections journey time is between 5 to 6 h (very shor
 **Taxi/Shuttle**
 
 Looking online, a taxi from Wroclaw is estimated at EUR ~200. From Prague at EUR 185.
+Prebooked taxi from Wroclaw Airport to the hotel is ~160 (10% discount if is both ways).  
 
 Wojtek got a quote for a van for 8 people with the driver from Wroclaw airport for ~270 EUR. 
+
 
 **Vehicle Rental**
 
