@@ -16,7 +16,7 @@
   * Notebook for sector Phi https://github.com/SasView/documents/pull/5
   * SasView PRs: https://github.com/SasView/sasview/pulls
   * Sasmodels PRs: https://github.com/SasView/sasmodels/pulls
-  * Marketplace PRs: https://github.com/SasView/sasmodel-maketplace/pulls
+  * Marketplace PRs: https://github.com/SasView/sasmodel-marketplace/pulls
   * Separating out data loader -- dependency, downstream, versioning? (sasview PR: https://github.com/SasView/sasview/pull/2141)
     * **NOTE:**
       * Issues raised by Stuart Prescott https://github.com/SasView/sasdata/issues/1
