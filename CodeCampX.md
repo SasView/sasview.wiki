@@ -147,7 +147,7 @@ NB: Please add dates/times here, but not you actual flight details!
 | Miguel Gonzales     | ILL         |  |  | Not 100% sure he can come |
 | Tim Snow            | Diamond     |  |  |  |
 | Peter Beaucage      | NIST        |  |  |  |
-| Piotr Rozyczko      | ESS         | Oct 24 | Nov 1 | preliminary estimate |
+| Piotr Rozyczko      | ESS         | Oct 24 | Nov 1 | Travel and hotel arranged/paid |
 | Lucas Wilkins       | ISIS        | Oct 24 | Nov 1 | preliminary estimate |
 |                     |             |  |  |  |
 
