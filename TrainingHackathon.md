@@ -1,1 +1,1 @@
-The agenda of the training hackathon can be found at https://indico.esss.lu.se/event/3009/
+This training hackathon followed the magSANS LINXS workshop and was aimed at training attendees and others on the basics of contributing to SasView. The agenda of the training hackathon can be found at https://indico.esss.lu.se/event/3009/
