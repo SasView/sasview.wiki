@@ -1,0 +1,5 @@
+## Magnetic SANS Project
+
+While SasView has included the concept of magnetic SLD since nearly its inception and nominally provided 2D magnetic SANS modeling of common shapes (spheres, core shell spheres, etc). Further the `Generic Scattering Calculator` was designed to read OOMF magnetic moment files and calculate the resulting scattering patterns. These were however never properly used,tested and debugged, nor were the workflows optimized for magnetic scattering analysis. In fact the SLD and and calculator were designed and built by and for soft matter SANS with the magnetic SLD and OOMF reader added on.
+
+Starting with version 5.0.5 experts in magnetic scattering started to significantly rework the `Generic Scattering Calculator` making this version the first to have a reasonable work flow for some real magnetic scattering use cases.
