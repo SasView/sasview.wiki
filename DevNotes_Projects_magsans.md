@@ -6,7 +6,7 @@ Starting with version 5.0.5 experts in magnetic scattering started to significan
 
 In June 2022, LINXS sponsored a magSANS workshop to start a discussion on the analysis needs of the magnetic SANS community.  The outcome of that workshop led to several action items and the following list of feature requests with the action item of including them as issues on the SasView github.
 
-* [ ] Batch fitting for rocking curves / multiple sector cuts / wavelength-dependent measurements https://github.com/SasView/sasview/issues/2077; https://github.com/SasView/sasview/issues/2067
+- [ ] Batch fitting for rocking curves / multiple sector cuts / wavelength-dependent measurements https://github.com/SasView/sasview/issues/2077; https://github.com/SasView/sasview/issues/2067
 * [ ] Moveable box slicer https://github.com/SasView/sasview/issues/2070
 * [ ] Slit smearing of 2D anisotropic data https://github.com/SasView/sasview/issues/2097
 * [ ] Intuitive implementation of resolution smearing to a computed curve https://github.com/SasView/sasview/issues/2095
