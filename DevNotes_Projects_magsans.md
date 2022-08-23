@@ -4,7 +4,7 @@ While SasView has included the concept of magnetic SLD since nearly its inceptio
 
 Starting with version 5.0.5 experts in magnetic scattering started to significantly rework the `Generic Scattering Calculator` making this version the first to have a reasonable work flow for some real magnetic scattering use cases.
 
-In June 2022, LINXS sponsored a magSANS workshop to start a discussion on the analysis needs of the magnetic SANS community.  The outcome of that workshop led to several action items and the following list of feature requests with the action item of including them as issues on the SasView github.
+In June 2022, LINXS sponsored a magnetic SANS workshop to start a discussion on the analysis needs of the magnetic SANS community.  The outcome of that workshop led to several action items and the following list of feature requests with the action item of including them as issues on the SasView github, some of which already have been.
 
 * [x] Batch fitting for rocking curves / multiple sector cuts / wavelength-dependent measurements https://github.com/SasView/sasview/issues/2077; https://github.com/SasView/sasview/issues/2067
 * [x] Moveable box slicer https://github.com/SasView/sasview/issues/2070
@@ -22,5 +22,15 @@ In June 2022, LINXS sponsored a magSANS workshop to start a discussion on the an
 * [ ] More magnetic form factors
 * [ ] 3D resolution function
 
+Other action item outcomes include:
+* Ideas for future follow-up
+  * Demos/Tutorials
+  * Announcement of trainings
+  * User list subscription (do we need a pull request for this?)
+* Follow-up workshop on magnetic SANS:
+  * Talking about related issues/feature requests
+  * Open new feature requests/think about how to implement the wishes from the action items list
+  * As motivation for participants: maybe around a time where one (or some) of the created issues is already solved??
+  * As location idea (Sabrina Disch): JCNS in Jülich, Germany
 
  
