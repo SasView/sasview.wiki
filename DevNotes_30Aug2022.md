@@ -14,6 +14,6 @@
       * Issues raised by Stuart Prescott https://github.com/SasView/sasdata/issues/1
       * Issue raised by Lucas Wilkins https://github.com/SasView/sasview/issues/2144
 * AOB?
-  * Jeff will delete all merged branches from all repos as of Friday afternoon (EDT) Aug 19. Speak now or forever hold your peace
+  * **No meeting in 2weeks? (SAS2022)**
   * Reusable github workflows
 
