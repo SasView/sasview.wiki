@@ -6,7 +6,6 @@
   * If you need to use MC contact Wojciech
 * Pull Requests (sasmodels, sasview,sasmodels-marketplace, sasdata?)
   * Versioning going forward. Do we try to move to true semantic versioning? (sasmodels PR: https://github.com/SasView/sasmodels/pull/515)
-  * yaml files/dependency files/maintainability (sasview PR: https://github.com/SasView/sasview/pull/2139)
   * Notebook for sector Phi https://github.com/SasView/documents/pull/5
   * SasView PRs: https://github.com/SasView/sasview/pulls
   * Sasmodels PRs: https://github.com/SasView/sasmodels/pulls
