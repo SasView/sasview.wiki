@@ -5,14 +5,10 @@
   * [Website updated](https://github.com/SasView/sasview/wiki/CodeCampX) - **if coming please add your name**
   * If you need to use MC contact Wojciech
 * Pull Requests (sasmodels, sasview,sasmodels-marketplace, sasdata?)
-  * Notebook for sector Phi https://github.com/SasView/documents/pull/5
   * SasView PRs: https://github.com/SasView/sasview/pulls
   * Sasmodels PRs: https://github.com/SasView/sasmodels/pulls
   * Marketplace PRs: https://github.com/SasView/sasmodel-marketplace/pulls
-  * Separating out data loader -- dependency, downstream, versioning? (sasview PR: https://github.com/SasView/sasview/pull/2141)
-    * **NOTE:**
-      * Issues raised by Stuart Prescott https://github.com/SasView/sasdata/issues/1
-      * Issue raised by Lucas Wilkins https://github.com/SasView/sasview/issues/2144
+  * Notebook for sector Phi https://github.com/SasView/documents/pull/5
 * AOB?
   * **No meeting in 2weeks? (SAS2022)**
   * Reusable github workflows
