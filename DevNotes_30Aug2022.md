@@ -24,5 +24,5 @@ graph TD;
     C-->D;
 ```
 
-**Here is some math!**
+Here is some math:
 $$\sqrt{3x-1}+(1+x)^2$$
