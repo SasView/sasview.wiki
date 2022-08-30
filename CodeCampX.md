@@ -147,7 +147,7 @@ NB: Please add dates/times here, but not you actual flight details!
 | Dirk Honecker       | ISIS        |  |  |  |
 | Caitlyn Wolf        | NIST        | Oct 24 | Nov 1 | estimated travel dates, working on arrangements |
 | Miguel Gonzales     | ILL         |  |  | Not 100% sure he can come |
-| Tim Snow            | Diamond     |  |  |  |
+| Tim Snow            | Diamond     |  |  | Travel submitted |
 | Peter Beaucage      | NIST        | Oct 24 | Nov 1/2 | Travel submitted. |
 | Piotr Rozyczko      | ESS         | Oct 24 | Nov 1 | Travel and hotel arranged/paid, renting a car at Wroclaw Airport |
 | Lucas Wilkins       | ISIS        | Oct 24 | Nov 1 | preliminary estimate. **Paid deposit** |
