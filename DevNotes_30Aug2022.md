@@ -12,4 +12,17 @@
 * AOB?
   * **No meeting in 2weeks? (SAS2022)**
   * Reusable github workflows
+  * FYI: https://github.blog/changelog/2022-08-09-wikis-now-support-math-and-mermaid-diagrams/
 
+Here is a simple flow chart:
+
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
+
+**Here is some math!**
+$$\sqrt{3x-1}+(1+x)^2$$
