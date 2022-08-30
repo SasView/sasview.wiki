@@ -141,8 +141,8 @@ NB: Please add dates/times here, but not you actual flight details!
 |  |  |  |  |  |
 |---------------------|-------------|------------|------------|----------------------------------------------------------------------------------------------------------------|
 |**Participant**         | **Affiliation** | **Arrival**    | **Departure** | **Notes**                                                                                                        |
-| Wojtek Potrzebowski | ESS         | Oct 24/25 | Nov 1/2 | Travel approved. **Paid pre-booking fee** |
-| Paul Butler         | NIST        | Oct 24 | Nov 2 | dates are expected/nominal - no travel arrangements made yet |
+| Wojtek Potrzebowski | ESS         | Oct 24/25 | Nov 1/2 | Travel approved. **Paid deposit** |
+| Paul Butler         | NIST        | Oct 24 | Nov 1/2 | travel submitted. **Paid deposit** |
 | Steve King          | ISIS        | Oct 24 | Nov 1/2 | Travel approved. **Paid deposit** - dates are expected/nominal - no travel arrangements made yet |
 | Dirk Honecker       | ISIS        |  |  |  |
 | Caitlyn Wolf        | NIST        | Oct 24 | Nov 1 | estimated travel dates, working on arrangements |
