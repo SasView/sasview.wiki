@@ -144,7 +144,7 @@ NB: Please add dates/times here, but not you actual flight details!
 | Wojtek Potrzebowski | ESS         | Oct 24/25 | Nov 1/2 | Travel approved. **Paid deposit** |
 | Paul Butler         | NIST        | Oct 24 | Nov 1/2 | travel submitted. **Paid deposit** |
 | Steve King          | ISIS        | Oct 24 | Nov 1/2 | Travel approved. **Paid deposit** - dates are expected/nominal - no travel arrangements made yet |
-| Dirk Honecker       | ISIS        |  |  |  |
+| Dirk Honecker       | ISIS        |  |  | May have some conflict |
 | Caitlyn Wolf        | NIST        | Oct 24 | Nov 1 | estimated travel dates, working on arrangements |
 | Miguel Gonzales     | ILL         |  |  | Not 100% sure he can come |
 | Tim Snow            | Diamond     |  |  | Travel submitted |
