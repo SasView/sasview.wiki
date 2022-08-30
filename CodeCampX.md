@@ -19,7 +19,7 @@ The hotel is around 2-2.5 hours by road from the nearest international airports:
 
 It is possible to get from all three airports to the nearest town to the hotel by bus, but services are generally sparse, lengthy, and not direct from the airports (eg, you need to change). Bus/rail combinations are also possible, but see 'Rail' below.
 
-** [[Flixbus | https://www.flixbus.pl/]] runs regular service between Wroclaw city center (Wrocław, Dworzec Autobusowy) and Prague city center (Praga ÚAN Florenc) to Szklarska Poręba Jakuszyce (bus stop 300m from the hotel). There are 2/3 connections during the day and they take between 2 and 3h.  ** 
+**[[Flixbus | https://www.flixbus.pl/]] runs regular service between Wroclaw city center (Wrocław, Dworzec Autobusowy) and Prague city center (Praga ÚAN Florenc) to Szklarska Poręba Jakuszyce (bus stop 300m from the hotel). There are 2/3 connections during the day and they take between 2 and 3h.** 
 
 From Wroclaw - shortest journey time is 3.5 h but most are more like 4+ to 5+ h
 
