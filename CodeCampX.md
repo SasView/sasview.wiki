@@ -143,13 +143,14 @@ NB: Please add dates/times here, but not you actual flight details!
 |**Participant**         | **Affiliation** | **Arrival**    | **Departure** | **Notes**                                                                                                        |
 | Wojtek Potrzebowski | ESS         | Oct 24/25 | Nov 1/2 | Travel approved. **Paid deposit** |
 | Paul Butler         | NIST        | Oct 24 | Nov 1/2 | travel submitted. **Paid deposit** |
-| Steve King          | ISIS        | Oct 24 | Nov 1/2 | Travel approved. **Paid deposit** - dates are expected/nominal - no travel arrangements made yet |
+| Steve King          | ISIS        | **Oct 23** | Nov 1 | **Paid deposit**, **Flights booked** to/from PRG |
+| Lucas Wilkins       | ISIS        | **Oct 23** | Nov 1 | **Paid deposit**, **Flights booked** to/from PRG |
+|                     |             |  |  |  |
 | Dirk Honecker       | ISIS        |  |  | May have some conflict |
 | Caitlyn Wolf        | NIST        | Oct 24 | Nov 1 | estimated travel dates, working on arrangements |
 | Miguel Gonzales     | ILL         |  |  | Not 100% sure he can come |
 | Tim Snow            | Diamond     |  |  | Travel submitted |
 | Peter Beaucage      | NIST        | Oct 24 | Nov 1/2 | Travel submitted. Planning on a car rental in Prague |
 | Piotr Rozyczko      | ESS         | Oct 24 | Nov 1 | Travel and hotel arranged/paid, renting a car at Wroclaw Airport |
-| Lucas Wilkins       | ISIS        | Oct 24 | Nov 1 | preliminary estimate. **Paid deposit** |
 |                     |             |  |  |  |
 
