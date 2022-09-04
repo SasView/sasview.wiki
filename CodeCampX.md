@@ -141,7 +141,7 @@ NB: Please add dates/times here, but not you actual flight details!
 |  |  |  |  |  |
 |---------------------|-------------|------------|------------|----------------------------------------------------------------------------------------------------------------|
 |**Participant**         | **Affiliation** | **Arrival**    | **Departure** | **Notes**                                                                                                        |
-| Wojtek Potrzebowski | ESS         | Oct 25 (~9am) | Nov 2 (~2pm) | **Paid deposit**, **Flights booked** |
+| Wojtek Potrzebowski | ESS         | Oct 25 (~9am) | Nov 1 (~2pm) | **Paid deposit**, **Flights booked** |
 | Paul Butler         | NIST        | Oct 24 | Nov 1/2 | travel submitted. **Paid deposit** |
 | Steve King          | ISIS        | **Oct 23** | Nov 1 | **Paid deposit**, **Flights booked** to/from PRG |
 | Lucas Wilkins       | ISIS        | **Oct 23** | Nov 1 | **Paid deposit**, **Flights booked** to/from PRG |
