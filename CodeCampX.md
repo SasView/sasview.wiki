@@ -150,7 +150,7 @@ NB: Please add dates/times here, but not you actual flight details!
 | Caitlyn Wolf        | NIST        | Oct 24 | Nov 1 | **Flights (tentatively) booked** |
 | Miguel Gonzales     | ILL         |  |  | Not 100% sure he can come |
 | Tim Snow            | Diamond     |  |  | Travel submitted |
-| Peter Beaucage      | NIST        | Oct 24 | Nov 1/2 | Travel submitted. Planning on a car rental in Prague**Flights (tentatively) booked** |
+| Peter Beaucage      | NIST        | Oct 24 | Nov 1/2 | Travel submitted. Planning on a car rental in Prague, **Flights (tentatively) booked** |
 | Piotr Rozyczko      | ESS         | Oct 24 | Nov 1 | Travel and hotel arranged/paid, renting a car at Wroclaw Airport |
 |                     |             |  |  |  |
 
