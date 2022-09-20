@@ -142,15 +142,14 @@ NB: Please add dates/times here, but not you actual flight details!
 |---------------------|-------------|------------|------------|----------------------------------------------------------------------------------------------------------------|
 |**Participant**         | **Affiliation** | **Arrival**    | **Departure** | **Notes**                                                                                                        |
 | Wojtek Potrzebowski | ESS         | Oct 25 (~9am) | Nov 1 (~2pm) | **Paid deposit**, **Flights booked** |
-| Paul Butler         | NIST        | Oct 24 | Nov 1/2 | **Paid deposit**, , **Flights (tentatively) booked** |
+| Paul Butler         | NIST        | Oct 24 | Nov 1/2 | **Paid deposit**, , **Flights booked** to/from PRG |
 | Steve King          | ISIS        | **Oct 23** | Nov 1 | **Paid deposit**, **Flights booked** to/from PRG |
 | Lucas Wilkins       | ISIS        | **Oct 23** | Nov 1 | **Paid deposit**, **Flights booked** to/from PRG |
-|                     |             |  |  |  |
-| Dirk Honecker       | ISIS        |  |  | May have some conflict |
-| Caitlyn Wolf        | NIST        | Oct 24 | Nov 1 | **Flights (tentatively) booked** |
+| Dirk Honecker       | ISIS        |  |  | NOT COMING |
+| Caitlyn Wolf        | NIST        | Oct 24 | Nov 1 | **Paid deposit**, **Flights booked** to/from PRG|
 | Miguel Gonzales     | ILL         |  |  | Not 100% sure he can come |
-| Tim Snow            | Diamond     |  |  | Travel submitted |
-| Peter Beaucage      | NIST        | Oct 24 | Nov 1/2 | Travel submitted. Planning on a car rental in Prague, **Flights (tentatively) booked** |
+| Tim Snow            | Diamond     |  |  | Working on getting funding approval |
+| Peter Beaucage      | NIST        | Oct 24 | Nov 1/2 | ** Paid deposit**, **Flights (tentatively) booked** to/from PRG, renting car in Prague for NIST group |
 | Piotr Rozyczko      | ESS         | Oct 24 | Nov 1 | Travel and hotel arranged/paid, renting a car at Wroclaw Airport |
 |                     |             |  |  |  |
 
