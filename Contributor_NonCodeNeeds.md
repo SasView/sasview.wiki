@@ -23,3 +23,4 @@ There are many tasks in the project that require no coding skills.  These consti
   * Obvious but need extra coding skills → submit ticket
   * Possibly more complex → Start discussion item.
 * Help cleaning/sorting issues: can they be closed (done? obsolete?) - should they be moved to a discussion, should they have different tags?
+
