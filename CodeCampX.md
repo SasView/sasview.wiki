@@ -149,7 +149,7 @@ NB: Please add dates/times here, but not you actual flight details!
 | Caitlyn Wolf        | NIST        | Oct 24 | Nov 1 | **Paid deposit**, **Flights booked** to/from PRG|
 | Miguel Gonzales     | ILL         |  |  | Not 100% sure he can come |
 | Tim Snow            | Diamond     |  |  | Working on getting funding approval |
-| Peter Beaucage      | NIST        | Oct 24 | Nov 1/2 | ** Paid deposit**, **Flights (tentatively) booked** to/from PRG, renting car in Prague for NIST group |
+| Peter Beaucage      | NIST        | Oct 24 | Nov 1/2 | **Paid deposit**, **Flights (tentatively) booked** to/from PRG, renting car in Prague for NIST group |
 | Piotr Rozyczko      | ESS         | Oct 24 | Nov 1 | Travel and hotel arranged/paid, renting a car at Wroclaw Airport |
 |                     |             |  |  |  |
 
