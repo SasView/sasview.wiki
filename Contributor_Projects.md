@@ -8,6 +8,7 @@ Here we have collected a some of the latter into a few small projects that would
   * Transform should apply to the whole plot not just the current data on the plot. In particular, a plot used for fits should also transform the fit curve.
   * This should probably live in the plotting section of the code and be general to every plot?
   * Probably need a better nomenclature?
+  * Should this be separated out from the linearized fitting?
 * Collect all plots related to one fit/PR/etc into a single tabbed structure (e.g. fit plot, residuals, goodness of fit plots, and distribution plots). Scaling (log/linear) should probably be independent to each tab?
 * Add weighting options beyond I and root I to include I*Q^n. Ideally this should not be used if we have a better handle on true uncertainties and are using correct models, but is is currently not infrequently used as a “fudge factor” to mitigate these errors.
 * Refactor sasmodels to allow for non-centrosymmetric particles models.
