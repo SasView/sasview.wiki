@@ -6,7 +6,7 @@ Latest Release
 
 Source Code
 ===========
-``git clone https://github.com/SasView/sasview; git clone https://github.com/Sasview/sasmodels``
+``git clone https://github.com/SasView/sasview; git clone https://github.com/Sasview/sasmodels; git clone https://github.com/Sasview/sasdata``
 
 
 The Developers' Corner
