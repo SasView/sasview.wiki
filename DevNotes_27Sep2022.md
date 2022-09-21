@@ -1,9 +1,16 @@
 ### September 27, 2022 Meeting
 
+* General note about talk and poster authorship
+* Very positive reception to SasView as a community project at SAS2022
+  * questions about financial support
+  * code and non code contribution interest 
+  * [new wiki pages](https://github.com/SasView/sasview/wiki)
 * Moving to new github Discussions - *Lucas Wilkins*
 * October Code camp update
   * [Website updated](https://github.com/SasView/sasview/wiki/CodeCampX) - **if coming please add your name**
-* Pull Requests (sasmodels, sasview,sasmodels-marketplace, sasdata?)
+  * Typically we have a few breakout/discussion sessions at code camps.
+    * Suggesting we ask the 2 people interested in exploring contributing code for 3D FFT present (through zoom) as a breakout discussion.
+* Pull Requests (sasmodels, sasview, sasmodels-marketplace, sasdata?)
   * SasView PRs: https://github.com/SasView/sasview/pulls
   * Sasmodels PRs: https://github.com/SasView/sasmodels/pulls
   * Marketplace PRs: https://github.com/SasView/sasmodel-marketplace/pulls
