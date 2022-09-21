@@ -16,6 +16,8 @@ Here we have collected some of the latter into a few small projects that would b
   * Add boxsum to the batch slicer choices (GUI and calculations)
     * for boxsum types - batch output should be a file for each defined box containing the output of the box (sum, xcen, ycen, etc) followed by the metadata of interest (time, field, angle of rotation of sample etc) for each file processed.
   * Allow selection of multiple files for batch slicing without plotting them all (GUI)
+  * Allow for "folding" on sectors as well as the horizontal and vertical cuts.
+  * Allow vertical and horizontal cuts to not go through zero as they can be useful for histograming
   * Define a wedge boxsum to complement current rectangular box sum - basically the intersection of the sector and annulus (GUI and calculations)
   * Allow multiple slicers of the same type to be defined at once on a single 2D data set. E.g. parallel and perpendicular sectors, multiple boxsums covering different peaks, etc. (GUI and possibly calculations)
   * Provide option of symmetry locking on slicers. E.g. square lattice, hex lattice, twinned hex, etc. (GUI and maybe calculations?)
