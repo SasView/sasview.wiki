@@ -2,7 +2,7 @@
 
 There are many places a code developer can contribute. For people with limited skills or even just new to SasView, a good place to start are the issues on Github labelled ["Good First Issue"](https://github.com/SasView/sasview/labels/Good%20First%20Issue).  Beyond that there are a large number of issues, in both the _sasview _AND _sasmodels _repositories (as well as some in other repos), many of which are bugs in need of fixing.  There are also a number of ["Enhancement"](https://github.com/SasView/sasview/labels/Enhancement) issues (aka Feature Requests).
 
-Here we have collected a some of the latter into a few small projects that would be appropriate as short term (a few weeks to a few months) projects, for example, for a summer intern/vacation student. They could also be of interest for anyone who feels like they would like to work on an actual feature rather than a bug and do not have a particularly pressing project of their own. But this list is by no means exhaustive.
+Here we have collected some of the latter into a few small projects that would be appropriate as short term (a few weeks to a few months) projects, for example, for a summer intern/vacation student. They could also be of interest for anyone who feels like they would like to work on an actual feature rather than a bug and do not have a particularly pressing project of their own. But this list is by no means exhaustive.
  
 * Refactor plot transforms (Guinier, Porod, Kratky, Holtzer, etc)
   * The transform should apply to the whole plot not just the current data on the plot. In particular, a plot used for fits should also transform the fit curve.
@@ -11,6 +11,26 @@ Here we have collected a some of the latter into a few small projects that would
   * Should this be separated out from the linearized fitting?
 * Collect all plots related to one type of analysis (e.g. fit plot, residuals, goodness of fit plots, and distribution plots) into a single tabbed structure.
   * Scaling (log/linear) should probably be independent to each tab?
-* Add weighting options beyond I and Sqrt(I), for example, to include I*Q^n.
-  * Ideally this should not be used if we have a better handle on true uncertainties and are using correct models, but is is currently not infrequently used as a “fudge factor” to mitigate these errors.
 * Refactor sasmodels to allow for non-centrosymmetric particle models.
+* Refactor slicers
+  * Add boxsum to the batch slicer choices (GUI and calculations)
+    * for boxsum types - batch output should be a file for each defined box containing the output of the box (sum, xcen, ycen, etc) followed by the metadata of interest (time, field, angle of rotation of sample etc) for each file processed.
+  * Allow selection of multiple files for batch slicing without plotting them all (GUI)
+  * Define a wedge boxsum to complement current rectangular box sum - basically the intersection of the sector and annulus (GUI and calculations)
+  * Allow multiple slicers of the same type to be defined at once on a single 2D data set. E.g. parallel and perpendicular sectors, multiple boxsums covering different peaks, etc. (GUI and possibly calculations)
+  * Provide option of symmetry locking on slicers. E.g. square lattice, hex lattice, twinned hex, etc. (GUI and maybe calculations?)
+* Model Editor refactor (GUI)
+  * Simple model editor needs a second code box to define the formvolume function. Currently the user has to know to go back into the generated code to add that function when they define polydisperse parameters.
+  * Create a GUI editor similar to the current "add model" to simplify creating a reparameterized model.
+  * Allow the creation of a c file from the model editor tool
+  * Add more/better debugging features
+* Refactor Data Operations
+  * allow for intelligent interpolation when adding or subtracting etc two data sets.
+  * allow for scaler*second dataset and an extra background term (data1+/-/*/scaler*data2+scaler)
+  * provide for quicker/easier interface to do data manipulations (DESIGN required)
+* Refactor masking
+  * All operations on data (plotting, fitting, P(r), slicers, etc) should be able to respect masked data
+  * Need flag to control using or not using masked data
+  * Need flag to control visualizing or hiding masked data
+  * Need better mask creation tools for both 1D and 2D (DESIGN required)
+ 
