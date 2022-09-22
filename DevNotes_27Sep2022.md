@@ -10,6 +10,7 @@
   * [Website updated](https://github.com/SasView/sasview/wiki/CodeCampX) - **if coming please add your name**
   * Typically we have a few breakout/discussion sessions at code camps.
     * Suggesting we ask the 2 people interested in exploring contributing code for 3D FFT present (through zoom) as a breakout discussion.
+* MPFit and upcoming bumps release
 * Pull Requests (sasmodels, sasview, sasmodels-marketplace, sasdata?)
   * SasView PRs: https://github.com/SasView/sasview/pulls
   * Sasmodels PRs: https://github.com/SasView/sasmodels/pulls
