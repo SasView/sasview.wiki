@@ -124,5 +124,6 @@ The following table lists suggested and requested tutorials, their authors, and 
 | Understanding Orientation Angles          | required  |            |            |                                              |
 | Using Slicers                             | required  |            |            | To include batch slicing                     |
 | Using Linearized Fits                     | required  |            |            |                                              |
+| Using the Generic Scattering Calculator   | required  |            |            |                                              |
 | Subtracting a Model Calculation from Data | suggested | AJ         | Done       |                                              |
 | etc                                       |           |            |            |                                              |
