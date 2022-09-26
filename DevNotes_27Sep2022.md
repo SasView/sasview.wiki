@@ -11,6 +11,7 @@
   * Typically we have a few breakout/discussion sessions at code camps.
     * Suggesting we ask the 2 people interested in exploring contributing code for 3D FFT present (through zoom) as a breakout discussion.
 * MPFit and upcoming bumps release
+* Discussion on issue [1732](https://github.com/SasView/sasview/issues/1732)
 * Pull Requests (sasmodels, sasview, sasmodels-marketplace, sasdata?)
   * SasView PRs: https://github.com/SasView/sasview/pulls
   * Sasmodels PRs: https://github.com/SasView/sasmodels/pulls
