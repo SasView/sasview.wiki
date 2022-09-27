@@ -14,7 +14,7 @@
     * Suggesting we ask the 2 people interested in exploring contributing code for 3D FFT present (through zoom) as a breakout discussion.
 * MPFit and upcoming bumps release
   * will need to build against the new bumps version 
-  * ideally can make a 5.0.6 with that fix but do we have enough time and resources?
+  * ideally can make a 5.0.6 with that fix but do we have enough time and resources? would need to be off of 5.0.5 release point.
 * Discussion on issue [1732](https://github.com/SasView/sasview/issues/1732)
 * Pull Requests (sasmodels, sasview, sasmodels-marketplace, sasdata?)
   * SasView PRs: https://github.com/SasView/sasview/pulls
