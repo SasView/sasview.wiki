@@ -6,6 +6,8 @@
   * code and non code contribution interest 
   * [new wiki pages](https://github.com/SasView/sasview/wiki)
 * Moving to new github Discussions - *Lucas Wilkins*
+  * Discussions should be at top (organizational) level only?
+  * Issues should be used only for actionable items.
 * October Code camp update
   * [Website updated](https://github.com/SasView/sasview/wiki/CodeCampX) - **if coming please add your name**
   * Typically we have a few breakout/discussion sessions at code camps.
