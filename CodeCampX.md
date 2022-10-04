@@ -204,7 +204,7 @@ Agenda (tentative)
 <td><ul>
 <li>9:00 start work</li>
 <li>12:15 Lunch</li>
-<li>13:30 <a href="CodeCampX_RoadmapDiscuss">**General Discussion**</a>
+<li>13:30 <a href="CodeCampX_RoadmapDiscuss">General Discussion</a>
 <ul>
 <li>From Roadmap: expanding and engaging a broader community</li>
 <li>Roadmap assessment and updates</li>
