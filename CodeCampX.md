@@ -131,9 +131,111 @@ Contact Information
 -------------------
 Until more details are finalized, please contact Wojciech Potrzebowski (wojciech.potrzebowski@esss.se).
 
-Agenda
-------
-tbc
+Agenda (tentative)
+------------------
+
+<table>
+<colgroup>
+<col width="100%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><h3 id="tuesday-october-25th">Tuesday October 25th</h3></td>
+</tr>
+<tr class="even">
+<td><ul>
+<li>09:00 Computer setup</li>
+<li>09:15 Introductions and Code camp Plan Discussion</li>
+<li>10:10 start working</li>
+<li>12:15 Lunch</li>
+<li>13:30 work</li>
+<li>20:00 Dinner</li>
+</ul></td>
+</tr>
+<tr class="odd">
+<td><h3 id="wednesday-october-26th">Wednesday October 26th</h3></td>
+</tr>
+<tr class="even">
+<td><ul>
+<li>9:00 start work</li>
+<li>12:00 Lunch</li>
+<li>13:00 Work</li>
+<li>15:00 Split
+<ul>
+<li>Work</li>
+<li>Discussion I: TBD</li>
+</ul></li>
+<li>17:30 Work</li>
+<li>20:00 Dinner</li>
+</ul></td>
+</tr>
+<tr class="odd">
+<td><h3 id="thursday-october-27th">Thursday October 27th</h3></td>
+</tr>
+<tr class="even">
+<td><ul>
+<li>9:00 General Plenary discussion of issues</li>
+<li>9:30 Work</li>
+<li>12:15 Lunch</li>
+<li>13:30 Split
+<ul>
+<li>Work</li>
+<li>Discussion II: TBD</li>
+</ul></li>
+<li>15:30 Work</li>
+<li>20:00 Dinner</li>
+</ul></td>
+</tr>
+<tr class="odd">
+<td><h3 id="friday-october-28th">Friday Oct 28th</h3></td>
+</tr>
+<tr class="even">
+<td><ul>
+<li>9:00 start work</li>
+<li>12:15 Lunch</li>
+<li>13:30 Work</li>
+<li>20:00 Dinner</li>
+</ul></td>
+</tr>
+<tr class="odd">
+<td><h3 id="saturday-march-29th">Saturday October 29th</h3></td>
+</tr>
+<tr class="even">
+<td><ul>
+<li>9:00 start work</li>
+<li>12:15 Lunch</li>
+<li>13:30 <a href="CodeCampX_RoadmapDiscuss">**General Discussion**</a>
+<ul>
+<li>From Roadmap: expanding and engaging a broader community</li>
+<li>Roadmap assessment and updates</li>
+</ul></li>
+<li>15:30 work</li>
+<li>20:00 Dinner</li>
+</ul></td>
+</tr>
+<tr class="odd">
+<td><h3 id="sunday-october-30th">Sunday October 30th</h3></td>
+</tr>
+<tr class="even">
+<td><ul>
+<li>9:30 start work</li>
+<li>12:45 Lunch</li>
+<li>13:00 Work</li>
+<li>16:00 Knock off early</li>
+</ul></td>
+</tr>
+<tr class="odd">
+<td><h3 id="monday-march-31st">Monday March 31st</h3></td>
+</tr>
+<tr class="even">
+<td><ul>
+<li>9:00 start work</li>
+<li>12:15 Lunch</li>
+<li>13:30 FINAL SPRINT</li>
+</ul></td>
+</tr>
+</tbody>
+</table>
 
 Participants (current list)
 ---------------------------
