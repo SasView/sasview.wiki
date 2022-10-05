@@ -94,10 +94,9 @@ Agenda (tentative)
 </tr>
 <tr class="even">
 <td><ul>
-<li>9:30 start work</li>
+<li>10:00 Hike or some other group activity</li>
 <li>12:45 Lunch</li>
 <li>13:00 Work</li>
-<li>16:00 Knock off early</li>
 </ul></td>
 </tr>
 <tr class="odd">
