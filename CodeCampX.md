@@ -2,22 +2,13 @@ Code Camp X Planning
 ====================
 [Travel/venue information](https://github.com/SasView/sasview/wiki/CodeCampX_travel)
 
-When
-----
-The Tenth SasView Code Camp, will be held [here](https://www.google.com/maps/@50.819386,15.4375997,369m/data=!3m1!1e3) in the Jizera Mountains of Southwestern Poland from **October 25<sup>th</sup> through October 31<sup>st</sup> 2022**. To assist with in-country transportation, see below, attendees are encouraged to arrive October 24<sup>th</sup> and depart on November 1<sup>st</sup>.
+The Tenth SasView Code Camp, will be held at [['Hotel Jakuszyce*** Sport & Spa'| https://www.hoteljakuszyce.pl/]] near the small town of [[Szklarska Poręba| https://en.wikipedia.org/wiki/Szklarska_Por%C4%99ba]], Poland from **October 25<sup>th</sup> through October 31<sup>st</sup> 2022**. To assist with in-country transportation, see below, attendees are encouraged to arrive October 24<sup>th</sup> and depart on November 1<sup>st</sup>.
 
-Where
------
-### Accommodation
-Code Camp X will take place at the [['Hotel Jakuszyce*** Sport & Spa'| https://www.hoteljakuszyce.pl/]], near the small town of [[Szklarska Poręba| https://en.wikipedia.org/wiki/Szklarska_Por%C4%99ba]] in Jelenia Góra County in south-western Poland. The hotel offers comfortable accommodations in a calm and picturesque setting. Wojtek has first-hand experience of the hotel if you want to know more!
 
 Scope of the Code Camp
 ----------------------
 Given the hiatus since the last in-person Code Camp it is not planned that this one will offer contributor 'training' as such. Instead the emphasis will be on progressing key developments and strategizing mid-/long-term development goals.
 
-Contact Information
--------------------
-Until more details are finalized, please contact Wojciech Potrzebowski (wojciech.potrzebowski@esss.se).
 
 Agenda (tentative)
 ------------------
