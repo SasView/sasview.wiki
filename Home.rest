@@ -13,7 +13,7 @@ The Developers' Corner
 ======================
 Memos, tools, 'How to' guides, and other resources for developers can be found on these [[Developer Notes| DevNotes]] pages
 
-[[Biweekly meeting minutes|BiweeklyMeetingMinutes]]
+[[Biweekly meeting minutes|DevNotes_Agenda]]
 
 For Tutorial Authors
 ====================
