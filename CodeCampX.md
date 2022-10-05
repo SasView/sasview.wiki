@@ -101,7 +101,7 @@ Agenda (tentative)
 </ul></td>
 </tr>
 <tr class="odd">
-<td><h3 id="monday-march-31st">Monday March 31st</h3></td>
+<td><h3 id="monday-march-31st">Monday October 31st</h3></td>
 </tr>
 <tr class="even">
 <td><ul>
