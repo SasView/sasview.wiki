@@ -8,5 +8,15 @@ Code camp:
 * **Code and functional reviewes** are important! Please remember to dedicate time to it.
 
 Pull requests: 
+SasView:
+* https://github.com/SasView/sasview/pull/2168 - ready to merge?
+* https://github.com/SasView/sasview/pull/2213 - question about backcompability but otherwise ready to merge?
+* https://github.com/SasView/sasview/pull/2233 - fixes installers, has conflicts
+* https://github.com/SasView/sasview/pull/2214 - more testing required
+* https://github.com/SasView/sasview/pull/2216 - depends on #2233
+* https://github.com/SasView/sasview/pull/2221 - conflicts with sasview.spec (#2233)
+* https://github.com/SasView/sasview/pull/2181 - some issues still to be addressed
 
-
+Sasmodels
+* https://github.com/SasView/sasmodels/pull/505 - @Dirk, is there still the issue?
+* https://github.com/SasView/sasmodels/pull/520 - review required
