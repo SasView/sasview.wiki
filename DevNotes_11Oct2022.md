@@ -20,3 +20,12 @@ SasView:
 Sasmodels
 * https://github.com/SasView/sasmodels/pull/505 - @Dirk, is there still the issue?
 * https://github.com/SasView/sasmodels/pull/520 - review required
+
+Sasdata
+* https://github.com/SasView/sasdata/pull/28 - review required? or break out discussion?
+* https://github.com/SasView/sasdata/pull/13 - review required
+
+Documents
+* https://github.com/SasView/documents/pull/5 - review required
+
+AOB:
