@@ -7,6 +7,8 @@ Code camp:
 * KanBan https://github.com/orgs/SasView/projects/11. Add items. Feauture parity issues are there already but may be more
 * **Code and functional reviewes** are important! Please remember to dedicate time to it.
 
+What's the future plans for graphing?
+
 Pull requests: 
 SasView:
 * https://github.com/SasView/sasview/pull/2168 - ready to merge?
