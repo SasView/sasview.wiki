@@ -22,14 +22,15 @@ Here we have collected some of the latter into a few small projects that would b
   * Allow multiple slicers of the same type to be defined at once on a single 2D data set. E.g. parallel and perpendicular sectors, multiple boxsums covering different peaks, etc. (GUI and possibly calculations)
   * Provide option of symmetry locking on slicers. E.g. square lattice, hex lattice, twinned hex, etc. (GUI and maybe calculations?)
 * Model Editor refactor (GUI)
-  * Simple model editor needs a second code box to define the formvolume function. Currently the user has to know to go back into the generated code to add that function when they define polydisperse parameters.
+  * Simple model editor needs a second code box to define the form_volume function. Currently the user has to know to go back into the generated code to add that function when they define polydisperse parameters.
   * Create a GUI editor similar to the current "add model" to simplify creating a reparameterized model.
   * Allow the creation of a c file from the model editor tool
   * Add more/better debugging features
 * Refactor Data Operations
-  * allow for intelligent interpolation when adding or subtracting etc two data sets.
-  * allow for scaler*second dataset and an extra background term (data1+/-/*/scaler*data2+scaler)
-  * provide for quicker/easier interface to do data manipulations (DESIGN required)
+  * Allow for intelligent interpolation when adding or subtracting etc two data sets.
+  * Allow for scaler * second dataset and an extra background term (data1 (+,-,/,*) scaler1 * data2 + scaler2)
+  * Optionally more complex math? is it needed?
+  * Provide for quicker/easier interface to do data manipulations (DESIGN required)
 * Refactor masking
   * All operations on data (plotting, fitting, P(r), slicers, etc) should be able to respect masked data
   * Need flag to control using or not using masked data
