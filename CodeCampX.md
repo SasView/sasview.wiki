@@ -39,7 +39,7 @@ Agenda (tentative)
 <li>15:00 Split
 <ul>
 <li>Work</li>
-<li>Discussion I: TBD</li>
+<li>Discussion I: What are the plans for plotting going forward? </li>
 </ul></li>
 <li>17:30 Work</li>
 <li>20:00 Dinner</li>
