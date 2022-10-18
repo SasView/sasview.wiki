@@ -70,8 +70,14 @@ Agenda (tentative)
 <td><ul>
 <li>9:00 start work</li>
 <li>12:15 Lunch</li>
-<li>13:30 Work</li>
-<li>20:00 Dinner</li>
+<li>13:00 Split
+<ul>
+<li>Work</li>
+<li>Discussion III: Improving or Removing setup.py, Github artifacts improvements  </li>
+</ul></li>
+<li>15:30 Work</li>
+<li>17:30 Dinner</li>
+<li>19:00 Beerathon (collectively discuss PRs and issues to close over the beer or soda)</li>
 </ul></td>
 </tr>
 <tr class="odd">
