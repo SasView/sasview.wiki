@@ -103,7 +103,7 @@ Agenda (tentative)
 <td><ul>
 <li>10:00 Hike or some other group activity</li>
 <li>12:45 Lunch</li>
-<li>13:00 Work</li>
+<li>13:30 Work</li>
 <li>17:30 Dinner</li>
 <li>19:00 Beerathon (collectively discuss PRs and issues to close over the beer or soda)</li>
 </ul></td>
