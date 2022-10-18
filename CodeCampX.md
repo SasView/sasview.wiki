@@ -26,7 +26,7 @@ Agenda (tentative)
 <li>12:15 Lunch break</li>
 <li>13:00 Work</li>
 <li>17:30 Dinner</li>
-<li>19:00 Beerathon (collectively discuss PRs and issues to close over the beer or soda) </li>
+<li>19:00 PR fest (collectively discuss PRs and issues to close over the beer or soda) </li>
 </ul></td>
 </tr>
 <tr class="odd">
@@ -43,7 +43,7 @@ Agenda (tentative)
 <li>Discussion I: What are the plans for plotting going forward? </li>
 </ul></li>
 <li>17:30 Dinner</li>
-<li>19:00 Beerathon (collectively discuss PRs and issues to close over the beer or soda)</li>
+<li>19:00 PR fest (collectively discuss PRs and issues to close over the beer or soda)</li>
 </ul></td>
 </tr>
 <tr class="odd">
@@ -60,7 +60,7 @@ Agenda (tentative)
 </ul></li>
 <li>15:30 Work</li>
 <li>17:30 Dinner</li>
-<li>19:00 Beerathon (collectively discuss PRs and issues to close over the beer or soda)</li>
+<li>19:00 PR fest (collectively discuss PRs and issues to close over the beer or soda)</li>
 </ul></td>
 </tr>
 <tr class="odd">
@@ -77,7 +77,7 @@ Agenda (tentative)
 </ul></li>
 <li>15:30 Work</li>
 <li>17:30 Dinner</li>
-<li>19:00 Beerathon (collectively discuss PRs and issues to close over the beer or soda)</li>
+<li>19:00 PR fest (collectively discuss PRs and issues to close over the beer or soda)</li>
 </ul></td>
 </tr>
 <tr class="odd">
@@ -105,7 +105,7 @@ Agenda (tentative)
 <li>12:45 Lunch</li>
 <li>13:30 Work</li>
 <li>17:30 Dinner</li>
-<li>19:00 Beerathon (collectively discuss PRs and issues to close over the beer or soda)</li>
+<li>19:00 PR fest (collectively discuss PRs and issues to close over the beer or soda)</li>
 </ul></td>
 </tr>
 <tr class="odd">
