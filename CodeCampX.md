@@ -23,7 +23,7 @@ Agenda (tentative)
 <li>09:00 Computer setup</li>
 <li>09:15 Introductions and discussions plans</li>
 <li>10:10 Start working</li>
-<li>12:15 Lunch/Break</li>
+<li>12:15 Lunch break</li>
 <li>13:00 Work</li>
 <li>17:30 Dinner</li>
 <li>19:00 Beerathon (collectively discuss PRs and issues to close over the beer or soda) </li>
@@ -35,7 +35,7 @@ Agenda (tentative)
 <tr class="even">
 <td><ul>
 <li>9:00 start work</li>
-<li>12:00 Lunch</li>
+<li>12:00 Lunch break</li>
 <li>13:00 Work</li>
 <li>15:00 Split
 <ul>
@@ -52,7 +52,7 @@ Agenda (tentative)
 <tr class="even">
 <td><ul>
 <li>9:00 Work</li>
-<li>12:15 Lunch</li>
+<li>12:15 Lunch break</li>
 <li>13:00 Split
 <ul>
 <li>Work</li>
@@ -69,7 +69,7 @@ Agenda (tentative)
 <tr class="even">
 <td><ul>
 <li>9:00 start work</li>
-<li>12:15 Lunch</li>
+<li>12:15 Lunch break</li>
 <li>13:00 Split
 <ul>
 <li>Work</li>
@@ -86,8 +86,8 @@ Agenda (tentative)
 <tr class="even">
 <td><ul>
 <li>9:00 start work</li>
-<li>12:15 Lunch</li>
-<li>13:30 <a href="CodeCampX_RoadmapDiscuss">General Discussion</a>
+<li>12:15 Lunch break</li>
+<li>13:00 <a href="CodeCampX_RoadmapDiscuss">General Discussion</a>
 <ul>
 <li>From Roadmap: expanding and engaging a broader community</li>
 <li>Roadmap assessment and updates</li>
@@ -114,7 +114,7 @@ Agenda (tentative)
 <tr class="even">
 <td><ul>
 <li>9:00 start work</li>
-<li>12:15 Lunch</li>
+<li>12:15 Pizza lunch</li>
 <li>13:00 Work</li>
 <li>17:30 Dinner</li>
 <li>19:00 FINAL SPRINT</li>
