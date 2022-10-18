@@ -21,11 +21,12 @@ Agenda (tentative)
 <tr class="even">
 <td><ul>
 <li>09:00 Computer setup</li>
-<li>09:15 Introductions and Code camp Plan Discussion</li>
-<li>10:10 start working</li>
-<li>12:15 Lunch</li>
-<li>13:30 work</li>
-<li>20:00 Dinner</li>
+<li>09:15 Introductions and discussions plans</li>
+<li>10:10 Start working</li>
+<li>12:15 Lunch/Break</li>
+<li>13:00 Work</li>
+<li>17:30 Dinner</li>
+<li>19:00 Beerathon (collectively discuss PRs and issues to close over the beer or soda) </li>
 </ul></td>
 </tr>
 <tr class="odd">
@@ -41,8 +42,8 @@ Agenda (tentative)
 <li>Work</li>
 <li>Discussion I: What are the plans for plotting going forward? </li>
 </ul></li>
-<li>17:30 Work</li>
-<li>20:00 Dinner</li>
+<li>17:30 Dinner</li>
+<li>19:00 Beerathon (collectively discuss PRs and issues to close over the beer or soda)</li>
 </ul></td>
 </tr>
 <tr class="odd">
@@ -50,16 +51,16 @@ Agenda (tentative)
 </tr>
 <tr class="even">
 <td><ul>
-<li>9:00 General Plenary discussion of issues</li>
-<li>9:30 Work</li>
+<li>9:00 Work</li>
 <li>12:15 Lunch</li>
-<li>13:30 Split
+<li>13:00 Split
 <ul>
 <li>Work</li>
-<li>Discussion II: TBD</li>
+<li>Discussion II: Scripting interface </li>
 </ul></li>
 <li>15:30 Work</li>
-<li>20:00 Dinner</li>
+<li>17:30 Dinner</li>
+<li>19:00 Beerathon (collectively discuss PRs and issues to close over the beer or soda)</li>
 </ul></td>
 </tr>
 <tr class="odd">
