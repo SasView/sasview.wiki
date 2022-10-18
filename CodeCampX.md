@@ -25,8 +25,8 @@ Agenda (tentative)
 <li>10:10 Start working</li>
 <li>12:15 Lunch break</li>
 <li>13:00 Work</li>
-<li>17:30 Dinner</li>
-<li>19:00 PR fest (collectively discuss PRs and issues to close over the beer or soda) </li>
+<li>18:30 Dinner</li>
+<li>20:00 PR fest (collectively discuss PRs and issues to close over the beer or soda) </li>
 </ul></td>
 </tr>
 <tr class="odd">
