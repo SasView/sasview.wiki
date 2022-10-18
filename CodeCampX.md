@@ -42,8 +42,8 @@ Agenda (tentative)
 <li>Work</li>
 <li>Discussion I: What are the plans for plotting going forward? </li>
 </ul></li>
-<li>17:30 Dinner</li>
-<li>19:00 PR fest (collectively discuss PRs and issues to close over the beer or soda)</li>
+<li>18:30 Dinner</li>
+<li>20:00 PR fest (collectively discuss PRs and issues to close over the beer or soda)</li>
 </ul></td>
 </tr>
 <tr class="odd">
@@ -59,8 +59,8 @@ Agenda (tentative)
 <li>Discussion II: Scripting interface </li>
 </ul></li>
 <li>15:30 Work</li>
-<li>17:30 Dinner</li>
-<li>19:00 PR fest (collectively discuss PRs and issues to close over the beer or soda)</li>
+<li>18:30 Dinner</li>
+<li>20:00 PR fest (collectively discuss PRs and issues to close over the beer or soda)</li>
 </ul></td>
 </tr>
 <tr class="odd">
@@ -76,8 +76,8 @@ Agenda (tentative)
 <li>Discussion III: Improving or Removing setup.py, Github artifacts improvements  </li>
 </ul></li>
 <li>15:30 Work</li>
-<li>17:30 Dinner</li>
-<li>19:00 PR fest (collectively discuss PRs and issues to close over the beer or soda)</li>
+<li>18:30 Dinner</li>
+<li>20:00 PR fest (collectively discuss PRs and issues to close over the beer or soda)</li>
 </ul></td>
 </tr>
 <tr class="odd">
@@ -104,8 +104,8 @@ Agenda (tentative)
 <li>10:00 Hike or some other group activity</li>
 <li>12:45 Lunch</li>
 <li>13:30 Work</li>
-<li>17:30 Dinner</li>
-<li>19:00 PR fest (collectively discuss PRs and issues to close over the beer or soda)</li>
+<li>18:30 Dinner</li>
+<li>20:00 PR fest (collectively discuss PRs and issues to close over the beer or soda)</li>
 </ul></td>
 </tr>
 <tr class="odd">
