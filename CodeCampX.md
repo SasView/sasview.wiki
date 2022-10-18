@@ -93,7 +93,7 @@ Agenda (tentative)
 <li>Roadmap assessment and updates</li>
 </ul></li>
 <li>15:30 work</li>
-<li>20:00 Dinner</li>
+<li>20:00 Dinner (outside?)</li>
 </ul></td>
 </tr>
 <tr class="odd">
@@ -104,6 +104,8 @@ Agenda (tentative)
 <li>10:00 Hike or some other group activity</li>
 <li>12:45 Lunch</li>
 <li>13:00 Work</li>
+<li>17:30 Dinner</li>
+<li>19:00 Beerathon (collectively discuss PRs and issues to close over the beer or soda)</li>
 </ul></td>
 </tr>
 <tr class="odd">
@@ -113,7 +115,9 @@ Agenda (tentative)
 <td><ul>
 <li>9:00 start work</li>
 <li>12:15 Lunch</li>
-<li>13:30 FINAL SPRINT</li>
+<li>13:00 Work</li>
+<li>17:30 Dinner</li>
+<li>19:00 FINAL SPRINT</li>
 </ul></td>
 </tr>
 </tbody>
