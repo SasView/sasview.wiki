@@ -12,12 +12,12 @@ Szklarska Poreba (Polish side, there are many restaurants - listing just one tha
 * In Harrachov most of parking places are paid, however one can pay with the card
 * In Szklarska Poreba some places are free, howevever there are also some that one need to pay for. For this one usually need cash. 
 
-**Attarctions: **
+**Attarctions:**
 * [Hiking](https://mapa-turystyczna.pl/node/jakuszyce#50.81533/15.46523/13) (number of tracks starts next to hotel)
 * [Kamienczyk waterfall]( https://www.karkonosze.pl/wodospad-kamienczyka)  (~5km from the hotel, one need to buy ticket, 8PLN)
 * [Rokytnice](https://www.rokytnice.com/en/) (~20km small cosy town with nice restauarants) 
 
-**Supermarkets: **
+**Supermarkets:**
 * In Harrachov: Norma (~4km)
 * In Szkalarska Poreba: Lidl (~7km), Netto(~7km)
 
