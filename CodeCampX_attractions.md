@@ -5,8 +5,8 @@ Harrachov (Czech side)
 * [Pivovar Harrachov](https://www.pivovarharrachov.com/) (small brewery, good food but cannot find menu on-line, not sure about vegetarian options)
 * [U dvou kocuru](https://udvoukocouru.cz/en/) (good food, some vegetarian dishes)
 
-Szklarska Poreba (Polish side):
-* https://uhochola.pl/restauracja_pl,  [Menu](https://uhochola.pl/download/hotel-agat/user/PDF/MENU%20wersja%20pe%C5%82na%20PL_ENG.pdf) (some vegetarian dishes). 
+Szklarska Poreba (Polish side, there are many restaurants - listing just one that I know is nice):
+* [U hochola](https://uhochola.pl/restauracja_pl),  [Menu](https://uhochola.pl/download/hotel-agat/user/PDF/MENU%20wersja%20pe%C5%82na%20PL_ENG.pdf) (some vegetarian dishes). 
 
 Parking:
 * In Harrachov most of parking places are paid, however one can pay with the card
