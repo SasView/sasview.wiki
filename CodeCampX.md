@@ -1,6 +1,7 @@
 The Tenth SasView Code Camp, will be held at [['Hotel Jakuszyce*** Sport & Spa'| https://www.hoteljakuszyce.pl/]] near the small town of [[Szklarska Poręba| https://en.wikipedia.org/wiki/Szklarska_Por%C4%99ba]], Poland from **October 25<sup>th</sup> through October 31<sup>st</sup> 2022**. To assist with in-country transportation, see below, attendees are encouraged to arrive October 24<sup>th</sup> and depart on November 1<sup>st</sup>.
 
 [Travel/venue information](https://github.com/SasView/sasview/wiki/CodeCampX_travel)
+[Local attractions and restaurants](https://github.com/SasView/sasview/wiki/CodeCampX_attractions)
 
 Scope of the Code Camp
 ----------------------
