@@ -6,7 +6,7 @@ Haarachov (Czech side)
 * https://udvoukocouru.cz/en/ (good food, some vegetarian dishes)
 
 Szklarska Poreba:
-* https://uhochola.pl/restauracja_pl,  [Menu](https://uhochola.pl/download/hotel-agat/user/PDF/MENU%20wersja%20pe%C5%82na%20PL_ENG.pdf)
+* https://uhochola.pl/restauracja_pl,  [Menu](https://uhochola.pl/download/hotel-agat/user/PDF/MENU%20wersja%20pe%C5%82na%20PL_ENG.pdf) (some vegetarian dishes). 
 
 Parking:
 In Haarachov most of parking places are paid, however one can pay with the card
