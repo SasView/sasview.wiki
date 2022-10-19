@@ -13,6 +13,6 @@ Parking:
 * In Szklarska Poreba some places are free, howevever there are also some that one need to pay for. For this one usually need cash. 
 
 Attarctions: 
-* Hiking (number of tracks starts next to hotel): https://mapa-turystyczna.pl/node/jakuszyce#50.81533/15.46523/13
-* Kamienczyk waterfall (~5km from the hotel, one need to buy ticket, 8PLN) : https://www.karkonosze.pl/wodospad-kamienczyka
-* Rokytnice (~20km small cosy town with nice restauarants) https://www.rokytnice.com/en/
+* [Hiking](https://mapa-turystyczna.pl/node/jakuszyce#50.81533/15.46523/13) (number of tracks starts next to hotel)
+* [Kamienczyk waterfall]( https://www.karkonosze.pl/wodospad-kamienczyka)  (~5km from the hotel, one need to buy ticket, 8PLN)
+* [Rokytnice](https://www.rokytnice.com/en/) (~20km small cosy town with nice restauarants) 
