@@ -1,6 +1,6 @@
 Restaurants/Attractions near by
 
-Few **restaurants** nearby (apart from the one in hotel, which is good):
+Few **restaurants** nearby (apart from the one in hotel, which is good):<br>
 Harrachov (Czech side) 
 * [Pivovar Harrachov](https://www.pivovarharrachov.com/) (small brewery, good food but cannot find menu on-line, not sure about vegetarian options)
 * [U dvou kocuru](https://udvoukocouru.cz/en/) (good food, some vegetarian dishes)
