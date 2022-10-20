@@ -54,7 +54,7 @@ Agenda (tentative)
 <td><ul>
 <li>9:00 Work</li>
 <li>12:15 Lunch break</li>
-<li>Work</li>
+<li>13:00 Work</li>
 <li>15:00 Split
 <ul>
 <li>Work</li>
