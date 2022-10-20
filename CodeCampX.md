@@ -54,12 +54,12 @@ Agenda (tentative)
 <td><ul>
 <li>9:00 Work</li>
 <li>12:15 Lunch break</li>
-<li>13:00 Split
+<li>Work</li>
+<li>15:00 Split
 <ul>
 <li>Work</li>
 <li>Discussion II: Scripting interface </li>
 </ul></li>
-<li>15:30 Work</li>
 <li>18:30 Dinner</li>
 <li>20:00 PR fest (collectively discuss PRs and issues to close over the beer or soda)</li>
 </ul></td>
