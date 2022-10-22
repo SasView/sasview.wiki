@@ -131,14 +131,14 @@ NB: Please add dates/times here, but not you actual flight details!
 |---------------------|-------------|------------|------------|----------------------------------------------------------------------------------------------------------------|
 |**Participant**         | **Affiliation** | **Arrival**    | **Departure** | **Notes**                                                                                                        |
 | Wojtek Potrzebowski | ESS         | Oct 25 (~9am) | Nov 1 (~2pm) | **Paid deposit**, **Flights booked** |
-| Paul Butler         | NIST        | Oct 24 | Nov 1/2 | **Paid deposit**, , **Flights booked** to/from PRG |
+| Paul Butler         | NIST        | Oct 24 | Nov 1/2 | **Paid deposit**, , **Flights booked** to/from Dresden/PRG |
 | Steve King          | ISIS        | **Oct 23** | Nov 1 | **Paid deposit**, **Flights booked** to/from PRG |
 | Lucas Wilkins       | ISIS        | **Oct 23** | Nov 1 | **Paid deposit**, **Flights booked** to/from PRG |
 | Dirk Honecker       | ISIS        |  |  | NOT COMING |
-| Caitlyn Wolf        | NIST        | Oct 24 | Nov 1 | **Paid deposit**, **Flights booked** to/from PRG|
+| Caitlyn Wolf        | NIST        | Oct 24 | Nov 1 | **Paid deposit**, **Flights booked** to/from  Dresden/PRG|
 | Miguel Gonzalez     | ILL         | Oct 24 | Nov 1 | **Flights booked** to Dresden |
-| Tim Snow            | Diamond     |  |  | Working on getting funding approval |
-| Peter Beaucage      | NIST        | Oct 24 | Nov 1/2 | **Paid deposit**, **Flights (tentatively) booked** to/from PRG, renting car in Prague for NIST group |
-| Piotr Rozyczko      | ESS         | Oct 24 | Nov 1 | Travel and hotel arranged/paid, renting a car at Wroclaw Airport |
-|                     |             |  |  |  |
+| Tim Snow            | Diamond     |  |  | Not funded but may contribute remotely |
+| Peter Beaucage      | NIST        | Oct 24 | Nov 1/2 | **Paid deposit**, **Flights (tentatively) booked** to/from Dresden/PRG, renting car in Prague for NIST group |
+| Piotr Rozyczko      | ESS         | Oct 24 | Nov 1 | **Travel and hotel arranged/paid**, renting a car at Wroclaw Airport |
+| Jeff Krzywon        | NIST        |NA  |NA  | Travel not funded - **contributing remotely** |
 
