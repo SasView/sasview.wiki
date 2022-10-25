@@ -70,6 +70,7 @@ Agenda (tentative)
 <tr class="even">
 <td><ul>
 <li>9:00 start work</li>
+<li>10:00 Presentation: Presenting an approach to high-res and parallelizable 3D FFT for simulations and optimization  </li>
 <li>12:15 Lunch break</li>
 <li>13:00 Split
 <ul>
