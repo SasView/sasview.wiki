@@ -7,6 +7,8 @@ The following is believed to be current as of Oct 2022.
 
 **Remember you now need to have** *sasdata* **installed too!**
 
+### Models
+
 To build the *model* help docs:
 
 Open a command window and
@@ -26,6 +28,8 @@ Now
      python setup.py build
 
 This is necessary to generate a \\sasmodels\\build folder and populate it with a \\lib folder containing the model files themselves. This folder has nothing to do with the doc build *except* that the main doc build (ie, of *sasmodels* + *sasview*) will fail if this folder is missing!
+
+### General Documentation
 
 To build the *sasview* docs
 
