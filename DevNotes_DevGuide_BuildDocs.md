@@ -1,31 +1,37 @@
 Building the Help Docs
 ----------------------
 
-The process for building the help docs has been steadily evolving as we transition from *SasView* 3.x to *SasView* 4.x. This is because in *SasView* 4.x the help documentation for each model is no longer standalone but actually an integral part of the model file itself. This in turn means that the model help documentation is no longer part of *SasView* per se, rather it is part of our new model library called *sasmodels* .
+The process for building the help docs has steadily evolved as we transitioned from *SasView* 3.x to *SasView* 4.x to *SasView* 5.x. This is because in *SasView* 4.x the help documentation for each model was no longer standalone but actually an integral part of the model file itself. This in turn meant that the model help documentation was no longer part of *SasView* per se, rather it became part of the *sasmodels* library. The streamlining of build processes throughout *SasView* 5.x has then added additional subtleties.
 
-To build the model help docs:
+The following is believed to be current as of Oct 2022.
 
-Open a command window and *cd* to \\sasmodels\\doc
+**Remember you now need to have** *sasdata* **installed too!**
 
+To build the *model* help docs:
+
+Open a command window and
+
+     cd sasmodels\doc
      make html
 
 or (optionally)
 
      make clean html
 
-This should populate the \\sasmodels\\doc\\\_build folder with a html folder containing html doc files, and copy these and their images to *SasView* .
+This should populate the \\sasmodels\\doc\\\_build folder with a \\html folder containing html doc files 'slurped' from the ReST doc strings in the actual model files.
 
-Now *cd* to \\sasview\\docs\\sphinx-docs
+Now
 
-     python build_sphinx.py
+     cd ..
+     python setup.py build
 
-This should populate the \\sasview\\docs\\build folder with an html folder containing the integrated *SasView* and *sasmodels* html doc files.
+This is necessary to generate a \\sasmodels\\build folder and populate it with a \\lib folder containing the model files themselves. This folder has nothing to do with the doc build *except* that the main doc build (ie, of *sasmodels* + *sasview*) will fail if this folder is missing!
+
+To build the *sasview* docs
+
+     cd..\..\sasview
+     python setup.py build docs
+
+This should populate the \\sasview\\docs\\sphinx-docs\\build folder with an html folder containing the integrated *SasView* and *sasmodels* html doc files.
 
 To check, open the file \\sasview\\docs\\sphinx-docs\\build\\html\\index.html in a web browser.
-
-**Note: At the present time (June 2016) the *bumps* optimiser help docs are not being integrated.**
-
-**Alternatively** (April 2017) from sasview do:
-
-   python setup.py docs
-
