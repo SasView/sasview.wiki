@@ -1,6 +1,8 @@
 Create Installer from SasView Pull Request
 ------------------------------------------
 
+**This page is obsolete!**
+
 Adding the following comments to the PR will get Jenkins to build an installer from the PR (and master of sasmodels) that can be distributed for more general testing, reducing potential false testing due to pollution from local build system.
 
 -   Mac OSX 
