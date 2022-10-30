@@ -6,4 +6,5 @@ Developer Guides and SasView API
 -   [Developer environment set up](https://github.com/SasView/sasview/wiki/DevNotes_CondaDevEnviroment) 
 -   [How to build the model docs from the command line](DevNotes_DevGuide_BuildDocs)
 -   [How to write Commit and pull request messages to ref and close issues](DevNotes_DevGuide_CommitMessage)
+-   [Conda Forge deployment](DevNotes_CondaForgeDeployment)
 -   [Code of Conduct](DevNotes_DevGuide_CodeOfConduct) (Proposal)
