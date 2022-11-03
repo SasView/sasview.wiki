@@ -33,43 +33,60 @@ To add a new test to an existing python file, simply add a new method starting w
 
 ## GUI tests
 
-### **As of October 25, 2022, GUI test operations have changed. An updated guide is in the works.**
+Unit tests for the qtgui package are housed within each subpackage and should be specific to that subpackage, e.g. the fitting GUI tests are held in the  [Perspectives/Fitting/UnitTesting](https://github.com/SasView/sasview/tree/main/src/sas/qtgui/Perspectives/Fitting/UnitTesting) directory. All unit tests are run using `pytest`. Pytest recursively searches for files as specified in `pytest.ini`, found in the top-most level of the sasview repository.
 
-~~Unit tests for the qtgui package are housed within each subpackage and should be specific to that subpackage, e.g. the fitting GUI tests are held in the  [Perspectives/Fitting/UnitTesting](https://github.com/SasView/sasview/tree/main/src/sas/qtgui/Perspectives/Fitting/UnitTesting) directory. The main test runner, [GUITests.py](https://github.com/SasView/sasview/blob/main/src/sas/qtgui/GUITests.py), can accept a list of arguments to run specific tests or will run all tests if no argument is given.~~
+Running unit tests:
+* To run all unit tests: `python -m pytest -v src\sas\qtgui\`
+* To run a subset of tests: `python -m pytest -v src\sas\qtgui\<path>\<to><subset>`
 
-~~**In order to run the GUI tests, both sasview and sasmodels must be in your python path.** To do this, run setup.py with the install argument for both packages: `python setup.py clean build install`. Any changes to a test file must be present in the python path for the runner to pick it up. To accomplish this, you can either run setup.py after every change, or you can symbolically link your sasview repository into your Python site-packages folder.~~
+pytests.ini information:
+* `norecursedirs`: A space-delimited list of directories that should not be traversed when searching for unit tests. Useful for skipping subdirectories.
+* `addopts`: Other command line options to always include when running pytest.
+* `python_files`: A space-delimited list of file name formats that should be included for testing if found during the recursive search. \* is used for a catch-all.
+* `python_classes`: A space-delimited list of class name formats that should be included for testing if found during the recursive search. \* is used for a catch-all.
 
-~~Adding symbolic links by operating system:~~
-~~* Windows: `mklink /D <path.to.python.site-packages>\sasview <path.to.sasview>`~~
-~~* MacOS and Linux: `ln -s <path.to.sasview> <path.to.python.site-packages>\sasview`~~
+### Adding GUI tests
 
-~~Running unit tests:~~
-~~* To run all unit tests: `python src\sas\qtgui\GUITests.py`~~
-~~* To run a subset of tests: `python src\sas\qtgui\GUITests.py <suiteName1> ... <suitNameN>` where `suiteName` is one of these options. Any number of suites can be given:~~
+Test files should be stored within the `UnitTesting` package within the respective package the test is meant for. GUI tests use the `pytest` package and have a different paradigm than the tests for `sascalc`. To add a new test to an existing python file, simply add a new method starting with the word `test` in any class that matches any pattern in `pytest.ini python_classes`. To add a new file with tests, give the file a name that matches any pattern in `pytest.ini python_files`, `import pytest` in that file, create a class that matches any pattern in `pytest.ini python_classes`, and add a method to the class. If you would like to create a common variable used by many tests, add the `@pytest.fixture(autouse=True)` decorator to a method, create the common variable in the method, `yield <variable>`, and pass the method name as an argument to the tests you would like to use the variable in. Use the `assert` statement for testing and equalities. `pytest.approx()` can be used for floating point comparisons.
 
-~~| **suiteName** | **Description of the tests** | **Location of unit tests** |~~
-~~| ------------- | ---------------------------- | -------------------------- |~~
-~~| calculatorsSuite | Tests related to the Keissig, density, generic scattering, SLD, slit size, and resolution calculators. | src\sas\qtgui\Calculators\UnitTesting |~~
-~~| corfuncPerspectiveSuite | Tests related to the corfunc perspective. | src\sas\qtgui\Perspectives\Corfunc\UnitTesting |~~
-~~| fittingSuite | Tests related to the fitting perspective, including basic fits, constrained fits, and the interactions between pages. | src\sas\qtgui\Perspectives\Fitting\UnitTesting |~~
-~~| invariantPerspectiveSuite | Tests related to the invariant perspective. | src\sas\qtgui\Perspectives\Invariant\UnitTesting |~~
-~~| inversionPerspectiveSuite | Tests related to the P(r) inversion perspective. | src\sas\qtgui\Perspectives\Inversion\UnitTesting |~~
-~~| mainSuite | Tests related to the main window, drop-down menus, data explorer, about box, and welcome panel. | src\sas\qtgui\MainWindow\UnitTesting |~~
-~~| plottingSuite | Tests related to 1D and 2D plots, including slicers and box sums, manipulations, and modifications made to the plots. | src\sas\qtgui\Plotting\UnitTesting |~~
-~~| utilitiesSuite | Tests related to common GUI elements including the data model, model editor, file converter, and batch output windows. | src\sas\qtgui\Utilities\UnitTesting |~~
+* Importing the pytest package: `import pytest`
+* Adding a new class of unit tests: `class <testClassName>:`
+* Adding a new test to an existing class: `    def <test_name>(self):`
+* Use the `assert` statement for testing for True statements and [pytest.approx()](https://docs.pytest.org/en/7.1.x/reference/reference.html#pytest-approx) when comparing floating point values to one-another
+* Example of an entire test runner:
+```
+class MyClassTest:
 
-~~### Adding GUI tests~~
+    @pytest.fixture(autouse=True)
+    def variable(self):
+        class MyDummyClass:
+            def __init__(self, number=2):
+                self._var = number
+            def integer(self):
+                return int(self._var)
+            def floating_point(self):
+                return float(self._var)
+            def string(self):
+                return str(self._var)
+            def do_something(self):
+                pass
+        # create a variable and assign something to it
+        variable = MyDummyClass()
+        # Perform a series of class operations that would be common
+        variable.do_something()
+        # Return the variable
+        yield variable
+        # Destroy the variable
+        variable.close()
 
-~~The test runner, `GUITests.py`, imports all unit tests at run-time for the suite(s) specified as arguments. New test files must be imported within the test runner and added to each suite that file should be run within. The import should be relative to the test runner.~~
+    # Use variable in another method
+    def some_random_test(self, variable):
+        # variable will now be a MyClass instance and the do_something() method has already run
+        assert variable.integer == 2
+        assert pytest.approx(variable.floating_point, 5) == 2.0
+        assert pytest.string == "2.0"
+```
 
-~~Test files should be stored within the `UnitTesting` package within the respective package the test is meant for. Similar to the calculation tests, the GUI tests use the `unittest` package and use many of the same paradigms, but each test file must be explicitly imported within the runner file and the test file must be explicitly added to a test suite.~~
+### Decorators for failing tests
 
-~~* Excluding the test runners, the information in [calculation tests](https://github.com/SasView/sasview/wiki/Unit-testing-suites#adding-calculator-tests) also applies to the GUI tests.~~
-~~* Importing the test file in `GUITests.py`: `from <relative.package.location> import <testFile>`~~
-~~* Adding a new suite or individual test file to an existing suite in `GUITests.py`:~~
-  ~~* `def suiteName():`~~
-    ~~* `suites = (`~~
-      ~~* `unittest.makeSuite(<testFile>.<testClass>, 'test'),`~~
-      ~~* `)`~~
-    ~~* `return unittest.TestSuite(suites)`~~
-~~* When adding a new test suite, be sure to add the `<suiteName>` to the `ALL_SUITES` list as a string: `ALL_SUITES = ['suiteName1', ..., 'suiteNameN']`~~
+Many GUI tests currently have the decorator `@pytest.mark.skip(reason="Actual reason")`. When the tests were ported from unitest to pytest, they failed for some reason. When adding new tests to a file, please make an attempt to correct any tests currently skipped in the same file.
