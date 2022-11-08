@@ -1,6 +1,10 @@
 ### November 8, 2022 Meeting
 
 * Code Camp Debrief
+  * new repo for admin tickets
+  * new PR template to help with reviews
+  * Roadmap to be updated from discussion then reviewed
+  * FFT methods discussion.
 * issue cleanup
 * branch cleanup
 * Next release?
