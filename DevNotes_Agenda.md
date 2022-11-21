@@ -1,5 +1,6 @@
 ## Fortnightly Meeting Agenda Minutes 
 
+* [November 22, 2022](DevNotes_22Nov2022)
 * [November 8, 2022](DevNotes_08Nov2022)
 * [October 11, 2022](DevNotes_11Oct2022)
 * [September 27, 2022](DevNotes_27Sep2022)
