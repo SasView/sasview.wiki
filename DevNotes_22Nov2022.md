@@ -6,6 +6,6 @@
   * cherry picked bug fixes -> 5.0.6
   * all bigger/breaking changes -> 5.1 or 6.0 
 * Pull requests:
- * https://github.com/SasView/sasview/pulls
- * https://github.com/SasView/sasmodels/pulls
- * https://github.com/SasView/sasdata/pulls
+  * https://github.com/SasView/sasview/pulls
+  * https://github.com/SasView/sasmodels/pulls
+  * https://github.com/SasView/sasdata/pulls
