@@ -5,7 +5,7 @@
 * Next release (proposal - start following semantic versioning): 
   * cherry picked bug fixes -> 5.0.6
   * cherry picked features --> 5.1.0
-  * all bigger/breaking changes -> 6.0 and beyond
+  * all bigger/breaking changes (eg, sascalc) -> 6.0 and beyond
 * Pull requests:
   * Main is broken
   * https://github.com/SasView/sasview/pulls
