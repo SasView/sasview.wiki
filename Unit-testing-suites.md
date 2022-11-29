@@ -5,7 +5,7 @@
 
 Two unit test suites exist within SasView; one to test the calculations performed in the [sascalc](https://github.com/SasView/sasview/tree/main/src/sas/sascalc) package and another to test the GUI behavior in the [qtgui](https://github.com/SasView/sasview/tree/main/src/sas/qtgui) package. The sascalc unit tests are housed in the [test package](https://github.com/SasView/sasview/tree/main/test) in the base directory of SasView. The GUI unit tests are housed within each subpackage of the qtgui package in a directories named `UnitTesting`.
 
-A successful sasview build requiresall unit tests pass on the linux operating system. Any new GUI or calculation features should come with unit tests and all new tests must pass. Any existing tests that are currently succeeding should continue to pass.
+A successful sasview build requires all GUI and calculation unit tests to pass in Ubuntu but only the calculation tests need to pass in Windows and MacOS. Any new GUI or calculation feature should come with unit tests and all new tests must pass. Any existing tests that are currently succeeding must continue to pass.
 
 For more information on unit testing, please see [the wikipedia page on unit tests.](https://en.wikipedia.org/wiki/Unit_testing)
 
