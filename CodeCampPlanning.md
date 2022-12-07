@@ -47,6 +47,7 @@ Potential sites can be locations where there is an existing or potential SasView
 
 **Potential more remote sites for focused work:**
 - [Hotel Jakuszyce](http://www.hoteljakuszyce.pl) Poland on Czech border
+- [Hotel Je&scaron;t&#277;d ](https://www.jested.cz/en) in Czechia an hour from Prague
 
 ### Boot camps
 
