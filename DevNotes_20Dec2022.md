@@ -6,6 +6,7 @@
   * Documentation - is it all 5.0.6? 
   * Resources
   * Is the end of January realistic?
+  * We will make a one big PR. Please assign yourself to the list before cherry picking
 * 6.0 release (to be discussed if there is a quorum, otherwise at the next meeting).
   * list of potentially breaking changes
   * sascalc separation
