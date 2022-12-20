@@ -3,6 +3,7 @@
 * Status of 5.0.6 release
   * Are we ok with the list https://github.com/SasView/sasview/wiki/v5.0.6? Or should something be added
   * Review process
+  * Documentation - is it all 5.0.6? 
   * Resources
   * Is the end of January realistic?
 * 6.0 release (to be discussed if there is a quorum, otherwise at the next meeting).
