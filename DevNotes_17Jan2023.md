@@ -10,7 +10,7 @@
 * 6.0 release (to be discussed if there is a quorum, otherwise at the next meeting).
   * list of potentially breaking changes
   * sascalc separation
-* Issues
+* Bugs
   * https://github.com/SasView/sasview/issues/1999#issuecomment-1380236392
 * Pull requests:
   * https://github.com/SasView/tinycc/pulls
