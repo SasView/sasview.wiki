@@ -10,6 +10,8 @@
 * 6.0 release (to be discussed if there is a quorum, otherwise at the next meeting).
   * list of potentially breaking changes
   * sascalc separation
+* Issues
+  * https://github.com/SasView/sasview/issues/1999#issuecomment-1380236392
 * Pull requests:
   * https://github.com/SasView/tinycc/pulls
   * https://github.com/SasView/sasdata/pulls
@@ -17,3 +19,5 @@
   * https://github.com/SasView/sasview/pulls
 * E-learning course - anybody looked at it? interested in helping?:
   * SasView for new contributors: https://e-learning.pan-training.eu/moodle/course/view.php?id=52
+* User Support
+  * Need Mac user to look at help query from last week
