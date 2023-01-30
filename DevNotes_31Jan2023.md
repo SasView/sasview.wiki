@@ -8,5 +8,5 @@
   * https://github.com/SasView/sasmodels/pulls
 * Magentic SANS workshop 
 * Mac code signing/notarization
-  * We discussed it before - does anyone know an organizational solution? 
+  * We discussed it before but haven't reached conclusion - does anyone know an organizational solution? 
 
