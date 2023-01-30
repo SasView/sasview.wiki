@@ -5,5 +5,7 @@
   * https://github.com/SasView/sasview/pulls
   * https://github.com/SasView/sasdata/pulls
   * https://github.com/SasView/sasmodels/pulls
+* Magentic SANS workshop 
 * Mac code signing/notarization
   * We discussed it before - does anyone know an organizational solution? 
+
