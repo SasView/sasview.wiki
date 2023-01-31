@@ -3,7 +3,7 @@
   * Status https://github.com/SasView/sasview/wiki/v5.0.6
   * Questions: 
     * remaining PRs
-    * bumps
+    * bumps - Paul K may make a release
   * The idea is to share beta with users, however, some testing will be needed from our side too.  
 * Pull requests:
   * https://github.com/SasView/sasview/pulls
