@@ -1,6 +1,8 @@
 * Status of 5.0.6 release
   * Hoping for beta release this week 
   * Status https://github.com/SasView/sasview/wiki/v5.0.6
+  * Questions: 
+
   * The idea is to share beta with users, however, some testing will be needed from our side too.  
 * Pull requests:
   * https://github.com/SasView/sasview/pulls
