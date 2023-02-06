@@ -6,8 +6,11 @@ The following outlines the SasView release process.
 Reminders
 ---------
 
--   The SasView builds can be found here: [​https://jenkins.esss.dk/sasview/view/Master-Builds/](https://jenkins.esss.dk/sasview/view/Master-Builds/) . Note we are not releasing Unix versions at this time despite the Ubuntu build machine.
--   The released software is available for download on [​GitHub](https://github.com/SasView/sasview/releases) .
+-   The SasView builds are now being done through github actions at https://github.com/SasView/sasview/actions.
+-   For testing purposes the `Installer` would be the best choice, https://github.com/SasView/sasview/actions/workflows/installers.yml
+-   The released software is available for download on [​GitHub](https://github.com/SasView/sasview/releases).
+-   Note that Unix releases are made through conda-forge at: https://anaconda.org/conda-forge/sasview/files.
+-   SasView is also available as a Debian package (apt-get sasview)
 
 Planning a new major release
 ----------------------------
