@@ -16,19 +16,21 @@ Planning a new major release
 ----------------------------
 
 -   Releases are discussed at the bi-weekly meeting. 
--   Once the content and version of the release are agreed upon, a release branch will be planned such as to minimize the need for cherry-picking into that branch while not unduly impeding the flow of new contributions destined for a future release
+-   Once the content and version of the release are agreed upon, a release branch will be created.
 -   Once the release branch is created, all changes destined for this release should be made against that branch (except in the case of a "cherry-pick only" release discussed later), while all other commits should continue against sasview main or sasmodels master. NOTE: don't forget to close the relevant tickets upon merging either with the `closes #ticketno` key phrase in the merge notes or manually.
 -   Once all approved changes have been merged into master (or is clearly imminent), the release should be discussed at the following conference call and a **release manager** appointed.
 -   The release manager will be responsible for following the release process below and communicating progress to the team. The release manager will need to have release privileges on the repository and ideally Mac and Windows signing authority, though that can be delegated to the current key holder(s) as needed.
+-   Once the release is final (after all alphas and betas etc), the release branch becomes frozen and should be merged back into main and master
+-   In some cases it may become necessary to create a release branch from a past tag. In this case it may be useful to use a "cherry-pick only" model where all commits continue to be made against master or main and only those relevant to the planned release get cherry-picked into that release. In this case merging back into main/master is not appropriate.
 
 Testing a new major release
 ---------------------------
 
-Besides the ongoing testing with every pull request, extra care in testing should be taken for a major release. A first step should be for the developers (and any identified "friendly users") to install the master build from Jenkins and thoroughly test. It is recommended that an actual beta pre-release be published on github to broaden the number of testers.
+Besides the ongoing testing with every pull request, extra care in testing should be taken for a major release. This is typically done by producing a pre-release "release candidate" (tagged as beta 1 or b1). Once a signed pre-release is available on the github release page, notification should be sent out to users willing to test. This should at a minimum include the user mailing list and twitter. Other lists or individuals identified should also be informed. The developer group should also make an effort to thoroughly exercise the product. 
 
 > All bugs and issues identified during this testing phase will be ticketed and either fixed or discussed on the conference call to ascertain if they must be fixed (blockers) or can remain known issues to be reported in release notes and fixed in a future release.
 
-Once everyone agrees that the master build is ready, the release manager will start the final release process.
+Depending on the number and severity of issues found, further release candidates may be produced for further testing based on discussions at the fortnightly meetings and the leadership team. Once the final release is made, the release manager will ensure that the final clean up steps are taken such as moving the "latest release" pointer on github.io to the newest version etc.
 
 Release automation script (work in progress)
 ---------
