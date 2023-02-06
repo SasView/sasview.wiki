@@ -38,9 +38,11 @@ Release steps performed by the release manager or delegate
 Many of the steps have been automated and get done by running the automation [script](https://github.com/SasView/sasview/wiki/DevNotes_Processeses_ReleaseAutomationScript). You should probably take a look at the script to makes sure it is still doing what these instructions assume.
 
 -   Create the release\_x.y.z branch in both sasview and sasmodels (**NOTE:** the version number will be different for sasview and sasmodels but the `release.yml` will need to be updated to build from the correct release numbers)
+-  Lock both branches to force PR for all commits to the release branches
 -  In sasview edit the `installers/installer.iss` file with the new version number for the installer target folder
 -  Edit the release github action (`/sasview/.github/workflows/release.yml`) to ensure the release build is against all the appropriate version of packages including bumps and sasmodels.
    -  NOTE: In the future all workflows may get contained in one `ci.yml` making use instead of `requirements.txt` which will hold all the dependencies. Please change these instructions as appropriate)
+-  Edit the `/sasview/build_tools/release_automation.py` to ensure the list of developers/contributors is complete and up to date.
 -  Run the automation script (`/sasview/build_tools/release_automation.py`) by following the [instructions](https://github.com/SasView/sasview/wiki/DevNotes_Processeses_ReleaseAutomationScript) this should accomplish the following previously manual steps
 
 ### update sasview (Part of automation script - should not have to do manually)
