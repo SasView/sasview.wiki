@@ -15,11 +15,11 @@ Reminders
 Planning a new major release
 ----------------------------
 
--   Releases are discussed at the bi-weekly meeting. As a release date approaches the team agrees on what changes/pull requests will be included and which will not.
--   **Only approved changes should be merged into master from this point till the release.** All other changes should remain in their branches till after the release.
--   Completed approved changes should be reviewed and then merged to master. NOTE: don't forget to close the relevant tickets upon merging either with the `      closes #ticketno     ` key phrase in the merge notes or manually.
--   Once all approved changes have been merged into master (or is clearly imminent), the release should be discussed at the following conference call.
--   During that call, a " **release manager** " will be appointed for that release. That person is responsible for following the release process below and communicating progress to the team. The release manager will need to have release privileges on the repository and on Jenkins.
+-   Releases are discussed at the bi-weekly meeting. 
+-   Once the content and version of the release are agreed upon, a release branch will be planned such as to minimize the need for cherry-picking into that branch while not unduly impeding the flow of new contributions destined for a future release
+-   Once the release branch is created, all changes destined for this release should be made against that branch (except in the case of a "cherry-pick only" release discussed later), while all other commits should continue against sasview main or sasmodels master. NOTE: don't forget to close the relevant tickets upon merging either with the `closes #ticketno` key phrase in the merge notes or manually.
+-   Once all approved changes have been merged into master (or is clearly imminent), the release should be discussed at the following conference call and a **release manager** appointed.
+-   The release manager will be responsible for following the release process below and communicating progress to the team. The release manager will need to have release privileges on the repository and ideally Mac and Windows signing authority, though that can be delegated to the current key holder(s) as needed.
 
 Testing a new major release
 ---------------------------
