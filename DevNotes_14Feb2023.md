@@ -6,4 +6,6 @@
   * https://github.com/SasView/sasdata/pulls
 * E-learning course - anybody looked at it? interested in helping?:
   * SasView for new contributors: https://e-learning.pan-training.eu/moodle/course/view.php?id=52
-* Discussion of more vs fewer repos https://github.com/SasView/sasview/discussions/2421
+* Discussion items
+  * more vs fewer repos https://github.com/SasView/sasview/discussions/2421
+  * Ubuntu 18.04 in CI https://github.com/SasView/sasview/issues/2398
