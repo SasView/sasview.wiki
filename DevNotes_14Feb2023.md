@@ -11,3 +11,4 @@
 * Discussion items
   * more vs fewer repos https://github.com/SasView/sasview/discussions/2421
   * Ubuntu 18.04 in CI https://github.com/SasView/sasview/issues/2398
+* AOB
