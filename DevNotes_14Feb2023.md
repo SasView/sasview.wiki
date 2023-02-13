@@ -13,3 +13,4 @@
   * Ubuntu 18.04 in CI https://github.com/SasView/sasview/issues/2398
 * AOB
   * Added by Wojtek. Question from a tester: What should I test? Should we update this https://github.com/SasView/documents/blob/master/Development/Testing/SasView_5_GUI_QA.pdf or maybe introduce something new?
+  * Added by Miguel. Start discussion about https://github.com/SasView/sasmodels/issues/551
