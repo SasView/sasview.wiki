@@ -11,7 +11,10 @@ Here we have collected some of the latter into a few small projects that would b
   * Should this be separated out from the linearized fitting?
 * Collect all plots related to one type of analysis (e.g. fit plot, residuals, goodness of fit plots, and distribution plots) into a single tabbed structure.
   * Scaling (log/linear) should probably be independent to each tab?
-* Refactor sasmodels to allow for non-centrosymmetric particle models.
+* Refactor sasmodels to 
+  * Allow for non-centrosymmetric particle models.
+  * "unroll" the polydispersity loop to take better advantage of GPU
+  * To allow for other S(Q) options, in particular the locally monodisperse approximation
 * Refactor slicers
   * Add boxsum to the batch slicer choices (GUI and calculations)
     * for boxsum types - batch output should be a file for each defined box containing the output of the box (sum, xcen, ycen, etc) followed by the metadata of interest (time, field, angle of rotation of sample etc) for each file processed.
