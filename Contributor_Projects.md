@@ -36,4 +36,14 @@ Here we have collected some of the latter into a few small projects that would b
   * Need flag to control using or not using masked data
   * Need flag to control visualizing or hiding masked data
   * Need better mask creation tools for both 1D and 2D (DESIGN required)
+* Build an easy to use wysiwyg (or nearwysiwig) documentation editor with the SasView GUI
+  * Provide  easy way to open offending documentation into the built-in editor
+    * Probably use locally installed rst but user should not have to know where they reside
+  * Provide markdown editor
+  * Provide way to "quickly" run sasview sphinx build of page so the user can see what the
+final result will look like
+  * Provide way to
+    * Change local build of sphinx docs to incorporate changes
+    * Submit change to SasView repos
+* Refactor Simultaneous/constrained fitting page to be less cumbersome to use
  
