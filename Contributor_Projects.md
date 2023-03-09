@@ -48,5 +48,9 @@ final result will look like
   * Provide way to
     * Change local build of sphinx docs to incorporate changes
     * Submit change to SasView repos
-* Refactor Simultaneous/constrained fitting page to be less cumbersome to use
+* Make simultaneous/constrained fitting less cumbersome to use. Probably best done by implementing simpler use cases?
+  * Perhaps the most common would be a single model where all the parameters are fixed, floating independently or constrained to be the same across all data sets
+    * GUI Design could be a single page like a batch fit or behave like the current constrained/simultaneous fit.
+    * Whatever the case, this simplified page could just look the same as a normal fit page where the model is chosen and the parameters either fixed or floating.  For floating parameters another checkbox could be provided for constraining them to be the same for all fits across all models.
+  * Another use case would be simultaneous fitting of curves where all the parameters should be identical except the scale (and maybe the background). In this case however the scale might want to be constrained such that the variation is kept within some bounds (e.g. all within 10% of each other). This would be for example when fitting different configurations or the same sample run at multiple sources (but not mixing x-ray and neutron).
  
