@@ -53,4 +53,10 @@ final result will look like
     * GUI Design could be a single page like a batch fit or behave like the current constrained/simultaneous fit.
     * Whatever the case, this simplified page could just look the same as a normal fit page where the model is chosen and the parameters either fixed or floating.  For floating parameters another checkbox could be provided for constraining them to be the same for all fits across all models.
   * Another use case would be simultaneous fitting of curves where all the parameters should be identical except the scale (and maybe the background). In this case however the scale might want to be constrained such that the variation is kept within some bounds (e.g. all within 10% of each other). This would be for example when fitting different configurations or the same sample run at multiple sources (but not mixing x-ray and neutron).
+* Refactor mixture model editor. The first step is to agree basic design/architecture. Two options currently:
+  * Keep existing method of using an editor to create a new persistent model (saved to disk etc)
+    * In this case need to refactor the GUI to allow for more than a single model
+    * In this case need to consider how mixture models are saved in project and analysis files
+    * In this case need to consider how to include a mixture model into a mixture model
+  * Only create mixture models on the fly at fit time as part of the fitpage infrastructure.
  
