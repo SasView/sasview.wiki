@@ -9,5 +9,7 @@
   * https://github.com/SasView/sasview/pulls
   * https://github.com/SasView/sasdata/pulls
 * Andreas Larsen
+* Discussion items:
+  * [Discuss at call Issues](https://github.com/SasView/sasview/issues?q=is%3Aissue+is%3Aopen+label%3A%22Discuss+At+The+Call%22)
 * The 25th anniversary of canSAS workshop will be held in Grenoble France - October 16-18, 2023 (https://www.cansas.org/)
 * AOB 
