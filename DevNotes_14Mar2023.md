@@ -9,4 +9,5 @@
   * https://github.com/SasView/sasview/pulls
   * https://github.com/SasView/sasdata/pulls
 * Andreas Larsen
-* The 25th anniversary of canSAS workshop will be held in Grenoble France - October 16-18, 2023 (https://www.cansas.org/) 
+* The 25th anniversary of canSAS workshop will be held in Grenoble France - October 16-18, 2023 (https://www.cansas.org/)
+* AOB 
