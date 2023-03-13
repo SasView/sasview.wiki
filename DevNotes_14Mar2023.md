@@ -1,9 +1,10 @@
 * Status of 5.0.6 release
   * any more feedback?
   * Status of Python Shell on Windows
+  * Issue of slicers on residual plots
   * sasmodels release status?
   * Bumps release status?
-  * conda release process? 
+  * conda release process?
 * Pull requests:
   * https://github.com/SasView/sasview/pulls
   * https://github.com/SasView/sasdata/pulls
