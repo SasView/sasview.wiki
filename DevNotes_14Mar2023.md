@@ -1,6 +1,8 @@
 * Status of 5.0.6 release
   * any more feedback?
-  * Python Shell on Windows 
+  * Status of Python Shell on Windows
+  * sasmodels release status?
+  * Bumps release status? 
 * Pull requests:
   * https://github.com/SasView/sasview/pulls
   * https://github.com/SasView/sasdata/pulls
