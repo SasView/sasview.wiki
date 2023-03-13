@@ -2,7 +2,8 @@
   * any more feedback?
   * Status of Python Shell on Windows
   * sasmodels release status?
-  * Bumps release status? 
+  * Bumps release status?
+  * conda release process? 
 * Pull requests:
   * https://github.com/SasView/sasview/pulls
   * https://github.com/SasView/sasdata/pulls
