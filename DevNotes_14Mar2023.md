@@ -1,3 +1,5 @@
+* Andreas Larsen
+* magsas workshop - Annika
 * Status of 5.0.6 release
   * any more feedback?
   * Status of Python Shell on Windows
@@ -8,7 +10,6 @@
 * Pull requests:
   * https://github.com/SasView/sasview/pulls
   * https://github.com/SasView/sasdata/pulls
-* Andreas Larsen
 * Discussion items:
   * Nightly builds / pre-releases
   * [Discuss at call Issues](https://github.com/SasView/sasview/issues?q=is%3Aissue+is%3Aopen+label%3A%22Discuss+At+The+Call%22)
