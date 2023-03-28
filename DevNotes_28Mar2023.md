@@ -2,7 +2,7 @@
   * sasmodels is out
   * Bumps release status?
   * conda release
-    * the first attempt failed... 
+    * the first attempt failed: https://github.com/conda-forge/sasview-feedstock/pull/33 
     * should we also aim for windows?
 * Changes on https://www.sasview.org/documentation/
 * Automated tests for documentation and tutorials?
