@@ -10,3 +10,4 @@
   * https://github.com/SasView/sasview/pulls
   * https://github.com/SasView/sasdata/pulls
 * Status of SasView papers
+* Magnetic SANS workshop
