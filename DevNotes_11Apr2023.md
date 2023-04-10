@@ -17,6 +17,5 @@
   * Should we aim for a release 5.1 by end of year regardless?
     * We will have 4 to 6 "summer" interns contributing
     * Do we have a list of projects for those interns?
-  * Issues: 
-    * https://github.com/SasView/sasview/issues
+  * https://github.com/orgs/SasView/discussions/
 * I don't think this will affect us https://github.blog/2022-12-14-raising-the-bar-for-software-security-next-steps-for-github-com-2fa/ but worth checking
