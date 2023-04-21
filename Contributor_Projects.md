@@ -30,8 +30,10 @@ Here we have collected some of the latter into a few small projects that would b
   * Allow the creation of a c file from the model editor tool
   * Add more/better debugging features
 * Refactor Data Operations
-  * Allow for intelligent interpolation when adding or subtracting etc two data sets.
+  * Allow for intelligent interpolation when adding or subtracting etc two data sets with nonidentical q points.
   * Allow for scaler * second dataset and an extra background term (data1 (+,-,/,*) scaler1 * data2 + scaler2)
+  * Allow to calculate a chain of operation, e.g. the ratio of the difference over the sum of data (data1-data2)/(data1+data2)
+  * Allow to perform a defined operation on several data sets (e.g. select a list of data that are treated as data1, similar for data2. If there is only one data set selected for a list, it should be repetitively used until all data in the other list have been treated)
   * Optionally more complex math? is it needed?
   * Provide for quicker/easier interface to do data manipulations (DESIGN required)
 * Refactor masking
