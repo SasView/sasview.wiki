@@ -2,7 +2,7 @@ SasView conda package is available for Linux and MacOS (currently Windows is not
 
 ## Basic installation and running
 If you have [anaconda](https://www.anaconda.com/) or [miniconda](https://docs.conda.io/en/latest/miniconda.html) installed you may install sasview together with creating environment by:<br> 
-`conda create -n sasview -c conda-forge python=3.9 sasview`<br>
+`conda create -n sasview -c conda-forge python=3.9 sasview=5.0.5`<br>
 This will install all required packages and initiate environment, which can be activated by:<br>
 `conda activate sasview`<br>
 Finally one starts sasview by running:<br>
