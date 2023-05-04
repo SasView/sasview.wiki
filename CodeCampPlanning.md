@@ -49,6 +49,9 @@ Potential sites can be locations where there is an existing or potential SasView
 - [Hotel Jakuszyce](http://www.hoteljakuszyce.pl) Poland on Czech border
 - [Hotel Je&scaron;t&#277;d ](https://www.jested.cz/en) in Czechia an hour from Prague
   - an interesting video "review" can be seen at: https://www.youtube.com/watch?v=_A3IywLiVTE
+- [Lyceum Alpinum Zuoz](https://www.lyceum-alpinum.ch/en/) in the swiss alps seems to allow summer retreats (used by PSI)
+- [Mount Pilatus](https://www.pilatus.ch/en/discover/seminars/summary) in the swiss alps above Lucerne. Rooms seem a bit pricey but quite nice meeting spaces
+- [Mount Washington New Hamshire](https://www.omnihotels.com/hotels/bretton-woods-mount-washington). Again, the rooms seem quite pricey but may be opportunities for a group off-season?
 
 ### Boot camps
 
