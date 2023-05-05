@@ -15,6 +15,8 @@ Here we have collected some of the latter into a few small projects that would b
   * Allow for non-centrosymmetric particle models.
   * "unroll" the polydispersity loop to take better advantage of GPU
   * To allow for other S(Q) options, in particular the locally monodisperse approximation
+  * Better integration strategies (fast integration, adaptive integration - e.g. for very long rods)
+  * Allow for model fits to 1D cuts of anisotropic data.
 * Refactor slicers
   * Add boxsum to the batch slicer choices (GUI and calculations)
     * for boxsum types - batch output should be a file for each defined box containing the output of the box (sum, xcen, ycen, etc) followed by the metadata of interest (time, field, angle of rotation of sample etc) for each file processed.
