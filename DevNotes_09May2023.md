@@ -11,4 +11,4 @@
   * SAS-clinic: 
     * Undo/Redo functionality
     * Easy download from the marketplace
-  * https://docs.pypi.org/organization-accounts/
+  * https://blog.pypi.org/posts/2023-04-23-introducing-pypi-organizations/
