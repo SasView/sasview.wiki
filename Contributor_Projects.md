@@ -63,8 +63,11 @@ final result will look like
   * Provide way to
     * Change local build of sphinx docs to incorporate changes
     * Submit change to SasView repos
-* Add ability to use a file/array as a know form factor to fit data to the structure factor(**Yun Liu**).
+* Add ability to use a file/array as a know form factor to fit data to the structure factor (**Yun Liu**).
   * adding an array type form factor
   * add the calculation of the beta factor form PD file along with the form factor in the general scattering calculator to enable the beta approximation in the fit. 
-
+* Remote fitting interface (**Jeff Krzywon**)
+  * Create web-based API to send fits to
+  * Create server infrastructure to allow GPU-based fits
+  * Fully scriptable interface for SasView
 
