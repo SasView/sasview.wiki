@@ -14,3 +14,5 @@
   * https://blog.pypi.org/posts/2023-04-23-introducing-pypi-organizations/
   * Mac M2 issues 
   * Update on signing/notarizing through ISA
+* AOB:
+  * ISIS summer student from July to Sep
