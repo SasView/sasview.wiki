@@ -12,3 +12,5 @@
     * Undo/Redo functionality
     * Easy download from the marketplace
   * https://blog.pypi.org/posts/2023-04-23-introducing-pypi-organizations/
+  * Mac M2 issues 
+  * Update on signing/notarizing through ISA
