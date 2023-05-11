@@ -1,5 +1,5 @@
 ## Non coding needs in the SasView Project
-There are many tasks in the project that require no coding skills.  These constitute at least 50% of the overall project effort and divert what precious coding resource we do have.  The following list of tasks should provide an idea of the various needs that members of the community may feel they can contribute to.  Most will probably require a bit of context/help in understanding _how _the tasks can be performed in a useful manner, but that should be relatively simple. Anyone using SasView and wishing/willing/able to give back to the community, please contact the leadership team at managment@sasview.org 
+There are many tasks in the project that require no coding skills.  These constitute at least 50% of the overall project effort and divert what precious coding resource we do have.  The following list of tasks should provide an idea of the various needs that members of the community may feel they can contribute to.  Most will probably require a bit of context/help in understanding _how _the tasks can be performed in a useful manner, but that should be relatively simple. Anyone using SasView and wishing/willing/able to give back to the community, please contact the leadership team at management@sasview.org 
 
 ### SPECIFIC
 * Full user acceptance testing of SasView release candidates (Mac and PC - also Linux?)
