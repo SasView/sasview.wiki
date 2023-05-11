@@ -70,6 +70,11 @@ final result will look like
   * Create web-based API to send fits to
   * Create server infrastructure to allow GPU-based fits
   * Fully scriptable interface for SasView
+* Streanlined installation of marketplace models
+  * From the interface in SasView (Tools or somewhere) enter model name
+  * The function will download model from the marketplace and installs it in the plugin directory, so it is recognizable by sasview
+  * This will require developing interface on marketplace
+  * Note: some of this functionality can be achieved by already existing plugin model manager
 
 ## ILL internships (discussion)
 * Model acceleration using hypergeometric functions (Sylvain)
