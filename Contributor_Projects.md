@@ -73,3 +73,15 @@ final result will look like
 
 ## ILL internships (discussion)
 * Model acceleration using hypergeometric functions (Sylvain)
+  * Benchmark speed of several models in SasView vs CrystalScatter (Wagener & Forster, Sci. Rep. (2023) 13:780)
+  * Test & benchmark implementation of simple model
+  * Explore requirements for further acceleration (polydispersity loop, GPU, etc)?
+* Finish work concerning constraints (Lionel)
+  * Issues #2004, #2243, #2352, #2353, #2355, #2356 + fix tests
+  * Add option to save/load a set of constraints definitions
+* Add confirmation before closing fitting tabs (Lionel)
+  * Agreed? Select confirmation or not in user preferences?
+* Reduce / improve plot management? (Lionel, Sylvain)
+  * See refactor plot transforms and collect all plots above
+  * See discussion #2475
+  * But probably too big and too much preliminary work and coordination needed?
