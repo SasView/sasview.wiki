@@ -12,7 +12,7 @@ Here we have collected some of the latter into a few small projects that would b
 * Collect all plots related to one type of analysis (e.g. fit plot, residuals, goodness of fit plots, and distribution plots) into a single tabbed structure. Note discussion [#2475](https://github.com/orgs/SasView/discussions/2475)
   * Scaling (log/linear) should probably be independent to each tab?
 * Refactor sasmodels to 
-  * Allow for non-centrosymmetric particle models.
+  * Implement a non-centrosymmetric particle such as non concentric vesicles (see Henrich).
   * "unroll" the polydispersity loop to take better advantage of GPU
   * To allow for other S(Q) options, in particular the locally monodisperse approximation
   * Better integration strategies (fast integration, adaptive integration - e.g. for very long rods)
