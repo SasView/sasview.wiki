@@ -71,3 +71,5 @@ final result will look like
   * Create server infrastructure to allow GPU-based fits
   * Fully scriptable interface for SasView
 
+## ILL internships (discussion)
+* Model acceleration using hypergeometric functions (Sylvain)
