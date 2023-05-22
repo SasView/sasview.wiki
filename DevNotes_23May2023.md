@@ -9,5 +9,5 @@
   * https://github.com/SasView/sasdata/pulls
 * Discussions:
   * Code camp?
-  * SIS summer student
+  * ISIS summer student
   * Mac M2 issues 
