@@ -1,4 +1,5 @@
 * Welcome to ILL students
+* Welcome to Jose -> McStas/sasmodels interface 
 * Status of 5.0.6 release
   * Conda/numpy issues still persist
   * Proposal: Release Mac and Windows anyway, and provide linux installer later
