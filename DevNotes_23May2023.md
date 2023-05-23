@@ -10,6 +10,6 @@
   * https://github.com/SasView/sasmodels/pulls
   * https://github.com/SasView/sasdata/pulls
 * Discussions:
-  * Code camp?
+  * Code camp. Cosenors House charges and dates.
   * ISIS summer student
   * Mac M2 issues 
