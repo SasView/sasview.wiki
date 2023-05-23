@@ -11,5 +11,15 @@
   * https://github.com/SasView/sasdata/pulls
 * Discussions:
   * Code camp. Cosenors House charges and dates.
+
+29/08 to 06/09  Conference space available ( rooms over that period we have availability )
+
+15 /09 to 22/09 Conference space  in The Hamilton room – numbers are then limited to 20 ppl only 
+
+STFC Rates – on a Code
+Single Beds £60
+Doubles / ODBL / SDBL  £85
+
+
   * ISIS summer student
   * Mac M2 issues 
