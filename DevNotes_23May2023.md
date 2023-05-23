@@ -3,6 +3,7 @@
 * Status of 5.0.6 release
   * Conda/numpy issues still persist
   * Proposal: Release Mac and Windows anyway, and provide linux installer later
+  * Conda yml file: https://github.com/SasView/sasview/blob/release_5.0.6_yml/build_tools/sasview.yml?
   * Should we try pip?
 * Pull requests:
   * https://github.com/SasView/sasview/pulls
