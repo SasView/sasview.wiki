@@ -7,4 +7,4 @@
   * https://github.com/SasView/sasmodels/pulls
   * https://github.com/SasView/sasdata/pulls
 * Discussions:
-  * Code camp - doodle pool results?
+  * Code camp - strong preference for the 15th-22nd Sept. Time to book?
