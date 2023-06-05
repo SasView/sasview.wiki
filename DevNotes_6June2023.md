@@ -1,9 +1,7 @@
-* Student projects
-  * ILL
-  * Michael Adams
+* Student projects updates
 * Status of 5.0.6 release
   * Windows and Mac
-  * Jeff's been working on pip
+  * Jeff's been working on pip installer
 * Pull requests:
   * https://github.com/SasView/sasview/pulls
   * https://github.com/SasView/sasmodels/pulls
