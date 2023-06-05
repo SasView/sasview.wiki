@@ -1,6 +1,9 @@
+* Student projects
+  * ILL
+  * Michael Adams
 * Status of 5.0.6 release
   * Windows and Mac
-  * Conda and pip
+  * Jeff's been working on pip
 * Pull requests:
   * https://github.com/SasView/sasview/pulls
   * https://github.com/SasView/sasmodels/pulls
