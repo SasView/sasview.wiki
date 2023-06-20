@@ -10,3 +10,4 @@
   * https://github.com/SasView/sasmodels/pulls
   * https://github.com/SasView/sasdata/pulls
 * Discussions/AOB
+  * [Nightly build](https://github.com/SasView/sasview/releases/tag/nightly-build) doesn't start on Mac - it seems to be PySide related issue. How about other platforms?
