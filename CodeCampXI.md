@@ -17,12 +17,12 @@ The costs will be £72 a night for a single room and will not include evening fo
 Initial Schedule
 ================
 
-Fri 15th September –Half day / travel
-Sat 16th September – Coding
-Sun 17th September – Coding
-Mon 18th September – Community Day, ISIS Tour, some kind of social event with ISIS scientists and Scientific Computing
-Tue 19th September – Travel to Abingdon, Coding
-Wed 20th September – Coding
-Thursday 21st September – Coding
-Friday 22nd September – Pizza
-Saturday 23rd – Half day / travel
+> Fri 15th September –Half day / travel
+> Sat 16th September – Coding
+> Sun 17th September – Coding
+> Mon 18th September – Community Day, ISIS Tour, some kind of social event with ISIS scientists and Scientific Computing
+> Tue 19th September – Travel to Abingdon, Coding
+> Wed 20th September – Coding
+> Thursday 21st September – Coding
+> Friday 22nd September – Pizza
+> Saturday 23rd – Half day / travel
