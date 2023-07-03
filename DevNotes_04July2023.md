@@ -1,4 +1,4 @@
-* Happy July 4th!
+* Happy 4th of July!
 * Student projects updates:
   * ILL 
   * ISIS
