@@ -2,7 +2,7 @@
 * Student projects updates:
   * ILL 
   * ISIS
-  * NIST
+  * NIST?
 * Code camp
   * Confirmation emails from Ridgeway and Coseners House
 * Status of 5.0.6 release
