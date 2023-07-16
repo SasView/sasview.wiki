@@ -1,9 +1,10 @@
 * Summer meeting schedule going to weekly for the next 4-5 weeks
 * Status of 5.0.6 release
   * All essential remaining tasks are done (https://github.com/SasView/sasview/wiki/v5.0.6)
-  * Any update on pip?
-  * make sure main (sasview) and master (sasmodels) are updated with any changes unique to release.
-  * update release number in main and master
+  * Exceptions are in pull requests
+    * make sure main (sasview) and master (sasmodels) are updated with any changes unique to release.
+    * update release number in main and master
+    * pip install (conda replace?)
 * Intern projects updates:
   * NIST Students
     * Alex Zheng
