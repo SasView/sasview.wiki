@@ -6,9 +6,9 @@
   * update release number in main and master
 * Intern projects updates:
   * NIST Students
-    * Alex
-    * Brayden
-    * Xale
+    * Alex Zheng
+    * Brayden Miller
+    * Xale Shan
 * Code camp
   * Status and plans
   * [ideas](https://github.com/orgs/SasView/discussions/2554)
