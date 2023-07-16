@@ -18,7 +18,10 @@ Initial Schedule
 ================
 
 * Fri 15th September –Half day / travel
-* Sat 16th September – Coding
+* Sat 16th September - Discussions and planning, state our intentions, get feedback on plans, coordinate that which requires coordination
+  * Discussion: UI Look and Feel goals.
+  * Discussion: Units
+  * Discussion: Plotting
 * Sun 17th September – Coding
 * Mon 18th September – Community Day, ISIS Tour, some kind of social event with ISIS scientists and Scientific Computing
 * Tue 19th September – Travel to Abingdon, Coding
