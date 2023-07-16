@@ -16,4 +16,5 @@
   * https://github.com/SasView/sasmodels/pulls
   * https://github.com/SasView/sasdata/pulls
 * Discussions/AOB
+  * [Plot refactoring](https://github.com/orgs/SasView/discussions/2549)
   * [Nightly build](https://github.com/SasView/sasview/releases/tag/nightly-build) doesn't start on Mac 
