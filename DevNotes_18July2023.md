@@ -1,0 +1,21 @@
+* Summer meeting schedule going to weekly for the next 4-5 weeks
+* Status of 5.0.6 release
+  * All essential remaining tasks are done (https://github.com/SasView/sasview/wiki/v5.0.6)
+  * Any update on pip?
+  * make sure main (sasview) and master (sasmodels) are updated with any changes unique to release.
+  * update release number in main and master
+* Intern projects updates:
+  * NIST Students
+    * Alex Zheng
+    * Brayden Miller
+    * Xale Shan
+* Code camp
+  * Status and plans
+  * [ideas](https://github.com/orgs/SasView/discussions/2554)
+* Pull requests:
+  * https://github.com/SasView/sasview/pulls
+  * https://github.com/SasView/sasmodels/pulls
+  * https://github.com/SasView/sasdata/pulls
+* Discussions/AOB
+  * [Plot refactoring](https://github.com/orgs/SasView/discussions/2549)
+  * [Nightly build](https://github.com/SasView/sasview/releases/tag/nightly-build) doesn't start on Mac 
