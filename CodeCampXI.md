@@ -49,7 +49,7 @@ Initial Schedule
 
 Participants (current list)
 ---------------------------
-NB: Please add dates/times here, but not you actual flight details!
+NB: Please add dates/times here, but not your actual flight details!
 |  |  |  |  |  |
 |---------------------|-------------|------------|------------|----------------------------------------------------------------------------------------------------------------|
 | **Participant**     | **Affiliation** | **Arrival**    | **Departure** | **Notes**                                                                                                        |
