@@ -1,7 +1,7 @@
 Code Camp XI
 ============
 
-The 2023 Code Camp will be in Oxfordshire, England, in part at the Rutherford Appleton Laboratory (RAL), home to the ISIS Neutron Source & the Diamond Synchrotron, and in part at The Cosener's House (TCH), Abingdon, beside the River Thames.
+The 2023 Code Camp will be in Oxfordshire, England, in part at the Rutherford Appleton Laboratory (RAL), home to the ISIS Neutron Source & the Diamond Synchrotron, and in part at The Cosener's House (TCH), Abingdon, beside the River Thames, about 30 mins away.
 
 [Location of RAL](https://www.ukri.org/about-us/stfc/locations/rutherford-appleton-laboratory/how-to-get-to-rutherford-appleton-laboratory/#contents-list)<br>
 [Location of TCH](https://www.thecosenershouse.co.uk/home)
@@ -29,17 +29,31 @@ From 19th-23rd accommodation will be at The Cosener's House, 15-16 Abbey Close, 
 The costs will be £72 a night for a single room and will _not _include evening food and drinks. Double rooms are available for £30 more at Cosener’s. The costs are the same at both locations. I have been assured that ISIS will cover daytime catering.
 
 Initial Schedule
-================
+----------------
 
-* Fri 15th September –Half day / travel
+* Fri 15th September – Half day / travel
 * Sat 16th September - Discussions and planning, state our intentions, get feedback on plans, coordinate that which requires coordination
   * Discussion: UI Look and Feel goals.
   * Discussion: Units
   * Discussion: Plotting
 * Sun 17th September – Coding
-* Mon 18th September – Community Day, ISIS Tour, some kind of social event with ISIS scientists and Scientific Computing
-* Tue 19th September – Travel to Abingdon, Coding
+* Mon 18th September – Community Day
+  * ISIS/Diamond Tour?
+  * Some kind of social event with ISIS scientists and Scientific Computing?
+* Tue 19th September – Relocate to Abingdon / Coding
 * Wed 20th September – Coding
-* Thursday 21st September – Coding
-* Friday 22nd September – Pizza
-* Saturday 23rd – Half day / travel
+* Thu 21st September – Coding
+* Fri 22nd September – Coding
+  * Evening Pizza!
+* Sat 23rd September – Half day / travel
+
+Participants (current list)
+---------------------------
+NB: Please add dates/times here, but not you actual flight details!
+|  |  |  |  |  |
+|---------------------|-------------|------------|------------|----------------------------------------------------------------------------------------------------------------|
+| **Participant**     | **Affiliation** | **Arrival**    | **Departure** | **Notes**                                                                                                        |
+| Lucas Wilkins       | ISIS        |  |  |  |
+| Steve King          | ISIS        |  |  |  |
+| Dirk Honecker       | ISIS        |  |  |  |
+| Tim Snow            | Diamond     |  |  |  |
