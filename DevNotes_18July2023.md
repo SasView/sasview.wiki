@@ -9,7 +9,7 @@
   * NIST Students
     * Alex Zheng (Gen Scat Calc -> plugin model)
     * Brayden Miller (documentation editors)
-    * Xale Shan (API to run sasview computations remotely)
+    * Xael Shan (API to run sasview computations remotely)
 * Code camp
   * Status and plans
   * [ideas](https://github.com/orgs/SasView/discussions/2554)
