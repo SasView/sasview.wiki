@@ -65,6 +65,8 @@ NB: Please add dates/times here, but not your actual flight details!
 | Annika Stellhorn      | ESS  | | | |
 | Jeff Krzywon          | NIST | | | |
 
+If you are unable to attend the Code Camp in person but would like to drop in virtually and have our attention for a bit, please let Lucas know, or add your beef as a [Code Camp github discussion topic](https://github.com/orgs/SasView/discussions/categories/code-camp-topics).
+
 Any questions?
 --------------
 
