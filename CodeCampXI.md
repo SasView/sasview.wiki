@@ -34,7 +34,7 @@ Initial Schedule
 ----------------
 
 * Fri 15th September – Half day / travel
-* Sat 16th September - Discussions and planning, state our intentions, get feedback on plans, coordinate that which requires coordination
+* Sat 16th September - Discussions and planning, state our intentions, get feedback on plans, coordinate that which requires coordination. See this [list of potential discussion topics](https://github.com/orgs/SasView/discussions/categories/code-camp-topics).
   * Discussion: UI Look and Feel goals.
   * Discussion: Units
   * Discussion: Plotting
