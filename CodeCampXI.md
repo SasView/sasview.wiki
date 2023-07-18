@@ -1,6 +1,8 @@
 Code Camp XI
 ============
 
+September 15-23, 2023
+
 The 2023 Code Camp will be in Oxfordshire, England, in part at the Rutherford Appleton Laboratory (RAL), home to the ISIS Neutron Source & the Diamond Synchrotron, and in part at The Cosener's House (TCH), Abingdon, beside the River Thames, about 30 mins away.
 
 [Location of RAL](https://www.ukri.org/about-us/stfc/locations/rutherford-appleton-laboratory/how-to-get-to-rutherford-appleton-laboratory/#contents-list)<br>
