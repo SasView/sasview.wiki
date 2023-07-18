@@ -17,7 +17,7 @@ By way of a guide, a taxi from LHR to RAL will cost ~£130, and slightly more fr
 
 The closest railway station is Didcot Parkway (DID) on the mainline between London Paddington (PAD)/Reading (RDG) in the east, and Bristol (BTM)/Cardiff (CDF) in the west. If travelling from Birmingham International (BHI), change at Oxford (OXF) for a local service to Didcot Parkway. To travel from Europe to Didcot Parkway, take a a Eurostar service to London St Pancras, London Underground ('tube') to London Paddington, and then either an express (40 min) or local stopping (60 min) service to Didcot Parkway.
 
-Several [buses](https://www.oxfordbus.co.uk/services/harwell) serve the Harwell Campus, where RAL is located, from Didcot Parkway.
+Several [buses](https://www.oxfordbus.co.uk/services/harwell) serve the Harwell Campus, where RAL is located, from Didcot Parkway. Alternatively a taxi will charge ~£12.
 
 The nearest cruise terminal is Southampton.
 
