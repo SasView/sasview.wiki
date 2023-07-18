@@ -53,7 +53,13 @@ NB: Please add dates/times here, but not your actual flight details!
 |  |  |  |  |  |
 |---------------------|-------------|------------|------------|----------------------------------------------------------------------------------------------------------------|
 | **Participant**     | **Affiliation** | **Arrival**    | **Departure** | **Notes**                                                                                                        |
-| Lucas Wilkins       | ISIS        |  |  |  |
-| Steve King          | ISIS        |  |  |  |
-| Dirk Honecker       | ISIS        |  |  |  |
-| Tim Snow            | Diamond     |  |  |  |
+| Lucas Wilkins         | ISIS        |  |  |  |
+| Steve King            | ISIS        |  |  |  |
+| Dirk Honecker         | ISIS        |  |  |  |
+| Adam Washington       | ISIS        |  |  |  |
+| Tim Snow              | Diamond     |  |  |  |
+| Wojciech Potrzebowski | ESS  | | | |
+| Piotr Rozyczko        | ESS  | | | |
+| Annika Stellhorn      | ESS  | | | |
+| Jeff Krzywon          | NIST | | | |
+
