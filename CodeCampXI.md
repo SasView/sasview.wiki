@@ -65,7 +65,7 @@ NB: Please add dates/times here, but not your actual flight details!
 | Wojciech Potrzebowski | ESS  | | | |
 | Piotr Rozyczko        | ESS  | | | |
 | Annika Stellhorn      | ESS  | | | |
-| Jeff Krzywon          | NIST | | | |
+| Jeff Krzywon          | NIST | Sep 15 | Sep 23 (may change to 24) | |
 
 If you are unable to attend the Code Camp in person but would like to drop in virtually and have our attention for a bit, please let Lucas know, or add your beef as a [Code Camp github discussion topic](https://github.com/orgs/SasView/discussions/categories/code-camp-topics).
 
