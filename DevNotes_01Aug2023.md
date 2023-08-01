@@ -1,7 +1,7 @@
 * Any top level news?
 * Intern projects updates:
-  * Brayden Miller (documentation editors)
   * Nouhaila Agouzal(ILL - plots{residuals}, hypergeometric functions, constraints)
+  * Brayden Miller (documentation editors)
   * Alex Zheng (Gen Scat Calc -> plugin model)
   * Xael Shan (API to run sasview computations remotely)
 * Any code camp updates?
