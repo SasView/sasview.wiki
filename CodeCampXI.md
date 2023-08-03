@@ -49,6 +49,7 @@ Initial Schedule
   * To C, or not to C? that is a question, specifically about support for mixed language models.
 * Thu 21st September – Coding
 * Fri 22nd September – Coding
+  * Github maintenance, review open branches, look for stale issues, etc. 
   * Evening Pizza!
 * Sat 23rd September – Half day / travel
 
