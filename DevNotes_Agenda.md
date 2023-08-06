@@ -3,6 +3,7 @@
 <details open>
   <summary>2023</summary>
 
+* [August 8, 2023](DevNotes_08Aug2023)
 * [August 1, 2023](DevNotes_01Aug2023)
 * [July 25th, 2023](DevNotes_25July2023)
 * [July 18th, 2023](DevNotes_18July2023)
