@@ -64,7 +64,7 @@ NB: Please add dates/times here, but not your actual flight details!
 | Dirk Honecker         | ISIS        |Sep 15  | Sep 23 |  |
 | Adam Washington       | ISIS        |  |  |  |
 | Tim Snow              | Diamond     |  |  |  |
-| Wojciech Potrzebowski | ESS  | | | |
+| Wojciech Potrzebowski | ESS  | Sep 15 | Sep 23 | |
 | Piotr Rozyczko        | ESS  | Sep 15 | Sep 23 | |
 | Annika Stellhorn      | ESS  | | | |
 | Jeff Krzywon          | NIST | Sep 15 | Sep 23 (may change to 24) | |
