@@ -15,4 +15,3 @@
     * [ideas](https://github.com/orgs/SasView/discussions/2554)
     * [planning wiki](https://github.com/SasView/sasview/wiki/CodeCampXI)
   * [Plot refactoring](https://github.com/orgs/SasView/discussions/2549)
-  * [Nightly build](https://github.com/SasView/sasview/releases/tag/nightly-build) doesn't start on Mac 
