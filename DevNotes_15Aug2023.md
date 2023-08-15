@@ -8,7 +8,6 @@
 * Pull requests:
   * https://github.com/SasView/sasview/pulls
   * https://github.com/SasView/sasdata/pulls
-  * https://github.com/SasView/sasmodels/pulls
 * Discussions/AOB
   * Any code camp updates?
     * [ideas](https://github.com/orgs/SasView/discussions/2554)
