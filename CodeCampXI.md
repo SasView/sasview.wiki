@@ -63,7 +63,7 @@ NB: Please add dates/times here, but not your actual flight details!
 | Steve King            | ISIS        | Sep 15 | Sep 23 |  |
 | Dirk Honecker         | ISIS        |Sep 15  | Sep 23 |  |
 | Adam Washington       | ISIS        |  |  |  |
-| Tim Snow              | Diamond     |  |  |  |
+| Tim Snow              | Diamond     |  Sep 15 | Sep 23  |  |
 | Wojciech Potrzebowski | ESS  | Sep 15 | Sep 23 | |
 | Piotr Rozyczko        | ESS  | Sep 15 | Sep 23 | |
 | Annika Stellhorn      | ESS  | | | |
