@@ -25,6 +25,7 @@ From Philly:
 * By car 40min
 * Using the Delaware Express 45min +
 * By train 1.5h
+
 From BWI:
 * By car 1h 30 min
 * Using the Delaware Express 1h 30
