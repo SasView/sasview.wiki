@@ -1,17 +1,14 @@
-Code Camp XII Planning
+Contributor Camp XII Planning
 =====================
 
 After being derailed by the Covid19 lockdowns and ensuing craziness, this SasView Contributor Camp aims to  reclaim the pre-pandemic community building momentum. The camp will bring together seasoned SasView contributors less seasoned contributors and new contributors from a variety of backgrounds to further the development needs of the SasView community. Activities (work below) will include writing/reviewing/editing documentation, testing and reporting bugs, reviewing/testing code or documentation developed at the camp (Pull Request reviews below), fixing bugs, adding enhancements, writing tutorials, creating video tutorials and training course development.
+
+All are welcome, especially students and postdocs. For brand new contributors there may be some zoom training sessions planned prior to the event depending on the types of contributions expected.  There is no charge to participate, however as a community project, all participants are responsible for their own travel and lodging.
 
 Dates
 -----
 
 The twelfth SasView Contributor Camp (formerly known as code camp) will be held in Newark DE, US, starting January 9th 2024 on the University of Delaware campus.
-
-Wifi
-----
-
-eduroam. Alternate visitor access will also be arranged.
 
 Travel and Accommodation
 ------------------------
@@ -50,6 +47,11 @@ Participants (current list)
 Meals
 -----
 TBA
+
+Wifi
+----
+
+eduroam. Alternate visitor access will also be arranged.
 
 Agenda (tentative)
 ------------------
