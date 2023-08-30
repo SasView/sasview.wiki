@@ -124,7 +124,7 @@ Agenda (tentative)
 <li>11:30 work </li>
 <li>13:00 Lunch break</li>
 <li>14:00 Work</li>
-<li>16:00 <a href="CodeCampX_RoadmapDiscuss"> General Roadmap Discussion</a></li>
+<li>16:00 <a href="ContributorCampXII_RoadmapDiscuss"> General Roadmap Discussion</a></li>
 <li>18:30 Steak night = Dinner</li>
 <li>20:30 Social at the hotel bar/lounge</li>
 </ul></td>
