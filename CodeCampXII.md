@@ -1,7 +1,7 @@
 Code Camp XII Planning
 =====================
 
-After being derailed by the Covid19 lockdowns and ensuing crazyness, this SasView Contributor Camp aims to  reclaim the pre-pandemic community building momentum.  
+After being derailed by the Covid19 lockdowns and ensuing craziness, this SasView Contributor Camp aims to  reclaim the pre-pandemic community building momentum. The camp will bring together seasoned SasView contributors less seasoned contributors and new contributors from a variety of backgrounds to further the development needs of the SasView community. Activities (work below) will include writing/reviewing/editing documentation, testing and reporting bugs, reviewing/testing code or documentation developed at the camp (Pull Request reviews below), fixing bugs, adding enhancements, writing tutorials, creating video tutorials and training course development.
 
 Dates
 -----
