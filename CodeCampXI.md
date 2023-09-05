@@ -61,7 +61,7 @@ NB: Please add dates/times here, but not your actual flight details!
 |---------------------|-------------|------------|------------|----------------------------------------------------------------------------------------------------------------|
 | **Participant**     | **Affiliation** | **Arrival**    | **Departure** | **Notes**                                                                                                        |
 | Lucas Wilkins         | ISIS        | Sep 15 | Sep 23 |  |
-| Steve King            | ISIS        | Sep 15 | Sep 23 |  |
+| Steve King            | ISIS        | Sep 18 | Sep 23 |  |
 | Dirk Honecker         | ISIS        |Sep 15  | Sep 23 |  |
 | Adam Washington       | ISIS        |  |  |  |
 | Tim Snow              | Diamond     |  Sep 15 | Sep 23  |  |
