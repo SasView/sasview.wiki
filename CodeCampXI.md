@@ -42,7 +42,7 @@ Initial Schedule
   * Central topic: Units
   * Central topic: Plotting
   * Central topic: Documentation
-* Sun 17th September – Coding, 14:00 discussion: TBD
+* Sun 17th September – Coding, 14:00 discussion: Mac things: tinycc, metal.
 * Mon 18th September – Coding, 14:00 discussion: TBD
 * Tue 19th September
   * ISIS/Diamond Tour?
