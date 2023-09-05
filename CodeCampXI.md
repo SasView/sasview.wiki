@@ -36,20 +36,21 @@ Initial Schedule
 ----------------
 
 * Fri 15th September – Half day / travel
-* Sat 16th September - Discussions and planning, state our intentions, get feedback on plans, coordinate that which requires coordination. See this [list of potential discussion topics](https://github.com/orgs/SasView/discussions/categories/code-camp-topics).
-  * Discussion: UI Look and Feel goals.
-  * Discussion: Units
-  * Discussion: Plotting
-* Sun 17th September – Coding
-* Mon 18th September – Community Day
+  * Social evening
+* Sat 16th September - Morning: Discussions and planning, state our intentions, get feedback on plans, coordinate that which requires coordination. See this [list of potential discussion topics](https://github.com/orgs/SasView/discussions/categories/code-camp-topics). Look at tagged issues.
+  * Central topic: UI Look and Feel goals.
+  * Central topic: Units
+  * Central topic: Plotting
+  * Central topic: Documentation
+* Sun 17th September – Coding, 14:00 discussion: TBD
+* Mon 18th September – Coding, 14:00 discussion: TBD
+* Tue 19th September
   * ISIS/Diamond Tour?
-  * Some kind of social event with ISIS scientists and Scientific Computing?
-* Tue 19th September – Relocate to Abingdon / Coding
-* Wed 20th September – Coding
-  * To C, or not to C? that is a question, specifically about support for mixed language models.
-* Thu 21st September – Coding
-* Fri 22nd September – Coding
-  * Github maintenance, review open branches, look for stale issues, etc. 
+  * Relocate to Abingdon / Coding
+* Wed 20th September – Coding, 14:00 discussion: To C, or not to C? that is a question, specifically about support for mixed language models.
+* Thu 21st September – Coding, 14:00 discussion: TBD
+* Fri 22nd September – Coding, 14:00 discussion: TBD
+  * Github maintenance, 14:00: review open branches, look for stale issues, etc. 
   * Evening Pizza!
 * Sat 23rd September – Half day / travel
 
