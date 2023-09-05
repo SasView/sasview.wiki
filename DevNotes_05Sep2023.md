@@ -7,3 +7,4 @@
   * Any code camp updates?
     * [ideas](https://github.com/orgs/SasView/discussions/2554)
     * [planning wiki](https://github.com/SasView/sasview/wiki/CodeCampXI)
+    * Issues labeling
