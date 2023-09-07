@@ -64,16 +64,17 @@ NB: Please add dates/times here, but not your actual flight details!
 |  |  |  |  |  |
 |---------------------|-------------|------------|------------|----------------------------------------------------------------------------------------------------------------|
 | **Participant**     | **Affiliation** | **Arrival**    | **Departure** | **Notes**                                                                                                        |
-| Lucas Wilkins         | ISIS        | Sep 15 | Sep 23 |  |
+| Lucas Wilkins         | ISIS        | Sep 15 | Sep 23 | Will sort of have a car |
 | Steve King            | ISIS        | Sep 18 | Sep 23 | Will have a car |
 | Dirk Honecker         | ISIS        | Sep 15  | Sep 23 |  |
 | Adam Washington       | ISIS        | Sep 15 | Sep 23 |  |
-| Tim Snow              | Diamond     |  Sep 15 | Sep 23  |  |
-| Wojciech Potrzebowski | ESS  | Sep 15 | Sep 23 | |
-| Piotr Rozyczko        | ESS  | Sep 15 | Sep 23 | |
-| Annika Stellhorn      | ESS  | Sep 15| Sep 23 | |
-| Jeff Krzywon          | NIST | Sep 15 | Sep 23 | |
+| Tim Snow              | Diamond     |  Sep 15 | Sep 23  | |
+| Wojciech Potrzebowski | ESS  | Sep 15 | Sep 23 | ESS Rental Car|
+| Piotr Rozyczko        | ESS  | Sep 15 | Sep 23 | ESS Rental Car|
+| Annika Stellhorn      | ESS  | Sep 15| Sep 23 | ESS Rental Car|
+| Jeff Krzywon          | NIST | Sep 15 | Sep 23 | Rental Car |
 | Richard Heenan        | ISIS |        |        | Sat 16th and Wed 20th |
+| Franz Lang            | ISIS |        |        | ??? |
 
 If you are unable to attend the Code Camp in person but would like to drop in virtually and have our attention for a bit, please let Lucas know, or add your beef as a [Code Camp github discussion topic](https://github.com/orgs/SasView/discussions/categories/code-camp-topics).
 
