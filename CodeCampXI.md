@@ -69,6 +69,7 @@ NB: Please add dates/times here, but not your actual flight details!
 | Piotr Rozyczko        | ESS  | Sep 15 | Sep 23 | |
 | Annika Stellhorn      | ESS  | | | |
 | Jeff Krzywon          | NIST | Sep 15 | Sep 23 | |
+| Richard Heenan        | ISIS |        |        | Sat 16th and Wed 20th |
 
 If you are unable to attend the Code Camp in person but would like to drop in virtually and have our attention for a bit, please let Lucas know, or add your beef as a [Code Camp github discussion topic](https://github.com/orgs/SasView/discussions/categories/code-camp-topics).
 
