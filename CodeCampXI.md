@@ -46,13 +46,14 @@ Initial Schedule
   * Central topic: Units
   * Central topic: Plotting
   * Central topic: Documentation
+  * Central topic: Future Features
 * Sun 17th September – Coding, 14:00 discussion: TBD
 * Mon 18th September – Coding, 14:00 discussion: Mac things: tinycc, metal.
 * Tue 19th September
   * ISIS/Diamond Tour?
   * Relocate to Abingdon / Coding
 * Wed 20th September – Coding, 14:00 discussion: To C, or not to C? that is a question, specifically about support for mixed language models.
-* Thu 21st September – Coding, 14:00 discussion: TBD
+* Thu 21st September – Coding, 14:00 discussion: Socials, Publicity, Release Cadence
 * Fri 22nd September – Coding, 14:00 discussion: TBD
   * Github maintenance, 14:00: review open branches, look for stale issues, etc. 
   * Evening Pizza!
