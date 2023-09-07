@@ -26,11 +26,15 @@ The nearest cruise terminal is Southampton.
 Accommodation
 -------------
 
-From 15th-19th accommodation will be at Ridgeway House, Rutherford Appleton Laboratory, Harwell Campus, Didcot OX11 0QX. Ridgeway House is Building R87 located at the top of this [map](https://oxon.bcs.org/wp-content/uploads/2019/04/ral.site_.map_.png). There is parking for residents outside and around the back. (The Visitor Car Park in the top-right corner no longer exists!)
+From 15th-19th accommodation will be at Ridgeway House, Rutherford Appleton Laboratory, Harwell Campus, Didcot OX11 0QX. Ridgeway House is Building R87 located at the top of this [map](https://oxon.bcs.org/wp-content/uploads/2019/04/ral.site_.map_.png).
 
-From 19th-23rd accommodation will be at The Cosener's House, 15-16 Abbey Close, Abingdon OX14 3JD.
+There is parking for residents outside and around the back. (The Visitor Car Park in the top-right corner no longer exists!)
 
-The costs will be £72 a night for a single room and will _not _include evening food and drinks. Double rooms are available for £30 more at Cosener’s. The costs are the same at both locations. I have been assured that ISIS will cover daytime catering.
+From 19th-23rd accommodation will be at The Cosener's House, 15-16 Abbey Close, Abingdon OX14 3JD. See [here](https://www.google.co.uk/maps/dir/Ridgeway+House,+Harwell+Oxford,+Chilton,+Didcot/The+Cosener's+House,+Abbey+Close,+Abingdon/@51.6253317,-1.3634169,12.75z/data=!4m14!4m13!1m5!1m1!1s0x4876ba1405210737:0x9094d70b68259397!2m2!1d-1.31604!2d51.5756116!1m5!1m1!1s0x4876b884b7180a6d:0x8b51162f7b834265!2m2!1d-1.2781013!2d51.6701882!3e0?entry=ttu) for directions. Be aware of the one-way systems in Abingdon Town Centre.
+
+Parking at The Cosener's House is limited and unsuitable for large/long vehicles, but there is a Public Car Park immediately after it. Parking concessions for this are available from the TCH Reception Desk. Note: Concessions _must_ be updated daily to avoid a fine!
+
+The costs will be £72 a night for a single room and will _not_ include evening food and drinks. Double rooms are available for £30 more at Cosener’s. The costs are the same at both locations. I have been assured that ISIS will cover daytime catering.
 
 Initial Schedule
 ----------------
