@@ -26,7 +26,7 @@ The nearest cruise terminal is Southampton.
 Accommodation
 -------------
 
-From 15th-19th accommodation will be at Ridgeway House, Rutherford Appleton Laboratory, Harwell Campus, Didcot OX11 0QX.
+From 15th-19th accommodation will be at Ridgeway House, Rutherford Appleton Laboratory, Harwell Campus, Didcot OX11 0QX. Ridgeway House is Building R87 located at the top of this [map](https://oxon.bcs.org/wp-content/uploads/2019/04/ral.site_.map_.png). There is parking for residents outside and around the back. (The Visitor Car Park in the top-right corner no longer exists!)
 
 From 19th-23rd accommodation will be at The Cosener's House, 15-16 Abbey Close, Abingdon OX14 3JD.
 
