@@ -44,11 +44,11 @@ Schedule
 | Fri 15th September | 6PM onwards | Meet at Ridgeway House, Harwell | Social evening: go for food when all internationals have arrived, expect to leave at around 7PM, but flexible |
 | Sat 16th September | 9:30 | Meet at RAL Reception / R75 | Badges and entry |
 | | 10:00 | Conference rooms 16 and 17, Target Station 2 / R80, RAL | Discussions and planning, state our intentions, get feedback on plans, coordinate that which requires coordination. See this [list of potential discussion topics](https://github.com/orgs/SasView/discussions/categories/code-camp-topics) |
-| | | |  UI Look and Feel goals |
+| | | | UI / Look and Feel / Plotting |
 | | | | Units |
-| | | | Plotting |
 | | | | Documentation |
-| | | | Future Features |
+| | | | Magnetism (#2502 ?) |
+| | | | General Calculations |
 | | | | Tagged issues |
 | Sun 17th September | 9:00 | Conference rooms 16 and 17, Target Station 2 / R80, RAL | Coding |
 | | 14:00 | +Zoom | Discussion: TBD |
