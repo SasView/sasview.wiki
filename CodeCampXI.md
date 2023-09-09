@@ -41,20 +41,20 @@ Initial Schedule
 
 * Fri 15th September – Half day / travel
   * Social evening
-* Sat 16th September - Morning: Discussions and planning, state our intentions, get feedback on plans, coordinate that which requires coordination. See this [list of potential discussion topics](https://github.com/orgs/SasView/discussions/categories/code-camp-topics). Look at tagged issues.
+* Sat 16th September (Conference rooms 16 and 17, Target Station 2 / R80, RAL) - Morning: Discussions and planning, state our intentions, get feedback on plans, coordinate that which requires coordination. See this [list of potential discussion topics](https://github.com/orgs/SasView/discussions/categories/code-camp-topics). Look at tagged issues.
   * Central topic: UI Look and Feel goals.
   * Central topic: Units
   * Central topic: Plotting
   * Central topic: Documentation
   * Central topic: Future Features
-* Sun 17th September – Coding, 14:00 discussion: TBD
-* Mon 18th September – Coding, 14:00 discussion: Mac things: tinycc, metal.
-* Tue 19th September
-  * ISIS/Diamond Tour?
-  * Relocate to Abingdon / Coding
-* Wed 20th September – Coding, 14:00 discussion: To C, or not to C? that is a question, specifically about support for mixed language models.
-* Thu 21st September – Coding, 14:00 discussion: Socials, Publicity, Release Cadence
-* Fri 22nd September – Coding, 14:00 discussion: TBD
+* Sun 17th September (Conference rooms 16 and 17, Target Station 2 / R80, RAL) – Coding, 14:00 discussion: TBD
+* Mon 18th September (Conference room 5, Visitors Centre / R112, RAL)– Coding, 14:00 discussion: Mac things: tinycc, metal.
+* Tue 19th September (am: ISIS/Diamond, pm: Hamilton Room, Cosener's house)
+  * ISIS and Diamond Tours
+  * Relocate to Abingdon  / Coding
+* Wed 20th September (Hamilton Room, Cosener's house) – Coding, 14:00 discussion: To C, or not to C? that is a question, specifically about support for mixed language models.
+* Thu 21st September (Hamilton Room, Cosener's house) – Coding, 14:00 discussion: Socials, Publicity, Release Cadence
+* Fri 22nd September (Hamilton Room, Cosener's house) – Coding, 14:00 discussion: TBD
   * Github maintenance, 14:00: review open branches, look for stale issues, etc. 
   * Evening Pizza!
 * Sat 23rd September – Half day / travel
