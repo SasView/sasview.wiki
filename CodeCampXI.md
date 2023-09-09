@@ -41,12 +41,15 @@ Initial Schedule
 
 * Fri 15th September
   * Social evening, meet at Ridgeway House, Harwell, go for food when all internationals have arrived.
-* Sat 16th September (Conference rooms 16 and 17, Target Station 2 / R80, RAL) - Morning: Discussions and planning, state our intentions, get feedback on plans, coordinate that which requires coordination. See this [list of potential discussion topics](https://github.com/orgs/SasView/discussions/categories/code-camp-topics). Look at tagged issues.
-  * Central topic: UI Look and Feel goals.
-  * Central topic: Units
-  * Central topic: Plotting
-  * Central topic: Documentation
-  * Central topic: Future Features
+* Sat 16th September (Conference rooms 16 and 17, Target Station 2 / R80, RAL) - 
+  * Meet at RAL Reception / R75 at 9:30 for badges and entry.
+  * Discussions and planning, state our intentions, get feedback on plans, coordinate that which requires coordination. See this [list of potential discussion topics](https://github.com/orgs/SasView/discussions/categories/code-camp-topics). Look at tagged issues.
+    * UI Look and Feel goals.
+    * Units
+    * Plotting
+    * Documentation
+    * Future Features
+    * Tagged issues
 * Sun 17th September (Conference rooms 16 and 17, Target Station 2 / R80, RAL) – Coding, 14:00 discussion: TBD
 * Mon 18th September (Conference room 5, Visitors Centre / R112, RAL)– Coding, 14:00 discussion: Mac things: tinycc, metal.
 * Tue 19th September (am: ISIS/Diamond, pm: Hamilton Room, Cosener's house)
