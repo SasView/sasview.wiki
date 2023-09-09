@@ -36,31 +36,37 @@ Parking at The Cosener's House is limited and unsuitable for large/long vehicles
 
 The costs will be £72 a night for a single room and will _not_ include evening food and drinks. Double rooms are available for £30 more at Cosener’s. The costs are the same at both locations. I have been assured that ISIS will cover daytime catering.
 
-Initial Schedule
-----------------
+Schedule
+-----------
 
-* Fri 15th September
-  * Social evening, meet at Ridgeway House, Harwell, go for food when all internationals have arrived.
-* Sat 16th September (Conference rooms 16 and 17, Target Station 2 / R80, RAL) - 
-  * Meet at RAL Reception / R75 at 9:30 for badges and entry.
-  * Discussions and planning, state our intentions, get feedback on plans, coordinate that which requires coordination. See this [list of potential discussion topics](https://github.com/orgs/SasView/discussions/categories/code-camp-topics). Look at tagged issues.
-    * UI Look and Feel goals.
-    * Units
-    * Plotting
-    * Documentation
-    * Future Features
-    * Tagged issues
-* Sun 17th September (Conference rooms 16 and 17, Target Station 2 / R80, RAL) – Coding, 14:00 discussion: TBD
-* Mon 18th September (Conference room 5, Visitors Centre / R112, RAL)– Coding, 14:00 discussion: Mac things: tinycc, metal.
-* Tue 19th September (am: ISIS/Diamond, pm: Hamilton Room, Cosener's house)
-  * ISIS and Diamond Tours
-  * Relocate to Abingdon  / Coding
-* Wed 20th September (Hamilton Room, Cosener's house) – Coding, 14:00 discussion: To C, or not to C? that is a question, specifically about support for mixed language models.
-* Thu 21st September (Hamilton Room, Cosener's house) – Coding, 14:00 discussion: Socials, Publicity, Release Cadence
-* Fri 22nd September (Hamilton Room, Cosener's house) – Coding, 14:00 discussion: TBD
-  * Github maintenance, 14:00: review open branches, look for stale issues, etc. 
-  * Evening Pizza!
-* Sat 23rd September – Half day / travel
+| | | | |
+| --------------| --- |-----------| --------------------------|
+| Fri 15th September | 6PM onwards | Meet at Ridgeway House, Harwell | Social evening: go for food when all internationals have arrived, expect to leave at around 7PM, but flexible |
+| Sat 16th September | 9:30 | Meet at RAL Reception / R75 | Badges and entry |
+| | 10:00 | Conference rooms 16 and 17, Target Station 2 / R80, RAL | Discussions and planning, state our intentions, get feedback on plans, coordinate that which requires coordination. See this [list of potential discussion topics](https://github.com/orgs/SasView/discussions/categories/code-camp-topics) |
+| | | |  UI Look and Feel goals |
+| | | | Units |
+| | | | Plotting |
+| | | | Documentation |
+| | | | Future Features |
+| | | | Tagged issues |
+| Sun 17th September | 9:00 | Conference rooms 16 and 17, Target Station 2 / R80, RAL | Coding |
+| | 14:00 | +Zoom | Discussion: TBD |
+| Mon 18th September | 9:00 | Conference room 5, Visitors Centre / R112, RAL | Coding |
+| | 14:00 | +Zoom | Discussion: Mac things: tinycc, metal. |
+| | Evening | Location TBC | Open Social |
+| Tue 19th September | AM | ISIS/Diamond | ISIS and Diamond Tours |
+| | | | Lunch | 
+| | | |  Relocate to Abingdon |
+| | PM | Hamilton Room, Cosener's house | Coding |
+| Wed 20th September | 9:00 | Hamilton Room, Cosener's house | Coding |
+| | 14:00 | +Zoom | Discussion: Mixed language model support |
+| Thu 21st September | 9:00 | Hamilton Room, Cosener's house | Coding |
+| | 14:00 | +Zoom| Discussion: Socials, Publicity, Release Cadence |
+| Fri 22nd September | 9:00 | Hamilton Room, Cosener's house | Coding |
+| | 14:00 | +Zoom | Github maintenance review open branches, look for stale issues, etc. |
+| | Evening | Abingdon, TBC | Pizza! |
+| Sat 23rd September | | | Depart |
 
 Participants (current list)
 ---------------------------
