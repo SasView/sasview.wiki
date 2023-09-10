@@ -39,9 +39,10 @@ The costs will be £72 a night for a single room and will _not_ include evening 
 Schedule
 -----------
 
-| | | | |
-| --------------| --- |-----------| --------------------------|
+| Day | Time | Location | |
+|---- | ---- | -------- | --- |
 | Fri 15th September | 6PM onwards | Meet at Ridgeway House, Harwell | Social evening: go for food when all internationals have arrived, expect to leave at around 7PM, but flexible |
+|                    | 7:30 | Hart of Harwell, Harwell Village | Food |
 | Sat 16th September | 9:30 | Meet at RAL Reception / R75 | Badges and entry |
 | | 10:00 | Conference rooms 16 and 17, Target Station 2 / R80, RAL | Discussions and planning, state our intentions, get feedback on plans, coordinate that which requires coordination. See this [list of potential discussion topics](https://github.com/orgs/SasView/discussions/categories/code-camp-topics) |
 | | | | UI / Look and Feel / Plotting |
