@@ -56,7 +56,7 @@ Schedule
 | Mon 18th September | 9:00 | Conference room 5, Visitors Centre / R112, RAL | Coding |
 | | 14:00 | +Zoom | Discussion: Mac things: tinycc, metal. |
 | | Evening | Location TBC | Open Social |
-| Tue 19th September | AM | ISIS/Diamond | ISIS and Diamond Tours |
+| Tue 19th September | AM | ISIS/Diamond | ISIS and Diamond Tours (Rooms in R2 for those who don't want to attend) |
 | | | | Lunch | 
 | | | |  Relocate to Abingdon |
 | | PM | Hamilton Room, Cosener's house | Coding |
