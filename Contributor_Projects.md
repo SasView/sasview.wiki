@@ -11,6 +11,11 @@ Here we have collected some of the latter into a few small projects that would b
   * Should this be separated out from the linearized fitting?
 * Collect all plots related to one type of analysis (e.g. fit plot, residuals, goodness of fit plots, and distribution plots) into a single tabbed structure. Note discussion [#2475](https://github.com/orgs/SasView/discussions/2475)
   * Scaling (log/linear) should probably be independent to each tab?
+* Streamline the installation of marketplace models
+  * From the interface in SasView (Tools or somewhere) enter model name
+  * The function will download model from the marketplace and install it in the plugin directory, so it is recognizable by SasView
+  * This will require developing an interface to the marketplace
+  * Note: some of this functionality can be achieved by already existing plugin model manager
 * Refactor sasmodels to 
   * Implement a non-centrosymmetric particle such as non concentric vesicles (see Henrich).
   * "unroll" the polydispersity loop to take better advantage of GPU
@@ -55,7 +60,12 @@ Here we have collected some of the latter into a few small projects that would b
   * Only create mixture models on the fly at fit time as part of the fitpage infrastructure.
  
 ## Enhancement Projects currently being worked on
-* Build an easy to use wysiwyg (or nearwysiwig) documentation editor with the SasView GUI (**Paul Butler**)
+* Integrate the hypergeometric function approach to fitting models (**Michael Wagener** - and ILL interns Dorian Lozano and Nouhaila Agouzal)
+  * Do initial benchmarking of potential gains to zeroth order using this approach - [see final report](https://github.com/SasView/documents/blob/master/Development/2023InternWork/lozano_rapport_Wagener.pdf)
+  * Explore how to maximize speed in the context of the sasmodels/sasview API
+  * Explore options for using the hypergeometric function approach to polydisperse systems within the context of the sasmodels API
+  * Refactor sasmodel as appropriate -- preferably in a backwardly (non breaking) compatible way 
+* Build an easy to use wysiwyg (or near wysiwig) documentation editor with the SasView GUI (**Paul Butler**)
   * Provide  easy way to open offending documentation into the built-in editor
     * Probably use locally installed rst but user should not have to know where they reside
   * Provide markdown editor
@@ -71,11 +81,6 @@ final result will look like
   * Create web-based API to send fits to
   * Create server infrastructure to allow GPU-based fits
   * Fully scriptable interface for SasView
-* Streanlined installation of marketplace models
-  * From the interface in SasView (Tools or somewhere) enter model name
-  * The function will download model from the marketplace and installs it in the plugin directory, so it is recognizable by sasview
-  * This will require developing interface on marketplace
-  * Note: some of this functionality can be achieved by already existing plugin model manager
 
 ## ILL internships (discussion)
 * Model acceleration using hypergeometric functions (Sylvain)
