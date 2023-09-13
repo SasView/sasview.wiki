@@ -8,7 +8,7 @@ All are welcome, especially students and postdocs. For those brand new to the ca
 Dates
 -----
 
-The twelfth SasView Contributor Camp (formerly known as code camp) will be held in Newark DE, US, starting early to mid January 2024 (likely either Jan 9 or Jan 16) on the University of Delaware campus.
+The twelfth SasView Contributor Camp (formerly known as code camp) will be held in Newark DE, US, starting Jan 16 on the University of Delaware campus.
 
 Travel and Accommodation
 ------------------------
@@ -62,7 +62,7 @@ Agenda (tentative)
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><h3>Tuesday January 9th</h3></td>
+<td><h3>Tuesday January 16th</h3></td>
 </tr>
 <tr class="even">
 <td><ul>
@@ -77,7 +77,7 @@ Agenda (tentative)
 </ul></td>
 </tr>
 <tr class="odd">
-<td><h3>Wednesday January 10th</h3></td>
+<td><h3>Wednesday January 17th</h3></td>
 </tr>
 <tr class="even">
 <td><ul>
@@ -96,7 +96,7 @@ Agenda (tentative)
 </ul></td>
 </tr>
 <tr class="odd">
-<td><h3>Thursday January 11th</h3></td>
+<td><h3>Thursday January 18th</h3></td>
 </tr>
 <tr class="even">
 <td><ul>
@@ -115,7 +115,7 @@ Agenda (tentative)
 </ul></td>
 </tr>
 <tr class="odd">
-<td><h3>Friday January 12th</h3></td>
+<td><h3>Friday January 19th</h3></td>
 </tr>
 <tr class="even">
 <td><ul>
@@ -130,7 +130,7 @@ Agenda (tentative)
 </ul></td>
 </tr>
 <tr class="odd">
-<td><h3>Saturday January 13th</h3></td>
+<td><h3>Saturday January 20th</h3></td>
 </tr>
 <tr class="even">
 <td><ul>
@@ -141,7 +141,7 @@ Agenda (tentative)
 </ul></td>
 </tr>
 <tr class="odd">
-<td><h3>Sunday January 14th</h3></td>
+<td><h3>Sunday January 21st</h3></td>
 </tr>
 <tr class="even">
 <td><ul>
@@ -159,7 +159,7 @@ Agenda (tentative)
 </ul></td>
 </tr>
 <tr class="odd">
-<td><h3>Monday January 15th</h3></td>
+<td><h3>Monday January 22nd</h3></td>
 </tr>
 <tr class="even">
 <td><ul>
