@@ -4,6 +4,10 @@ Note 1: This assumes that you have [anaconda](https://www.anaconda.com/products/
 
 Note 2: All commands should be executed from terminal (`Terminal` on OSX and Linux and `Anaconda Prompt` on Windows)
 
+Note 3: The conda environment itself can be updated with the command
+
+    conda update -n base -c defaults conda
+
 ### Setup conda enviroment:
     conda create -n sasview_dev python=3.9
 
