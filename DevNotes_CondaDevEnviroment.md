@@ -6,7 +6,7 @@ Note 2: All commands should be executed from terminal (`Terminal` on OSX and Lin
 
 Note 3: The conda environment itself can be updated with the command
 
-    conda update -n base -c defaults conda
+    conda update --all
 
 ### Setup conda environment:
     conda create -n sasview_dev python=3.9
