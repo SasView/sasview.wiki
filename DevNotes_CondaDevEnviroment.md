@@ -11,6 +11,9 @@ Note 3: The conda environment itself can be updated with the command
 ### Setup conda environment:
     conda create -n sasview_dev python=3.9
 
+NB: (Sep 2023) We are starting to transition to Python 3.11. If building a conda environment with this, be aware that
+some of the pinning of dependencies in requirements.txt below may fail. In this instance, pip install each individually.
+
 ### Activate the environment
     conda activate sasview_dev
 
