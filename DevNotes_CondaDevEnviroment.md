@@ -25,6 +25,9 @@ some of the pinning of dependencies in requirements.txt below may fail. In this 
 ### Go to `sasview` folder and install dependencies: 
     pip install -r build_tools/requirements.txt
 
+and, if you want GPU support
+
+    pip install pyopencl
 
 ### Install sasdata, sasmodels, and sasview
 Navigate to sasdata, sasmodels, and sasview folders (separately) and run:
