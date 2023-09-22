@@ -66,6 +66,7 @@ Schedule
 | | 14:00 | +Zoom| Discussion: Mixed language model support |
 | Fri 22nd September | 9:00 | Hamilton Room, Cosener's house | Coding |
 | | 14:00 | +Zoom | Github maintenance review open branches, look for stale issues, etc. |
+| | 16:00 | +Zoom | 6.0.0a release plans |
 | | Evening | Abingdon, TBC | Pizza! |
 | Sat 23rd September | | | Depart |
 
