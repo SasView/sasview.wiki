@@ -3,6 +3,7 @@
     * Time capping - 3 months 
     * Features selected for beta - if they won't make it by the time, we will release anyway
     * After beta code freeze for new features and only beta fixes
+    * Should start merging to release_6.0.0 branch
   * Other big items/topics : Paricle Editor, MuMag, Refactoring of data structure (trending)   
 * Pull requests:
   * https://github.com/SasView/sasview/pulls
