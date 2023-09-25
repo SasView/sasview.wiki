@@ -4,7 +4,8 @@
     * Features selected for beta - if they won't make it by the time, we will release anyway
     * After beta code freeze for new features and only beta fixes
     * Should start merging to release_6.0.0 branch
-  * Other big items/topics : Paricle Editor, MuMag, Refactoring of data structure (trending)   
+  * Other big items/topics that won't go to 6.0: Paricle Editor, MuMag, Refactoring of data structure (trending) 
+  * Plugin model tutorial
 * Pull requests:
   * https://github.com/SasView/sasview/pulls
   * https://github.com/SasView/sasmodels/pulls
