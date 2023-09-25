@@ -1,0 +1,11 @@
+* Code camp wrap
+  * [Release 6.0.0-alpha](https://github.com/SasView/sasview/releases/tag/v6.0.0-alpha)
+  * Time capping - 3 months 
+  * Features selected for beta - if they won't make it by the time, we will release anyway
+  * After beta code freeze for new features and only beta fixes
+  * Other big items/topics : Paricle Editor, MuMag, Refactoring of data structure (trending)   
+* Pull requests:
+  * https://github.com/SasView/sasview/pulls
+  * https://github.com/SasView/sasmodels/pulls
+  * https://github.com/SasView/sasdata/pulls
+* Discussions/AOB
