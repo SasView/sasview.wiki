@@ -11,4 +11,5 @@
   * https://github.com/SasView/sasview/pulls
   * https://github.com/SasView/sasmodels/pulls
   * https://github.com/SasView/sasdata/pulls
+  * https://github.com/SasView/tutorials/pulls
 * Discussions/AOB
