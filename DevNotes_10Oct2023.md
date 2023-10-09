@@ -1,4 +1,4 @@
-* [Release 6.0.0-alpha](https://github.com/SasView/sasview/releases/tag/v6.0.0-alpha)]
+* [Release 6.0.0-alpha](https://github.com/SasView/sasview/releases/tag/v6.0.0-alpha)
 * Few outstanding PRs
 * Release 6.0.0 page on GH updated from action, which may lead to unexpected behavior
 * Nightly build is broken - planning to switch to proper GH action
