@@ -8,4 +8,5 @@
   * https://github.com/SasView/sasmodels/pulls
   * https://github.com/SasView/sasdata/pulls
 * In 2weeks discussion about Particle Editor
+* In 4weeks discussion about moving from alpha to beta
 * Discussions/AOB
