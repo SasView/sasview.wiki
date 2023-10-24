@@ -84,8 +84,7 @@ Agenda (tentative)
 <tr class="even">
 <td><ul>
 <li>09:00 Stand up meeting: issues, questions, requests</li>
-<li>09:30 Pull Request reviews/discussions </li>
-<li>11:30 work </li>
+<li>09:30 work </li>
 <li>13:00 Lunch break</li>
 <li>14:00 Work</li>
 <li>16:00 Split
@@ -103,8 +102,7 @@ Agenda (tentative)
 <tr class="even">
 <td><ul>
 <li>09:00 Stand up meeting: issues, questions, requests</li>
-<li>09:30 Pull Request reviews/discussions </li>
-<li>11:30 work </li>
+<li>09:30 work </li>
 <li>13:00 Lunch break</li>
 <li>14:00 Work</li>
 <li>16:00 Split
@@ -122,8 +120,7 @@ Agenda (tentative)
 <tr class="even">
 <td><ul>
 <li>09:00 Stand up meeting: issues, questions, requests</li>
-<li>09:30 Pull Request reviews/discussions </li>
-<li>11:30 work </li>
+<li>09:30 work </li>
 <li>13:00 Lunch break</li>
 <li>14:00 Work</li>
 <li>16:00 <a href="ContributorCampXII_RoadmapDiscuss"> General Roadmap Discussion</a></li>
@@ -147,8 +144,7 @@ Agenda (tentative)
 </tr>
 <tr class="even">
 <td><ul>
-<li>09:00 Pull Request reviews/discussions </li>
-<li>11:30 work </li>
+<li>09:00 work </li>
 <li>13:00 Lunch break</li>
 <li>14:00 Work</li>
 <li>16:00 Split
