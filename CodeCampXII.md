@@ -32,8 +32,10 @@ From BWI:
 
 Contact Information
 -------------------
-
+Organizing committee:
 -   Paul Butler (phone +1 (865) 387-2047) butlerpd@udel.edu
+-   Jeff Krzywon
+-   Katie Weigandt
 
 Participants (current list)
 ---------------------------
