@@ -15,7 +15,7 @@ Travel and Accommodation
 
 ### Hotel Suggestion
 
-The hotel should have complementary breakfasts and there are a wide variety of restaurants on and around Main street.
+TBA
 
 ### Getting to Newark Delaware
 From Philly:
@@ -48,7 +48,8 @@ Participants (current list)
 
 Meals
 -----
-TBA
+The hotel should have complementary breakfasts and there are a wide variety of restaurants on and around Main street.
+
 
 Wifi
 ----
