@@ -3,7 +3,7 @@ Contributor Camp XII Planning
 
 After being derailed by the Covid19 lockdowns and ensuing craziness, this SasView Contributor Camp aims to  reclaim the pre-pandemic community building momentum. The camp will bring together seasoned SasView contributors, less seasoned contributors and new contributors from a variety of backgrounds to further the development needs of the SasView community. Activities will include writing/reviewing/editing documentation, testing and reporting bugs, reviewing/testing code or documentation developed at the camp, fixing bugs, adding enhancements, writing tutorials, creating video tutorials and training course development.
 
-All are welcome, especially students and postdocs. For those brand new to the camp, we may arrange for some zoom training sessions ahead of time as needed to help get people up to speed ahead of time, depending on how they would like to participate.  There is no charge to participate, however as a community project, all participants are responsible for their own travel and lodging.
+All are welcome, especially students and postdocs. For those brand new to the camp, we may arrange for some zoom training sessions as needed to help get people up to speed ahead of time, depending on how they would like to participate.  There is no charge to participate, however as a community project, all participants are responsible for their own travel and lodging.
 
 Dates
 -----
