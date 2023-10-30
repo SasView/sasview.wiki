@@ -99,7 +99,7 @@ Agenda (tentative)
 </ul></td>
 <td><ul>
 <li>09:00 Stand up meeitng: questions, issues etc from previous day </li>
-<li>09:20 Using github and slack with SasView (repos, branches, issues, discussions, pull requests, wikis</li>
+<li>09:20 Using github and slack with SasView (repos, branches, issues, discussions, pull requests, wikis, etc)</li>
 <li>10:00 work </li>
 </ul></td>
 </tr>
