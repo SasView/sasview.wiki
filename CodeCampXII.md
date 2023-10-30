@@ -72,8 +72,7 @@ Agenda (tentative)
 <li>09:00 Welcome and introductions</li>
 <li>09:40 organizational stuff</li>
 </ul></td>
-</tr>
-<td class="even"
+</tr class="odd">
 <td><ul>
 <li>10:00 Set up for work</li>
 <li>10:30 Start work</li>
@@ -83,23 +82,29 @@ Agenda (tentative)
 <li>10:40 setup for work</li>
 <li>11:00 start work</li></tr>
 <tr class="even">
-<td><ul>
+<td colspan="2"><ul>
 <li>12:30 Lunch break</li>
 <li>13:30 Work</li>
 <li>18:30 Dinner</li>
 <li>20:00 Social at the hotel bar/lounge </li>
 </ul></td>
-<td>
-test of second column
-</td>
 </tr>
 <tr class="odd">
-<td><h3>Wednesday January 17th</h3></td>
+<td colspan="2"><h3 align="center">Wednesday January 17th</h3></td>
 </tr>
 <tr class="even">
 <td><ul>
 <li>09:00 Stand up meeting: issues, questions, requests</li>
 <li>09:30 work </li>
+</ul></td>
+<td><ul>
+<li>09:00 Stand up meeitng: questions, issues etc from previous day <li>
+<li>09:20 Using github and slack with SasView (repos, branches, issues, discussions, pull requests, wikis</li>
+<li>10:00 work </li>
+</ul></td>
+</tr>
+<tr class="odd">
+<td colspan="2"><ul>
 <li>13:00 Lunch break</li>
 <li>14:00 Work</li>
 <li>16:00 Split
