@@ -69,8 +69,8 @@ Agenda (tentative)
 </tr>
 <tr class="even">
 <td><ul>
-<li>09:00 Welcome/organizational stuff</li>
-<li>09:20 Introductions</li>
+<li>09:00 Welcome and introductions</li>
+<li>09:40 organizational stuff</li>
 <li>10:00 Set up for work</li>
 <li>10:30 Start work or groups organize</li>
 <li>12:30 Lunch break</li>
