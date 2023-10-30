@@ -78,6 +78,9 @@ Agenda (tentative)
 <li>18:30 Dinner</li>
 <li>20:00 Social at the hotel bar/lounge </li>
 </ul></td>
+<td>
+test of second column
+</td>
 </tr>
 <tr class="odd">
 <td><h3>Wednesday January 17th</h3></td>
