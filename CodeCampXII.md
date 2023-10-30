@@ -61,18 +61,29 @@ Agenda (tentative)
 
 <table>
 <colgroup>
-<col width="100%" />
+<col width="50%" />
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><h3>Tuesday January 16th</h3></td>
+<td colspan="2"><h3 align="center">Tuesday January 16th</h3></td>
 </tr>
 <tr class="even">
-<td><ul>
+<td colspan="2"><ul>
 <li>09:00 Welcome and introductions</li>
 <li>09:40 organizational stuff</li>
+</ul></td>
+</tr>
+<td class="even"
+<td><ul>
 <li>10:00 Set up for work</li>
-<li>10:30 Start work or groups organize</li>
+<li>10:30 Start work</li>
+</ul></td>
+<td><ul>
+<li>10:00 Introduction to model and documentation writing (SasView editors, rst and latex)</li>
+<li>10:40 setup for work</li>
+<li>11:00 start work</li></tr>
+<tr class="even">
+<td><ul>
 <li>12:30 Lunch break</li>
 <li>13:30 Work</li>
 <li>18:30 Dinner</li>
@@ -94,7 +105,7 @@ test of second column
 <li>16:00 Split
 <ul>
 <li>Work</li>
-<li>Discussion I: Topic TBA </li>
+<li>Discussion I: Topic TBA ( </li>
 </ul></li>
 <li>18:30 Dinner</li>
 <li>20:00 Social at the hotel bar/lounge </li>
