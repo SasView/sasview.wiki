@@ -130,7 +130,7 @@ Agenda (tentative)
 <li>10:00 Functionality review of pull requests from core coding group</li>
 </ul></td>
 <tr class="odd">
-<td><ul>
+<td colspan="2"><ul>
 <li>13:00 Lunch break</li>
 <li>14:00 Work</li>
 <li>16:00 Split
@@ -149,6 +149,14 @@ Agenda (tentative)
 <td><ul>
 <li>09:00 Stand up meeting: issues, questions, requests</li>
 <li>09:30 work </li>
+</ul></td>
+<td><ul>
+<li>09:00 Stand up meeting: questions, issues etc from previous day </li>
+<li>09:20 Advanced model writing topics</li>
+<li>10:00 Functionality review of pull requests from core coding group</li>
+</ul></td>
+<tr class="odd">
+<td colspan="2"><ul>
 <li>13:00 Lunch break</li>
 <li>14:00 Work</li>
 <li>16:00 <a href="ContributorCampXII_RoadmapDiscuss"> General Roadmap Discussion</a></li>
@@ -172,6 +180,14 @@ Agenda (tentative)
 </tr>
 <tr class="even">
 <td><ul>
+</ul></td>
+<td><ul>
+<li>09:00 What can SasView do for me: An overview of less well known features</li>
+<li>09:20 Functionality review of pull requests from core coding group</li>
+<li>11:00 Project work</li>
+</ul></td>
+<tr class="odd">
+<td colspan="2"><ul>
 <li>09:00 work </li>
 <li>13:00 Lunch break</li>
 <li>14:00 Work</li>
@@ -188,7 +204,7 @@ Agenda (tentative)
 <td colspan="2"><h3 align="center">Monday January 22nd</h3></td>
 </tr>
 <tr class="even">
-<td><ul>
+<td colspan="2"><ul>
 <li>09:00 Pull Request reviews/discussions </li>
 <li>11:30 FINAL SPRINT</li>
 <li>12:15 Pizza working lunch</li>
