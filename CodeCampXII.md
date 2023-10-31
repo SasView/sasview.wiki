@@ -64,6 +64,8 @@ Agenda (tentative)
 <col width="50%" />
 </colgroup>
 <tbody>
+<th>Core Coding Contributor Group</th>
+<th>Non-Core Contributor Group</th>
 <tr class="odd">
 <td colspan="2"><h3 align="center">Tuesday January 16th</h3></td>
 </tr>
@@ -168,7 +170,7 @@ Agenda (tentative)
 <td colspan="2"><h3 align="center">Saturday January 20th</h3></td>
 </tr>
 <tr class="even">
-<td><ul>
+<td colspan="2"><ul>
 <li>9:00 start work</li>
 <li>12:45 Lunch break</li>
 <li>14:00 Activity (TBA)
@@ -180,6 +182,7 @@ Agenda (tentative)
 </tr>
 <tr class="even">
 <td><ul>
+<li>09:00 work </li>
 </ul></td>
 <td><ul>
 <li>09:00 What can SasView do for me: An overview of less well known features</li>
@@ -188,7 +191,6 @@ Agenda (tentative)
 </ul></td>
 <tr class="odd">
 <td colspan="2"><ul>
-<li>09:00 work </li>
 <li>13:00 Lunch break</li>
 <li>14:00 Work</li>
 <li>16:00 Split
