@@ -117,7 +117,7 @@ Agenda (tentative)
 </ul></td>
 </tr>
 <tr class="odd">
-<td><h3>Thursday January 18th</h3></td>
+<td colspan="2"><h3 align="center">Thursday January 18th</h3></td>
 </tr>
 <tr class="even">
 <td><ul>
@@ -135,7 +135,7 @@ Agenda (tentative)
 </ul></td>
 </tr>
 <tr class="odd">
-<td><h3>Friday January 19th</h3></td>
+<td colspan="2"><h3 align="center">Friday January 19th</h3></td>
 </tr>
 <tr class="even">
 <td><ul>
@@ -149,7 +149,7 @@ Agenda (tentative)
 </ul></td>
 </tr>
 <tr class="odd">
-<td><h3>Saturday January 20th</h3></td>
+<td colspan="2"><h3 align="center">Saturday January 20th</h3></td>
 </tr>
 <tr class="even">
 <td><ul>
@@ -160,7 +160,7 @@ Agenda (tentative)
 </ul></td>
 </tr>
 <tr class="odd">
-<td><h3>Sunday January 21st</h3></td>
+<td colspan="2"><h3 align="center">Sunday January 21st</h3></td>
 </tr>
 <tr class="even">
 <td><ul>
@@ -177,7 +177,7 @@ Agenda (tentative)
 </ul></td>
 </tr>
 <tr class="odd">
-<td><h3>Monday January 22nd</h3></td>
+<td colspan="2"><h3 align="center">Monday January 22nd</h3></td>
 </tr>
 <tr class="even">
 <td><ul>
