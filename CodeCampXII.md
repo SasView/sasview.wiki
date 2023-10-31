@@ -98,7 +98,7 @@ Agenda (tentative)
 <li>09:30 work </li>
 </ul></td>
 <td><ul>
-<li>09:00 Stand up meeitng: questions, issues etc from previous day </li>
+<li>09:00 Stand up meeting: questions, issues etc from previous day </li>
 <li>09:20 Using github and slack with SasView (repos, branches, issues, discussions, pull requests, wikis, etc)</li>
 <li>10:00 work </li>
 </ul></td>
@@ -110,7 +110,7 @@ Agenda (tentative)
 <li>16:00 Split
 <ul>
 <li>Work</li>
-<li>Discussion I: Topic TBA ( </li>
+<li>Discussion I: Topic TBA (Plot refactoring: requirements and design?) </li>
 </ul></li>
 <li>18:30 Dinner</li>
 <li>20:00 Social at the hotel bar/lounge </li>
@@ -123,6 +123,14 @@ Agenda (tentative)
 <td><ul>
 <li>09:00 Stand up meeting: issues, questions, requests</li>
 <li>09:30 work </li>
+</ul></td>
+<td><ul>
+<li>09:00 Stand up meeting: questions, issues etc from previous day </li>
+<li>09:20 The review process and pull requests</li>
+<li>10:00 Functionality review of pull requests from core coding group</li>
+</ul></td>
+<tr class="odd">
+<td><ul>
 <li>13:00 Lunch break</li>
 <li>14:00 Work</li>
 <li>16:00 Split
