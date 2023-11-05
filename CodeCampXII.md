@@ -58,14 +58,14 @@ eduroam. Alternate visitor access will also be arranged.
 
 Agenda (tentative)
 ------------------
-
+In order to maximize productivity and efficiency we will have two groups. One will focus mostly on writing application and infrastructure code to fix bugs, add functionality, work on supporting infrastructure code (e.g. marketplace), provide sysadmin and provide code reviews, while the other will focus mostly on model writing, verification and validation (correctness of results), documentation writing including model documentation, user documentation, and tutorials (written and/or video and possibly including course materials for MOC clasess), as well as provide functionality reviews.
 <table>
 <colgroup>
 <col width="50%" />
 </colgroup>
 <tbody>
-<th>Core Coding Contributor Group</th>
-<th>Non-Core Contributor Group</th>
+<th> Application Coding and sysadmin Contributor Group</th>
+<th>Model writing, verification and documentation Contributor Group</th>
 <tr class="odd">
 <td colspan="2"><h3 align="center">Tuesday January 16th</h3></td>
 </tr>
