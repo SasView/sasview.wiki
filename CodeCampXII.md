@@ -58,7 +58,7 @@ eduroam. Alternate visitor access will also be arranged.
 
 Agenda (tentative)
 ------------------
-In order to maximize productivity and efficiency we will have two groups. One will focus mostly on writing application and infrastructure code to fix bugs, add functionality, work on supporting infrastructure code (e.g. marketplace), provide sysadmin and provide code reviews, while the other will focus mostly on model writing, verification and validation (correctness of results), documentation writing including model documentation, user documentation, and tutorials (written and/or video and possibly including course materials for MOC clasess), as well as provide functionality reviews.
+In order to maximize productivity and efficiency we anticipate splitting into two groups. One will focus mostly on writing application and infrastructure code to fix bugs, add functionality, work on supporting infrastructure code (e.g. marketplace), provide sysadmin and provide code reviews, while the other will focus mostly on model writing, verification and validation (correctness of results), documentation writing including model documentation, user documentation, and tutorials (written and/or video and possibly including course materials for MOC clasess), as well as provide functionality reviews.
 <table>
 <colgroup>
 <col width="50%" />
