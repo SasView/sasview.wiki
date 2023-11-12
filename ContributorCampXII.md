@@ -5,18 +5,17 @@ After being derailed by the Covid 19 lockdowns and ensuing craziness, this SasVi
 
 All are welcome, especially students and postdocs. For those brand new to the camp, we may arrange for some zoom training sessions as needed to help get people up to speed ahead of time, depending on how they would like to participate.  There is no charge to participate, however as a community project, all participants are responsible for their own travel and lodging.
 
-Dates
------
+Where and When
+--------------
 
 The twelfth SasView Contributor Camp (formerly known as code camp) will be held in Newark, DE, US, starting Jan 16 on the University of Delaware campus.
 
 Travel and Accommodation
 ------------------------
 
-### Hotel Suggestion
+### Accommodations
 
-The workshop hotel is the [Hyatt Place on Main Street](https://www.hyatt.com/en-US/hotel/delaware/hyatt-place-newark-main-street/ilgzn).  A room block has been reserved and includes free parking and free breakfast. Evenings will include socializing in the bar/lounge.
-A reservation page is coming soon so stay-tuned.
+A block of rooms has been reserved for the workshop at the [Hyatt Place on Main Street](https://www.hyatt.com/en-US/hotel/delaware/hyatt-place-newark-main-street/ilgzn).  These include free parking and free breakfasts. Evenings will include socializing in the bar/lounge of the workshop hotel. A reservation page is coming soon so stay-tuned.
 
 ### Getting to Newark Delaware
 From Philly:
