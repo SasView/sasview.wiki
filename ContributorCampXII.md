@@ -1,7 +1,7 @@
 Contributor Camp XII Planning
 =====================
 
-After being derailed by the Covid19 lockdowns and ensuing craziness, this SasView Contributor Camp aims to  reclaim the pre-pandemic community building momentum. The camp will bring together seasoned SasView contributors, less seasoned contributors and new contributors from a variety of backgrounds to further the development needs of the SasView community. Activities will include writing/reviewing/editing documentation, testing and reporting bugs, reviewing/testing code or documentation developed at the camp, fixing bugs, adding enhancements, writing tutorials, creating video tutorials and training course development.
+After being derailed by the Covid 19 lockdowns and ensuing craziness, this SasView Contributor Camp aims to  reclaim the pre-pandemic community building momentum. The camp will bring together seasoned SasView contributors, less seasoned contributors and new contributors from a variety of backgrounds to further the development needs of the SasView community. Activities will include writing/reviewing/editing documentation, testing and reporting bugs, reviewing/testing code or documentation developed at the camp, fixing bugs, adding enhancements, writing tutorials, creating video tutorials and training course development.
 
 All are welcome, especially students and postdocs. For those brand new to the camp, we may arrange for some zoom training sessions as needed to help get people up to speed ahead of time, depending on how they would like to participate.  There is no charge to participate, however as a community project, all participants are responsible for their own travel and lodging.
 
@@ -15,7 +15,8 @@ Travel and Accommodation
 
 ### Hotel Suggestion
 
-TBA
+The workshop hotel is the [Hyatt Place on Main Street](https://www.hyatt.com/en-US/hotel/delaware/hyatt-place-newark-main-street/ilgzn).  A room block has been reserved and includes free parking and free breakfast. Evenings will include socializing in the bar/lounge.
+A reservation page is coming soon so stay-tuned.
 
 ### Getting to Newark Delaware
 From Philly:
@@ -48,7 +49,7 @@ Participants (current list)
 
 Meals
 -----
-The hotel should have complementary breakfasts and there are a wide variety of restaurants on and around Main street.
+The hotel rooms reserved in the block includes a complementary breakfasts and there are a wide variety of restaurants on and around Main street for lunches and dinner.
 
 
 Wifi
