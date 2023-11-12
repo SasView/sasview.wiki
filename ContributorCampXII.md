@@ -8,7 +8,7 @@ All are welcome, especially students and postdocs. For those brand new to the ca
 Where and When
 --------------
 
-The twelfth SasView Contributor Camp (formerly known as code camp) will be held in Newark, DE, US, starting Jan 16 on the University of Delaware campus.
+The twelfth SasView Contributor Camp (formerly known as code camp) will be held in Newark, DE, US, starting Jan 16 on the University of Delaware campus.The full camp runs from the morning of Tuesday Jan 16 through Monday Jan 22.
 
 Travel and Accommodation
 ------------------------
