@@ -26,6 +26,10 @@ Travel and Accommodation
 
 A block of rooms has been reserved for the workshop at the [Hyatt Place on Main Street](https://www.hyatt.com/en-US/hotel/delaware/hyatt-place-newark-main-street/ilgzn).  These include free parking and free breakfasts. Evenings will include socializing in the bar/lounge of the workshop hotel. The reservation page for this block is coming soon so stay-tuned.
 
+### Meals
+
+The hotel rooms reserved in the block include a complementary breakfast. There are a wide variety of restaurants on and around Main street where the hotel is located.
+
 ### Getting to Newark Delaware
 From Philly:
 * By car 40min
@@ -37,7 +41,10 @@ From BWI:
 * Using the Delaware Express 1h 30
 * By train ~3+ hours
 
+Wifi
+----
 
+eduroam. Alternate visitor access will also be arranged.
 
 Contact Information
 -------------------
@@ -55,15 +62,6 @@ Participants (current list)
 | Paul Butler         | NIST        | 2024-01-15 | 2024-01-23 | Hyatt Place                      | These are not yet reserved but anticipated                                      |
 
 
-Meals
------
-The hotel rooms reserved in the block includes a complementary breakfasts and there are a wide variety of restaurants on and around Main street for lunches and dinner.
-
-
-Wifi
-----
-
-eduroam. Alternate visitor access will also be arranged.
 
 Agenda (tentative)
 ------------------
@@ -186,7 +184,7 @@ In order to maximize productivity and efficiency we anticipate splitting into tw
 <li>9:00 Split
 <ul>
 <li>Work</li>
-<li>**TENTATIVE** - 1/2 day short course: <br>
+<li>TENTATIVE - 1/2 day short course: <br>
 Basic python concepts and using Jupyter notebooks to script sasview</li>
 </ul></td>
 </tr>
