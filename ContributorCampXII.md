@@ -67,7 +67,7 @@ Agenda (tentative)
 ------------------
 In order to maximize productivity and efficiency we anticipate splitting into two groups. One will focus mostly on writing application and infrastructure code to fix bugs, add functionality, work on supporting infrastructure code (e.g. marketplace), provide sysadmin and provide code reviews, while the other will focus mostly on model writing, verification and validation (correctness of results), documentation writing including model documentation, user documentation, and tutorials (written and/or video and possibly including course materials for MOC clasess), as well as provide functionality reviews.
 
-While the basic SasView rule of "those who provide the resources choose where they get used" stands, the primary focus for this camp is to move the new SasView 6.0 alpha towards a robust beta which can be released for testing.
+While the basic SasView rule of "those who provide the resources choose where they get used" applies as always, we note the primary focus for this camp is to move the new SasView 6.0 alpha towards a robust beta which can be released for testing.
 <table>
 <colgroup>
 <col width="50%" />
@@ -237,8 +237,14 @@ Basic python concepts and using Jupyter notebooks to script sasview</li>
 </tbody>
 </table>
 
+What to Work on
+---------------
+As the camp approaches it is good to think a bit about exactly where one hopes to start contributing. This will make the experience much more productive. While participants are encouraged to focus on their passion and work on things of interest to them, the overall goal of this camp is to move the new SasView 6.0 alpha towards a robust beta which can be released for testing. For those with specific projects/goals they wish to accomplish, please reach out to the organizers sooner that later so we can help prepare for those. Below is a list of current "issues" organized for different interests. For new coders, a list of "good first issues" provides a list of tickets that are believed to give a good first intro into the code base while a list of blockers provides a list of those issues that are deemed to be holding up any release and therefore a high priority for this camp. Meanwhile, for the models and documentation group there is a list of currently requested models and a list of known or suspected model documentation or other issues.
 
-* Here is a list of available [projects](https://github.com/SasView/sasview/wiki/Contributor_Projects) to work on.
 * For a list of good first issues see [here for sasview](https://github.com/SasView/sasview/issues?q=is%3Aopen+is%3Aissue+label%3A%22Good+First+Issue%22) and [here for sasmodels](https://github.com/SasView/sasmodels/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)
 * Here is the current list of [new models requested](https://github.com/SasView/sasmodels/issues?q=is%3Aopen+is%3Aissue+label%3A%22SasModels+New+Model%22)
 * For a list of blocking issues (must be resolved before a release), see [here for sasview](https://github.com/SasView/sasview/issues?q=is%3Aopen+is%3Aissue+label%3A%22Good+First+Issue%22+label%3ABlocker), [here for sasmodels](https://github.com/SasView/sasmodels/labels/blocker) and [here for sasdata](https://github.com/SasView/sasdata/issues?q=is%3Aopen+is%3Aissue+label%3ABLOCKING)
+* For a list of known documentation issues see [here for sasview](https://github.com/SasView/sasview/labels/Documentation), and [here for sasmodels](https://github.com/SasView/sasmodels/labels/SasModels%20Documentation)
+* Here is a list of [reported problems with models](https://github.com/SasView/sasmodels/labels/SasModels%20Model%20Issues)
+
+Finally, for those looking for longer term bigger projects, here is a list of available [coding projects](https://github.com/SasView/sasview/wiki/Contributor_Projects) to work on.
