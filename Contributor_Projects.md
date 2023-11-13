@@ -58,6 +58,14 @@ Here we have collected some of the latter into a few small projects that would b
     * In this case need to consider how mixture models are saved in project and analysis files
     * In this case need to consider how to include a mixture model into a mixture model
   * Only create mixture models on the fly at fit time as part of the fitpage infrastructure.
+* Refactor the model marketplace
+  * Provide versioning of models. this allows for updating a model without deleting the previous version which may have been used in a paper or in case the change is due to a change in the sasmodels API for example (so the old model works with an older version of SasView while the new version is required for the latest SasView version).
+  * Provide a field describing which versions of SasView the particular model works with. (see above)
+  * Provide a licensing field. SasView is a BSD type license which precludes inclusion of models using gpl licensed code for example. However, these can be placed on the marketplace and downloaded by the user, but they should be aware of the license restrictions if any.
+  * Allow for different types of plugins to be managed and curated (e.g. distribution functions)
+  * Provide a DOI for each model (and display it on the website)
+  * Auto generate the example plot for the default parameters - probably do at upload to make rendering faster on the website
+  * Auto generate renderable documentation from the model file assuming it includes documentation. 
  
 ## Enhancement Projects currently being worked on
 * Integrate the hypergeometric function approach to fitting models (**Michael Wagener** - and ILL interns Dorian Lozano and Nouhaila Agouzal)
