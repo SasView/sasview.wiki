@@ -66,6 +66,8 @@ Participants (current list)
 Agenda (tentative)
 ------------------
 In order to maximize productivity and efficiency we anticipate splitting into two groups. One will focus mostly on writing application and infrastructure code to fix bugs, add functionality, work on supporting infrastructure code (e.g. marketplace), provide sysadmin and provide code reviews, while the other will focus mostly on model writing, verification and validation (correctness of results), documentation writing including model documentation, user documentation, and tutorials (written and/or video and possibly including course materials for MOC clasess), as well as provide functionality reviews.
+
+While the basic SasView rule of "those who provide the resources choose where they get used" stands, the primary focus for this camp is to move the new SasView 6.0 alpha towards a robust beta which can be released for testing.
 <table>
 <colgroup>
 <col width="50%" />
@@ -235,3 +237,8 @@ Basic python concepts and using Jupyter notebooks to script sasview</li>
 </tbody>
 </table>
 
+
+* Here is a list of available [projects](https://github.com/SasView/sasview/wiki/Contributor_Projects) to work on.
+* For a list of good first issues see [here for sasview](https://github.com/SasView/sasview/issues?q=is%3Aopen+is%3Aissue+label%3A%22Good+First+Issue%22) and [here for sasmodels](https://github.com/SasView/sasmodels/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)
+* Here is the current list of [new models requested](https://github.com/SasView/sasmodels/issues?q=is%3Aopen+is%3Aissue+label%3A%22SasModels+New+Model%22)
+* For a list of blocking issues (must be resolved before a release), see [here for sasview](https://github.com/SasView/sasview/issues?q=is%3Aopen+is%3Aissue+label%3A%22Good+First+Issue%22+label%3ABlocker), [here for sasmodels](https://github.com/SasView/sasmodels/labels/blocker) and [here for sasdata](https://github.com/SasView/sasdata/issues?q=is%3Aopen+is%3Aissue+label%3ABLOCKING)
