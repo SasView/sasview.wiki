@@ -186,7 +186,7 @@ In order to maximize productivity and efficiency we anticipate splitting into tw
 <li>9:00 Split
 <ul>
 <li>Work</li>
-<li>TENTATIVE: 1/2 day short course <br>
+<li>**TENTATIVE** - 1/2 day short course: <br>
 Basic python concepts and using Jupyter notebooks to script sasview</li>
 </ul></td>
 </tr>
