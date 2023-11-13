@@ -8,14 +8,23 @@ All are welcome, especially students and postdocs. For those brand new to the ca
 Where and When
 --------------
 
-The twelfth SasView Contributor Camp (formerly known as code camp) will be held in Newark, DE, US, starting Jan 16 on the University of Delaware campus.The full camp runs from the morning of Tuesday Jan 16 through Monday Jan 22.
+**January 16-22 2024**
+
+The twelfth SasView Contributor Camp (formerly known as code camp) will be held in Newark, DE, US, starting Jan 16 on the University of Delaware campus.The full camp runs from the morning of Tuesday Jan 16 through Monday afternoon Jan 22.
+
+Registration
+------------
+
+There is NO FEE for registration. However, we need to have a head count in order to ensure appropriate space and maximum productivity. The link to the hotel reservation page will be available when a person registers.
+
+**REGISTRATION PAGE COMING SOON ... stay tuned**
 
 Travel and Accommodation
 ------------------------
 
 ### Accommodations
 
-A block of rooms has been reserved for the workshop at the [Hyatt Place on Main Street](https://www.hyatt.com/en-US/hotel/delaware/hyatt-place-newark-main-street/ilgzn).  These include free parking and free breakfasts. Evenings will include socializing in the bar/lounge of the workshop hotel. A reservation page is coming soon so stay-tuned.
+A block of rooms has been reserved for the workshop at the [Hyatt Place on Main Street](https://www.hyatt.com/en-US/hotel/delaware/hyatt-place-newark-main-street/ilgzn).  These include free parking and free breakfasts. Evenings will include socializing in the bar/lounge of the workshop hotel. The reservation page for this block is coming soon so stay-tuned.
 
 ### Getting to Newark Delaware
 From Philly:
@@ -43,7 +52,7 @@ Participants (current list)
 |                     |             |            |            |                                  |                                                                                                                |
 |---------------------|-------------|------------|------------|----------------------------------|----------------------------------------------------------------------------------------------------------------|
 | Participant         | Affiliation | Arrival    | Departure  | Hotel                            | Notes                                                                                                          |
-| Paul Butler         | NIST        | 2024-01-15 | TBA        | TBA                              |                                       |
+| Paul Butler         | NIST        | 2024-01-15 | 2024-01-23 | Hyatt Place                      | These are not yet reserved but anticipated                                      |
 
 
 Meals
@@ -170,8 +179,18 @@ In order to maximize productivity and efficiency we anticipate splitting into tw
 <td colspan="2"><h3 align="center">Saturday January 20th</h3></td>
 </tr>
 <tr class="even">
+<td><ul>
+<li>9:00 Work</li>
+</ul></td>
+<td><ul>
+<li>9:00 Split
+<ul>
+<li>Work</li>
+<li>TENTATIVE: 1/2 day short course <br>
+Basic python concepts and using Jupyter notebooks to script sasview</li>
+</ul></td>
+</tr>
 <td colspan="2"><ul>
-<li>9:00 start work</li>
 <li>12:45 Lunch break</li>
 <li>14:00 Activity (TBA)
 <li>20:00 Dinner</li>
