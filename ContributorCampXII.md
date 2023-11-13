@@ -136,7 +136,7 @@ In order to maximize productivity and efficiency we anticipate splitting into tw
 <td><ul>
 <li>09:00 Stand up meeting: questions, issues etc from previous day </li>
 <li>09:20 The review process and pull requests</li>
-<li>10:00 Functionality review of pull requests from core coding group</li>
+<li>10:00 Functionality review of pull requests from previous days</li>
 </ul></td>
 <tr class="odd">
 <td colspan="2"><ul>
@@ -160,7 +160,7 @@ In order to maximize productivity and efficiency we anticipate splitting into tw
 <li>09:30 work </li>
 </ul></td>
 <td><ul>
-<li>09:00 Stand up meeting: questions, issues etc from previous day </li>
+<li>09:00 Stand up meeting: questions, issues etc from previous days</li>
 <li>09:20 Advanced model writing topics</li>
 <li>10:00 Functionality review of pull requests from core coding group</li>
 </ul></td>
@@ -203,7 +203,7 @@ Basic python concepts and using Jupyter notebooks to script sasview</li>
 </ul></td>
 <td><ul>
 <li>09:00 What can SasView do for me: An overview of less well known features</li>
-<li>09:20 Functionality review of pull requests from core coding group</li>
+<li>09:20 Functionality review of pull requests from  previous days</li>
 <li>11:00 Project work</li>
 </ul></td>
 <tr class="odd">
