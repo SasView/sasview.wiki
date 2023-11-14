@@ -27,7 +27,7 @@ Travel and Accommodation
 
 ### Accommodations
 
-A block of rooms has been reserved for the workshop at the [Hyatt Place on Main Street](https://www.hyatt.com/en-US/hotel/delaware/hyatt-place-newark-main-street/ilgzn).  These include free parking and free breakfasts. Evenings will include socializing in the bar/lounge of the workshop hotel. The reservation page for this block is coming soon so stay-tuned.
+A block of rooms has been reserved for the workshop at the Hyatt Place on Main Street.  These include free parking and free breakfasts. Evenings will include socializing in the bar/lounge of the workshop hotel. The reservation page for this block is coming soon so stay-tuned.
 
 ### Meals
 
