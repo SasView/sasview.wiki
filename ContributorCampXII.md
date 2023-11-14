@@ -18,7 +18,7 @@ All are welcome, especially students and postdocs. For those brand new to the ca
 Registration
 ------------
 
-There is NO FEE for registration. However, we need to have a head count in order to ensure appropriate space and maximum productivity. The link to the hotel reservation page will be available when a person registers.
+There is NO FEE for registration. However, we need to have a head count in order to ensure appropriate space and maximum productivity.
 
 **REGISTRATION PAGE COMING SOON ... stay tuned**
 
