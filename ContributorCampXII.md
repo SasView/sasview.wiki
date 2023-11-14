@@ -4,7 +4,7 @@ Contributor Camp XII Planning
 Where and When
 --------------
 
-**January 16-22 2024**
+**January 16-22 2024 at the University of Delaware**
 
 The twelfth SasView Contributor Camp (formerly known as code camp) will be held in Newark, DE, US, starting Jan 16 on the University of Delaware campus. The full camp runs from the morning of Tuesday Jan 16 through Monday afternoon Jan 22.
 
