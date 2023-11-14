@@ -67,7 +67,7 @@ Agenda (tentative)
 ------------------
 In order to maximize productivity and efficiency we anticipate splitting into two groups. One will focus mostly on writing application and infrastructure code to fix bugs, add functionality, work on supporting infrastructure code (e.g. marketplace), provide sysadmin and provide code reviews, while the other will focus mostly on model writing, verification and validation (correctness of results), documentation writing including model documentation, user documentation, and tutorials (written and/or video and possibly including course materials for MOC clasess), as well as provide functionality reviews.
 
-While the basic SasView rule of "those who provide the resources choose where they get used" applies as always, we note the primary focus for this camp is to move the new SasView 6.0 alpha towards a robust beta which can be released for testing.
+While the basic SasView rule of "those who provide the resources choose where they get used" applies as always, we note the primary focus for this camp is to move the new SasView 6.0 alpha towards a robust beta which can be released for testing. For some ideas of more specific tasks that might be tackled see the discussion and lists [at the end of this page](https://github.com/SasView/sasview/wiki/ContributorCampXII#what-to-work-on).
 <table>
 <colgroup>
 <col width="50%" />
