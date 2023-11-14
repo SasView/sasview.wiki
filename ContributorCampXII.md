@@ -59,10 +59,10 @@ Organizing committee:
 Participants (current list)
 ---------------------------
 
-|                     |             |            |            |                                  |                                                                                                                |
-|---------------------|-------------|------------|------------|----------------------------------|----------------------------------------------------------------------------------------------------------------|
-| Participant         | Affiliation | Arrival    | Departure  | Hotel                            | Notes                                                                                                          |
-| Paul Butler         | NIST        | 2024-01-15 | 2024-01-23 | Hyatt Place                      | These are not yet reserved but anticipated                                      |
+| Participant         | Affiliation | Arrival    | Departure  | Hotel                            | Notes                                                |                                
+| ------------------- | ----------- | ---------- | ---------- | -------------------------------- | ---------------------------------------------------- |
+| Paul Butler         | NIST        | 2024-01-15 | 2024-01-23 | Hyatt Place                      | These are not yet reserved but anticipated           |                           
+| Jeff Krzywon        | NIST        | 2024-01-15 | 2024-01-22 | Hyatt Place                      | Anticipated dates                                    |
 
 
 
