@@ -63,7 +63,7 @@ Participants (current list)
 | ------------------- | ----------- | ---------- | ---------- | -------------------------------- | ---------------------------------------------------- |
 | Paul Butler         | NIST        | 2024-01-15 | 2024-01-23 | Hyatt Place                      | These are not yet reserved but anticipated           |                           
 | Jeff Krzywon        | NIST        | 2024-01-15 | 2024-01-22 | Hyatt Place                      | Anticipated dates                                    |
-
+| Yun Liu             | NIST        | 2024-01-16 | 2024-01-22 | Hyatt Place                      | Anticipated dates                                    |
 
 
 Agenda (tentative)
