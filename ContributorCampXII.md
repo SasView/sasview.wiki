@@ -34,7 +34,7 @@ A block of rooms has been reserved for the workshop at the [Hyatt Place on Main 
 The hotel rooms reserved in the block include a complementary breakfast. There are a wide variety of restaurants on and around Main street where the hotel is located.
 
 ### Getting to Newark Delaware
-From Philadelphia Airport:
+From Philadelphia International Airport:
 * By car 40min
 * Using the Delaware Express 45min +
 * By train 1.5h
