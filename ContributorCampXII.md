@@ -11,7 +11,7 @@ The twelfth SasView Contributor Camp (formerly known as code camp) will be held 
 Overview
 --------
 
-After being derailed by the Covid 19 lockdowns and ensuing craziness, this SasView Contributor Camp aims to  reclaim the pre-pandemic community building momentum. The camp will bring together seasoned SasView contributors, less seasoned contributors and new contributors from a variety of backgrounds to further the development needs of the SasView community. Activities will include writing/reviewing/editing documentation, testing and reporting bugs, reviewing/testing code or documentation developed at the camp, fixing bugs, adding enhancements, writing tutorials, creating video tutorials and training course development.
+After being derailed by the Covid 19 lockdowns and ensuing craziness, this SasView Contributor Camp aims to  reclaim the pre-pandemic community building momentum. The camp will bring together seasoned SasView contributors, less seasoned contributors and new contributors from a variety of backgrounds to further the development needs of the SasView community. Activities will include writing/reviewing/editing help documentation and tutorials, creating video tutorials, functionality testing and bug reporting, reviewing/testing code or documentation developed at the camp, fixing bugs, adding enhancements  and training course development. You do not need to be a programmer to participate!
 
 All are welcome, especially students and postdocs. For those brand new to the camp, we may arrange for some zoom training sessions as needed to help get people up to speed ahead of time, depending on how they would like to participate.  There is no charge to participate, however as a community project, all participants are responsible for their own travel and lodging.
 
@@ -34,12 +34,12 @@ A block of rooms has been reserved for the workshop at the Hyatt Place on Main S
 The hotel rooms reserved in the block include a complementary breakfast. There are a wide variety of restaurants on and around Main street where the hotel is located.
 
 ### Getting to Newark Delaware
-From Philadelphia International Airport:
+From Philadelphia International Airport (PHL):
 * By car 40min
 * Using the Delaware Express 45min +
 * By train 1.5h
 
-From BWI airport:
+From Baltimore-Washington International Airport (BWI):
 * By car 1h 30 min
 * Using the Delaware Express 1h 30
 * By train ~3+ hours
@@ -47,7 +47,7 @@ From BWI airport:
 Wifi
 ----
 
-eduroam. Alternate visitor access will also be arranged.
+Eduroam. Alternate visitor access will also be arranged.
 
 Contact Information
 -------------------
@@ -64,6 +64,7 @@ Participants (current list)
 | Paul Butler         | NIST        | 2024-01-15 | 2024-01-23 | Hyatt Place                      | These are not yet reserved but anticipated           |                           
 | Jeff Krzywon        | NIST        | 2024-01-15 | 2024-01-22 | Hyatt Place                      | Anticipated dates                                    |
 | Yun Liu             | NIST        | 2024-01-16 | 2024-01-22 | Hyatt Place                      | Anticipated dates                                    |
+| Steve King          | ISIS        | 2024-01-14 | 2024-01-23 | Hyatt Place                      | Anticipated dates                                    |
 
 
 Agenda (tentative)
