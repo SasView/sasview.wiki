@@ -194,7 +194,7 @@ While the basic SasView rule of "those who provide the resources choose where th
 <li>9:00 Split
 <ul>
 <li>Work</li>
-<li>TENTATIVE - 1/2 day short course: <br>
+<li>1/2 day short course - Instructor: Caitlyn Wolf <br>
 Basic python concepts and using Jupyter notebooks to script sasview</li>
 </ul></td>
 </tr>
