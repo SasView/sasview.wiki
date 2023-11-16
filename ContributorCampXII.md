@@ -69,7 +69,8 @@ Participants (current list)
 | Ryan Murphy         | NIST        | 2024-01-15 | TBA        | Hyatt Place                      | Anticipated dates                                    |
 | Miguel Gonzalez     | ILL         | TBA        | TBA        | Hyatt Place                      | In planning                                          |
 | Andrew Jackson      | ESS         | TBD        | TBD        | ??                               | Depends on ORNL and other business                   |  
-| Katie Weigandt      | NIST        | TBD        | TBD        | Hyatt Place                      | In planning   
+| Katie Weigandt      | NIST        | TBD        | TBD        | Hyatt Place                      | In planning                                          |
+| Caitlyn Wolf        | NIST        | TBD        | TBD        | Hyatt Place                      | Currently making travel arrangements                 |
 
 Agenda (tentative)
 ------------------
