@@ -67,7 +67,8 @@ Participants (current list)
 | Yun Liu             | NIST        | 2024-01-16 | 2024-01-22 | Hyatt Place                      | Anticipated dates                                    |
 | Steve King          | ISIS        | 2024-01-14 | 2024-01-23 | Hyatt Place                      | Anticipated dates                                    |
 | Ryan Murphy         | NIST        | 2024-01-15 | TBA        | Hyatt Place                      | Anticipated                                          |
-
+| Miguel Gonzalez     | ILL         | TBA        | TBA        | Hyatt Place                      | Anticipated                                              
+|
 
 Agenda (tentative)
 ------------------
