@@ -71,6 +71,7 @@ Participants (current list)
 | Andrew Jackson      | ESS         | TBD        | TBD        | ??                               | Depends on ORNL and other business                   |  
 | Katie Weigandt      | NIST        | TBD        | TBD        | Hyatt Place                      | In planning                                          |
 | Caitlyn Wolf        | NIST        | TBD        | TBD        | Hyatt Place                      | Currently making travel arrangements                 |
+| Piotr Rozyczko      | ESS         | TBD        | TBD        | Hyatt Place                      | Anticipated dates                                    |
 
 Agenda (tentative)
 ------------------
