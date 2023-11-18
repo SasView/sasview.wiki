@@ -28,7 +28,9 @@ Travel and Accommodation
 
 **Deadline for Block Reservation:** Dec 22, 2023
 
-A block of rooms has been reserved for the workshop at the Hyatt Place on Main Street.  These include a discounted rate, free parking and free breakfasts. Evenings will include socializing in the bar/lounge of the workshop hotel. A link to reserve at the special block rate will be sent with confirmation of your registration.
+**A link to reserve at the special block rate will be sent with your reservation confirmation.**
+
+A block of rooms has been reserved for the workshop at the Hyatt Place on Main Street.  These include a discounted rate, free parking and free breakfasts. Evenings will include socializing in the bar/lounge of the workshop hotel.
 
 ### Meals
 
