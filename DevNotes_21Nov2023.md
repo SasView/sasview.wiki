@@ -1,6 +1,6 @@
 * Contributor camp planning: https://github.com/SasView/sasview/wiki/ContributorCampXII
   * registration and hotel
-  * Current plan and agenda
+  * Current plan and [agenda](https://github.com/SasView/sasview/wiki/ContributorCampXII#agenda-tentative)
   * invitations and reaching out to the community
   * Need to cleanup issues in all repos
     * close those that are done or obsolete
