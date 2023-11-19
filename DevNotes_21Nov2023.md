@@ -1,4 +1,4 @@
-* Contributor camp planning: https://github.com/SasView/sasview/wiki/CodeCampXII
+* Contributor camp planning: https://github.com/SasView/sasview/wiki/ContributorCampXII
   * registration and hotel
   * Current plan and agenda
   * invitations and reaching out to the community
