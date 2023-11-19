@@ -1,5 +1,6 @@
 ## Fortnightly Meeting Agenda Minutes 
 
+* [November 21, 2023](DevNotes_21Nov2023)
 * [November 7, 2023](DevNotes_7Nov2023)
 * [October 24, 2023](DevNotes_24Oct2023)
 * [October 10, 2023](DevNotes_10Oct2023)
