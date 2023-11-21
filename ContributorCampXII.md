@@ -74,6 +74,7 @@ Participants (current list)
 | Katie Weigandt      | NIST        | TBD        | TBD        | Hyatt Place                      | In planning                                          |
 | Caitlyn Wolf        | NIST        | TBD        | TBD        | Hyatt Place                      | Currently making travel arrangements                 |
 | Piotr Rozyczko      | ESS         | TBD        | TBD        | Hyatt Place                      | Anticipated dates                                    |
+| Annika Stellhorn    | ESS         | 2024-01-14 | 2024-10-23 | Hyatt Place                      | In planning                                          |
 
 Agenda (tentative)
 ------------------
