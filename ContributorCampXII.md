@@ -24,6 +24,8 @@ There is NO FEE for registration. However, we need to have a head count in order
 Travel and Accommodation
 ------------------------
 
+Attendees are responsible for their own travel, accommodation and subsistence.
+
 ### Accommodations
 
 **Deadline for Block Reservation:** Dec 22, 2023
