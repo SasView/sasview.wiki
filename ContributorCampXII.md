@@ -39,6 +39,8 @@ A block of rooms has been reserved for the workshop at the Hyatt Place on Main S
 The hotel rooms reserved in the block include a complementary breakfast. There are a wide variety of restaurants on and around Main street where the hotel is located.
 
 ### Getting to Newark Delaware
+Do note the Contributor Camp is in Newark, DE _and not_ Newark, NJ!
+
 From Philadelphia International Airport (PHL):
 * By car 40min
 * Using the Delaware Express 45min +
@@ -69,7 +71,7 @@ Participants (current list)
 | Paul Butler         | NIST        | 2024-01-15 | 2024-01-23 | Hyatt Place                      | These are not yet reserved but anticipated           |                           
 | Jeff Krzywon        | NIST        | 2024-01-15 | 2024-01-22 | Hyatt Place                      | Anticipated dates                                    |
 | Yun Liu             | NIST        | 2024-01-16 | 2024-01-22 | Hyatt Place                      | Anticipated dates                                    |
-| Steve King          | ISIS        | 2024-01-14 | 2024-01-23 | Hyatt Place                      | Anticipated dates                                    |
+| Steve King          | ISIS        | 2024-01-14 | 2024-01-23 | Hyatt Place                      | Booked                                    |
 | Ryan Murphy         | NIST        | 2024-01-15 | TBA        | Hyatt Place                      | Anticipated dates                                    |
 | Miguel Gonzalez     | ILL         | TBA        | TBA        | Hyatt Place                      | In planning                                          |
 | Andrew Jackson      | ESS         | TBD        | TBD        | ??                               | Depends on ORNL and other business                   |  
