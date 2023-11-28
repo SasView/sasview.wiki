@@ -69,7 +69,7 @@ Participants (current list)
 | Participant         | Affiliation | Arrival    | Departure  | Hotel                            | Notes                                                |                                
 | ------------------- | ----------- | ---------- | ---------- | -------------------------------- | ---------------------------------------------------- |
 | Paul Butler         | NIST        | 2024-01-15 | 2024-01-23 | Hyatt Place                      | These are not yet reserved but anticipated           |                           
-| Jeff Krzywon        | NIST        | 2024-01-15 | 2024-01-22 | Hyatt Place                      | Anticipated dates                                    |
+| Jeff Krzywon        | NIST        | 2024-01-15 | 2024-01-22 | Hyatt Place                      | Booked                                    |
 | Yun Liu             | NIST        | 2024-01-16 | 2024-01-22 | Hyatt Place                      | Anticipated dates                                    |
 | Steve King          | ISIS        | 2024-01-14 | 2024-01-23 | Hyatt Place                      | Booked                                    |
 | Ryan Murphy         | NIST        | 2024-01-15 | TBA        | Hyatt Place                      | Anticipated dates                                    |
