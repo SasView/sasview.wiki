@@ -166,7 +166,7 @@ While the basic SasView rule of "those who provide the resources choose where th
 <li>16:00 Split
 <ul>
 <li>Work</li>
-<li>Discussion II: Topic TBA </li>
+<li>Discussion II: Topic TBA (sasview api, web UI and data pipelines?</li>
 </ul></li>
 <li>18:30 Dinner</li>
 <li>20:00 Social at the hotel bar/lounge </li>
