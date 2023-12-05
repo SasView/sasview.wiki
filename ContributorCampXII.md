@@ -80,6 +80,7 @@ Participants (current list)
 | Piotr Rozyczko      | ESS         | TBD        | TBD        | Hyatt Place                      | Anticipated dates                                    |
 | Annika Stellhorn    | ESS         | 2024-01-14 | 2024-01-23 | Hyatt Place                      | In planning                                          |
 | Susana Teixeira     | UD/NIST     | TBD        | TBD        | Hyatt Place                      | In planning                                          |
+| Tim Snow            | Diamond     | 2024-01-15 | 2024-01-23 | Hyatt Place                      | Bookings are being made                              |
 
 
 Agenda (tentative)
