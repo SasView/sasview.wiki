@@ -77,7 +77,7 @@ Participants (current list)
 | Andrew Jackson      | ESS         | TBD        | TBD        | ??                               | Depends on ORNL and other business                   |  
 | Katie Weigandt      | NIST        | TBD        | TBD        | Hyatt Place                      | In planning                                          |
 | Caitlyn Wolf        | NIST        | TBD        | TBD        | Hyatt Place                      | Currently making travel arrangements                 |
-| Piotr Rozyczko      | ESS         | TBD        | TBD        | Hyatt Place                      | Anticipated dates                                    |
+| Piotr Rozyczko      | ESS         | 2024-01-15 | 2024-01-22 | Hyatt Place                      | Booked                                               |
 | Annika Stellhorn    | ESS         | 2024-01-14 | 2024-01-23 | Hyatt Place                      | In planning                                          |
 | Susana Teixeira     | UD/NIST     | TBD        | TBD        | Hyatt Place                      | In planning                                          |
 | Tim Snow            | Diamond     | 2024-01-15 | 2024-01-23 | Hyatt Place                      | Bookings are being made                              |
