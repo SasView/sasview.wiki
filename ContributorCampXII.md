@@ -66,7 +66,8 @@ Paul Butler<br>
 phone: +1 (865) 387-2047<br>
 email: butlerpd@udel.edu<br>
 </td>
-<td>U of D Chemical Engineering<br>
+<td>University of Delaware<br>
+Chemical and Biomolecular Engineering<br>
 150 Academy Street<br>
 Newark, DE 19716
 </td>
