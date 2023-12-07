@@ -56,10 +56,25 @@ Wifi
 
 Eduroam. Alternate visitor access will also be arranged.
 
-Contact Information
--------------------
-Organizing committee:
--   Paul Butler (phone +1 (865) 387-2047) butlerpd@udel.edu
+Organizing
+---------
+Contact Information:
+<table>
+<tr>
+<td>
+Paul Butler<br>
+phone: +1 (865) 387-2047<br>
+email: butlerpd@udel.edu<br>
+</td>
+<td>U of D Chemical Engineering<br>
+150 Academy Street<br>
+Newark, DE 19716
+</td>
+</table>
+
+
+Organizing Committee:
+-   Paul Butler 
 -   Jeff Krzywon
 -   Katie Weigandt
 
