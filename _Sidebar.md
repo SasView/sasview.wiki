@@ -10,7 +10,8 @@
 ### (Potential) Contributors Resources
 * Non Coding [contribution needs/projects](Contributor_NonCodeNeeds)
 * New functionality [projects](Contributor_Projects)
-### For Tutorial Authors
+### Helping others to use SasView
+* [HelpOthersUseSasView](Start here)
 * [TutorialsTNG](TutorialsTNG)
 * [TutorialsTNGForAuthors](TutorialsTNGForAuthors)
 
