@@ -1,7 +1,7 @@
 SasView Tutorials: The Next Generation - Author Instructions
 ============================================================
 
-Scroll to the bottom of this page to see the current list of Tutorials.
+Follow this link to see the [current list of Tutorials](#tutorials--authors).
 
 Software
 --------
