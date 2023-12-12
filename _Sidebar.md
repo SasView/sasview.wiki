@@ -11,7 +11,7 @@
 * Non Coding [contribution needs/projects](Contributor_NonCodeNeeds)
 * New functionality [projects](Contributor_Projects)
 ### Helping others to use SasView
-* [HelpOthersUseSasView](Start here)
+* [Start Here](HelpOthersUseSasView)
 * [TutorialsTNG](TutorialsTNG)
 * [TutorialsTNGForAuthors](TutorialsTNGForAuthors)
 
