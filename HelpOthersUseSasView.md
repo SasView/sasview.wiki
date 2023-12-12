@@ -14,4 +14,4 @@ All this material may be accessed through the [website](https://www.sasview.org/
 
 But help is needed to maintain, update and extend this material, particularly as program functionality changes and improves with each new release. It is the single most important _non-coding_ contribution that any SasView contributor can make. [Please help and make a difference!](https://www.sasview.org/contribute/)
 
- 
+![help-others-use-sasview](https://github.com/SasView/sasview/assets/10938679/34b65106-9bf7-42a4-9d30-3ad749ccfe5a)
