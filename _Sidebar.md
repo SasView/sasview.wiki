@@ -12,8 +12,7 @@
 * New functionality [projects](Contributor_Projects)
 ### Helping others to use SasView
 * [Start Here](HelpOthersUseSasView)
-* [TutorialsTNG](TutorialsTNG)
-* [TutorialsTNGForAuthors](TutorialsTNGForAuthors)
+* [Writing Tutorials](TutorialsTNGForAuthors)
 
 ### Code Camps
 * [Code Camp planning page](CodeCampPlanning)
