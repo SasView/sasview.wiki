@@ -3,6 +3,8 @@ SasView Tutorials: The Next Generation - Author Instructions
 
 Follow this link to see the [current list of Tutorials](#tutorials--authors).
 
+Or to read about the philosophy behind the current suite of tutorials [here](https://github.com/SasView/sasview/wiki/TutorialsTNG).
+
 Software
 --------
 
