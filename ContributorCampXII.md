@@ -96,7 +96,7 @@ Participants (current list)
 | Piotr Rozyczko      | ESS         | 2024-01-15 | 2024-01-22 | Hyatt Place                      | Booked                                               |
 | Annika Stellhorn    | ESS         | 2024-01-14 | 2024-01-23 | Hyatt Place                      | In planning                                          |
 | Susana Teixeira     | UD/NIST     | TBD        | TBD        | Hyatt Place                      | In planning                                          |
-| Mat Doucet          | ORNL        | 2024-01-15 | 2024-01-22 | Hyatt Place                      | In planning                                          |
+| Mat Doucet          | ORNL        | 2024-01-15 | 2024-01-22 | Hyatt Place                      | Booked!!!                                          |
 | Tim Snow            | Diamond     | 2024-01-15 | 2024-01-23 | Hyatt Place                      | Booked                              |
 
 
