@@ -85,26 +85,26 @@ Participants (current list)
 | Participant         | Affiliation | Arrival    | Departure  | Hotel                            | Notes                                                |                                
 | ------------------- | ----------- | ---------- | ---------- | -------------------------------- | ---------------------------------------------------- |
 | Paul Butler         | NIST        | 2024-01-15 | 2024-01-23 | Hyatt Place                      | Booked                                               |                           
+| Mat Doucet          | ORNL        | 2024-01-15 | 2024-01-22 | Hyatt Place                      | Booked!!!                                          |
+| Ted Egnaczyk        | U. of Delaware| TBD       | TBD       | TBD                              |                                                      |
+| Miguel Gonzalez     | ILL         | 2024-01-15 | 2024-01-23 | Hyatt Place                      | Booked                                               |
+| Josiah Hanson       | U. of Houston | TBD      | TBD        | TBD                              |                                                      |
+| Andrew Jackson      | ESS         | TBD        | TBD        | ??                               | Depends on ORNL and other business                   |  
+| Steve King          | ISIS        | 2024-01-14 | 2024-01-23 | Hyatt Place                      | Booked                                    |
 | Jeff Krzywon        | NIST        | 2024-01-15 | 2024-01-22 | Hyatt Place                      | Booked                                    |
 | Yun Liu             | NIST        | 2024-01-16 | 2024-01-22 | Hyatt Place                      | Anticipated dates                                    |
-| Steve King          | ISIS        | 2024-01-14 | 2024-01-23 | Hyatt Place                      | Booked                                    |
+| Kristian Lytje      | Aarhus U.   | TBD         | TBD       | TBD                              |                                                      |
 | Ryan Murphy         | NIST        | 2024-01-15 | TBA        | Hyatt Place                      | Anticipated dates                                    |
-| Miguel Gonzalez     | ILL         | 2024-01-15 | 2024-01-23 | Hyatt Place                      | Booked                                               |
-| Andrew Jackson      | ESS         | TBD        | TBD        | ??                               | Depends on ORNL and other business                   |  
-| Katie Weigandt      | NIST        | TBD        | TBD        | Hyatt Place                      | In planning                                          |
-| Caitlyn Wolf        | NIST        | TBD        | TBD        | Hyatt Place                      | Currently making travel arrangements                 |
+| Kush Patel          | Northwestern | TBD       | TBD        | TBD                              |                                                      |
 | Piotr Rozyczko      | ESS         | 2024-01-15 | 2024-01-22 | Hyatt Place                      | Booked                                               |
+| Gernot Rother       | ORNL        | TBD        | TBD        | TBD                              |                                                      |
+| Tim Snow            | Diamond     | 2024-01-15 | 2024-01-23 | Hyatt Place                      | Booked                              |
 | Annika Stellhorn    | ESS         | 2024-01-14 | 2024-01-23 | Hyatt Place                      | In planning                                          |
 | Susana Teixeira     | UD/NIST     | TBD        | TBD        | Hyatt Place                      | In planning                                          |
-| Mat Doucet          | ORNL        | 2024-01-15 | 2024-01-22 | Hyatt Place                      | Booked!!!                                          |
-| Tim Snow            | Diamond     | 2024-01-15 | 2024-01-23 | Hyatt Place                      | Booked                              |
-| Josiah Hanson       | U. of Houston | TBD      | TBD        | TBD                              |                                                      |
-| Kush Patel          | Northwestern | TBD       | TBD        | TBD                              |                                                      |
-| Gernot Rother       | ORNL        | TBD        | TBD        | TBD                              |                                                      |
 | Ben Thompson        | U. of Delaware| 2024-01-16| 2024-01-22| LOCAL                            |                                                      |
+| Katie Weigandt      | NIST        | TBD        | TBD        | Hyatt Place                      | In planning                                          |
+| Caitlyn Wolf        | NIST        | TBD        | TBD        | Hyatt Place                      | Currently making travel arrangements                 |
 | Annita Zhang        | Princeton   | TBD        | TBD        | TBD                              |                                                      |
-| Ted Egnaczyk        | U. of Delaware| TBD       | TBD       | TBD                              |                                                      |
-| Kristian Lytje      | Aarhus U.   | TBD         | TBD       | TBD                              |                                                      |
 
 
 
