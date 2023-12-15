@@ -41,7 +41,11 @@ Here are some simple steps to contributing a *new* Tutorial:
 <!-- -->
 
 -   Write your Tutorial!
-    -   *Remember, a Tutorial is self-paced instruction that provides a step-by-step approach to some learning unit. Keep your Tutorial readable and goal-driven. Include screenshots, and provide some form of feedback or test of learning (such as through question-answer exercises and/or providing access to comparative results).*
+    -   *Remember, a Tutorial is self-paced instruction that provides a step-by-step approach to some learning unit. Keep your Tutorial readable and goal-driven. Include screenshots and illustrative results.*
+    -   Existing tutorials also include 'abstract', 'tip' and 'aside' boxes for additional context and visual appeal.
+![abstract](https://github.com/SasView/sasview/assets/10938679/6806ad51-2a79-4704-9577-8f17fe2dfd51)
+![tip](https://github.com/SasView/sasview/assets/10938679/86202dc9-4782-4d2f-9df4-eb026e0c7e3d)
+![aside](https://github.com/SasView/sasview/assets/10938679/15faeb61-9431-4ffa-8da0-9a0f6a39a358)
 
 <!-- -->
 
