@@ -13,6 +13,7 @@
 ### Helping others to use SasView
 * [Start Here](HelpOthersUseSasView)
 * [Writing Tutorials](TutorialsTNGForAuthors)
+* [List of Tutorials](TutorialsTNGList)
 
 ### Code Camps
 * [Code Camp planning page](CodeCampPlanning)
