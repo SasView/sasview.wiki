@@ -42,9 +42,18 @@ Here are some simple steps to contributing a *new* Tutorial:
 
 -   Write your Tutorial!
     -   *Remember, a Tutorial is self-paced instruction that provides a step-by-step approach to some learning unit. Keep your Tutorial readable and goal-driven. Include screenshots and illustrative results.*
-    -   Existing tutorials also include 'abstract', 'tip' and 'aside' boxes for additional context and visual appeal.
+    -   Existing tutorials also include 'abstract', 'tip' and 'aside' boxes for additional context and visual appeal:
+
+#### Example 'Abstract'
+
 ![abstract](https://github.com/SasView/sasview/assets/10938679/6806ad51-2a79-4704-9577-8f17fe2dfd51)
+
+#### Example 'Tip'
+
 ![tip](https://github.com/SasView/sasview/assets/10938679/86202dc9-4782-4d2f-9df4-eb026e0c7e3d)
+
+#### Example 'Aside'
+
 ![aside](https://github.com/SasView/sasview/assets/10938679/15faeb61-9431-4ffa-8da0-9a0f6a39a358)
 
 <!-- -->
@@ -62,12 +71,15 @@ What you do next depends on whether you think you will need to edit your Tutoria
     -   if you do not already have one, create yourself a [​GitHub](https://github.com/join?source=header-home) account
     -   login to GitHub
     -   in the search box at the top of the window type 'SasView/tutorials' (without the quotes!) and press return
-        -   you should now be looking at the Tutorials repository; there will be a file called README.md and a green button above it which says 'Clone or download'
-    -   click on the button marked 'Upload files' to the left of the green button
+        -   you should now be looking at the Tutorials repository
+    -   click on the button marked 'Add file' to the left of the green button, and then 'Upload files'
     -   drag-over or choose the Tutorial file you want to upload
     -   in the narrow box under the heading 'Commit changes' add a *short* title for your upload; eg, 'Added tutorial on X'
     -   *(optional) if you want you can add a more detailed description of what you are uploading in the bigger box*
     -   click the green button marked 'Commit changes' to add your Tutorial file to the repository
+
+
+![repo](https://github.com/SasView/sasview/assets/10938679/4a749e1f-e8e5-4057-8994-daaef7ea742a)
 
 Editing an EXISTING Tutorial
 ----------------------------
