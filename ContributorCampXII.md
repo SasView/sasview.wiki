@@ -84,7 +84,7 @@ Participants (current list)
 
 | Participant         | Affiliation | Arrival    | Departure  | Hotel                            | Notes                                                |                                
 | ------------------- | ----------- | ---------- | ---------- | -------------------------------- | ---------------------------------------------------- |
-| Paul Butler         | NIST        | 2024-01-15 | 2024-01-23 | Hyatt Place                      | These are not yet reserved but anticipated           |                           
+| Paul Butler         | NIST        | 2024-01-15 | 2024-01-23 | Hyatt Place                      | Booked                                               |                           
 | Jeff Krzywon        | NIST        | 2024-01-15 | 2024-01-22 | Hyatt Place                      | Booked                                    |
 | Yun Liu             | NIST        | 2024-01-16 | 2024-01-22 | Hyatt Place                      | Anticipated dates                                    |
 | Steve King          | ISIS        | 2024-01-14 | 2024-01-23 | Hyatt Place                      | Booked                                    |
@@ -98,6 +98,13 @@ Participants (current list)
 | Susana Teixeira     | UD/NIST     | TBD        | TBD        | Hyatt Place                      | In planning                                          |
 | Mat Doucet          | ORNL        | 2024-01-15 | 2024-01-22 | Hyatt Place                      | Booked!!!                                          |
 | Tim Snow            | Diamond     | 2024-01-15 | 2024-01-23 | Hyatt Place                      | Booked                              |
+| Josiah Hanson       | U. of Houston | TBD      | TBD        | TBD                              |                                                      |
+| Kush Patel          | Northwestern | TBD       | TBD        | TBD                              |                                                      |
+| Gernot Rother       | ORNL        | TBD        | TBD        | TBD                              |                                                      |
+| Ben Thompson        | U. of Delaware| 2024-01-16| 2024-01-22| LOCAL                            |                                                      |
+| Annita Zhang        | Princeton   | TBD        | TBD        | TBD                              |                                                      |
+| Ted Egnaczyk        | U. of Delaware| TBD       | TBD       | TBD                              |                                                      |
+| Kristian Lytje      | Aarhus U.   | TBD         | TBD       | TBD                              |                                                      |
 
 
 
