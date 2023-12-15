@@ -104,7 +104,7 @@ Participants (current list)
 | Ben Thompson        | U. of Delaware| 2024-01-16| 2024-01-22| LOCAL                            |                                                      |
 | Katie Weigandt      | NIST        | TBD        | TBD        | Hyatt Place                      | In planning                                          |
 | Caitlyn Wolf        | NIST        | TBD        | TBD        | Hyatt Place                      | Currently making travel arrangements                 |
-| Anita Zhang        | Princeton   | TBD        | TBD        | TBD                              |                                                      |
+| Anita Zhang        | Princeton   | TBD        | TBD        | TBD                              |                                                      | | Tyler Martin       | NIST        | 2024-01-16  | 2024-01-21| Hyatt Place                        |                                                    |
 
 
 
