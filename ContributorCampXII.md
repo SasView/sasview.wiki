@@ -92,19 +92,20 @@ Participants (current list)
 | Andrew Jackson      | ESS         | TBD        | TBD        | ??                               | Depends on ORNL and other business                   |  
 | Steve King          | ISIS        | 2024-01-14 | 2024-01-23 | Hyatt Place                      | Booked                                    |
 | Jeff Krzywon        | NIST        | 2024-01-15 | 2024-01-22 | Hyatt Place                      | Booked                                    |
-| Yun Liu             | NIST        | 2024-01-16 | 2024-01-22 | Hyatt Place                      | Anticipated dates                                    |
+| Yun Liu             | NIST        | 2024-01-16 | 2024-01-22 | Hyatt Place                      | Booked                                    |
 | Kristian Lytje      | Aarhus U.   | TBD         | TBD       | TBD                              |                                                      |
+| Tyler Martin        | NIST        | 2024-01-16 | 2024-01-21 | Hyatt Place                      | Booked                                               |
 | Ryan Murphy         | NIST        | 2024-01-15 | TBA        | Hyatt Place                      | Anticipated dates                                    |
 | Kush Patel          | Northwestern | TBD       | TBD        | TBD                              |                                                      |
 | Piotr Rozyczko      | ESS         | 2024-01-15 | 2024-01-22 | Hyatt Place                      | Booked                                               |
 | Gernot Rother       | ORNL        | TBD        | TBD        | TBD                              |                                                      |
 | Tim Snow            | Diamond     | 2024-01-15 | 2024-01-23 | Hyatt Place                      | Booked                              |
 | Annika Stellhorn    | ESS         | 2024-01-14 | 2024-01-23 | Hyatt Place                      | In planning                                          |
-| Susana Teixeira     | UD/NIST     | TBD        | TBD        | Hyatt Place                      | In planning                                          |
+| Susana Teixeira     | UD/NIST     | TBD        | TBD        | Hyatt Place                      | Booked                                          |
 | Ben Thompson        | U. of Delaware| 2024-01-16| 2024-01-22| LOCAL                            |                                                      |
 | Katie Weigandt      | NIST        | TBD        | TBD        | Hyatt Place                      | In planning                                          |
 | Caitlyn Wolf        | NIST        | TBD        | TBD        | Hyatt Place                      | Currently making travel arrangements                 |
-| Anita Zhang        | Princeton   | TBD        | TBD        | TBD                              |                                                      | | Tyler Martin       | NIST        | 2024-01-16  | 2024-01-21| Hyatt Place                        |                                                    |
+| Anita Zhang        | Princeton   | TBD        | TBD        | TBD                               |                                                      | |
 
 
 
