@@ -42,14 +42,13 @@ The hotel rooms reserved in the block include a complementary breakfast. There a
 Do note the Contributor Camp is in Newark, DE _and not_ Newark, NJ!
 
 From Philadelphia International Airport (PHL):
-* By car 40min
-* Using the Delaware Express 45min +
+* By car (including Uber or Lyft) 40min
+* Using the [Delaware Express](https://delexpress.com/reservations) ~45min
 * By train 1.5h
 
 From Baltimore-Washington International Airport (BWI):
-* By car 1h 30 min
-* Using the Delaware Express 1h 30
-* By train ~3+ hours
+* By car (including Uber or Lyft) 1h 30 min
+* By bus or train 2-3+ hours
 
 Wifi
 ----
@@ -97,6 +96,7 @@ Participants (current list)
 | Tyler Martin        | NIST        | 2024-01-16 | 2024-01-21 | Hyatt Place                      | Booked                                               |
 | Ryan Murphy         | NIST        | 2024-01-15 | TBA        | Hyatt Place                      | Anticipated dates                                    |
 | Kush Patel          | Northwestern | TBD       | TBD        | TBD                              |                                                      |
+| Maria Patrou        | ORNL        | TBD        | TBD        | TBD                              | 
 | Piotr Rozyczko      | ESS         | 2024-01-15 | 2024-01-22 | Hyatt Place                      | Booked                                               |
 | Gernot Rother       | ORNL        | TBD        | TBD        | TBD                              |                                                      |
 | Tim Snow            | Diamond     | 2024-01-15 | 2024-01-23 | Hyatt Place                      | Booked                              |
@@ -108,6 +108,9 @@ Participants (current list)
 | Anita Zhang        | Princeton   | TBD        | TBD        | TBD                               |                                                      | |
 
 
+Venue
+-----
+The workshop will be held on the third floor of the FinTech building on the UD STAR campus; 591 Collaboration Way, Newark, DE 19713. This is an exciting new space designed around collaborations and interactions and very well suited to hackathon style events.
 
 Agenda (tentative)
 ------------------
@@ -126,8 +129,8 @@ While the basic SasView rule of "those who provide the resources choose where th
 </tr>
 <tr class="even">
 <td colspan="2"><ul>
-<li>09:00 Welcome and introductions</li>
-<li>09:40 organizational stuff</li>
+<li>09:00 Welcome and orientation</li>
+<li>09:40 other organizational stuff</li>
 </ul></td>
 </tr class="odd">
 <td><ul>
