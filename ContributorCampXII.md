@@ -6,7 +6,7 @@ Where and When
 
 **January 16-22 2024 at the University of Delaware**
 
-The twelfth SasView Contributor Camp (formerly known as code camp) will be held in Newark, DE, US, starting Jan 16 on the University of Delaware campus. The full camp runs from the morning of Tuesday Jan 16 through Monday afternoon Jan 22.
+The twelfth SasView Contributor Camp (formerly known as code camp) will be held in Newark, DE, US, starting Jan 16 on [the University of Delaware](https://www.udel.edu/) campus and is sponsored by the [UD Center for Neutron Sciences](https://cns.che.udel.edu/). The full camp runs from the morning of Tuesday Jan 16 through Monday afternoon Jan 22.
 
 Overview
 --------
@@ -110,7 +110,7 @@ Participants (current list)
 
 Venue
 -----
-The workshop will be held on the third floor of the FinTech building on the UD STAR campus; 591 Collaboration Way, Newark, DE 19713. This is an exciting new space designed around collaborations and interactions and very well suited to hackathon style events.
+The workshop will be held on the third floor of the [FinTech building](https://www.udel.edu/udaily/2023/october/ribbon-cutting-fintech-innovation-hub/) on the UD STAR campus; 591 Collaboration Way, Newark, DE 19713. This is an exciting new space designed around collaborations and interactions and very well suited to hackathon style events.
 
 Agenda (tentative)
 ------------------
