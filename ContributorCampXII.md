@@ -95,7 +95,7 @@ Participants (current list)
 | Jeff Krzywon        | NIST        | 2024-01-15 | 2024-01-22 | Hyatt Place                      | Booked                                    |
 | Yun Liu             | NIST        | 2024-01-16 | 2024-01-22 | Hyatt Place                      | Booked                                    |
 | Kristian Lytje      | Aarhus U.   | TBD         | TBD       | TBD                              |                                                      |
-| Brian Maranville    | NIST        | TBD        | TBD        | TBD                              |                                                      |
+| Brian Maranville    | NIST        | 2024-01-16 | 2024-01-18 | TBD                              |                                                      |
 | Tyler Martin        | NIST        | 2024-01-16 | 2024-01-21 | Hyatt Place                      | Booked                                               |
 | Ryan Murphy         | NIST        | 2024-01-15 | TBA        | Hyatt Place                      | Anticipated dates                                    |
 | Kush Patel          | Northwestern | TBD       | TBD        | TBD                              |                                                      |
