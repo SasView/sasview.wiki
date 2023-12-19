@@ -16,5 +16,5 @@
 * [List of Tutorials](TutorialsTNGList)
 
 ### Code & Contributor Camps
-* [Latest Camp](https://github.com/SasView/sasview/wiki/#latest-camps)
+* [Latest Camp](Home)
 * [Code Camp planning page](CodeCampPlanning)
