@@ -3,8 +3,8 @@
   * Venue on Star campus
   * Participant number and mix
   * Suggest pair/group programming projects might be helpful?
-    * "materials models" from Irena and others (pore size distribution model +)
-    * "magSANS" (slicers, models integrated from marketplace, pol beam workflows)
+    * "materials models" from Irena and others (pore size distribution model +)?
+    * "magSANS" (slicers, models integrated from marketplace, pol beam workflows)?
     * web API and descendants (web GUI, better pipelining ect)?
   * Other thoughts or ideas? 
 * CI build rule changes https://github.com/SasView/sasview/pull/2686
