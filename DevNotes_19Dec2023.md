@@ -5,4 +5,5 @@
   * Suggest pair/group programming projects might be helpful?
   * Other thoughts or ideas? 
 * Release 6.0.0: https://github.com/SasView/sasview/wiki/v6.0.0
+  * Should we create release branches for sasdata and sasmodels before contributor camp?
 * Discussions/AOB
