@@ -16,5 +16,5 @@
 * [List of Tutorials](TutorialsTNGList)
 
 ### Code & Contributor Camps
-* [Latest Camp](Home)
+* [Latest Camp](Home#Code-Camps)
 * [Code Camp planning page](CodeCampPlanning)
