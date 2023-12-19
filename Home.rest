@@ -20,8 +20,8 @@ For Tutorial Authors
 The philosophy behind the Next-Generation Tutorials for SasView are here: [[TutorialsTNG]]
 The current list of Next-Generation Tutorials, and instructions on how to write and contribute them are here: [[TutorialsTNGForAuthors]]
 
-Code Camps
-==========
+Code & Contributor Camps
+========================
 [[Code Camp planning page|CodeCampPlanning]]
 
 * [[Contributor Camp-XII| ContributorCampXII]] will be held at the University of Delaware, US, 16-22 January 2024.
