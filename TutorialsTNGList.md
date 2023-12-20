@@ -44,3 +44,5 @@ The following table lists the status of existing and requested tutorials. There 
 | Using Slicers                                                    |            |          | Including batch slicing                      |
 | Using Linearized Fits                                            |            |          |                                              |
 | etc                                                              |            |          |                                              |
+
+Instructions for how to create written tutorials can be found [here](TutorialsTNGForAuthors)
