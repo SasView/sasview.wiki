@@ -103,9 +103,9 @@ Participants (current list)
 | Jack Rooks          | U. of Delaware| 2024-01-16 | 2024-01-22 | LOCAL                          |                                                      |
 | Gernot Rother       | ORNL        | TBD        | TBD        | TBD                              |                                                      |
 | Piotr Rozyczko      | ESS         | 2024-01-15 | 2024-01-22 | Hyatt Place                      | Booked                                               |
-| Yingrui Shang       | ORNL        | TBD        | TBD        | TBD                              |                                                      |
+| Yingrui Shang       | ORNL        | 2024-01-15 | 2024-01-22 | Hyatt Place                      | Booked                                                     |
 | Tim Snow            | Diamond     | 2024-01-15 | 2024-01-23 | Hyatt Place                      | Booked                              |
-| Annika Stellhorn    | ESS         | 2024-01-14 | 2024-01-23 | Hyatt Place                      | In planning                                          |
+| Annika Stellhorn    | ESS         | 2024-01-14 | 2024-01-23 | Hyatt Place                      | Booked                                          |
 | Susana Teixeira     | UD/NIST     | TBD        | TBD        | Hyatt Place                      | Booked                                          |
 | Ben Thompson        | U. of Delaware| 2024-01-16| 2024-01-22| LOCAL                            |                                                      |
 | Katie Weigandt      | NIST        | TBD        | TBD        | Hyatt Place                      | In planning                                          |
