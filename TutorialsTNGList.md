@@ -3,40 +3,44 @@ SasView Tutorials Production Status
 
 The following table lists the status of existing and requested tutorials. There is plenty of opportunity to contribute!
 
-|                                           |            |            |                                              |
-|-------------------------------------------|------------|------------|----------------------------------------------|
-| **Tutorial**                              | **Author** | **Status** | **Comment**                                  |
-| ***Overviews***                           |            |            |                                              |
-| Getting Started                           | SK         | Done       |                                              |
-|                                           |            |            |                                              |
-| ***Model Fitting***                       |            |            |                                              |
-| Simple 1D Fitting                         | SK         | Done       |                                              |
-| Simultaneous 1D Fitting                   | SK         | Done       | But need to check issue lodged against this  |
-| Batch & Chain 1D Fitting                  |            |            | Should include Combined Batch Fitting        |
-| Using Constraints                         | SK         |  Done      | Incorporated in Simultaneous 1D Fitting      |
-| 2D Fitting                                |            |            |                                              |
-| Fitting Magnetic SANS                     |            |            |                                              |
-| Fitting SESANS                            |            |            |                                              |
-| Working with Polydispersity Functions     |            |            |                                              |
-|                                           |            |            |                                              |
-| ***Other Analysis Methods***              |            |            |                                              |
-| P(r) Analysis                             | JD         | Done       |                                              |
-| Invariant Analysis                        |            |            |                                              |
-| Correlation Function Analysis             | SK         | Done       |                                              |
-|                                           |            |            |                                              |
-| ***Working With Models***                 |            |            |                                              |
-| Writing a Simple Plug-in Model            | SK         | In prep    | Using the Plug-in Model Editor               |
-| Writing an Advanced Plug-in Model         | SK         | In prep    | Using Python, etc                            |
-| Writing a Reparameterized Model           | SK         | In prep    |                                              |
-|                                           |            |            |                                              |
-| ***Using Tools***                         |            |            |                                              |
-| Using the Generic Scattering Calculator   |            |            |                                              |
-| Subtracting a Model Calculation from Data | AJ         | Done       |                                              |
-| Working with Image Data                   |            |            | Using the Image Viewer Tool                  |
-|                                           |            |            |                                              |
-| ***Other***                               |            |            |                                              |
-| Simulating 2D SANS Data                   |            |            | Using the Generic Scattering Calculator Tool |
-| Understanding Orientation Angles          |            |            |                                              |
-| Using Slicers                             |            |            | To include batch slicing                     |
-| Using Linearized Fits                     |            |            |                                              |
-| etc                                       |            |            |                                              |
+|                                                                  |            |          |                                              |
+|------------------------------------------------------------------|------------|----------|----------------------------------------------|
+| **Tutorial**                                                     | **Author** | **Type** | **Comment**                                  |
+| ***Overviews***                                                  |            |          |                                              |
+| Getting started with SasView                                     | SK         | Written  |                                              |
+| SasView - A Swiss Army Knife for SAS Data Analysis               | SK         | Video    |                                              |
+| Small Angle Scattering Data Analysis with SasView                | WP         | Video    |                                              |
+|                                                                  |            |          |                                              |
+| ***Model Fitting***                                              |            |          |                                              |
+| Basic 1D Fitting in SasView                                      | SK         | Written  |                                              |
+| Simultaneous 1D Fitting in SasView                               | SK         | Written  | But need to check issue lodged against this  |
+| Batch & Chain 1D Fitting                                         |            |          | Should include Combined Batch Fitting        |
+| 2D Fitting in SasView                                            |            |          |                                              |
+| Fitting Magnetic SANS in SasView                                 |            |          |                                              |
+| Fitting SESANS in SasView                                        |            |          |                                              |
+| Working with Polydispersity Functions in SasView                 |            |          |                                              |
+| Introduction to Applying the Beta Approximation in SasView       | WP         | Video    |                                              |
+|                                                                  |            |          |                                              |
+| ***Other Analysis Methods***                                     |            |          |                                              |
+| P(r) Inversion Analysis in SasView                               | JD         | Written  |                                              |
+| Invariant Analysis in Sasview                                    |            |          |                                              |
+| Correlation Function Analysis in SasView                         | SK         | Written  | Will need update for v6.0.0                  |
+| Using the P(r) Calculator in SasView                             | WP         | Video    |                                              |
+| Calculating the Scattering Invariant in SasView                  | WP         | Video    |                                              |
+| Using the Correlation Function Analysis Perspective in SasView   | WP         | Video    |                                              |
+|                                                                  |            |          |                                              |
+| ***Working With Models***                                        |            |          |                                              |
+| Creating Custom Fitting Models in SasView                        | SK         | Written  |                                              |
+|                                                                  |            |          |                                              |
+| ***Using Tools***                                                |            |          |                                              |
+| Subtracting a Model Calculation from Data in SasView             | AJ         | Written  |                                              |
+| Using the Generic Scattering Calculator                          |            |          |                                              |
+| Using the Generic Scattering Calculator for Magnetic Scattering  |            |          |                                              |
+| Working with Image Data                                          |            |          | Using the Image Viewer Tool                  |
+| How to Use the New Scattering Calculator for Magnetic Scattering | EH         | Video    |                                              |
+|                                                                  |            |          |                                              |
+| ***Other***                                                      |            |          |                                              |
+| Understanding Orientation Angles                                 |            |          |                                              |
+| Using Slicers                                                    |            |          | Including batch slicing                      |
+| Using Linearized Fits                                            |            |          |                                              |
+| etc                                                              |            |          |                                              |
