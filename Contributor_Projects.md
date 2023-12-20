@@ -23,10 +23,9 @@ Here we have collected some of the latter into a few small projects that would b
   * Better integration strategies (fast integration, adaptive integration - e.g. for very long rods)
   * Allow for model fits to 1D cuts of anisotropic data.
 * Refactor slicers
-  * Add boxsum to the batch slicer choices (GUI and calculations)
-    * for boxsum types - batch output should be a file for each defined box containing the output of the box (sum, xcen, ycen, etc) followed by the metadata of interest (time, field, angle of rotation of sample etc) for each file processed.
+  * Provide calculated properties for every ROI defined (box slicer, sector slicer, wedge slicer, annulus slicer et).  ROI properties should include: sum I, Ave I, Centroid I, and 2d peak fit with qcenter, I peak (height), width radial, width tangential.  Boxsum becomes obsolete then and should be removed.
   * Allow selection of multiple files for batch slicing without plotting them all (GUI)
-  * Define a wedge boxsum to complement current rectangular box sum - basically the intersection of the sector and annulus (GUI and calculations)
+  * Batch output should contain the 1D file, calculated properties above and metadata of interest (time, field, angle of rotation of sample etc) for each file processed. Design/discussion would be whether the metadata could be all metadata supplied in the original file or be user selectable.
   * Allow multiple slicers of the same type to be defined at once on a single 2D data set. E.g. parallel and perpendicular sectors, multiple boxsums covering different peaks, etc. (GUI and possibly calculations)
   * Provide option of symmetry locking on slicers. E.g. square lattice, hex lattice, twinned hex, etc. (GUI and maybe calculations?)
 * Model Editor refactor (GUI)
