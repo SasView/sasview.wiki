@@ -19,7 +19,7 @@ The following table lists the status of existing and requested tutorials. It is 
 | Fitting Magnetic SANS in SasView                                 |            |          |                                               |
 | Fitting SESANS in SasView                                        |            |          |                                               |
 | Working with Polydispersity Functions in SasView                 |            |          |                                               |
-| Introduction to Applying the Beta Approximation in SasView       | WP         | Video    |                                               |
+| Introduction to Applying the Beta Approximation in SasView       | WP         | Video    | Needs significant updating for 6.0                                           |
 |                                                                  |            |          |                                               |
 | ***Other Analysis Methods***                                     |            |          |                                               |
 | P(r) Inversion Analysis in SasView                               | JD         | Written  |                                               |
