@@ -299,8 +299,8 @@ As the camp approaches it is good to think a bit about exactly where one hopes t
 * For a list of good first issues see [here for sasview](https://github.com/SasView/sasview/issues?q=is%3Aopen+is%3Aissue+label%3A%22Good+First+Issue%22) and [here for sasmodels](https://github.com/SasView/sasmodels/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)
 * Here is the current list of [new models requested](https://github.com/SasView/sasmodels/issues?q=is%3Aopen+is%3Aissue+label%3A%22SasModels+New+Model%22)
 * For a list of blocking issues (must be resolved before a release), see [here for sasview](https://github.com/SasView/sasview/issues?q=is%3Aopen+is%3Aissue+label%3A%22Good+First+Issue%22+label%3ABlocker), [here for sasmodels](https://github.com/SasView/sasmodels/labels/blocker) and [here for sasdata](https://github.com/SasView/sasdata/issues?q=is%3Aopen+is%3Aissue+label%3ABLOCKING)
-* For a list of known documentation issues see [here for sasview](https://github.com/SasView/sasview/labels/Documentation), and [here for sasmodels](https://github.com/SasView/sasmodels/labels/SasModels%20Documentation)
-* Here is a list of [reported problems with models](https://github.com/SasView/sasmodels/labels/SasModels%20Model%20Issues)
+* For a list of known documentation issues see [here for sasview](https://github.com/SasView/sasview/labels/Documentation), and [here for sasmodels](https://github.com/SasView/sasmodels/labels/Documentation)
+* Here is a list of [reported problems with models](https://github.com/SasView/sasmodels/labels/Model%20Issues)
 
 Finally, for those looking for longer term bigger projects, here is a list of available [coding projects](https://github.com/SasView/sasview/wiki/Contributor_Projects) to work on.
 
