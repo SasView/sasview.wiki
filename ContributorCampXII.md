@@ -85,25 +85,25 @@ Participants (current list)
 | ------------------- | ----------- | ---------- | ---------- | -------------------------------- | ---------------------------------------------------- |
 | Paul Butler         | NIST        | 2024-01-15 | 2024-01-23 | Hyatt Place                      | Booked                                               |                           
 | Mat Doucet          | ORNL        | 2024-01-15 | 2024-01-22 | Hyatt Place                      | Booked!!!                                          |
-| Ted Egnaczyk        | U. of Delaware| TBD       | TBD       | TBD                              |                                                      |
+| Ted Egnaczyk        | U. of Delaware| TBD       | TBD       | Hyatt Place                              |                                                      |
 | Jonathan Gaudet     | U. Md/NIST  |  TBD       | TBD        | Hyatt Place                      |                                                      |
 | Marianna Gerina     | Charles U. Prague| TBD    | TBD       | Hyatt Place                      |                                               |
 | Miguel Gonzalez     | ILL         | 2024-01-15 | 2024-01-23 | Hyatt Place                      | Booked                                               |
 | Josiah Hanson       | U. of Houston | TBD      | TBD        | TBD                              |                                                      |
 | Andrew Jackson      | ESS         | TBD        | TBD        | ??                               | Depends on ORNL and other business                   |  
-| Paul Kienzle        | NIST        | TBD        | TBD        | TBD                              |                                                      |
+| Paul Kienzle        | NIST        | TBD        | TBD        | Hyatt Place                              |                                                      |
 | Steve King          | ISIS        | 2024-01-14 | 2024-01-23 | Hyatt Place                      | Booked                                    |
 | Jeff Krzywon        | NIST        | 2024-01-15 | 2024-01-22 | Hyatt Place                      | Booked                                    |
 | Yun Liu             | NIST        | 2024-01-16 | 2024-01-22 | Hyatt Place                      | Booked                                    |
-| Kristian Lytje      | Aarhus U.   | TBD         | TBD       | TBD                              |                                                      |
-| Brian Maranville    | NIST        | 2024-01-16 | 2024-01-18 | TBD                              |                                                      |
+| Kristian Lytje      | Aarhus U.   | TBD         | TBD       | Hyatt Place                              |                                                      |
+| Brian Maranville    | NIST        | 2024-01-16 | 2024-01-18 | Hyatt Place                              |                                                      |
 | Tyler Martin        | NIST        | 2024-01-16 | 2024-01-21 | Hyatt Place                      | Booked                                               |
 | Ryan Murphy         | NIST        | 2024-01-15 | TBA        | Hyatt Place                      | Anticipated dates                                    |
-| Kush Patel          | Northwestern | TBD       | TBD        | TBD                              |                                                      |
+| Kush Patel          | Northwestern | TBD       | TBD        | Hyatt Place                             |                                                      |
 | Maria Patrou        | ORNL        | TBD        | TBD        | TBD                              | 
 | Graham Roberts      | U. Of Connecticut| TBD | TBD | TBD |                                     |
 | Jack Rooks          | U. of Delaware| 2024-01-16 | 2024-01-22 | LOCAL                          |                                                      |
-| Gernot Rother       | ORNL        | TBD        | TBD        | TBD                              |                                                      |
+| Gernot Rother       | ORNL        | TBD        | TBD        | Hyatt Place                              |                                                      |
 | Piotr Rozyczko      | ESS         | 2024-01-15 | 2024-01-22 | Hyatt Place                      | Booked                                               |
 | Yingrui Shang       | ORNL        | 2024-01-15 | 2024-01-22 | Hyatt Place                      | Booked                                                     |
 | Tim Snow            | Diamond     | 2024-01-15 | 2024-01-23 | Hyatt Place                      | Booked                              |
