@@ -101,6 +101,7 @@ Participants (current list)
 | Ryan Murphy         | NIST        | 2024-01-15 | TBA        | Hyatt Place                      | Anticipated dates                                    |
 | Kush Patel          | Northwestern | TBD       | TBD        | TBD                              |                                                      |
 | Maria Patrou        | ORNL        | TBD        | TBD        | TBD                              | 
+| Graham Roberts      | U. Of Connecticut| TBD | TBD | TBD |                                     |
 | Jack Rooks          | U. of Delaware| 2024-01-16 | 2024-01-22 | LOCAL                          |                                                      |
 | Gernot Rother       | ORNL        | TBD        | TBD        | TBD                              |                                                      |
 | Piotr Rozyczko      | ESS         | 2024-01-15 | 2024-01-22 | Hyatt Place                      | Booked                                               |
