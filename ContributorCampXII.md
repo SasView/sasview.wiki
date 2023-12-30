@@ -111,6 +111,7 @@ Participants (current list)
 | Susana Teixeira     | UD/NIST     | TBD        | TBD        | Hyatt Place                      | Booked                                          |
 | Ben Thompson        | U. of Delaware| 2024-01-16| 2024-01-22| LOCAL                            |                                                      |
 | Katie Weigandt      | NIST        | TBD        | TBD        | Hyatt Place                      | In planning                                          |
+| Lucas Wilkins       | ISIS        | TBD        | TBD        | Hyatt Place                      |                                                       |
 | Caitlyn Wolf        | NIST        | TBD        | TBD        | Hyatt Place                      | Currently making travel arrangements                 |
 | Anita Zhang         | Princeton   | 2024-01-16 | 2024-01-22 | Hyatt Place                      | Booked                                                      | |
 
