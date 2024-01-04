@@ -86,7 +86,7 @@ Participants (current list)
 
 | Participant         | Affiliation | Arrival    | Departure  | Hotel                            | Notes                                                |                                
 | ------------------- | ----------- | ---------- | ---------- | -------------------------------- | ---------------------------------------------------- |
-| Dan Allan           | BNL         | TBA        | TBA        |                                  |                                                      |
+| Dan Allan           | BNL         | 2024-01-16 | 2024-01-16 | NA                               |                                                      |
 | Paul Butler         | NIST        | 2024-01-15 | 2024-01-23 | Hyatt Place                      | Booked                                               |                           
 | Mat Doucet          | ORNL        | 2024-01-15 | 2024-01-22 | Hyatt Place                      | Booked!!!                                            |
 | Ted Egnaczyk        | U. of Delaware| TBD       | TBD       | Hyatt Place                      |                                                      |
@@ -102,7 +102,7 @@ Participants (current list)
 | Kristian Lytje      | Aarhus U.   | TBD         | TBD       | Hyatt Place                      |                                                      |
 | Brian Maranville    | NIST        | 2024-01-16 | 2024-01-18 | Hyatt Place                      |                                                      |
 | Tyler Martin        | NIST        | 2024-01-16 | 2024-01-21 | Hyatt Place                      | Booked                                               |
-| Nate Maytan         | BNL         | TBD        |            |                                  |                                                      |
+| Nate Maytan         | BNL         | 2024-01-16 | 2024-01-18 |                                  |                                                      |
 | Ryan Murphy         | NIST        | 2024-01-15 | TBA        | Hyatt Place                      | Anticipated dates                                    |
 | Kush Patel          | Northwestern | TBD       | TBD        | Hyatt Place                      |                                                      |
 | Maria Patrou        | ORNL        | TBD        | TBD        | TBD                              |                                                      |
