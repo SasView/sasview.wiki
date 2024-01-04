@@ -31,6 +31,7 @@ The following table lists the status of existing and requested tutorials. It is 
 |                                                                  |            |          |                                               |
 | ***Working With Models***                                        |            |          |                                               |
 | Creating Custom Fitting Models in SasView                        | SK         | Written  |                                               |
+| How to add a Model to the Model Marketplace                      |            |          |                                               |
 |                                                                  |            |          |                                               |
 | ***Using Tools***                                                |            |          |                                               |
 | Subtracting a Model Calculation from Data in SasView             | AJ         | Written  |                                               |
