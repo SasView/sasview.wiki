@@ -8,7 +8,7 @@
 * [Active Project Pages](DevNotes_Projects)
 * [Historical Archive of Obsolete Pages](DevNotes_Obsolete)
 ### (Potential) Contributors Resources
-* Contributor [e-Learning Course](https://e-learning.pan-training.eu/course/view.php?id=52) (free registration)
+* Contributor [e-Learning Course](https://e-learning.pan-training.eu/course/view.php?id=52) (free)
 * Non Coding [contribution needs/projects](Contributor_NonCodeNeeds)
 * New functionality [projects](Contributor_Projects)
 ### Helping others to use SasView
