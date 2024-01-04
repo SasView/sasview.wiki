@@ -28,7 +28,7 @@ Attendees are responsible for their own travel, accommodation and subsistence.
 
 ### Accommodations
 
-**Deadline for Block Reservation:** Dec 22, 2023
+**Deadline for Block Reservation has passed** but rooms may still be available by calling the hotel.
 
 **A link to reserve at the special block rate will be sent with your reservation confirmation.**
 
@@ -44,16 +44,13 @@ Do note the Contributor Camp is in Newark, DE _and not_ Newark, NJ!
 From Philadelphia International Airport (PHL):
 * By car (including Uber or Lyft) 40min
 * Using the [Delaware Express](https://delexpress.com/reservations) ~45min
-* By train 1.5h
+* By train 1.5h <br>
+**NOTE the neighboring city of Wilmington has more frequent trains and a 20 min Uber ride to the hotel in Newark.**
 
 From Baltimore-Washington International Airport (BWI):
 * By car (including Uber or Lyft) 1h 30 min
-* By bus or train 2-3+ hours
-
-Wifi
-----
-
-Eduroam. Alternate visitor access will also be arranged.
+* By bus or train 2-3+ hours<br>
+**NOTE the neighboring city of Wilmington has more frequent trains and a 20 min Uber ride to the hotel in Newark.**
 
 Organizing
 ---------
@@ -77,6 +74,12 @@ Organizing Committee:
 -   Paul Butler 
 -   Jeff Krzywon
 -   Katie Weigandt
+
+Wifi
+----
+
+Eduroam. Alternate visitor access will also be arranged.
+
 
 Participants (current list)
 ---------------------------
