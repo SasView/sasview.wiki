@@ -30,7 +30,7 @@ Golden Rule:
 Coding Standards
 ----------------
 
-Docstring
+### Docstring
 
 > When in doubt, the best is to follow PEP 257 ( [​https://www.python.org/dev/peps/pep-0257/](https://www.python.org/dev/peps/pep-0257/) ). A few rules that are particularly recommended to follow are mentioned below:
 
@@ -50,7 +50,7 @@ Docstring
 -   Models: don't add the figure number since this will be generated automatically.
 -   Models: make sure all references to model parameters are appropriately named, and that the relationship between equation variables and model parameters are obvious.
 
-Naming
+### Naming
 
 -   Use CamelCase for class names
 -   Use box\_car with underscores separating words for variable and method names.
@@ -74,7 +74,7 @@ Naming
 -   Models: Don't add/Remove “model” in/from the name (i.e. barbell not BarBellModel)
 -   Models: When defining parameters use radius\_core, sld\_core names not core\_radius and core\_sld
 
-Imports
+### Imports
 
 -   Import only one module per line:
 
@@ -100,7 +100,7 @@ Imports
     3.  local application/library specific imports
 -   Put a blank line between each group of imports.
 
-Exception Handling
+### Exception Handling
 
 -   Use if and try/except block to test for errors that could happen in normal program operation
 -   If you catch an exception and all you do is calling pass or print, you have not dealt with the error properly
@@ -108,7 +108,7 @@ Exception Handling
 -   Error codes from a method should never be returned - use exceptions
 -   Never use a blank except: statement since it interferes with KeyboardInterrupt. At a minimum, use except Exception:.
 
-Coding Style
+### Coding Style
 
 When in doubt - follow PEP 8 ( [​https://www.python.org/dev/peps/pep-0008/](https://www.python.org/dev/peps/pep-0008/) )
 
