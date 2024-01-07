@@ -1,5 +1,5 @@
 * Contributor camp planning: https://github.com/SasView/sasview/wiki/ContributorCampXII
-  *Updates:
+  * Updates:
     * Participant number and mix
     * Weather predictions
   * To suggest prior to camp
