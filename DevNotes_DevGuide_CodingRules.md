@@ -5,22 +5,22 @@ The coding rules are based on few already existing rules of SasView and other pr
 
 The following document is divided into subsections (Some of these needs to be written)
 
--   [Golden Rule]{}
--   [Coding Standards]{}
-    -   [Docstring]{}
-    -   [Naming]{}
-    -   [Imports]{}
-    -   [Exception Handling]{}
-    -   [Coding Style]{}
+-   [Golden Rule](#Golden-Rule)
+-   [Coding Standards](Coding-Standards)
+    -   [Docstring](Docstring)
+    -   [Naming](Naming)
+    -   [Imports](Imports)
+    -   [Exception Handling](Exception-Handling)
+    -   [Coding Style](Coding-Style)
 
 <!-- -->
 
--   [Testing]{}
--   [GIT]{}
--   [Code reviews]{}
--   [Code Editors]{}
--   [API interface]{}
--   [GUI guidelines (to be included in the future)]{}
+-   [Testing](Testing)
+-   [GIT](GIT)
+-   [Code reviews](Code-reviews)
+-   [Code Editors](Code-Editors)
+-   [API interface](API-Interface)
+-   GUI guidelines (to be included in the future)
 
 Golden Rule:
 ------------
