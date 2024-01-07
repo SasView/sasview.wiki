@@ -19,7 +19,7 @@ The following document is divided into subsections (Some of these needs to be wr
 -   [GIT](#GIT)
 -   [Code reviews](#Code-reviews)
 -   [Code Editors](#Code-Editors)
--   [API interface](#API-Interface)
+-   [API interface](#API)
 -   GUI guidelines (to be included in the future)
 
 Golden Rule:
