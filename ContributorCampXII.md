@@ -94,7 +94,7 @@ Participants (current list)
 | Marianna Gerina     | Charles U. Prague| TBD    | TBD       | Hyatt Place                      |                                                      |
 | Miguel Gonzalez     | ILL         | 2024-01-15 | 2024-01-23 | Hyatt Place                      | Booked                                               |
 | Josiah Hanson       | U. of Houston | TBD      | TBD        | TBD                              |                                                      |
-| Andrew Jackson      | ESS         | 2024-01-19   | 2024-01-23      | TBD                               | Currently making arrangements                   |  
+| Andrew Jackson      | ESS         | 2024-01-19 | 2024-01-23 | TBD                              | Currently making arrangements                        |  
 | Paul Kienzle        | NIST        | TBD        | TBD        | Hyatt Place                      |                                                      |
 | Steve King          | ISIS        | 2024-01-14 | 2024-01-23 | Hyatt Place                      | Booked                                               |
 | Jeff Krzywon        | NIST        | 2024-01-15 | 2024-01-22 | Hyatt Place                      | Booked                                               |
@@ -106,6 +106,7 @@ Participants (current list)
 | Ryan Murphy         | NIST        | 2024-01-15 | TBA        | Hyatt Place                      | Anticipated dates                                    |
 | Kush Patel          | Northwestern | TBD       | TBD        | Hyatt Place                      |                                                      |
 | Maria Patrou        | ORNL        | TBD        | TBD        | TBD                              |                                                      |
+| Max Rakitin         | NSLS II     | 2024-01-16 | 2024-01-17 | Hyatt Place                      |                                                      |
 | Graham Roberts      | U. Of Connecticut| TBD   | TBD        | TBD                              |                                                      |
 | Jack Rooks          | U. of Delaware| 2024-01-16 | 2024-01-22 | LOCAL                          |                                                      |
 | Gernot Rother       | ORNL        | TBD        | TBD        | Hyatt Place                      |                                                      |
