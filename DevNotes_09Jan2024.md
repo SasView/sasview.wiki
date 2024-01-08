@@ -2,6 +2,7 @@
 * Updates:
   * Participant number and mix
   * Weather predictions
+  * Travel to venue = 1.8 miles = 2.9 km - share rides?
 * To suggest prior to camp
   * e-learning course https://e-learning.pan-training.eu/login/index.php
   * Model writing tutorial? https://www.sasview.org/downloads/creating_custom_fitting_models_in_sasview_v5.pdf
@@ -34,4 +35,5 @@
     * Release 6.0.0b1?: https://github.com/SasView/sasview/wiki/v6.0.0?
     * Release branches for sasdata and sasmodels?
     * Documentation editor?
+    * Pull Requests
 ### Discussions/AOB
