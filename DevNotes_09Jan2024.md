@@ -33,7 +33,8 @@
     * slicers = rheoSANS and other 2D analysis folks
   * web API and descendants (web GUI, better pipelining etc.)?
   * Bio tools/workflows and hydration code from pedersen
- Plotting refactor
+  * Sesans issues.
+  * Plotting refactor
   * build issues? (actions, conda, CI, signing)
   * .... PRISM?
   * Other thoughts or ideas? 
