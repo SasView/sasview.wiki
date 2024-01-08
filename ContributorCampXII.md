@@ -94,7 +94,7 @@ Participants (current list)
 | Marianna Gerina     | Charles U. Prague| TBD    | TBD       | Hyatt Place                      |                                                      |
 | Miguel Gonzalez     | ILL         | 2024-01-15 | 2024-01-23 | Hyatt Place                      | Booked                                               |
 | Josiah Hanson       | U. of Houston | TBD      | TBD        | TBD                              |                                                      |
-| Andrew Jackson      | ESS         | TBD        | TBD        | ??                               | Depends on ORNL and other business                   |  
+| Andrew Jackson      | ESS         | 2024-01-19   | 2024-01-23      | TBD                               | Currently making arrangements                   |  
 | Paul Kienzle        | NIST        | TBD        | TBD        | Hyatt Place                      |                                                      |
 | Steve King          | ISIS        | 2024-01-14 | 2024-01-23 | Hyatt Place                      | Booked                                               |
 | Jeff Krzywon        | NIST        | 2024-01-15 | 2024-01-22 | Hyatt Place                      | Booked                                               |
