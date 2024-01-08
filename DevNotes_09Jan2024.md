@@ -26,10 +26,16 @@
     * What can SasView do for me: An overview of less well known features
   * Discussion Topics
     * Roadmap Discussion
-* Suggest pair/group programming projects might be helpful?
+* Suggest pair/group programming projects might be helpful? Besides 6.0 release blockers/issues
+  * AI/ML - Graham Roberts but also bigger discussions?
   * "materials models" from Irena and others (pore size distribution model +)?
   * "magSANS" (slicers, models integrated from marketplace, pol beam workflows)?
-  * web API and descendants (web GUI, better pipelining ect)?
+    * slicers = rheoSANS and other 2D analysis folks
+  * web API and descendants (web GUI, better pipelining etc.)?
+  * Bio tools/workflows and hydration code from pedersen
+ Plotting refactor
+  * build issues? (actions, conda, CI, signing)
+  * .... PRISM?
   * Other thoughts or ideas? 
 * Status of preparing for camp
     * Release 6.0.0b1?: https://github.com/SasView/sasview/wiki/v6.0.0?
