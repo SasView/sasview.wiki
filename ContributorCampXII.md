@@ -105,7 +105,7 @@ Participants (current list)
 | Nate Maytan         | BNL         | 2024-01-16 | 2024-01-18 |                                  |                                                      |
 | Ryan Murphy         | NIST        | 2024-01-15 | TBA        | Hyatt Place                      | Anticipated dates                                    |
 | Kush Patel          | Northwestern | TBD       | TBD        | Hyatt Place                      |                                                      |
-| Maria Patrou        | ORNL        | TBD        | TBD        | TBD                              |                                                      |
+| Maria Patrou        | ORNL        | 2024-01-15 | 2024-01-22 | Hyatt Place                      | Booked                                                 |
 | Max Rakitin         | NSLS II     | 2024-01-16 | 2024-01-17 | Hyatt Place                      |                                                      |
 | Graham Roberts      | U. Of Connecticut| TBD   | TBD        | TBD                              |                                                      |
 | Jack Rooks          | U. of Delaware| 2024-01-16 | 2024-01-22 | LOCAL                          |                                                      |
