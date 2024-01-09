@@ -164,14 +164,15 @@ While the basic SasView rule of "those who provide the resources choose where th
 <tr class="even">
 <td><ul>
 <li>09:00 Start work</li>
-<li>13:00 Lunch break</li>
-<li>14:00 Work</li>
+<li>12:30 Lunch break</li>
+<li>13:30 Work</li>
 <li>18:30 Dinner</li>
 <li>20:00 Social at the hotel bar/lounge </li>
 </ul></td>
 <td><ul>
 <li>09:00 Using github and slack with SasView (repos, branches, issues, discussions, pull requests, wikis, etc)</li>
-<li>16:00 Discussion I: Topic TBA (Plot refactoring: requirements and design?) </li>
+<li>13:30 Discussion I: Topic TBA (How to leverage ML and AI in SasView)</li>
+<li>14:00 Discussion I: Topic TBA (Plot refactoring: requirements and design?)
 </ul></td>
 </tr>
 <tr class="odd">
@@ -181,8 +182,8 @@ While the basic SasView rule of "those who provide the resources choose where th
 <td><ul>
 <li>09:00 Functionality and code review of pull requests from previous days</li>
 <li>11:00 Regular work</li>
-<li>13:00 Lunch break</li>
-<li>14:00 Work</li>
+<li>12:30 Lunch break</li>
+<li>13:30 Work</li>
 <li>18:30 Dinner</li>
 <li>20:00 Social at the hotel bar/lounge </li>
 </ul></td>
@@ -198,8 +199,8 @@ While the basic SasView rule of "those who provide the resources choose where th
 <td><ul>
 <li>09:00 Functionality and code review of pull requests from previous days</li>
 <li>11:00 Regular work</li>
-<li>13:00 Lunch break</li>
-<li>14:00 Work</li>
+<li>12:30 Lunch break</li>
+<li>13:30 Work</li>
 </ul></td>
 <td><ul>
 <li>09:00 Advanced model writing topics</li>
@@ -239,8 +240,8 @@ Basic python concepts and using Jupyter notebooks to script sasview</li>
 <td><ul>
 <li>09:00 Functionality and code review of pull requests from previous days</li>
 <li>11:00 Regular work</li>
-<li>13:00 Lunch break</li>
-<li>14:00 Work</li>
+<li>12:30 Lunch break</li>
+<li>13:30 Work</li>
 <li>18:30 Dinner</li>
 <li>20:00 Social at the hotel bar/lounge </li>
 </ul></td>
