@@ -128,7 +128,7 @@ The workshop will be held on the third floor of the [FinTech building](https://w
 
 Agenda (tentative)
 ------------------
-In order to maximize productivity and efficiency we anticipate splitting into two groups. One will focus mostly on writing application and infrastructure code to fix bugs, add functionality, work on supporting infrastructure code (e.g. marketplace), provide sysadmin and provide code reviews, while the other will focus mostly on model writing, verification and validation (correctness of results), documentation writing including model documentation, user documentation, and tutorials (written and/or video and possibly including course materials for MOC clasess), as well as provide functionality reviews.
+ In order to maximize productivity and efficiency, given the broad range of participant skills and interests, we are currently planning to start in small groups around a common topic or activity. Some training lectures are scheduled for those new to SasView and/or software development practices etc. Others can be scheduled on the fly as the need arises. Training, tutorials and major discussion groups will be held in Room 314 while the working groups will be in Room 315. Three other rooms will also be available for smaller breakout groups.
 
 While the basic SasView rule of "those who provide the resources choose where they get used" applies as always, we note the primary focus for this camp is to move the new SasView 6.0.0 beta (currently in alpha) towards a robust final release. For some ideas of more specific tasks that might be tackled see the discussion and lists [at the end of this page](https://github.com/SasView/sasview/wiki/ContributorCampXII#what-to-work-on).
 <table>
@@ -136,8 +136,8 @@ While the basic SasView rule of "those who provide the resources choose where th
 <col width="50%" />
 </colgroup>
 <tbody>
-<th> Application Coding and sysadmin Contributor Group</th>
-<th>Model writing, verification and documentation Contributor Group</th>
+<th> Room 315 - Working groups</th>
+<th>Room 314 - training/tutorials/discussion groups</th>
 <tr class="odd">
 <td colspan="2"><h3 align="center">Tuesday January 16th</h3></td>
 </tr>
@@ -148,19 +148,14 @@ While the basic SasView rule of "those who provide the resources choose where th
 </ul></td>
 </tr class="odd">
 <td><ul>
-<li>10:00 Set up for work</li>
-<li>10:30 Start work</li>
-</ul></td>
-<td><ul>
-<li>10:00 Introduction to model and documentation writing (SasView editors, rst and latex)</li>
-<li>10:40 setup for work</li>
-<li>11:00 start work</li></tr>
-<tr class="even">
-<td colspan="2"><ul>
+<li>10:00 Set up and start work</li>
 <li>12:30 Lunch break</li>
 <li>13:30 Work</li>
 <li>18:30 Dinner</li>
 <li>20:00 Social at the hotel bar/lounge </li>
+</ul></td>
+<td><ul>
+<li>10:00 Introduction to model and documentation writing (SasView editors, rst and latex)</li>
 </ul></td>
 </tr>
 <tr class="odd">
@@ -168,26 +163,15 @@ While the basic SasView rule of "those who provide the resources choose where th
 </tr>
 <tr class="even">
 <td><ul>
-<li>09:00 Stand up meeting: issues, questions, requests</li>
-<li>09:30 work </li>
-</ul></td>
-<td><ul>
-<li>09:00 Stand up meeting: questions, issues etc from previous day </li>
-<li>09:20 Using github and slack with SasView (repos, branches, issues, discussions, pull requests, wikis, etc)</li>
-<li>10:00 work </li>
-</ul></td>
-</tr>
-<tr class="odd">
-<td colspan="2"><ul>
+<li>09:00 Start work</li>
 <li>13:00 Lunch break</li>
 <li>14:00 Work</li>
-<li>16:00 Split
-<ul>
-<li>Work</li>
-<li>Discussion I: Topic TBA (Plot refactoring: requirements and design?) </li>
-</ul></li>
 <li>18:30 Dinner</li>
 <li>20:00 Social at the hotel bar/lounge </li>
+</ul></td>
+<td><ul>
+<li>09:00 Using github and slack with SasView (repos, branches, issues, discussions, pull requests, wikis, etc)</li>
+<li>16:00 Discussion I: Topic TBA (Plot refactoring: requirements and design?) </li>
 </ul></td>
 </tr>
 <tr class="odd">
@@ -195,25 +179,16 @@ While the basic SasView rule of "those who provide the resources choose where th
 </tr>
 <tr class="even">
 <td><ul>
-<li>09:00 Stand up meeting: issues, questions, requests</li>
-<li>09:30 work </li>
-</ul></td>
-<td><ul>
-<li>09:00 Stand up meeting: questions, issues etc from previous day </li>
-<li>09:20 The review process and pull requests</li>
-<li>10:00 Functionality review of pull requests from previous days</li>
-</ul></td>
-<tr class="odd">
-<td colspan="2"><ul>
+<li>09:00 Functionality and code review of pull requests from previous days</li>
+<li>11:00 Regular work</li>
 <li>13:00 Lunch break</li>
 <li>14:00 Work</li>
-<li>16:00 Split
-<ul>
-<li>Work</li>
-<li>Discussion II: Topic TBA (sasview api, web UI and data pipelines?</li>
-</ul></li>
 <li>18:30 Dinner</li>
 <li>20:00 Social at the hotel bar/lounge </li>
+</ul></td>
+<td><ul>
+<li>09:00 The review process and pull requests</li>
+<li>16:00 Discussion II: Topic TBA (sasview api, web UI and data pipelines?</li>
 </ul></td>
 </tr>
 <tr class="odd">
@@ -221,42 +196,40 @@ While the basic SasView rule of "those who provide the resources choose where th
 </tr>
 <tr class="even">
 <td><ul>
-<li>09:00 Stand up meeting: issues, questions, requests</li>
-<li>09:30 work </li>
+<li>09:00 Functionality and code review of pull requests from previous days</li>
+<li>11:00 Regular work</li>
+<li>13:00 Lunch break</li>
+<li>14:00 Work</li>
 </ul></td>
 <td><ul>
-<li>09:00 Stand up meeting: questions, issues etc from previous days</li>
-<li>09:20 Advanced model writing topics</li>
-<li>10:00 Functionality review of pull requests from core coding group</li>
+<li>09:00 Advanced model writing topics</li>
 </ul></td>
 <tr class="odd">
 <td colspan="2"><ul>
-<li>13:00 Lunch break</li>
-<li>14:00 Work</li>
-<li>16:00 <a href="ContributorCampXII_RoadmapDiscuss"> General Roadmap Discussion</a></li>
+<li>16:00 <a href="ContributorCampXII_RoadmapDiscuss"> General Roadmap Discussion</a> - ROOM TBA</li>
+</ul></td>
+</tr>
+<tr>
+<td><ul>
 <li>18:30 Steak night = Dinner</li>
 <li>20:30 Social at the hotel bar/lounge</li>
 </ul></td>
+<td>
+</td>
 </tr>
 <tr class="odd">
 <td colspan="2"><h3 align="center">Saturday January 20th</h3></td>
 </tr>
 <tr class="even">
 <td><ul>
-<li>9:00 Work</li>
-</ul></td>
-<td><ul>
-<li>9:00 Split
-<ul>
-<li>Work</li>
-<li>1/2 day short course - Instructor: Caitlyn Wolf <br>
-Basic python concepts and using Jupyter notebooks to script sasview</li>
-</ul></td>
-</tr>
-<td colspan="2"><ul>
+<li>9:00 Start Work</li>
 <li>12:45 Lunch break</li>
 <li>14:00 Activity (TBA)
 <li>20:00 Dinner</li>
+</ul></td>
+<td><ul>
+<li>9:00 1/2 day short course - Instructor: Caitlyn Wolf <br>
+Basic python concepts and using Jupyter notebooks to script sasview</li>
 </ul></td>
 </tr>
 <tr class="odd">
@@ -264,31 +237,23 @@ Basic python concepts and using Jupyter notebooks to script sasview</li>
 </tr>
 <tr class="even">
 <td><ul>
-<li>09:00 work </li>
+<li>09:00 Functionality and code review of pull requests from previous days</li>
+<li>11:00 Regular work</li>
+<li>13:00 Lunch break</li>
+<li>14:00 Work</li>
+<li>18:30 Dinner</li>
+<li>20:00 Social at the hotel bar/lounge </li>
 </ul></td>
 <td><ul>
 <li>09:00 What can SasView do for me: An overview of less well known features</li>
-<li>09:20 Functionality review of pull requests from  previous days</li>
-<li>11:00 Project work</li>
-</ul></td>
-<tr class="odd">
-<td colspan="2"><ul>
-<li>13:00 Lunch break</li>
-<li>14:00 Work</li>
-<li>16:00 Split
-<ul>
-<li>Work</li>
-<li>Discussion III: Topic TBA </li>
-</ul></li>
-<li>18:30 Dinner</li>
-<li>20:00 Social at the hotel bar/lounge </li>
+<li>16:00 Discussion III: Topic TBA </li>
 </ul></td>
 </tr>
 <tr class="odd">
 <td colspan="2"><h3 align="center">Monday January 22nd</h3></td>
 </tr>
 <tr class="even">
-<td colspan="2"><ul>
+<td><ul>
 <li>09:00 Pull Request reviews/discussions </li>
 <li>11:30 FINAL SPRINT</li>
 <li>12:15 Pizza working lunch</li>
@@ -296,6 +261,8 @@ Basic python concepts and using Jupyter notebooks to script sasview</li>
 <li>18:30 Dinner</li>
 <li>19:00 </li>
 </ul></td>
+<td>
+</td>
 </tr>
 </tbody>
 </table>
