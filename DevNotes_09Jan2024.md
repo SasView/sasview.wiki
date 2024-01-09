@@ -44,4 +44,4 @@
     * Documentation editor?
     * Pull Requests
 ### Discussions/AOB
-    * Users list enquiry about the raspberry model
+* Users list enquiry about the raspberry model
