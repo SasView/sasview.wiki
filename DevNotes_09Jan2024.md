@@ -13,6 +13,13 @@
   * environment set up? https://github.com/SasView/sasview/wiki/DevNotes_DevGuide_GettingStarted
   * Tutorial writing tutorial? https://github.com/SasView/sasview/wiki/TutorialsTNGForAuthors
     * Also list of currently planned tutorials? https://github.com/SasView/sasview/wiki/TutorialsTNGList
+  * ALSO
+    * Need a "joining instructions" email indicating, address, time, where to meet, how to get there, carpool info etc.
+    * Set up a spreadsheet for airport carpools
+    * Need to add emergency contact
+      * Create Whatsapp group besides Paul's cell
+    * Can we get information about local sim cards
+
 * Lecture, Discussion, Tutorials, Work mix
   * Lectures
     * Introduction to model writing
@@ -26,6 +33,7 @@
     * What can SasView do for me: An overview of less well known features
   * Discussion Topics
     * Roadmap Discussion
+    * Plotting refactoring
   * Suggest removing the stand-up time. Don't think it can work here. Replace with?
 * Suggest pair/group programming projects might be helpful? Besides 6.0 release blockers/issues
   * AI/ML - Graham Roberts but also bigger discussions?
@@ -33,9 +41,10 @@
   * "magSANS" (slicers, models integrated from marketplace, pol beam workflows)?
     * slicers = rheoSANS and other 2D analysis folks
   * web API and descendants (web GUI, better pipelining etc.)?
+  * SasView Analytics
   * Bio tools/workflows and hydration code from pedersen
   * Sesans issues.
-  * Plotting refactor
+  * sasdata and Plotting refactor
   * build issues? (actions, conda, CI, signing)
   * .... PRISM?
   * Other thoughts or ideas? 
