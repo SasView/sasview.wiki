@@ -26,6 +26,7 @@
     * What can SasView do for me: An overview of less well known features
   * Discussion Topics
     * Roadmap Discussion
+  * Suggest removing the stand-up time. Don't think it can work here. Replace with?
 * Suggest pair/group programming projects might be helpful? Besides 6.0 release blockers/issues
   * AI/ML - Graham Roberts but also bigger discussions?
   * "materials models" from Irena and others (pore size distribution model +)?
