@@ -1,7 +1,7 @@
 SasView Coding Rules and Practices
 ==================================
 
-The coding rules are based on few already existing rules of SasView and other programs available from SINE2020 project (primarily Mantid [​http://www.mantidproject.org/Coding\_Standards](http://www.mantidproject.org/Coding_Standards) ). The idea is to implement the coding rules at ESS and then potentially suggest the guideline for future developers within SasView community.
+These SasView coding principles were developed from existing SasView practice, discussions at SasView meetings/workshops, and other like projects such as Mantid [​http://www.mantidproject.org/Coding\_Standards](http://www.mantidproject.org/Coding_Standards) and rely heavily on general best practices and PEP recommendations. The hope is that new contributions will adhere to these as much as possible and that Pull Request reviews will be mindful of these as well.
 
 The following document is divided into subsections (Some of these needs to be written)
 
@@ -157,6 +157,7 @@ Testing
 
 -   Models: Include at least one test for each model and PLEASE make sure that the answer value is correct (i.e. don't blindly use the function return value to set the test results; instead check against the paper or another program).
 -   Models: Remember to test a model for critical values (e.g. q=0)
+-   For more detailed instructions and recommendations see [Running and adding unit tests to SasView](https://github.com/SasView/sasview/wiki/Unit-testing-suites)
 
 GIT
 ---
