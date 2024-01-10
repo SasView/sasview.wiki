@@ -156,6 +156,7 @@ While the basic SasView rule of "those who provide the resources choose where th
 </ul></td>
 <td><ul>
 <li>10:00 Introduction to model and documentation writing (SasView editors, rst and latex)</li>
+<li>16:00 Introduction to using github and slack with SasView (repos, branches, issues, discussions, pull requests, wikis, etc)</li>
 </ul></td>
 </tr>
 <tr class="odd">
@@ -170,9 +171,9 @@ While the basic SasView rule of "those who provide the resources choose where th
 <li>20:00 Social at the hotel bar/lounge </li>
 </ul></td>
 <td><ul>
-<li>09:00 Using github and slack with SasView (repos, branches, issues, discussions, pull requests, wikis, etc)</li>
+<li>09:00 The review process and pull requests (Pre-Requisite = basic git/github knowledge)</li>
 <li>13:30 Discussion I: Topic TBA (How to leverage ML and AI in SasView)</li>
-<li>14:00 Discussion I: Topic TBA (Plot refactoring: requirements and design?)
+<li>14:00 Discussion II: Topic TBA (Plot refactoring: requirements and design?)
 </ul></td>
 </tr>
 <tr class="odd">
@@ -188,8 +189,7 @@ While the basic SasView rule of "those who provide the resources choose where th
 <li>20:00 Social at the hotel bar/lounge </li>
 </ul></td>
 <td><ul>
-<li>09:00 The review process and pull requests</li>
-<li>16:00 Discussion II: Topic TBA (sasview api, web UI and data pipelines?</li>
+<li>16:00 Discussion III: Topic TBA (sasview api, web UI and data pipelines?</li>
 </ul></td>
 </tr>
 <tr class="odd">
@@ -247,7 +247,7 @@ Basic python concepts and using Jupyter notebooks to script sasview</li>
 </ul></td>
 <td><ul>
 <li>09:00 What can SasView do for me: An overview of less well known features</li>
-<li>16:00 Discussion III: Topic TBA </li>
+<li>16:00 Discussion IV: Topic TBA </li>
 </ul></td>
 </tr>
 <tr class="odd">
