@@ -155,8 +155,9 @@ While the basic SasView rule of "those who provide the resources choose where th
 <li>20:00 Social at the hotel bar/lounge </li>
 </ul></td>
 <td><ul>
-<li>10:00 Introduction to model and documentation writing (SasView editors, rst and latex)</li>
-<li>16:00 Introduction to using github and slack with SasView (repos, branches, issues, discussions, pull requests, wikis, etc)</li>
+<li>10:00 Introduction to model and documentation writing (SasView editors, rst and latex) - Paul Butler</li>
+<li>13:30 Introduction to basic SasView code structure - Jeff Krzywon</li>
+<li>16:00 Introduction to using github and slack with SasView (repos, branches, issues, discussions, pull requests, wikis, etc) - Paul Butler</li>
 </ul></td>
 </tr>
 <tr class="odd">
@@ -171,9 +172,10 @@ While the basic SasView rule of "those who provide the resources choose where th
 <li>20:00 Social at the hotel bar/lounge </li>
 </ul></td>
 <td><ul>
-<li>09:00 The review process and pull requests (Pre-Requisite = basic git/github knowledge)</li>
+<li>09:00 The review process and pull requests (Pre-Requisite = basic git/github knowledge) - Paul Butler</li>
+<li>11:00 SasView Coding Conventions and Best Practices? - Lucas Wilkins?</li>
 <li>13:30 Discussion I: Topic TBA (How to leverage ML and AI in SasView)</li>
-<li>14:00 Discussion II: Topic TBA (Plot refactoring: requirements and design?)
+<li>16:00 Discussion II: Topic TBA (Plot refactoring: requirements and design?)
 </ul></td>
 </tr>
 <tr class="odd">
@@ -203,11 +205,11 @@ While the basic SasView rule of "those who provide the resources choose where th
 <li>13:30 Work</li>
 </ul></td>
 <td><ul>
-<li>09:00 Advanced model writing topics</li>
+<li>09:00 Advanced model writing topics? - Paul Butler?</li>
 </ul></td>
 <tr class="odd">
 <td colspan="2"><ul>
-<li>16:00 <a href="ContributorCampXII_RoadmapDiscuss"> General Roadmap Discussion</a> - ROOM TBA</li>
+<li>15:30 <a href="ContributorCampXII_RoadmapDiscuss"> General Roadmap Discussion</a> - ROOM 516</li>
 </ul></td>
 </tr>
 <tr>
@@ -246,7 +248,7 @@ Basic python concepts and using Jupyter notebooks to script sasview</li>
 <li>20:00 Social at the hotel bar/lounge </li>
 </ul></td>
 <td><ul>
-<li>09:00 What can SasView do for me: An overview of less well known features</li>
+<li>09:00 What can SasView do for me: An overview of less well known features - Jeff Krzywon</li>
 <li>16:00 Discussion IV: Topic TBA </li>
 </ul></td>
 </tr>
