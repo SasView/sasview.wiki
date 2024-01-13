@@ -78,7 +78,7 @@ Organizing Committee:
 Wifi
 ----
 
-Eduroam. Alternate visitor access will also be arranged.
+Eduroam. Alternate visitor access will also be arranged as needed.
 
 
 Participants (current list)
@@ -87,38 +87,38 @@ Participants (current list)
 | Participant         | Affiliation | Arrival    | Departure  | Hotel                            | Notes                                                |                                
 | ------------------- | ----------- | ---------- | ---------- | -------------------------------- | ---------------------------------------------------- |
 | Dan Allan           | BNL         | 2024-01-16 | 2024-01-16 | NA                               |                                                      |
-| Paul Butler         | NIST        | 2024-01-15 | 2024-01-23 | Hyatt Place                      | Booked                                               |                           
+| Paul Butler         | NIST/U. Del.| 2024-01-15 | 2024-01-23 | Hyatt Place                      | Booked                                               |                           
 | Mat Doucet          | ORNL        | 2024-01-15 | 2024-01-22 | Hyatt Place                      | Booked!!!                                            |
-| Ted Egnaczyk        | U. of Delaware| TBD       | TBD       | Hyatt Place                      |                                                      |
+| Ted Egnaczyk        | U. Del./NIST| TBD        | TBD        | Hyatt Place                      |                                                      |
 | Jonathan Gaudet     | U. Md/NIST  |  TBD       | TBD        | Hyatt Place                      |                                                      |
 | Marianna Gerina     | Charles U. Prague| TBD    | TBD       | Hyatt Place                      |                                                      |
 | Miguel Gonzalez     | ILL         | 2024-01-15 | 2024-01-23 | Hyatt Place                      | Booked                                               |
 | Josiah Hanson       | U. of Houston | TBD      | TBD        | TBD                              |                                                      |
-| Andrew Jackson      | ESS         | 2024-01-18 evening | 2024-01-23 | Hyatt Place                              | Booked                        |  
+| Andrew Jackson      | ESS         | 2024-01-18 evening | 2024-01-23 | Hyatt Place              | Booked                                               |  
 | Paul Kienzle        | NIST        | TBD        | TBD        | Hyatt Place                      |                                                      |
 | Steve King          | ISIS        | 2024-01-14 | 2024-01-23 | Hyatt Place                      | Booked                                               |
 | Jeff Krzywon        | NIST        | 2024-01-15 | 2024-01-22 | Hyatt Place                      | Booked                                               |
-| Yun Liu             | NIST        | 2024-01-16 | 2024-01-22 | Hyatt Place                      | Booked                                               |
+| Yun Liu             | NIST/U. Del.| 2024-01-16 | 2024-01-22 | Hyatt Place                      | Booked                                               |
 | Kristian Lytje      | Aarhus U.   | TBD         | TBD       | Hyatt Place                      |                                                      |
 | Brian Maranville    | NIST        | 2024-01-16 | 2024-01-18 | Hyatt Place                      |                                                      |
 | Tyler Martin        | NIST        | 2024-01-16 | 2024-01-21 | Hyatt Place                      | Booked                                               |
 | Nate Maytan         | BNL         | 2024-01-16 | 2024-01-18 |                                  |                                                      |
 | Ryan Murphy         | NIST        | 2024-01-15 | TBA        | Hyatt Place                      | Anticipated dates                                    |
 | Kush Patel          | Northwestern | TBD       | TBD        | Hyatt Place                      |                                                      |
-| Maria Patrou        | ORNL        | 2024-01-15 | 2024-01-22 | Hyatt Place                      | Booked                                                 |
+| Maria Patrou        | ORNL        | 2024-01-15 | 2024-01-22 | Hyatt Place                      | Booked                                               |
 | Max Rakitin         | NSLS II     | 2024-01-16 | 2024-01-17 | Hyatt Place                      |                                                      |
 | Graham Roberts      | U. Of Connecticut| TBD   | TBD        | TBD                              |                                                      |
-| Jack Rooks          | U. of Delaware| 2024-01-16 | 2024-01-22 | LOCAL                          |                                                      |
+| Jack Rooks          | U. Del.     | 2024-01-16 | 2024-01-22 | LOCAL                            |                                                      |
 | Gernot Rother       | ORNL        | TBD        | TBD        | Hyatt Place                      |                                                      |
 | Piotr Rozyczko      | ESS         | 2024-01-15 | 2024-01-22 | Hyatt Place                      | Booked                                               |
 | Yingrui Shang       | ORNL        | 2024-01-15 | 2024-01-22 | Hyatt Place                      | Booked                                               |
 | Tim Snow            | Diamond     | 2024-01-15 | 2024-01-23 | Hyatt Place                      | Booked                                               |
 | Annika Stellhorn    | ESS         | 2024-01-14 | 2024-01-23 | Hyatt Place                      | Booked                                               |
-| Susana Teixeira     | UD/NIST     | TBD        | TBD        | Hyatt Place                      | Booked                                               |
-| Ben Thompson        | U. of Delaware| 2024-01-16| 2024-01-22| LOCAL                            |                                                      |
+| Susana Teixeira     | U. Del./NIST| TBD        | TBD        | Hyatt Place                      | Booked                                               |
+| Ben Thompson        | U. Del.     | 2024-01-16 | 2024-01-22 | LOCAL                            |                                                      |
 | Katie Weigandt      | NIST        | TBD        | TBD        | Hyatt Place                      | In planning                                          |
 | Lucas Wilkins       | ISIS        | TBD        | TBD        | Hyatt Place                      |                                                      |
-| Caitlyn Wolf        | NIST        | 2024-01-15 | 2024-01-23 | Hyatt Place                      | Booked                 |
+| Caitlyn Wolf        | NIST        | 2024-01-15 | 2024-01-23 | Hyatt Place                      | Booked                                               |
 | Anita Zhang         | Princeton   | 2024-01-16 | 2024-01-22 | Hyatt Place                      | Booked                                               | |
 
 
