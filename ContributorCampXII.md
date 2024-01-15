@@ -128,9 +128,11 @@ The workshop will be held on the third floor of the [FinTech building](https://w
 
 Agenda (tentative)
 ------------------
- In order to maximize productivity and efficiency, given the broad range of participant skills and interests, we are currently planning to start in small groups around a common topic or activity. Some training lectures are scheduled for those new to SasView and/or software development practices etc. Others can be scheduled on the fly as the need arises. Training, tutorials and major discussion groups will be held in Room 314 while the working groups will be in Room 315. Three other rooms will also be available for smaller breakout groups.
+In order to maximize productivity and efficiency, given the broad range of participant skills and interests, we have put together a number of [Interest Topics](https://github.com/SasView/sasview/wiki/ContributorCampXII/GroupTopics) based on the list of participants and a number of discussions. The idea is to create smaller groups interested in working on similar things.
 
-While the basic SasView rule of "those who provide the resources choose where they get used" applies as always, we note the primary focus for this camp is to move the new SasView 6.0.0 beta (currently in alpha) towards a robust final release. For some ideas of more specific tasks that might be tackled see the discussion and lists [at the end of this page](https://github.com/SasView/sasview/wiki/ContributorCampXII#what-to-work-on).
+While the basic SasView rule of "those who provide the resources choose where they get used" applies as always, we note the primary focus for this camp is to move the new SasView 6.0.0 beta (currently in alpha) towards a robust final release. Thus Tuesday morning we STRONGLY encourage people to start by looking [at the end of this page](https://github.com/SasView/sasview/wiki/ContributorCampXII#what-to-work-on) for some ideas of more specific tasks that might be tackled
+
+Due to logistical constraints, the plan is to try to start organizing around groups Tuesday afternoon.
 <table>
 <colgroup>
 <col width="50%" />
@@ -155,9 +157,9 @@ While the basic SasView rule of "those who provide the resources choose where th
 <li>20:00 Social at the hotel bar/lounge </li>
 </ul></td>
 <td><ul>
-<li>10:00 Introduction to model and documentation writing (SasView editors, rst and latex) - Paul Butler</li>
+<li>10:00 Introduction to using github and slack with SasView (repos, branches, issues, discussions, pull requests, wikis, etc) - Paul Butler</li>
 <li>13:30 Introduction to basic SasView code structure - Jeff Krzywon</li>
-<li>16:00 Introduction to using github and slack with SasView (repos, branches, issues, discussions, pull requests, wikis, etc) - Paul Butler</li>
+<li>16:00 Introduction to model and documentation writing (SasView editors, rst and latex) - Paul Butler</li>
 </ul></td>
 </tr>
 <tr class="odd">
