@@ -128,7 +128,7 @@ The workshop will be held on the third floor of the [FinTech building](https://w
 
 Agenda (tentative)
 ------------------
-In order to maximize productivity and efficiency, given the broad range of participant skills and interests, we have put together a number of [Interest Topics](https://github.com/SasView/sasview/wiki/ContributorCampXII/GroupTopics) based on the list of participants and a number of discussions. The idea is to create smaller groups interested in working on similar things.
+In order to maximize productivity and efficiency, given the broad range of participant skills and interests, we have put together a number of [Interest Topics](https://github.com/SasView/sasview/wiki/ContributorCampXII_Topics) based on the list of participants and a number of discussions. The idea is to create smaller groups interested in working on similar things.
 
 While the basic SasView rule of "those who provide the resources choose where they get used" applies as always, we note the primary focus for this camp is to move the new SasView 6.0.0 beta (currently in alpha) towards a robust final release. Thus Tuesday morning we STRONGLY encourage people to start by looking [at the end of this page](https://github.com/SasView/sasview/wiki/ContributorCampXII#what-to-work-on) for some ideas of more specific tasks that might be tackled
 
