@@ -107,7 +107,7 @@ TASKS:
 
 Web API/Web UI
 --------------
-INTERESTED PARTICIPANTS: Brian Maranville, Tyler Martin, Jeff Krzywon, Mathieu Doucet, Nate Matayan
+INTERESTED PARTICIPANTS: Brian Maranville, Tyler Martin, Jeff Krzywon, Mathieu Doucet, Nate Matayan, Maria Patrou
 
 REQUIRE HELP FROM: Krzywon
 
