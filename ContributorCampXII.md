@@ -133,6 +133,8 @@ In order to maximize productivity and efficiency, given the broad range of parti
 While the basic SasView rule of "those who provide the resources choose where they get used" applies as always, we note the primary focus for this camp is to move the new SasView 6.0.0 beta (currently in alpha) towards a robust final release. Thus Tuesday morning we STRONGLY encourage people to start by looking [at the end of this page](https://github.com/SasView/sasview/wiki/ContributorCampXII#what-to-work-on) for some ideas of more specific tasks that might be tackled
 
 Due to logistical constraints, the plan is to try to start organizing around groups Tuesday afternoon.
+
+NOTE DELAYED START DUE TO WEATHER:
 <table>
 <colgroup>
 <col width="50%" />
@@ -145,19 +147,19 @@ Due to logistical constraints, the plan is to try to start organizing around gro
 </tr>
 <tr class="even">
 <td colspan="2"><ul>
-<li>09:00 Welcome and orientation</li>
-<li>09:40 other organizational stuff</li>
+<li>10:00 Welcome and orientation</li>
+<li>10:40 other organizational stuff</li>
 </ul></td>
 </tr class="odd">
 <td><ul>
-<li>10:00 Set up and start work</li>
+<li>11:00 Set up and start work</li>
 <li>12:30 Lunch break</li>
 <li>13:30 Work</li>
 <li>18:30 Dinner</li>
 <li>20:00 Social at the hotel bar/lounge </li>
 </ul></td>
 <td><ul>
-<li>10:00 Introduction to using github and slack with SasView (repos, branches, issues, discussions, pull requests, wikis, etc) - Paul Butler</li>
+<li>11:00 Introduction to using github and slack with SasView (repos, branches, issues, discussions, pull requests, wikis, etc) - Paul Butler</li>
 <li>13:30 Introduction to basic SasView code structure - Jeff Krzywon</li>
 <li>16:00 Introduction to model and documentation writing (SasView editors, rst and latex) - Paul Butler</li>
 </ul></td>
