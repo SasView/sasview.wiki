@@ -147,8 +147,7 @@ NOTE DELAYED START DUE TO WEATHER:
 </tr>
 <tr class="even">
 <td colspan="2"><ul>
-<li>10:00 Welcome and orientation</li>
-<li>10:40 other organizational stuff</li>
+<li>10:00 Welcome and orientation and general organizational stuff</li>
 </ul></td>
 </tr class="odd">
 <td><ul>
