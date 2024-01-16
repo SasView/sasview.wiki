@@ -25,12 +25,12 @@ TASKS:
 
 Materials models/workflows + sesans/interferometry
 --------------------------------------------------
-POTENTIAL PARTICIPANTS: Ryan Murphy, Ted, Anita Zhang, Yingriu Shang, Gernot Rother, Caitlyn Wolf
+POTENTIAL PARTICIPANTS: Ryan Murphy, Ted, Anita Zhang, Yingriu Shang, Gernot Rother
 
-REQUIRE HELP FROM: Paul Kienzle, Paul Butler
+REQUIRE HELP FROM: Paul Kienzle, Paul Butler, Caitlyn Wolf
 
 TASKS:
-* Extent invariant perspective to 3 phase invariant
+* Extent invariant perspective to 3-phase invariant
 * Add pore size distribution
 * Consider other materials relevant models (look at IRENA for example)
 * Build concrete models (sum but with named parameters?)
@@ -120,7 +120,7 @@ Build issues and release automation (actions, conda, CI)
 --------------------------------------------------------
 INTERESTED PARTICIPANTS: Max Rakitin, Jeff Krzywon, Piotr Rozyczko, Lucas Wilkins, Mathieu Doucet, Maria Patrou
 
-REQUIRE HELP FROM: Jeff Krzywon, Lucas Wilkins, (Wojciech Potrzebowski)
+REQUIRE HELP FROM: Jeff Krzywon, Lucas Wilkins, Tim Snow, (Wojciech Potrzebowski)
 
 TASKS:
 * Simplify conda release on all platforms
