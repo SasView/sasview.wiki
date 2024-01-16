@@ -22,12 +22,12 @@ some of the pinning of dependencies in requirements.txt below may fail. In this 
     git clone https://github.com/SasView/sasmodels.git
     git clone https://github.com/SasView/sasdata.git
 
-### Go to `sasview` folder and install dependencies:
+### Install dependencies:
 For MAC OS, as of Jan 11, 2024 first run
 
     conda install conda-forge::pycairo
 
-ALL OS(including Mac)
+ALL OS(including Mac) - Navigate to the sasview repository directory and run the command
 
     pip install -r build_tools/requirements.txt
 
