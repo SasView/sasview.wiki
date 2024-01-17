@@ -140,8 +140,8 @@ NOTE DELAYED START DUE TO WEATHER:
 <col width="50%" />
 </colgroup>
 <tbody>
-<th> Room 315 - Working groups</th>
-<th>Room 314 - training/tutorials/discussion groups</th>
+<th> Room 314 - Working groups</th>
+<th>Room 315 - training/tutorials/discussion groups</th>
 <tr class="odd">
 <td colspan="2"><h3 align="center">Tuesday January 16th</h3></td>
 </tr>
