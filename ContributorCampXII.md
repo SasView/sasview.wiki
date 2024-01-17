@@ -175,8 +175,6 @@ NOTE DELAYED START DUE TO WEATHER:
 <li>20:00 Social at the hotel bar/lounge </li>
 </ul></td>
 <td><ul>
-<li>09:00 The review process and pull requests (Pre-Requisite = basic git/github knowledge) - Paul Butler</li>
-<li>11:00 SasView Coding Conventions and Best Practices? - Lucas Wilkins?</li>
 <li>13:30 Discussion I: Topic TBA (How to leverage ML and AI in SasView)</li>
 <li>16:00 Discussion II: Topic TBA (Plot refactoring: requirements and design?)
 </ul></td>
@@ -194,6 +192,8 @@ NOTE DELAYED START DUE TO WEATHER:
 <li>20:00 Social at the hotel bar/lounge </li>
 </ul></td>
 <td><ul>
+<li>09:00 The review process and pull requests (Pre-Requisite = basic git/github knowledge) - Paul Butler</li>
+<li>11:00 SasView Coding Conventions and Best Practices? - Lucas Wilkins?</li>
 <li>16:00 Discussion III: Topic TBA (sasview api, web UI and data pipelines?</li>
 </ul></td>
 </tr>
