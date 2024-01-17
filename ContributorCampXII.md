@@ -175,8 +175,12 @@ NOTE DELAYED START DUE TO WEATHER:
 <li>20:00 Social at the hotel bar/lounge </li>
 </ul></td>
 <td><ul>
-<li>13:30 Discussion I: Topic TBA (How to leverage ML and AI in SasView)</li>
-<li>16:00 Discussion II: Topic TBA (Plot refactoring: requirements and design?)
+<li>All Day: Breakout Group Discussions as needed</li>
+<ul>
+<li>How to leverage ML and AI in SasView?</li>
+<li>Plot refactoring: requirements and design?</li>
+<li>sasview api, web UI and data pipelines?</li>
+</ul>
 </ul></td>
 </tr>
 <tr class="odd">
