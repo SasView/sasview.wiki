@@ -196,7 +196,7 @@ NOTE DELAYED START DUE TO WEATHER:
 <li>20:00 Social at the hotel bar/lounge </li>
 </ul></td>
 <td><ul>
-<li>09:30 The review process and pull requests by example (Pre-Requisite = basic git/github knowledge) - Paul Butler and Jeff Krzywon</li>
+<li>09:30 The review process and pull requests: a worked example - Paul Butler and Jeff Krzywon</li>
 <li>Rest of the Day: Breakout Group Discussions as needed</li>
 <ul>
 <li>How to leverage ML and AI in SasView?</li>
