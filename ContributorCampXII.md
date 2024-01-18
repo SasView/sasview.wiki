@@ -299,6 +299,8 @@ As the camp approaches it is good to think a bit about exactly where one hopes t
 * For a list of known documentation issues see [here for sasview](https://github.com/SasView/sasview/labels/Documentation), and [here for sasmodels](https://github.com/SasView/sasmodels/labels/Documentation)
 * Here is a list of [reported problems with models](https://github.com/SasView/sasmodels/labels/Model%20Issues)
 
-Finally, for those looking for longer term bigger projects, here is a list of available [coding projects](https://github.com/SasView/sasview/wiki/Contributor_Projects) to work on.
+For those looking for longer term bigger projects, here is a list of available [coding projects](https://github.com/SasView/sasview/wiki/Contributor_Projects) to work on.
 
 Alternatively, if the suggestions above are not in keeping with your skill set, there are always plenty of opportunities to contribute by [Helping Others To Use SasView](https://github.com/SasView/sasview/wiki/HelpOthersUseSasView), for example, by creating [Tutorials](https://github.com/SasView/sasview/wiki/TutorialsTNGList) or other content.
+
+Finally, [here is the page](https://github.com/SasView/sasview/wiki/ContributorCampXII_Topics) capturing these and organizing based on interest groups.
