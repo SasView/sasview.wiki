@@ -217,7 +217,13 @@ NOTE DELAYED START DUE TO WEATHER:
 <li>13:30 Work</li>
 </ul></td>
 <td><ul>
-<li>11:00 SasView Coding Conventions and Best Practices? - Lucas Wilkins?</li>
+<li>All Day: Breakout Group Discussions as needed</li>
+<ul>
+<li>How to leverage ML and AI in SasView?</li>
+<li>Plot refactoring: requirements and design?</li>
+<li>sasview api, web UI and data pipelines?</li>
+<li>Other</li>
+</ul>
 </ul></td>
 <tr class="odd">
 <td colspan="2"><ul>
