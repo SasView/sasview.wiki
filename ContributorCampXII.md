@@ -215,6 +215,8 @@ NOTE DELAYED START DUE TO WEATHER:
 <li>11:00 Regular work</li>
 <li>12:30 Lunch break</li>
 <li>13:30 Work</li>
+<li>18:30 Steak night = Iron Hill Brewery & Restaurant, 147 E. Main St</li>
+<li>20:30 Social at the hotel bar/lounge</li>
 </ul></td>
 <td><ul>
 <li>All Day: Breakout Group Discussions as needed</li>
@@ -225,19 +227,6 @@ NOTE DELAYED START DUE TO WEATHER:
 <li>Other</li>
 </ul>
 </ul></td>
-<tr class="odd">
-<td colspan="2"><ul>
-<li>15:30 <a href="ContributorCampXII_RoadmapDiscuss"> General Roadmap Discussion</a> - ROOM 516</li>
-</ul></td>
-</tr>
-<tr>
-<td><ul>
-<li>18:30 Steak night = Iron Hill Brewery & Restaurant, 147 E. Main St</li>
-<li>20:30 Social at the hotel bar/lounge</li>
-</ul></td>
-<td>
-</td>
-</tr>
 <tr class="odd">
 <td colspan="2"><h3 align="center">Saturday January 20th</h3></td>
 </tr>
@@ -262,8 +251,6 @@ Basic python concepts and using Jupyter notebooks to script sasview</li>
 <li>11:00 Regular work</li>
 <li>12:30 Lunch break</li>
 <li>13:30 Work</li>
-<li>18:30 Dinner</li>
-<li>20:00 Social at the hotel bar/lounge </li>
 </ul></td>
 <td><ul>
 <li>09:00 What can SasView do for me: An overview of less well known features - Jeff Krzywon</li>
@@ -275,6 +262,19 @@ Basic python concepts and using Jupyter notebooks to script sasview</li>
 <li>Other</li>
 </ul>
 </ul></td>
+</tr>
+<tr class="odd">
+<td colspan="2"><ul>
+<li>15:30 <a href="ContributorCampXII_RoadmapDiscuss"> General Roadmap Discussion</a> - ROOM TBA</li>
+</ul></td>
+</tr>
+<tr>
+<td><ul>
+<li>18:30 Dinner</li>
+<li>20:00 Social at the hotel bar/lounge </li>
+</ul></td>
+<td>
+</td>
 </tr>
 <tr class="odd">
 <td colspan="2"><h3 align="center">Monday January 22nd</h3></td>
