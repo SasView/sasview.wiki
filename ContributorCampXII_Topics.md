@@ -31,7 +31,7 @@ REQUIRE HELP FROM: Paul Kienzle, Paul Butler, Caitlyn Wolf
 
 TASKS:
 * Extent invariant perspective to 3-phase invariant
-[Add pore size distribution](https://github.com/SasView/sasview/wiki/PoreSizeDistribution)
+* [Add pore size distribution](https://github.com/SasView/sasview/wiki/PoreSizeDistribution)
 * Consider other materials relevant models (look at IRENA for example)
 * Build concrete models (sum but with named parameters?)
 * Document
