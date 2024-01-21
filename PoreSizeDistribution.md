@@ -34,10 +34,10 @@ Thus the plan is to implement a new perspective, firstly just as code that can b
 - [ ] Check implementation of slit smearing in Irena and then how to implement in SasView @ryan
 - [ ] Develop methods to obtain uncertainties on output distribution. Look at what Irena does, consider doing something "smarter"? @ryan @yingrui
 - [ ] Do extrapolation at high and low Q - copy / use functions from Invariant Perspective? @ryan
-- [ ] Develop testing
+- [ ] Develop testing - test data sets @ryan / test data sets output from Irena @ryan / and GSAS II @ajj / and prinsas @RotherG
 - [ ] Decide on design of GUI
 - [ ] Implement GUI
 - [ ] Decide on a release target for non-guy (6.1?) and gui (6.3?) parts
-- [ ] Create issue list and assign work
+- [ ] Create issue list and assign work 
 
 
