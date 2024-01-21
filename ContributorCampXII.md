@@ -265,7 +265,7 @@ Basic python concepts and using Jupyter notebooks to script sasview</li>
 </tr>
 <tr class="odd">
 <td colspan="2"><ul>
-<li>15:30 <a href="ContributorCampXII_RoadmapDiscuss"> General Roadmap Discussion</a> - ROOM TBA</li>
+<li>16:00 <a href="ContributorCampXII_RoadmapDiscuss"> General Roadmap Discussion</a> - ROOM TBA</li>
 </ul></td>
 </tr>
 <tr>
