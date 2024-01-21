@@ -30,7 +30,7 @@ POTENTIAL PARTICIPANTS: Ryan Murphy, Ted, Anita Zhang, Yingriu Shang, Gernot Rot
 REQUIRE HELP FROM: Paul Kienzle, Paul Butler, Caitlyn Wolf
 
 TASKS:
-* Extent invariant perspective to 3-phase invariant https://www.sasview.org/docs/user/qtgui/Perspectives/Invariant/invariant_help.html#extension-to-three-or-more-phases
+* [Extend invariant perspective to 3-phase invariant ](https://www.sasview.org/docs/user/qtgui/Perspectives/Invariant/invariant_help.html#extension-to-three-or-more-phases)
 * [Add pore size distribution](https://github.com/SasView/sasview/wiki/PoreSizeDistribution)
 * Consider other materials relevant models (look at IRENA for example)
 * Build concrete models (sum but with named parameters?)
