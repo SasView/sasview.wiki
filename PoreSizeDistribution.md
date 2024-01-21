@@ -38,6 +38,6 @@ Thus the plan is to implement a new perspective, firstly just as code that can b
 - [ ] Decide on design of GUI
 - [ ] Implement GUI
 - [ ] Decide on a release target for non-guy (6.1?) and gui (6.3?) parts
-- [ ] Create issue list and assign work 
+- [ ] Create issue list and assign work @ajj
 
 
