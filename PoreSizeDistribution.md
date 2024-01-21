@@ -33,6 +33,7 @@ Thus the plan is to implement a new perspective, firstly just as code that can b
 - [ ] Write perspective code that can take Data1d objects and maxent parameters and call the GSAS II methods for doing the maxent calculation of size distribution. Discussion of how this should work is needed - what should be returned for example? 
 - [ ] Check implementation of slit smearing in Irena and then how to implement in SasView
 - [ ] Develop methods to obtain uncertainties on output distribution. Look at what Irena does, consider doing something "smarter"?
+- [ ] Do extrapolation at high and low Q - copy / use functions from Invariant Perspective?
 - [ ] Develop testing
 - [ ] Decide on design of GUI
 - [ ] Implement GUI
