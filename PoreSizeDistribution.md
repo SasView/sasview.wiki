@@ -28,13 +28,13 @@ Thus the plan is to implement a new perspective, firstly just as code that can b
 
 ## To Do
 
-* Create branch and initial files for perspective
-* Import GSAS II code to branch
-* Write perspective code that can take Data1d objects and maxent parameters and call the GSAS II methods for doing the maxent calculation of size distribution. Discussion of how this should work is needed - what should be returned for example? 
-* Develop testing
-* Decide on design of GUI
-* Implement GUI
-* Decide on a release target for non-guy (6.1?) and gui (6.3?) parts
-* Create issue list and assign work
+* [ ] Create branch and initial files for perspective
+* [ ] Import GSAS II code to branch
+* [ ] Write perspective code that can take Data1d objects and maxent parameters and call the GSAS II methods for doing the maxent calculation of size distribution. Discussion of how this should work is needed - what should be returned for example? 
+* [ ] Develop testing
+* [ ] Decide on design of GUI
+* [ ] Implement GUI
+* [ ] Decide on a release target for non-guy (6.1?) and gui (6.3?) parts
+* [ ] Create issue list and assign work
 
 
