@@ -35,11 +35,6 @@ some of the pinning of dependencies in requirements.txt below may fail. In this 
 
     pip install pyopencl
 
-### Install sasdata, sasmodels, and sasview
-Navigate to sasdata, sasmodels, and sasview folders (separately) and run:
-
-    python setup.py install 
-
 ### Navigate to the `sasview` folder and run:
     python run.py
 
