@@ -23,15 +23,15 @@ some of the pinning of dependencies in requirements.txt below may fail. In this 
     git clone https://github.com/SasView/sasdata.git
 
 ### Install dependencies:
-For MAC OS, as of Jan 11, 2024 first run
+#### WARNING: For MAC OS you must FIRST run the following (as of Jan 11, 2024):
 
     conda install conda-forge::pycairo
 
-ALL OS(including Mac) - Navigate to the sasview repository directory and run the command
+#### NOW: for ALL OS(**including Mac**) - Navigate to the sasview repository directory and run the command
 
     pip install -r build_tools/requirements.txt
 
-and, if you want GPU support
+#### FINALLY: if you want GPU support run the following command
 
     pip install pyopencl
 
