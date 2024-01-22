@@ -3,7 +3,7 @@
 ## Background
 Implement pore size distribution from Irena:
 
-## Relevant Paper
+## Relevant Info
 The paper most relevant to the implementation of the code is this: [https://doi.org/10.1093/mnras/211.1.111](https://doi.org/10.1093/mnras/211.1.111) (J Skilling and RK Bryan; MNRAS 211 (1984) 111 - 124.)
 
 https://saxs-igorcodedocs.readthedocs.io/en/stable/Irena/SizeDistribution.html
