@@ -20,6 +20,7 @@ Status: PR awaiting - good for 6.0
 * Kush Patel:?
 * Ben Thomson: linear bead? Status:
 * Josiah Hanson: ?
+
 Status: Works in progress to go to marketplace for now.
 
 **Slicers** (Jack/Paul B./Lucas/Jonathan)<br>
