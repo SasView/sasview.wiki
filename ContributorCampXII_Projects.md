@@ -42,7 +42,7 @@ Status:
 * testing of mag gen scat calc. 
 Status: will have meeting ~ 2weeks after camp
 
-**Gen scattering fix for x-ray and hydration (Kristian? with help from Yun? Paul? Tim?)<br>
+**Gen scattering fix for x-ray and hydration** (Kristian? with help from Yun? Paul? Tim?)<br>
 Status:
 
 **AI/ML tool for guidance** (Robert Graham)<br>
@@ -56,3 +56,10 @@ Status:
 
 **Web app** (Tyler Martin .. with help from BNL?, Krzywon?, Maranville?, others?)<br>
 Status:
+
+**SESANS/interferometry** (Caitlyn Wolf, Paul Kienzle, Lucas Wilkins, Ryan Murphy, Gernot Rother, Anita Zhang, Ted Egnaczyk, Katie Weigandt)<br>
+* Discussed outstanding PR #536 in sasmodels on oriented sesans transform. This will require more discussion among SESANS community and is planned for implementation after 6.0.
+* Goal: update fitting perspective with checkbox for sesans/dark field data that will switch the perspective to real space and enable simulation without data (current issue in SasView).
+* Goal: accept dark field spectra without requiring a sesans file. Short term fix could use a header in a generic text or csv file? Long term fix would need to consider standard file formats in the dark field community. 
+* Long Term Goal: extend use of slicers to extract one-dimensional dark field spectra from image stacks (dark field images as a function of autocorrelation length).
+* Conclusion: smaller edits including updates to units and nomenclature as well as minor bug fixes to existing sesans infrastructure is the plan for 6.0. 
