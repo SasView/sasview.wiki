@@ -26,7 +26,7 @@ Status: Works in progress to go to marketplace for now.
 Status: New stuff will have to go into next release but will removing boxsum be a breaking change (i.e 7.0)? The changes to boxslicer and wedge slicer should be ready. What about new manipulations.py? will that be a breaking change (i.e. 7.0)
 
 **sasdata refactor** (Krzywon)<br>
-Status: Tied up with plot refactoring and 
+Status: Tied up with plot refactoring and the data explorer refactoring
 
 **Gen scattering Debye calculation speed up** (Kristian -- with help from Piotr?, Lucas?, Tim?, Paul K?, Others?)<br>
 Status: for nuclear Debye calculation only this may be ready for 6.0 and would be a game changer for protein use so would try to include. Yun suggests altering interface to keep old and new calculations - Tim is looking at other speedup enhancements which could involve the use of PyTorch (see sasmodels refactor effort), will not be ready for 6.0.
@@ -50,7 +50,7 @@ Status: FUTURE
 Status: Aim to have first go ready by ~ June/July --> next release?
 
 **Plot refactor** (Lucas plus, Krzywon, Piotr ??)<br>
-Status: major effort tied to sasdata - not for 6.0
+Status: major effort tied to sasdata and the data explorer refactoring- not for 6.0
 
 **sasmodels refactor** (Mat, Maria, Paul)<br>
 Status: Basic design work started looking at using PyTorch - not for 6.0
