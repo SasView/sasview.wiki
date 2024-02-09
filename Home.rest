@@ -26,8 +26,8 @@ In order to be more inclusive and encourage full participation from all contribu
 
 [[Code/Contributor Camp planning page|CodeCampPlanning]]
 
-* [[Contributor Camp-XII| ContributorCampXII]] will be held at the University of Delaware, US, 16-22 January 2024.
-* [[Code Camp-XI| CodeCampXI]] will be held in Oxfordshire, UK, 15th-23rd September.
+* [[Contributor Camp-XII| ContributorCampXII]] was held at the University of Delaware, US, 16-22 January 2024.
+* [[Code Camp-XI| CodeCampXI]] was held in Oxfordshire, UK, 15th-23rd September.
 * [[Code Camp-X| CodeCampX]] was held near Szklarska Poręba, Poland, 25 October-1 November 2022.
 * Code Camp-X [[was originally planned| CodeCampNotX]] to be held at Caltech, March 2020 however due to coronvirus outbreak it was postponed.
 * [[Code Camp-IX| CodeCampIX]] was held in Grenoble France, 25-31 March 2019.
