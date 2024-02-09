@@ -22,7 +22,7 @@ The current list of Next-Generation Tutorials, and instructions on how to write 
 
 Code & Contributor Camps
 ========================
-In order to be more inclusive and encourage full participation from all contributors regardless of coding skills (or complete lack thereof even) we have rebranded the camps to Contributor Camp as of 2024.
+In order to be more inclusive and encourage full participation from all contributors regardless of coding skills (or complete lack thereof even) we have rebranded the Code Camps to Contributor Camps as of 2024.
 
 [[Code/Contributor Camp planning page|CodeCampPlanning]]
 
