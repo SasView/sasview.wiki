@@ -2,7 +2,7 @@ Developer Guides and SasView API
 ================================
 -   [Getting Started](DevNotes_DevGuide_GettingStarted)
 -   [SasView Coding Rules](DevNotes_DevGuide_CodingRules)
--   [Build SasView using any branch from sibling repositories](https://github.com/SasView/sasview/wiki/Build-SasView-using-any-branch-from-sibling-repositories): A way to test changes made in sibling repositories without before merging those changes to master.
+-   [Build SasView using any branch from sibling repositories](https://github.com/SasView/sasview/wiki/Build-SasView-using-any-branch-from-sibling-repositories): A way to test changes made in sibling repositories before merging those changes to master.
 -   [Running and adding unit tests to SasView](https://github.com/SasView/sasview/wiki/Unit-testing-suites)
 -   [Developer environment set up](https://github.com/SasView/sasview/wiki/DevNotes_CondaDevEnviroment) 
 -   [How to build the model docs from the command line](DevNotes_DevGuide_BuildDocs)
