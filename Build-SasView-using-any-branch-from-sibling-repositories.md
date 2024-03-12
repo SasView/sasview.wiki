@@ -2,11 +2,11 @@
 
 **Work-in-progress** This procedure is not finalized and is for testing purposes only. Please modify this page as you find issues.
 
-Sibling repositories currently include `bumps`, `sasdata`, and `sasmodels`, but could extend to others in the future.
+During development of SasView, changes are often made to one of the sibling repositories, which currently include `bumps`, `sasdata`, and `sasmodels`. The ideal method for testing bug fixes and new features is using an installed version that an end-user would see. This procedure allows a developer to generate SasView distributables using branches that have not been merged in sibling repositories.
 
-## Create a branch in SasView based on the release branch you want this feature or bug fix to be included in:
+## Checkout the SasView branch you want this feature or bug fix to be included in:
 
-Create a new SasView branch based off the branch you want your sibling changes to be incorporated into. This will typically be main​, but could be a specific release branch
+If you have changes made in the `sasview` repository, checkout your branch, referred to as `<new_sasview_branch>` and skip the rest of this step. Otherwise, create a new SasView branch based off the branch you want your sibling changes to be incorporated into. This will typically be main​, but could be a specific release branch
 
     git branch <new_sasview_branch>​ <main|release_x.y.z>​; git checkout <new_sasview_branch>
 
@@ -16,7 +16,7 @@ Create a new SasView branch based off the branch you want your sibling changes t
 
 ## Modify the SasView file .github\workflows\ci.yml
 
-Look for the step named `Fetch sources of sibling projects​`
+Search the file for `Fetch sources of sibling projects​`
 
 Change the line `git clone --depth=50 --branch=<master|release_x.y.z>​ https://github.com/<bumps|SasView>/<sibling>.git ../<sibling>`​ to `git clone --depth=50 --branch=<sibling_branch> https://github.com/<bumps|SasView>/<sibling>.git ../<sibling>`​ for the sibling repository or repositories you've made changes to.
 
