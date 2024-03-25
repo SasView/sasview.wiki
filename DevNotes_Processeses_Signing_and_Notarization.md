@@ -7,3 +7,14 @@ base64 -i Certificates.p12 | bcopy
 Go to your Github project and navigate to Settings -> Secrets where you can add new secrets. Create a new repository secret, I’ve called it MACOS_CERTIFICATE, and paste the encoded certificate. Create another secret name, for example MAOS_CERTIFICATE_PWD, where you store the certificate password (created by or someone else).
 
 ![image](https://github.com/SasView/sasview/assets/4189922/eef599ec-9c5f-4e86-a12c-aad92bef05df)
+
+In order to peroform notrarization one also need create app-specific passwords
+How to generate an app-specific password
+
+    Sign in to [appleid.apple.com](https://appleid.apple.com/account/home).
+
+    In the Sign-In and Security section, select App-Specific Passwords.
+
+    Select Generate an app-specific password or select the Add buttonBlue plus sign icon., then follow the steps on your screen.
+
+    Enter or paste the app-specific password into the password field of the app.
