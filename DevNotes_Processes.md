@@ -10,5 +10,5 @@ Current Processes and Procedures for the SasView Project
 -   [Sasmodel Marketplace deployment process](DevNotes_Processeses_MarketplaceDeployment)
 -   [UTK Server mailman and postfix configuration](DevNotes_Processeses_MailmanConfig)
 -   [UTK Server Admin notes and history](DevNotes_Processeses_UTKServerAdminNotes)
--   [Mac OSX notarization](DevNotes_Processeses_Notarization) 
+-   [Mac OSX signing and notarization](DevNotes_Processeses_Signing_and_Notarization) 
 -   [Slack Management](Slack_management) 
