@@ -11,10 +11,7 @@ Go to your Github project and navigate to Settings -> Secrets where you can add 
 In order to peroform notrarization one also need create app-specific passwords
 How to generate an app-specific password
 
-    Sign in to [appleid.apple.com](https://appleid.apple.com/account/home).
-
-    In the Sign-In and Security section, select App-Specific Passwords.
-
-    Select Generate an app-specific password or select the Add buttonBlue plus sign icon., then follow the steps on your screen.
-
-    Enter or paste the app-specific password into the password field of the app.
+* Sign in to [appleid.apple.com](https://appleid.apple.com/account/home).
+* In the Sign-In and Security section, select App-Specific Passwords.
+* Select Generate an app-specific password or select the Add buttonBlue plus sign icon., then follow the steps on your screen.
+* Enter or paste the app-specific password into the password field of the app.
