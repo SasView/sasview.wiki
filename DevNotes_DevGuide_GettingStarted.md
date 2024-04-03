@@ -4,6 +4,10 @@
 
 To get started you need a Github account. If you don’t already have one, sign up for a Github account [follow this link](https://github.com/). Once this is done, send it to Wojciech Potrzebowski (wojciech.potrzebowski@esss.se) or Paul Butler (butlerpd@udel.edu) 
 
+### Developer mailing list
+
+Go to to request being added to the developer mailing list or emails Paul Butler (butlerpd@udel.edu), Wojciech Ptrzebowski (wojciech.potrzebowski@esss.se), or Steve King (stephen.king@stfc.ac.uk) and ask to be added. All reminders and announcements regarding the fortnightly developer meeting as well as critical other announcements go out over this list.
+
 ### Slack
 
 Sign up for the SasView Slack channel; [follow this link](https://sasview.slack.com/) 
