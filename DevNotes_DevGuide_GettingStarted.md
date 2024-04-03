@@ -6,7 +6,7 @@ To get started you need a Github account. If you don’t already have one, sign 
 
 ### Developer mailing list
 
-Go to to request being added to the developer mailing list or emails Paul Butler (butlerpd@udel.edu), Wojciech Ptrzebowski (wojciech.potrzebowski@esss.se), or Steve King (stephen.king@stfc.ac.uk) and ask to be added. All reminders and announcements regarding the fortnightly developer meeting as well as critical other announcements go out over this list.
+Go to http://lists.sasview.org/cgi-bin/mailman/listinfo/developers to request being added to the developer mailing list or emails Paul Butler (butlerpd@udel.edu), Wojciech Potrzebowski (wojciech.potrzebowski@esss.se), or Steve King (stephen.king@stfc.ac.uk) and ask to be added. All reminders and announcements regarding the fortnightly developer meeting as well as critical other announcements go out over this list.
 
 ### Slack
 
