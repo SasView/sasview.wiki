@@ -11,4 +11,3 @@
       * Only bugs introduced since 5.0.6 (including pyside issues) can still be addressed
     * Target freeze for strict documentation changes and new models mid May
   * Full release still on schedule for summer 2024.
-* Discu
