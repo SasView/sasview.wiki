@@ -39,7 +39,7 @@ The Caltech campus is well-supplied with eateries and places for coffee. Click [
 Contact Information
 -------------------
 
--   Until more details are finalized, Paul Butler (butlerpd@udel.edu) or Wojciech Potrzebowski (wojciech.potrzebowski@esss.se)
+-   Until more details are finalized, Paul Butler (butlerpd@udel.edu) or Wojciech Potrzebowski
 
 Participants (current list)
 ---------------------------
