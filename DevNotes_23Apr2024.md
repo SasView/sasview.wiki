@@ -1,9 +1,9 @@
 * News: It looks like we will have several short term students again this summer
 * Plot refactor project discussion -- *Julius*
 * Status updates on projects?
-  * GSC fast Debye calculator (debye efficiency) https://github.com/SasView/sasview/pull/2731 
   * Materials (pore size distribution and 3 phase invariant) ( https://github.com/SasView/sasview/issues?q=is%3Aissue+is%3Aopen+pore)
   * mumag https://github.com/SasView/sasview/pull/2825?
+  * GSC fast Debye calculator (debye efficiency) https://github.com/SasView/sasview/pull/2731 
 * Release 6.0.0 now in code freeze. Full release for
   * No new PR against 6.0.0 except
     * documentation
