@@ -1,0 +1,15 @@
+* Discussion
+  * What Names need to be added to the contributors list? the collaborators list?
+  * Do we need a new splash screen for 6.0? Is anyone willing and able do to it? and do we keep logos? do we need to add some if so?
+* Status updates on projects?
+  * Materials (pore size distribution and 3 phase invariant) ( https://github.com/SasView/sasview/issues?q=is%3Aissue+is%3Aopen+pore)
+  * mumag https://github.com/SasView/sasview/pull/2825?
+  * GSC fast Debye calculator (debye efficiency) https://github.com/SasView/sasview/pull/2731 
+* Release 6.0.0 now in code freeze. Full release for summer
+  * No new PR against 6.0.0 except
+    * documentation
+    * Fixes to bugs introduced in 6.0.0
+  * Make release of beta asap
+  * Need to test - any new bugs caught should be priority for fixing
+  * We need to quickly finalize approval and merge remaining PR https://github.com/SasView/sasview/wiki/v6.0.0
+* AOB
