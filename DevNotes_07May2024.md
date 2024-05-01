@@ -1,4 +1,5 @@
 * Discussion
+  * Logging system: what to force console pop up for. Only errors (current) or also warnings?
   * What Names need to be added to the contributors list? the collaborators list?
   * Do we need a new splash screen for 6.0? Is anyone willing and able do to it? and do we keep logos? do we need to add some if so?
 * Status updates on projects?
