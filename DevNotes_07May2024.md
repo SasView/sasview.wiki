@@ -13,11 +13,12 @@
   * mumag https://github.com/SasView/sasview/pull/2825?
 * Release 6.0.0 now in code freeze. Full release for summer
   * No new PR against 6.0.0 except
-    * documentation
+    * documentation - actually several new features probably still need documentation?
     * Fixes to bugs introduced in 6.0.0
   * We need to finalize approval for ~ two more PR https://github.com/SasView/sasview/wiki/v6.0.0
   * We need final cleanup for beta asap
-    * update ALL locations containing year and version
-    * a prelim list of what's changed
+    * Update ALL locations containing year and version?
+    * A prelim list of what's changed
+    * Other?
   * Need to test - any new bugs caught should be priority for fixing
 * AOB
