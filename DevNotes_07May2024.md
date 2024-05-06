@@ -3,12 +3,14 @@
   * What Names need to be added to the contributors list? the collaborators list?
   * Do we need a new splash screen for 6.0? Is anyone willing and able do to it? and do we keep logos? do we need to add some if so?
 * Status updates on projects?
-  * Materials (pore size distribution and 3 phase invariant) ( https://github.com/SasView/sasview/issues?q=is%3Aissue+is%3Aopen+pore)
-  * mumag https://github.com/SasView/sasview/pull/2825?
+  * Plot refactoring project
   * GSC fast Debye calculator (debye efficiency) https://github.com/SasView/sasview/pull/2731
     * Windows and Ubuntu are now supported in 6.0
     * Mac is still an issue. It works in developer environments but not yet reliably in the installer so 6.0 will be using old method for mac
     * Should we close https://github.com/SasView/sasview/pull/2731? which is the same thing against main I think?
+    * Next steps?
+  * Materials (pore size distribution and 3 phase invariant) ( https://github.com/SasView/sasview/issues?q=is%3Aissue+is%3Aopen+pore)
+  * mumag https://github.com/SasView/sasview/pull/2825?
 * Release 6.0.0 now in code freeze. Full release for summer
   * No new PR against 6.0.0 except
     * documentation
