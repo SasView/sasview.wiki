@@ -1,5 +1,6 @@
 ## Fortnightly Meeting Agenda Minutes
 
+* [June 4, 2024](DevNotes_4Jun2024)
 * [May 21, 2024](DevNotes_21May2024)
 * [May 7, 2024](DevNotes_07May2024)
 * [April 23, 2024](DevNotes_23Apr2024)
