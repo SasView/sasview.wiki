@@ -4,12 +4,20 @@
   * Any updates on intern project discussions?
   * Any updates on GSC fast Debye calculator for Mac (debye efficiency) https://github.com/SasView/sasview/pull/2882
   * Any updates on mumag https://github.com/SasView/sasview/pull/2825?
-  * Any updates on Materials (pore size distribution and 3 phase invariant) ( https://github.com/SasView/sasview/issues?q=is%3Aissue+is%3Aopen+pore)
+  * Any updates on Materials (pore size distribution and 3 phase invariant - https://github.com/SasView/sasview/issues?q=is%3Aissue+is%3Aopen+pore)
 * Release discussions
   * Update on status of Beta release? Jeff
   * "Contributor" list update
+    * Categories and meaning
+      * Only two: creators = part of the citation (like authorship) and contributors = **not** part of the citation (more like acknowledgements)
+      * Within non-citation category of "contributors" the list of accepted contributor types Zenodo follows is the DataCite vocabulary https://datacite-metadata-schema.readthedocs.io/en/4.5/appendices/appendix-1/contributorType/
+      * Recommendation to date: keep number of types to a minimum
+      * Questions:
+        * Where to draw the "authorship" vs "acknowledgment" line?
+        * What types of "contributor/acknowledged individuals"? The full list as appropriate? Just one ("Related Person" for example)? in between?
+        * Does it still make sense to be listed both as a creator (author list) and contributor (acknowledgement list)?
+      * We should make sure we align "how you can contribute" with whatever "policy" we come up with?
     * Status of list https://github.com/SasView/sasview/pull/2883
-    * Categories and meaning - need to make sure we align "how you can contribute" with policy here
   * Status of What's new box https://github.com/SasView/sasview/pull/2880
     * see Change list too?
   * Status of splash screen update https://github.com/SasView/sasview/issues/2878
