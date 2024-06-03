@@ -16,7 +16,7 @@
         * Where to draw the "authorship" vs "acknowledgment" line?
         * What types of "contributor/acknowledged individuals"? The full list as appropriate? Just one ("Related Person" for example)? in between?
         * Does it still make sense to be listed both as a creator (author list) and contributor (acknowledgement list)?
-      * We should make sure we align "how you can contribute" with whatever "policy" we come up with?
+      * We should make sure we align "how you can contribute" with whatever "policy" we come up with? https://www.sasview.org/contribute/
     * Status of list https://github.com/SasView/sasview/pull/2883
   * Status of What's new box https://github.com/SasView/sasview/pull/2880
     * see Change list too?
