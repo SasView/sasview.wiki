@@ -1,4 +1,3 @@
-* All sasview PR are failing due to Signing problem on mac
 * Status updates on projects?
   * Any updates on plot refactoring project?
   * Any updates on intern project discussions?
@@ -7,6 +6,7 @@
   * Any updates on Materials (pore size distribution and 3 phase invariant - https://github.com/SasView/sasview/issues?q=is%3Aissue+is%3Aopen+pore)
 * Release discussions
   * Update on status of Beta release? Jeff
+    * failing OpenCL and Mac signing.
   * "Contributor" list update
     * Categories and meaning
       * Only two: creators = part of the citation (like authorship) and contributors = **not** part of the citation (more like acknowledgements)
