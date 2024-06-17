@@ -4,13 +4,6 @@ There are many places a code developer can contribute. For people with limited s
 
 Here we have collected some of the latter into a few small projects that would be appropriate as short term (a few weeks to a few months) projects, for example, for a summer intern/vacation student. They could also be of interest for anyone who feels like they would like to work on an actual feature rather than a bug and do not have a particularly pressing project of their own. But this list is by no means exhaustive.
  
-* Refactor plot transforms (Guinier, Porod, Kratky, Holtzer, etc)
-  * The transform should apply to the whole plot not just the current data on the plot. In particular, a plot used for fits should also transform the fit curve.
-  * This should probably live in the plotting section of the code and be general to every plot?
-  * Probably need a better nomenclature?
-  * Should this be separated out from the linearized fitting?
-* Collect all plots related to one type of analysis (e.g. fit plot, residuals, goodness of fit plots, and distribution plots) into a single tabbed structure. Note discussion [#2475](https://github.com/orgs/SasView/discussions/2475)
-  * Scaling (log/linear) should probably be independent to each tab?
 * Streamline the installation of marketplace models
   * From the interface in SasView (Tools or somewhere) enter model name
   * The function will download model from the marketplace and install it in the plugin directory, so it is recognizable by SasView
@@ -22,6 +15,12 @@ Here we have collected some of the latter into a few small projects that would b
   * To allow for other S(Q) options, in particular the locally monodisperse approximation
   * Better integration strategies (fast integration, adaptive integration - e.g. for very long rods)
   * Allow for model fits to 1D cuts of anisotropic data.
+* Improve documentation editor/regeneration
+  * Provide rendering on page being edited only separately from final integration into documentation (while working on changes)
+  * Make sure SasView does not crash when documentation (especially model documentation) fails to build correctly
+  * Build plugin model documentation that has not already been "compiled" everytime SasView is launched
+  * Provide menu item or button allowing to copy original documentation back
+  * Provide easy means for random user to submit documentation changes back to sasview github as a PR automatically.
 * Refactor slicers
   * Provide calculated properties for every ROI defined (box slicer, sector slicer, wedge slicer, annulus slicer et).  ROI properties should include: sum I, Ave I, Centroid I, and 2d peak fit with qcenter, I peak (height), width radial, width tangential.  Boxsum becomes obsolete then and should be removed.
   * Allow selection of multiple files for batch slicing without plotting them all (GUI)
@@ -67,39 +66,23 @@ Here we have collected some of the latter into a few small projects that would b
   * Auto generate renderable documentation from the model file assuming it includes documentation. 
  
 ## Enhancement Projects currently being worked on
+* Plot Refactoring (**ILL with help from subgroup of developers**)
+  * This has morphed into a much larger refactor project with overlapping dependency pieces (like data object refactoring). Below are just some of the earlier ideas that should also be covered in this major refactor
+  * See discussion https://github.com/orgs/SasView/discussions/2475
+  *Refactor plot transforms (Guinier, Porod, Kratky, Holtzer, etc)
+    * The transform should apply to the whole plot not just the current data on the plot. In particular, a plot used for fits should also transform the fit curve.
+    * This should probably live in the plotting section of the code and be general to every plot?
+    * Probably need a better nomenclature?
+    * Should this be separated out from the linearized fitting?
+  * Collect all plots related to one type of analysis (e.g. fit plot, residuals, goodness of fit plots, and distribution plots) into a single tabbed structure. Note discussion [#2475](https://github.com/orgs/SasView/discussions/2475)
+    * Scaling (log/linear) should probably be independent to each tab?
 * Integrate the hypergeometric function approach to fitting models (**Michael Wagener** - and ILL interns Dorian Lozano and Nouhaila Agouzal)
   * Do initial benchmarking of potential gains to zeroth order using this approach - [see final report](https://github.com/SasView/documents/blob/master/Development/2023InternWork/lozano_rapport_Wagener.pdf)
   * Explore how to maximize speed in the context of the sasmodels/sasview API
   * Explore options for using the hypergeometric function approach to polydisperse systems within the context of the sasmodels API
   * Refactor sasmodel as appropriate -- preferably in a backwardly (non breaking) compatible way 
-* Build an easy to use wysiwyg (or near wysiwig) documentation editor with the SasView GUI (**Paul Butler**)
-  * Provide  easy way to open offending documentation into the built-in editor
-    * Probably use locally installed rst but user should not have to know where they reside
-  * Provide markdown editor
-  * Provide way to "quickly" run sasview sphinx build of page so the user can see what the
-final result will look like
-  * Provide way to
-    * Change local build of sphinx docs to incorporate changes
-    * Submit change to SasView repos
-* Add ability to use a file/array as a know form factor to fit data to the structure factor (**Yun Liu**).
-  * adding an array type form factor
-  * add the calculation of the beta factor form PD file along with the form factor in the general scattering calculator to enable the beta approximation in the fit. 
 * Remote fitting interface (**Jeff Krzywon**)
   * Create web-based API to send fits to
   * Create server infrastructure to allow GPU-based fits
   * Fully scriptable interface for SasView
 
-## ILL internships (discussion)
-* Model acceleration using hypergeometric functions (Sylvain)
-  * Benchmark speed of several models in SasView vs CrystalScatter (Wagener & Forster, Sci. Rep. (2023) 13:780)
-  * Test & benchmark implementation of simple model
-  * Explore requirements for further acceleration (polydispersity loop, GPU, etc)?
-* Finish work concerning constraints (Lionel)
-  * Issues #2004, #2243, #2352, #2353, #2355, #2356 + fix tests
-  * Add option to save/load a set of constraints definitions
-* Add confirmation before closing fitting tabs (Lionel)
-  * Agreed? Select confirmation or not in user preferences?
-* Reduce / improve plot management? (Lionel, Sylvain)
-  * See refactor plot transforms and collect all plots above
-  * See discussion #2475
-  * But probably too big and too much preliminary work and coordination needed?
