@@ -5,6 +5,9 @@
   * Any updates on mumag https://github.com/SasView/sasview/pull/2825? --> ready for review?
   * Any updates on Materials (pore size distribution and 3 phase invariant - https://github.com/SasView/sasview/issues?q=is%3Aissue+is%3Aopen+pore) --> Next tasks defined but will be July before progress can be made.
 * Release discussions
+  * numpy 2.0 is out and breaks stuff.
+    * short term .. pin to <2.0?
+    * Long term fixes - how does it effect dependencies? (bumps need fixing/ Braden worked on sasmodels....)
   * Update on status of Beta release? Jeff
     * Mac signing status?
     * Other?
