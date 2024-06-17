@@ -14,6 +14,6 @@
   * Status of What's new box https://github.com/SasView/sasview/pull/2880
     * needs review? or ready to merge
   * Status of splash screen and icon - Lucas was to provide color update to Wojciech who will then make a PR with splash screen and icon https://github.com/SasView/sasview/issues/2878
-* PR to discuss: https://github.com/SasView/sasview/pulls?q=is%3Apr+is%3Aopen+label%3A%22Discuss+At+The+Call%22
+* PR to discuss: https://github.com/SasView/sasview/labels/Discuss%20At%20The%20Call
 * Summer schedule: do we want to move to monthly with weekly+ project meetings? or keep as is?
 * AOB
