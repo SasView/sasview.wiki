@@ -10,9 +10,9 @@
     * Other?
   * "Contributor" list update
     * Straw proposal "policy" - Paul  (nearly ready)
-    * Status of list https://github.com/SasView/sasview/pull/2883
+    * Should we merge what we already have? https://github.com/SasView/sasview/pull/2883
   * Status of What's new box https://github.com/SasView/sasview/pull/2880
-    * see Change list too?
+    * needs review? or ready to merge
   * Status of splash screen and icon - Lucas was to provide color update to Wojciech who will then make a PR with splash screen and icon https://github.com/SasView/sasview/issues/2878
 * PR to discuss: https://github.com/SasView/sasview/pulls?q=is%3Apr+is%3Aopen+label%3A%22Discuss+At+The+Call%22
 * Summer schedule: do we want to move to monthly with weekly+ project meetings? or keep as is?
