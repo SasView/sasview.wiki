@@ -1,3 +1,4 @@
+**NOTE: UTK SERVERS ARE DOWN** --> means mailing lists are down.
 * Status updates on projects?
   * Any updates on plot refactoring project?  --> demo in 2 weeks
   * Any updates on intern project discussions? --> Butler (Brayden), Dirk (David), Lucas, ?
