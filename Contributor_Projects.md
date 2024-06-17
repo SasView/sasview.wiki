@@ -15,6 +15,8 @@ Here we have collected some of the latter into a few small projects that would b
   * To allow for other S(Q) options, in particular the locally monodisperse approximation
   * Better integration strategies (fast integration, adaptive integration - e.g. for very long rods)
   * Allow for model fits to 1D cuts of anisotropic data.
+  * Possibly use PyTorch
+* Finalize moving all calculations to sascalc and separating it out into its own pypi package
 * Improve documentation editor/regeneration
   * Provide rendering on page being edited only separately from final integration into documentation (while working on changes)
   * Make sure SasView does not crash when documentation (especially model documentation) fails to build correctly
