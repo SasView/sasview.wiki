@@ -27,11 +27,6 @@ Here we have collected some of the latter into a few small projects that would b
   * Batch output should contain the 1D file, calculated properties above and metadata of interest (time, field, angle of rotation of sample etc) for each file processed. Design/discussion would be whether the metadata could be all metadata supplied in the original file or be user selectable.
   * Allow multiple slicers of the same type to be defined at once on a single 2D data set. E.g. parallel and perpendicular sectors, multiple boxsums covering different peaks, etc. (GUI and possibly calculations)
   * Provide option of symmetry locking on slicers. E.g. square lattice, hex lattice, twinned hex, etc. (GUI and maybe calculations?)
-* Model Editor refactor (GUI)
-  * Simple model editor needs a second code box to define the form_volume function. Currently the user has to know to go back into the generated code to add that function when they define polydisperse parameters.
-  * Create a GUI editor similar to the current "add model" to simplify creating a reparameterized model.
-  * Allow the creation of a c file from the model editor tool
-  * Add more/better debugging features
 * Refactor Data Operations
   * Allow for intelligent interpolation when adding or subtracting etc two data sets with nonidentical q points.
   * Allow for scaler * second dataset and an extra background term (data1 (+,-,/,*) scaler1 * data2 + scaler2)
@@ -50,12 +45,6 @@ Here we have collected some of the latter into a few small projects that would b
     * Whatever the case, this simplified page could just look the same as a normal fit page where the model is chosen and the parameters either fixed or floating.  For floating parameters another checkbox could be provided for constraining them to be the same for all fits across all models.
   * A slight variant of the above use case would be simultaneous fitting of curves where all the parameters should be identical except the scale (and maybe the background). In this case however the scale might want to be constrained such that the variation is kept within some bounds (e.g. all within 10% of each other). This would be for example when fitting different configurations or the same sample run at multiple sources (but not mixing x-ray and neutron). This should probably be implemented in the same interface as a single broad "use case."
   * Another common use case would be "complex" constraints within a single data set/fit (e.g L = 10*R). This may be doable with the current fitpage dropdown constraint interface but may need a bit more work? or just better documentation?
-* Refactor mixture model editor. The first step is to agree basic design/architecture. Two options currently:
-  * Keep existing method of using an editor to create a new persistent model (saved to disk etc)
-    * In this case need to refactor the GUI to allow for more than a single model
-    * In this case need to consider how mixture models are saved in project and analysis files
-    * In this case need to consider how to include a mixture model into a mixture model
-  * Only create mixture models on the fly at fit time as part of the fitpage infrastructure.
 * Refactor the model marketplace
   * Provide versioning of models. this allows for updating a model without deleting the previous version which may have been used in a paper or in case the change is due to a change in the sasmodels API for example (so the old model works with an older version of SasView while the new version is required for the latest SasView version).
   * Provide a field describing which versions of SasView the particular model works with. (see above)
@@ -81,6 +70,22 @@ Here we have collected some of the latter into a few small projects that would b
   * Explore how to maximize speed in the context of the sasmodels/sasview API
   * Explore options for using the hypergeometric function approach to polydisperse systems within the context of the sasmodels API
   * Refactor sasmodel as appropriate -- preferably in a backwardly (non breaking) compatible way 
+* Model editing enhancements project (**Paul Butler**)
+  * Simple Model Editor refactor (GUI - PluginDefinition)
+    * Simple model editor needs a second code box to define the form_volume function. Currently the user has to know to go back into the generated code to add that function when they define polydisperse parameters.
+    * Edit the templates to make ER and VR available even without polydispersity (these are required for S(Q)
+    * edit the templates to include all the flags with default values
+    * Add extensive comments in the code to tell the user what each piece does and how to change it.
+    * Allow the creation of a c file from the model editor tool
+    * Provide c function entries to the template (commented out with documentation)
+    * Add more/better debugging features. In particular had support for C code debugging (see https://github.com/SasView/sasview/issues/2803)
+  * Create a Reparameterization Model Editor GUI similar to the simple model editor to facilitate the reparameterization
+  * Refactor mixture model editor. The first step is to agree basic design/architecture. Two options currently:
+    * Keep existing method of using an editor to create a new persistent model (saved to disk etc)
+      * In this case need to refactor the GUI to allow for more than a single model
+      * In this case need to consider how mixture models are saved in project and analysis files
+      * In this case need to consider how to include a mixture model into a mixture model
+    * Only create mixture models on the fly at fit time as part of the fitpage infrastructure.
 * Remote fitting interface (**Jeff Krzywon**)
   * Create web-based API to send fits to
   * Create server infrastructure to allow GPU-based fits
