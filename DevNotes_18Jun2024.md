@@ -1,6 +1,6 @@
 **NOTE: UTK SERVERS ARE DOWN** --> means mailing lists are down.
 * Status updates on projects?
-  * Any updates on plot refactoring project?  --> demo in 2 weeks
+  * Any updates on plot refactoring project?  --> quick demo
   * Any updates on intern project discussions? --> Butler (Brayden), Dirk (David), Lucas, ?
   * Any updates on GSC fast Debye calculator for Mac (debye efficiency) https://github.com/SasView/sasview/pull/2882 --> working on getting a mac
   * Any updates on mumag https://github.com/SasView/sasview/pull/2825? --> ready for review?
