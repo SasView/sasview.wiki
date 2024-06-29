@@ -7,6 +7,7 @@
   * Any updates on GSC fast Debye calculator for Mac (debye efficiency) (https://github.com/SasView/sasview/pull/2882)
   * Any updates on Materials (pore size distribution and 3 phase invariant - https://github.com/SasView/sasview/issues?q=is%3Aissue+is%3Aopen+pore) --> Next tasks defined but will be July before progress can be made.
 * Release discussions
+  * mailing lists running --> need to send beta announcement on lists
   * numpy 2.0 is out with breaking changes.
     * requirements (in PR) now pins to 1.26.4
     * Longer term
