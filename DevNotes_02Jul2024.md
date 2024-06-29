@@ -15,7 +15,7 @@
       * bumps? Periodic tables?
       * sasview? sasdata? uncertainties?
   * Scipy 1.4 is out and also breaks stuff
-    * requirements (in PR) now pins to 1.13
+    * requirements (in PR) now pins to 1.13 - OK?
     * Long term fixes - how does it effect dependencies?
       * bumps and periodictables?
       * Other dependencies
