@@ -1,4 +1,4 @@
-**NOTE: UTK SERVERS ARE BACK**
+**NOTE: UTK SERVERS ARE BACK** (modelmarketplace, mailing lists)
 * Status updates on projects?
   * Any updates on plot refactoring project?
   * Any updates on other intern projects?
@@ -7,7 +7,7 @@
   * Any updates on GSC fast Debye calculator for Mac (debye efficiency) (https://github.com/SasView/sasview/pull/2882)
   * Any updates on Materials (pore size distribution and 3 phase invariant - https://github.com/SasView/sasview/issues?q=is%3Aissue+is%3Aopen+pore) --> Next tasks defined but will be July before progress can be made.
 * Release discussions
-  * mailing lists running --> need to send beta announcement on lists
+  * mailing lists running --> need to send beta announcement on lists?
   * numpy 2.0 is out with breaking changes.
     * requirements (in PR) now pins to 1.26.4
     * Longer term
@@ -30,6 +30,6 @@
   * Notes:
     * tutorial PRs need final approval (https://github.com/SasView/tutorials/pulls)
     * Documentation needs finishing/adding (https://github.com/SasView/sasview/wiki/v6.0.0/_edit#features-added-without-documentation-most-have-no-pr-yet)
-    * Bug fixes (new to 6.0 only)
+  * DISCUSSION: How to proceed to finalize 6.0.0 in reasonable time?
 * PR to discuss: https://github.com/SasView/sasview/labels/Discuss%20At%20The%20Call
 * AOB
