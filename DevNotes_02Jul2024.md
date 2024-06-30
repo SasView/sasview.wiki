@@ -33,5 +33,9 @@ General FYI: Addi from ORNL to discuss SasView interviews at future call
     * tutorial PRs need final approval (https://github.com/SasView/tutorials/pulls)
     * Documentation needs finishing/adding (https://github.com/SasView/sasview/wiki/v6.0.0/_edit#features-added-without-documentation-most-have-no-pr-yet)
   * DISCUSSION: How to proceed to finalize 6.0.0 in reasonable time?
+* Merge release branch work back into main/master
+  * sasview https://github.com/SasView/sasview/pull/2900
+  * sasmodels https://github.com/SasView/sasmodels/pull/600
+  * sasdata https://github.com/SasView/sasdata/pull/71
 * PR to discuss: https://github.com/SasView/sasview/labels/Discuss%20At%20The%20Call
 * AOB
