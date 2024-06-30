@@ -11,7 +11,7 @@
   * numpy 2.0 is out with breaking changes.
     * requirements (in PR) now pins to 1.26.4
     * Longer term
-      * sasmodels PR
+      * sasmodels branch (merge to master?)
       * bumps? Periodic tables?
       * sasview? sasdata? uncertainties?
   * Scipy 1.4 is out and also breaks stuff
@@ -20,10 +20,10 @@
       * bumps and periodictables?
       * Other dependencies
       * need to fix sasdata, sasmodels, sasview
-  * Ubuntu problem - Jeff?
-  * Mac issue - Wojciech?
+  * Ubuntu problem status - Jeff/Wojciech?
+  * Mac issue - Wojciech/Jeff?
   * Series of issues already posted to issues. https://github.com/SasView/sasview/issues?q=is%3Aissue+is%3Aopen+label%3A%22SasView+6.0.0%22
-  * "Contributor" list PR (https://github.com/SasView/sasview/pull/2883) needs to be rebased to release_6.0.0
+  * Contributor list PR (https://github.com/SasView/sasview/pull/2883) needs to be rebased to release_6.0.0
   * What's new box https://github.com/SasView/sasview/pull/2880 needs final review
   * Status of about box fix https://github.com/SasView/sasview/pull/2894 -- needs review. In particular how it looks on different systems.
   * Status of splash screen and icon - Lucas was to provide color update to Wojciech who will then make a PR with splash screen and icon https://github.com/SasView/sasview/issues/2878 --> See notes in PR
