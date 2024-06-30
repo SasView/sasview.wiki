@@ -4,7 +4,7 @@ General FYI: Addi from ORNL to discuss SasView interviews at future call
 * Status updates on projects?
   * Any updates on plot refactoring project?
   * Any updates on other intern projects?
-    * Brayden --> quick demo
+    * Brayden --> quick demo?
     * Dirk (David), Lucas, Other?
   * Any updates on GSC fast Debye calculator for Mac (debye efficiency) (https://github.com/SasView/sasview/pull/2882)
   * Any updates on Materials (pore size distribution and 3 phase invariant - https://github.com/SasView/sasview/issues?q=is%3Aissue+is%3Aopen+pore) --> Next tasks defined but will be July before progress can be made.
