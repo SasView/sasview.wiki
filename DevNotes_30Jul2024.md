@@ -4,9 +4,8 @@
   * Any updates on GSC fast Debye calculator for Mac (Debye efficiency) (https://github.com/SasView/sasview/pull/2882)
   * Any updates on Materials (pore size distribution and 3 phase invariant - https://github.com/SasView/sasview/issues?q=is%3Aissue+is%3Aopen+pore)?
 * 6.0.0 release discussion
-  * Beta 2 is out
+  * Beta 2 is out (https://github.com/SasView/sasview/releases/tag/v6.0.0-beta-2)
   * Feedback from summer school (Paul or Jeff)
-  * Issues are documented in the [`known issues`](https://github.com/SasView/sasview/releases/tag/v6.0.0-beta-1) section of the beta1 release
   * Pull requests 
     * 2 model in sasmodels https://github.com/SasView/sasmodels/pulls
     * Rest are all in sasview https://github.com/SasView/sasview/pulls?q=is%3Aopen+is%3Apr+label%3A%22SasView+6.0.0%22
