@@ -7,6 +7,7 @@
 * 6.0.0 release discussion
   * Beta 2 is out (https://github.com/SasView/sasview/releases/tag/v6.0.0-beta-2)
   * Feedback from summer school (Paul or Jeff)?
+  * Installers Mac and Conda 
   * Pull requests 
     * 2 model in sasmodels https://github.com/SasView/sasmodels/pulls
     * Rest are all in sasview https://github.com/SasView/sasview/pulls?q=is%3Aopen+is%3Apr+label%3A%22SasView+6.0.0%22
