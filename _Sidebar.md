@@ -11,6 +11,7 @@
 * Contributor [e-Learning Course](https://e-learning.pan-training.eu/course/view.php?id=52) (free)
 * Non Coding [contribution needs/projects](Contributor_NonCodeNeeds)
 * New functionality [projects](Contributor_Projects)
+* **PROPOSAL** for [acknowledging contributions](contribution_acknowledgments)
 ### Helping others to use SasView
 * [Start Here](HelpOthersUseSasView)
 * [Writing Tutorials](TutorialsTNGForAuthors)
