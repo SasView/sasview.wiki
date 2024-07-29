@@ -14,6 +14,5 @@
     * Sasmodels https://github.com/SasView/sasmodels/pulls
     * Sasdata https://github.com/SasView/sasdata/pulls
     * Sasview https://github.com/SasView/sasview/pulls?q=is%3Aopen+is%3Apr+label%3A%22SasView+6.0.0%22
-  * Documentation needs finishing/adding (https://github.com/SasView/sasview/wiki/v6.0.0/_edit#features-added-without-documentation-most-have-no-pr-yet)
 * LinkedIn account https://www.linkedin.com/company/103967876
 * AOB
