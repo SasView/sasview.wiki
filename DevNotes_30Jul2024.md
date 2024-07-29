@@ -16,6 +16,6 @@
     * Sasmodels https://github.com/SasView/sasmodels/pulls
     * Sasdata https://github.com/SasView/sasdata/pulls
     * Sasview https://github.com/SasView/sasview/pulls?q=is%3Aopen+is%3Apr+label%3A%22SasView+6.0.0%22
-* LinkedIn account https://www.linkedin.com/company/103967876
-* Proposal for guidance on contribution acknowledgement https://github.com/SasView/sasview/wiki/contribution_acknowledgments
+* [LinkedIn account] (https://www.linkedin.com/company/103967876)
+* [Proposal for guidance on contribution acknowledgement] (https://github.com/SasView/sasview/wiki/contribution_acknowledgments)
 * AOB
