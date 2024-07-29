@@ -1,7 +1,8 @@
 * Welcome to James
 * Status updates on projects?
+  * Integration schemes (David)
   * Any updates on plot refactoring project?
-  * Any updates on other intern projects (Brayden, David, others)?
+  * Any updates on other intern projects (Brayden, others)?
   * Any updates on GSC fast Debye calculator for Mac (Debye efficiency) (https://github.com/SasView/sasview/pull/2882)
   * Any updates on Materials (pore size distribution and 3 phase invariant - https://github.com/SasView/sasview/issues?q=is%3Aissue+is%3Aopen+pore)?
 * 6.0.0 release discussion
