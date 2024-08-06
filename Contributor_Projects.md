@@ -33,7 +33,7 @@ Here we have collected some of the latter into a few small projects that would b
   * Allow for intelligent interpolation when adding or subtracting etc two data sets with nonidentical q points.
   * Allow for scaler * second dataset and an extra background term (data1 (+,-,/,*) scaler1 * data2 + scaler2)
   * Allow to calculate a chain of operation, e.g. the ratio of the difference over the sum of data (data1-data2)/(data1+data2)
-  * Allow to perform a defined operation on several data sets (e.g. select a list of data that are treated as data1, similar for data2. If there is only one data set selected for a list, it should be repetitively used until all data in the other list have been treated)
+  * Allow to perform a defined operation on several data sets (e.g. select a list of data that are treated as data1, similar for data2. If there is only one data set selected for a list, it should be repetitively used until all data in the other list have been treated). This should also work with a series of scaler values (e.g. data/concentration where the first list is a series of data and the second is a series of concentrations corresponding to each data set).
   * Optionally more complex math? is it needed?
   * Provide for quicker/easier interface to do data manipulations (DESIGN required)
 * Refactor masking
