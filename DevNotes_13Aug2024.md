@@ -4,7 +4,8 @@
   * [Pore size distribution and 3 phase invariant](https://github.com/SasView/sasview/issues?q=is%3Aissue+is%3Aopen+pore)
 * [Draft for acknowledging contributors](https://github.com/SasView/sasview/wiki/contribution_acknowledgments)
 * 6.0.0 release
-  * Issues from summer school (Paul or Jeff)?
+  * Issues from summer school (Paul or Jeff)
+  * Hackathon: 19 or 20 Aug. 
   * Installers: Mac and Conda 
   * Pull requests 
     * Tutorials https://github.com/SasView/tutorials/pulls
