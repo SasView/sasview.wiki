@@ -1,7 +1,7 @@
 * Status updates on intern projects?
   * Plotting (Julius), Integration (David), Model Editors (Brayden), Sasdata (James) 
-  * GSC fast Debye calculator for Mac (Debye efficiency) (https://github.com/SasView/sasview/pull/2882)
-  * Pore size distribution and 3 phase invariant - https://github.com/SasView/sasview/issues?q=is%3Aissue+is%3Aopen+pore)
+  * [GSC fast Debye calculator for Mac (Debye efficiency)](https://github.com/SasView/sasview/pull/2882)
+  * [Pore size distribution and 3 phase invariant](https://github.com/SasView/sasview/issues?q=is%3Aissue+is%3Aopen+pore)
 * [Draft for acknowledging contributors](https://github.com/SasView/sasview/wiki/contribution_acknowledgments)
 * 6.0.0 release
   * Issues from summer school (Paul or Jeff)?
