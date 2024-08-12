@@ -1,7 +1,7 @@
 
 * [Draft for acknowledging contributors](https://github.com/SasView/sasview/wiki/contribution_acknowledgments)
 * 6.0.0 release
-  * Issues from summer school (Paul or Jeff)
+  * Issues from summer school (Paul)
   * Hackathon: Most probable date Aug 19th 
   * Installers: Mac and Conda
 * Status updates on intern projects?
