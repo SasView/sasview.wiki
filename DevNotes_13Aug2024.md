@@ -6,7 +6,8 @@
     * Most probable date Aug 19th
     * You are welcome even if are not able to dedicate whole day
     * List of issues to work on will be compiled and github project will be available
-    * Zoom and slack can be used all the time  
+    * Zoom and slack can be used all the time 
+    * More info to come via mail later this week 
   * Installers: Mac and Conda
 * Status updates on intern projects?
   * Plotting (Julius), Integration (David), Model Editors (Brayden), Sasdata (James) 
