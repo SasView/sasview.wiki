@@ -3,7 +3,7 @@
 * 6.0.0 release
   * Issues from summer school (Paul)
   * Hackathon: 
-    * Most probable date Aug 19th
+    * Most probable date Aug 21st
     * You are welcome even if are not able to dedicate whole day
     * List of issues to work on will be compiled and github project will be available
     * Zoom and slack can be used all the time 
