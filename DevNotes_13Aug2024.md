@@ -19,3 +19,4 @@
   * Sasdata https://github.com/SasView/sasdata/pulls
   * Sasview https://github.com/SasView/sasview/pulls?q=is%3Aopen+is%3Apr+label%3A%22SasView+6.0.0%22
 * AOB
+  * SasView and CanSAS meeting on SAS2024
