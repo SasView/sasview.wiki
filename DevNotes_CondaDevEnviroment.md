@@ -2,6 +2,8 @@ Example for setting up developers environment using pip and conda.
 
 Note 1: This assumes that you have [anaconda](https://www.anaconda.com/products/distribution) and [git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) installed
 
+* Be aware that as of March 31, 2024 [you may need to purchase a licence to install & use Anaconda](https://legal.anaconda.com/policies/en/?name=terms-of-service#terms-of-service). Educational institutions have a limited exception.
+
 Note 2: All commands should be executed from terminal (`Terminal` on OSX and Linux and `Anaconda Prompt` on Windows)
 
 Note 3: The conda environment itself can be updated with the command
