@@ -7,7 +7,6 @@
 * 6.0.0 release
   * Outstanding Issues: https://github.com/orgs/SasView/projects/14/views/2
 * Pull requests 
-  * Tutorials https://github.com/SasView/tutorials/pulls
   * Sasmodels https://github.com/SasView/sasmodels/pulls
   * Sasdata https://github.com/SasView/sasdata/pulls
   * Sasview https://github.com/SasView/sasview/pulls?q=is%3Aopen+is%3Apr+label%3A%22SasView+6.0.0%22
