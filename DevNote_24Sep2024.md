@@ -8,7 +8,7 @@
   * Timeline
     * RC1 by end of the week
     * Final release early October (only about 1-2 weeks behind schedule set in June)
-  * Outstanding Issues (must haves): https://github.com/orgs/SasView/projects/14/views/2
+  * Outstanding Issues: https://github.com/orgs/SasView/projects/14/views/2
     * Must have:
       * SasView [#2975](https://github.com/SasView/sasview/issues/2975): Copy/Paste Params - Fixed by PR [#3079](https://github.com/SasView/sasview/pull/3079)? (Paul)
       * SasView [#2972](https://github.com/SasView/sasview/issues/2972) and [#3077](https://github.com/SasView/sasview/issues/3077): Being addressed in #3088 (Jeff)
