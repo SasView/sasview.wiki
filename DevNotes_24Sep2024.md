@@ -15,6 +15,7 @@
       * SasView [#2972](https://github.com/SasView/sasview/issues/2972) and [#3077](https://github.com/SasView/sasview/issues/3077): Being addressed in #3088 (Jeff)
       * SasModels PR [#592](https://github.com/SasView/sasmodels/pull/592): Bulk Ferromagnets model (Dirk/Paul K)
     * If ready:
+      * Sasview [#2882](https://github.com/SasView/sasview/pull/2882): Debye Efficiency (MacOS)
       * SasView [#2983](https://github.com/SasView/sasview/issues/2983): Wayland (James)
       * SasView [#3054](https://github.com/SasView/sasview/issues/3054) and [#3055](https://github.com/SasView/sasview/issues/3055): GSC error handling (Jeff)
   * Versioning: SasData v0.9.0 released (GitHub and PyPi), SasModels 1.0.8 waiting on Bulk Ferromagnets model
