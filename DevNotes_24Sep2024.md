@@ -1,5 +1,5 @@
 * Status updates on intern projects?
-  * Plotting (Julius) (link to poster - in documents)
+  * Plotting (Julius) (Presenting a [poster](https://github.com/SasView/documents/blob/master/Presentations/Posters/Julius_NOBUGS_2024_Poster.pptx) at NOBUGS 2024)
   * Model Editors (Brayden) (Status at the end of internship)
   * Sasdata (James)
   * [Pore size distribution and 3 phase invariant](https://github.com/orgs/SasView/projects/12)
