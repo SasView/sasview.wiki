@@ -1,0 +1,22 @@
+**Status updates of ongoing projects**
+* Sasdata and Wayland Flatpack (James)
+* [Pore size distribution and 3 phase invariant](https://github.com/orgs/SasView/projects/12)
+* [GSC fast Debye calculator for Mac (Debye efficiency)](https://github.com/SasView/sasview/pull/2882)
+
+**6.0.0 release**
+* Timeline
+  * RC2 is available! https://github.com/SasView/sasview/releases/tag/v6.0.0-rc2
+  * Final release when RC2 is well-tested 
+* Will happen post-release
+  * SasView [#2983](https://github.com/SasView/sasview/issues/2983): Wayland (James)(Jeff)
+* Versioning: SasData v0.9.0 and SasModels 1.0.8 released on GitHub and PyPi
+* Contributors List: Need to add James (FlatPack)
+
+**PR Hackathon**
+* 1-2 days of working on, reviewing, and (hopefully) merging outstanding PRs
+* We have a number of outstanding PRs that could use a final bit of work/review.
+* Doodle Poll was sent
+
+**Next Code/Contributor Camp - Any Updates?**
+
+AOB?
