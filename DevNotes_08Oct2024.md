@@ -11,6 +11,7 @@
   * SasView [#2983](https://github.com/SasView/sasview/issues/2983): Wayland (James)(Jeff)
 * Versioning: SasData v0.9.0 and SasModels 1.0.8 released on GitHub and PyPi
 * Contributors List: Need to add James to TSV file (FlatPack)
+* Delete old Alpha/Beta/RC releases?
 
 **PR Hackathon**
 * 1-2 days of working on, reviewing, and (hopefully) merging outstanding PRs
