@@ -6,6 +6,7 @@
 **6.0.0 release**
 * Timeline
   * RC2 is available! https://github.com/SasView/sasview/releases/tag/v6.0.0-rc2
+  * Please test and fill out: https://github.com/orgs/SasView/discussions/3116
   * Final release when RC2 is well-tested 
 * Will happen post-release
   * SasView [#2983](https://github.com/SasView/sasview/issues/2983): Wayland (James)(Jeff)
