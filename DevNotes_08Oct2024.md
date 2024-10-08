@@ -15,6 +15,10 @@
 * Tutorial Pull Requests (Paul)
   * Weighting Tutorial - Tim might have data
 * Contributors List: Need to add James to TSV file - Added to Zenodo (FlatPack)
+* Known Issues in RC2
+  * GSC Appearing behind main window (Windows)
+  * GSC models - theory throws errors
+  * Flatpack files
 * Delete old Alpha/Beta/RC releases?
 
 **PR Hackathon**
