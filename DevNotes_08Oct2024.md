@@ -25,6 +25,7 @@
 
 **PR Hackathon**
 * 1-2 days of working on, reviewing, and (hopefully) merging outstanding PRs
+  * Oct. 28 and 29 based on Doodle poll
 * We have a number of outstanding PRs that could use a final bit of work/review.
 * Doodle Poll was sent
 * Project: https://github.com/orgs/SasView/projects/16/views/1
