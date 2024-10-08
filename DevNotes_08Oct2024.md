@@ -8,7 +8,7 @@
 * Timeline
   * RC2 is available! https://github.com/SasView/sasview/releases/tag/v6.0.0-rc2
   * Please test and fill out: https://github.com/orgs/SasView/discussions/3116
-  * Final release when RC2 is well-tested 
+  * Final release NO LATER THAN Wed. Oct. 16
 * Will happen post-release
   * SasView [#2983](https://github.com/SasView/sasview/issues/2983): Wayland (James)(Jeff)
 * Versioning: SasData v0.9.0 and SasModels 1.0.8 released on GitHub and PyPi
@@ -30,5 +30,7 @@
 * Project: https://github.com/orgs/SasView/projects/16/views/1
 
 **Next Code/Contributor Camp - Any Updates?**
+* ORNL Contributor Camp - Jan/Feb 2025 (TBD)
+* Lund/SciLifeLab/LINXS - Jan 2025 (suggested 2 day hybrid event)
 
 AOB?
