@@ -19,6 +19,7 @@
   * GSC Appearing behind main window (Windows)
   * GSC models - theory throws errors
   * Flatpack files
+  * Disable Orientation Viewer in Linux (https://github.com/SasView/sasview/pull/3115)
 * Delete old Alpha/Beta/RC releases?
   * Collapse alpha/beta releases somehow?
   * Where are users getting links to release? Sasview.org or Github?
