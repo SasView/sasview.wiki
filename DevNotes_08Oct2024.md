@@ -20,6 +20,8 @@
   * GSC models - theory throws errors
   * Flatpack files
 * Delete old Alpha/Beta/RC releases?
+  * Collapse alpha/beta releases somehow?
+  * Where are users getting links to release? Sasview.org or Github?
 
 **PR Hackathon**
 * 1-2 days of working on, reviewing, and (hopefully) merging outstanding PRs
