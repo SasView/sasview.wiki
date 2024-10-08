@@ -1,5 +1,6 @@
 **Status updates of ongoing projects**
 * Sasdata and Wayland Flatpack (James)
+* Shape2SAS Integration (Thomas)
 * [Pore size distribution and 3 phase invariant](https://github.com/orgs/SasView/projects/12)
 * [GSC fast Debye calculator for Mac (Debye efficiency)](https://github.com/SasView/sasview/pull/2882)
 
