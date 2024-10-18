@@ -11,7 +11,7 @@ The primary goal of this hackathon is to finalize, review, and merge as many of 
 - ~~SasData Post-Release: Merge 0.9.0 into master - https://github.com/SasView/sasdata/pull/71~~
 - SasModels Post-Release: Merge 1.0.8 into master - https://github.com/SasView/sasmodels/pull/611
 - SasView Post-Release: Merge 6.0.0 into main - TBD
-- Tutorials: https://github.com/SasView/tutorials/pull/21 and https://github.com/SasView/tutorials/pull/15
+- ~~Tutorials: https://github.com/SasView/tutorials/pull/21 and https://github.com/SasView/tutorials/pull/15~~
 
 ## Priority
 - Batch P(r) - Final Review - https://github.com/SasView/sasview/pull/2181
