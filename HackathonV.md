@@ -6,6 +6,11 @@ This hackathon will be asynchronous and virtual. It is currently planned for Oct
 ## Goals
 The primary goal of this hackathon is to finalize, review, and merge as many of our outstanding pull requests as possible. The pull requests are across all repositories.
 
+## Pull requests to review
+ - SasView: https://github.com/SasView/sasview/pulls
+ - SasModels: https://github.com/SasView/sasmodels/pulls
+ - SasData: https://github.com/SasView/sasdata/pulls
+
 ## Should merge prior to the hackathon
 - Bumps Build Issues: https://github.com/SasView/sasview/pull/3110
 - ~~SasData Post-Release: Merge 0.9.0 into master - https://github.com/SasView/sasdata/pull/71~~
