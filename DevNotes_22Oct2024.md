@@ -13,10 +13,11 @@
 * Tutorials have been merged
   * Weighting Tutorial using simulated data
 * Known Issues in RC2
-  * GSC Appearing behind main window (Windows)
+  * GSC Appearing behind main window (Windows)?
   * GSC models - theory throws errors
   * Flatpack files
-  * Disable Orientation Viewer in Linux (https://github.com/SasView/sasview/pull/3115)
+  * Orientation Viewer in Linux has been disabled (https://github.com/SasView/sasview/pull/3115)
+  * The Linux installer is failing for Wojtek. Has anyone else tried it?
 * Delete old Alpha/Beta/RC releases?
   * Collapse alpha/beta releases somehow?
   * Where are users getting links to release? Sasview.org or Github?
