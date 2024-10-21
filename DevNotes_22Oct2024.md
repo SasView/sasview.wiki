@@ -10,8 +10,8 @@
   * [#3129](https://github.com/SasView/sasview/pull/3129)
 * Will happen post-release?
   * SasView [#2983](https://github.com/SasView/sasview/issues/2983): Wayland (James)(Jeff)
-* Tutorial Pull Requests (Paul)
-  * Weighting Tutorial - Tim might have data
+* Tutorials have been merged
+  * Weighting Tutorial
 * Known Issues in RC2
   * GSC Appearing behind main window (Windows)
   * GSC models - theory throws errors
