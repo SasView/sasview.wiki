@@ -32,4 +32,6 @@
 * Lund/SciLifeLab/LINXS 
   * Dates Jan 9-10 with one or two days before or after
 
+**Next call overlaps with SAS2024 - should we skip it?**
+
 AOB?
