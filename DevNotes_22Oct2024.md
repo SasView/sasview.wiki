@@ -11,7 +11,7 @@
 * Will happen post-release?
   * SasView [#2983](https://github.com/SasView/sasview/issues/2983): Wayland (James)(Jeff)
 * Tutorials have been merged
-  * Weighting Tutorial
+  * Weighting Tutorial using simulated data
 * Known Issues in RC2
   * GSC Appearing behind main window (Windows)
   * GSC models - theory throws errors
