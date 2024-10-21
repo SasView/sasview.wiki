@@ -23,8 +23,10 @@
   * Where are users getting links to release? Sasview.org or Github?
 
 **PR Hackathon**
-* Oct. 28 and 29
-* 1-2 days of working on, reviewing, and (hopefully) merging outstanding PRs
+ * Oct. 28 and 29
+ * 1-2 days of working on, reviewing, and (hopefully) merging outstanding PRs
+ * [Wiki](https://github.com/SasView/sasview/wiki/HackathonV)
+ * [Project](https://github.com/orgs/SasView/projects/16)
   
 **Next Code/Contributor Camp**
 * Lund/SciLifeLab/LINXS 
