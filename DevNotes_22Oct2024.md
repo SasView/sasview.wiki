@@ -27,6 +27,6 @@
   
 **Next Code/Contributor Camp**
 * Lund/SciLifeLab/LINXS 
-  * Dates finalized Jan 8-9
+  * Finalizing the date. Jan 8-9 is most likely
 
 AOB?
