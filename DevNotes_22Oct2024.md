@@ -1,3 +1,5 @@
+**Welcome to new people?**
+
 **Status updates of ongoing projects**
 * Sasdata and Wayland Flatpack (James)
 * Shape2SAS Integration (Thomas)
