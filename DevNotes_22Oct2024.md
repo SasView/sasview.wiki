@@ -32,6 +32,8 @@
   
 **Next Code/Contributor Camp**
  * Lund/SciLifeLab/LINXS 
+   * Save the date!
+   * Think about "good first" issues 
  ![LundBootCamp](https://github.com/user-attachments/assets/ae94db5f-02a8-427a-9b73-2af085926fc2)
 
 **Next call overlaps with SAS2024 - should we skip it?**
