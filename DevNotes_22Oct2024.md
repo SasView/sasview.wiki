@@ -29,8 +29,8 @@
  * [Project](https://github.com/orgs/SasView/projects/16)
   
 **Next Code/Contributor Camp**
-* Lund/SciLifeLab/LINXS 
-  * Dates Jan 9-10 with one or two days before or after
+ * Lund/SciLifeLab/LINXS 
+ ![LundBootCamp](https://github.com/user-attachments/assets/ae94db5f-02a8-427a-9b73-2af085926fc2)
 
 **Next call overlaps with SAS2024 - should we skip it?**
 
