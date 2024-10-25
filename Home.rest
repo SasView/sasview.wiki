@@ -42,7 +42,7 @@ In order to be more inclusive and encourage full participation from all contribu
 
 Virtual Code Camps and other events
 ==========
-* [[PR Hackathon | HackathonV]] is in planning for some time in either October or November of 2024.
+* [[PR Hackathon | HackathonV]] is set for October 28-29, 2024.
 * [[Training Hackathon | TrainingHackathon]] was held at ESS in Lund, 15-18 June 2022
 * [[Hackathon-IV| HackathonIV]] 27-29 Oct 2021.
 * [[Hackathon-III| HackathonIII]] 26-28 May 2021.
