@@ -1,5 +1,47 @@
-Setting up Postfix and Mailman on UTK server
-============================================
+Adding a new list to sasview.org on the UTK DANSE server
+========================================================
+- create the list from the web interface
+- go through and setup settings
+
+Both Postfix and MAILMAN Now Need Some Files Adjusted
+-----------------------------------------------------
+### POSTFIX
+* Using an editor (e.g. nano) add the following line to /etc/postfix/virtual (sudo priviledges needed)
+```
+NewListName@sasview.org NewListName@lists.sasview.org
+```
+* Next apply the mapping using
+```
+sudo postmap /etc/postfix/virtual
+```
+* Finally restart postfix
+```
+sudo service postfix restart
+sudo service postfix status (to make sure it is now running)
+```
+### NOW THE MAILMAN SIDE
+run the script in `/etc/mailmen` as
+```
+cd /etc/mailmen
+sudo ./create_new_list.sh  (runs the script that does all the work for you)
+cat mapped-aliases (verify that the new lists appear in the file as expected)
+```
+From the last command above verify that the lists have been properly added to the file.
+
+Finally restart the lists using
+``` 
+sudo /etc/init.d/mailmen-lists-sasview-org restart
+```
+
+NOTE ... it is possible that restarting the whole mailman service would also work but not tested. to do so
+```
+sudo service mailman restart
+```
+
+Finally, if the archives are to be public see notes on permission setting in item 8 of the next section (under Mailman). They should be correct now but worth checking in case.
+
+Setting up Postfix and Mailman on UTK server from "scratch"
+===========================================================
 **NOTE:** these are for Mailman 2.  We are hoping to migrate to Mailman 3 soon at which point this page should be moved to the obsolete pages area.
 
 Postfix
