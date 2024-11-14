@@ -22,6 +22,8 @@
   * Venues currently being considered: U. of Luxembourg, Prague?, Munich? Others
 * Nomenclatures discussion
 
-Help Mailing list
+Help Mailing list needs help - discussion
+
+AOB?
 
   
