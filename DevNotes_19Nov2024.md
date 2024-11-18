@@ -19,6 +19,7 @@
   * A magnetic SANS focus group (but not ONLY mag SANS)
     * There will be a 1/2 day magSANS satellite workshop to ICNS 2025 in Copenhagen (July 6-10)
   * Venues currently being considered: U. of Luxembourg, Prague?, Munich? Others
+* MagSANS development
 * Nomenclatures discussion
 
 **Help Mailing list needs help - discussion**
