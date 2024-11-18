@@ -2,13 +2,14 @@
 * ORNL project coming soon
 * SAS2024 short debrief
 * Bugs found in new release 6.0.0
-* Hackathon Debrief
 
 **Status updates of ongoing projects**
 * Sasdata and Wayland Flatpack (James)
 * Shape2SAS Integration (Thomas)
 * [Pore size distribution and 3 phase invariant](https://github.com/orgs/SasView/projects/12)
 * [GSC fast Debye calculator for Mac (Debye efficiency)](https://github.com/SasView/sasview/pull/2882)
+
+**sasmodel explorer tool demo -- Brian Pauw**
 
 **Camps/workshops**
 * Lund/SciLifeLab/LINXS
@@ -22,7 +23,7 @@
   * Venues currently being considered: U. of Luxembourg, Prague?, Munich? Others
 * Nomenclatures discussion
 
-Help Mailing list needs help - discussion
+**Help Mailing list needs help - discussion**
 
 AOB?
 
