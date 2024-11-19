@@ -12,7 +12,7 @@
 * Lund/SciLifeLab/LINXS
   * Save the date! Jan 7-10 2025
   * Think about "good first" issues 
-  * https://indico.linxs.lu.se/event/526/
+  * Registration: https://indico.linxs.lu.se/event/526/
 * Contributor ... Jamboree?
   * Aim for usual full workshop (Tuesday through Monday)
   * October/November time frame?
