@@ -1,7 +1,6 @@
 **News**
 * ORNL project coming soon
 * SAS2024 short debrief
-* Bugs found in new release 6.0.0
 
 **Status updates of ongoing projects**
 * Sasdata and Wayland Flatpack (James)
