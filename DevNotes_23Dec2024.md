@@ -1,10 +1,11 @@
 **News**
-* one more fortnightly before the end of year. Sip Dec 31
-* Next meeting Jan 14?
+* one more fortnightly before the end of year. Skip Dec 31
+* Next meeting Jan 14 or keep Dec 17?
 
 **Status updates of ongoing projects**
 * ORNL upcoming student projects - Any updates? (Marie or Jeff)
 * Sasdata and Wayland Flatpack (James)
+  * Need to choose maintainers for https://github.com/flathub/org.sasview.sasview
 * Shape2SAS Integration (Thomas)
 * [Pore size distribution and 3 phase invariant](https://github.com/orgs/SasView/projects/12) (Paul)
 * Including the full ausaxs including hydration layer, excluded volume, etc ...? (Kristian)
