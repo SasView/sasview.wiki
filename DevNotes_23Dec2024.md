@@ -1,0 +1,56 @@
+**News**
+* one more fortnightly before the end of year. Sip Dec 31
+* Next meeting Jan 14?
+
+**Status updates of ongoing projects**
+* Sasdata and Wayland Flatpack (James)
+* Shape2SAS Integration (Thomas)
+* [Pore size distribution and 3 phase invariant](https://github.com/orgs/SasView/projects/12)
+* Including the full ausaxs including hydration layer, excluded volume, etc ...
+
+**Camps/workshops**
+* Lund/SciLifeLab/LINXS
+  * Save the date! Jan 7-10 2025
+  * Registration
+    * Ollie and Piotr from ESS
+    * Paul from NIST
+    * Thomas from Denmark 
+    * Student from Chalmers, and one from Copenhagen
+    * Expecting several students (5-7?) from Lund Uni (Nylander and Edler)
+    * Expecting 2-3 students from Hanna Barriga's group (Karolinska Institute)
+    * from ISIS? James and Greg?
+  * Think about "good first" issues 
+  * Registration: https://indico.linxs.lu.se/event/526/
+
+**Help Mailing list needs help - discussion**
+* BACKGROUND
+  * On average we get one new help request every 10 day - but some require quite a few follow ups
+  * Steve retires in 2 weeks
+  * Regardless we should spread the load better to be sustainable
+* DISCUSSION
+  * any other thoughts besides rotation proposal 2 weeks ago?
+  * For rotation proposal
+    * What should the rotation frequency be? (weekly may be too much given above. Fortnightly? Once a month?
+    * Archiving - currently private in mailman … making FAQ if appropriate
+    * Assignment question (managed by rotator in charge? Or do we also need a trouble ticket system … if so, who can set up?)
+
+**PRs Focus on** 
+* Numpy and scipy
+* 6.0.1
+* Merging release back to main
+
+**QUESTION about 6.1 vs 6.2 and/or 7.0**
+* Immediate 6.1 .. by June?
+  * Mumag before ICNS?
+  * 2D P(R) before ICNS?... and asap
+  * Plugging model editors asap
+  * Other things?  
+* Longer term Question:
+  * What is a reasonable release pace
+  * Why do we seem to always have issues (and the more changes the more serious and lengthy the process)
+  * How can we achieve the pace without causing problems given our resources. - can we use copilot? Other test infrastructure.
+
+**Any other thoughts**
+* Any other thoughts on the next contributor camp?
+* AOB?
+
