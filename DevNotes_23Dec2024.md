@@ -3,6 +3,7 @@
 * Next meeting Jan 14?
 
 **Status updates of ongoing projects**
+* ORNL upcoming student projects - Any updates? (Marie or Jeff)
 * Sasdata and Wayland Flatpack (James)
 * Shape2SAS Integration (Thomas)
 * [Pore size distribution and 3 phase invariant](https://github.com/orgs/SasView/projects/12) (Paul)
