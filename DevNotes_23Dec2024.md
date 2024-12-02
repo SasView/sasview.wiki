@@ -5,8 +5,8 @@
 **Status updates of ongoing projects**
 * Sasdata and Wayland Flatpack (James)
 * Shape2SAS Integration (Thomas)
-* [Pore size distribution and 3 phase invariant](https://github.com/orgs/SasView/projects/12)
-* Including the full ausaxs including hydration layer, excluded volume, etc ...
+* [Pore size distribution and 3 phase invariant](https://github.com/orgs/SasView/projects/12) (Paul)
+* Including the full ausaxs including hydration layer, excluded volume, etc ...? (Kristian)
 
 **Camps/workshops**
 * Lund/SciLifeLab/LINXS
