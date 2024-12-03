@@ -21,9 +21,9 @@
 
   * Expected
     * Piotr from ESS
+    * from ISIS James, Greg and Lucas
     * Expecting several students (5-7?) from Lund Uni (Nylander and Edler)
     * Expecting 2-3 students from Hanna Barriga's group (Karolinska Institute)
-    * from ISIS? James and Greg?
   * Trying to engage MAX4 more
   * Think about "good first issues"
   * Registration: https://indico.linxs.lu.se/event/526/
@@ -37,9 +37,12 @@
   * any other thoughts besides rotation proposal 2 weeks ago?
   * For rotation proposal
     * What should the rotation frequency be? (weekly may be too much given above. Fortnightly? Once a month?
+      * Monthly but with a primary and backup. Backup becomes primary the following month.
+      * Steve/Paul = Dec, Paul/Jeff=Jan, Jeff/Miguel= Feb, Miguel/xx = March
+      * Steve to put guidance on a wiki page
     * How to select rotators? Make table on wikipages (basically a spreadsheet)? Other ideas?
     * Archiving - currently private in mailman … making FAQ if appropriate
-    * Assignment question (managed by rotator in charge? Or do we also need a trouble ticket system … if so, who can set up?)
+      * leave as is for now
 
 **PRs Focus on** 
 * Numpy and scipy
@@ -56,6 +59,8 @@
 **QUESTION about 6.1 vs 6.2 and/or 7.0** 
 * Immediate 6.1 .. by June? https://github.com/SasView/sasview/pulls?q=is%3Apr+is%3Aopen+label%3A%22SasView+6.1.0%22
   * Mumag before ICNS?
+    * reader is clunky will want to replace with the NXcanSAS reader and/or the sasdata metadata input tool
+    * Must have SOME documentation
   * 2D P(R) before ICNS?... and asap
   * Plugging model editors asap
   * Other things?  
@@ -67,4 +72,5 @@
 **Any other thoughts**
 * Any other thoughts on the next contributor camp?
 * AOB?
+  * PK and BM have been working on getting a tinycc version that can ship with Mac and Linux distributions - Jeff to test with SasView this afternoon
 
