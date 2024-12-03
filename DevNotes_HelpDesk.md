@@ -11,8 +11,13 @@ In general, Users will be only too glad to work with you; after all, they want a
 
 Current Roster
 --------------
-tbc
 
+| Month | Primary | Secondary |
+| ----- | ------- | --------- | 
+| December, 2024 | Steve King | Paul Butler |
+| January, 2025 | Paul Butler | Jeff Krzywon |
+| February, 2025 | Jeff Krzywon | Miguel Gonzalez |
+| March, 2025 | Miguel Gonzalez | TBD |
 
 What to do
 ----------
