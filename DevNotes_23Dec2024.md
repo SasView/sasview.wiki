@@ -6,6 +6,7 @@
 * ORNL upcoming student projects - Any updates? (Marie or Jeff)
 * Sasdata and Wayland Flatpack (James)
   * Need to choose maintainers for https://github.com/flathub/org.sasview.sasview
+    * Start Jeff, Piotr, Wojciech, Butler, Miguel,Marie -- James to add 
 * Shape2SAS Integration (Thomas)
 * [Pore size distribution and 3 phase invariant](https://github.com/orgs/SasView/projects/12) (Paul)
 * Including the full ausaxs including hydration layer, excluded volume, etc ...? (Kristian)
