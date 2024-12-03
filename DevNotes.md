@@ -4,6 +4,7 @@ Developer Documentation
 =======================
 
 -   [​meeting calendar](https://www.google.com/calendar/embed?src=sansdanse%40gmail.com)
+-   [Manning the Help Desk](DevNotes_HelpDesk)
 -   [Developer Guides and API](DevNotes_DevGuide)
 -   [Admin Processes and Procedure Notes](DevNotes_Processes)
 -   [Project Pages](DevNotes_Projects)
