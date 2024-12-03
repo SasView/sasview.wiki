@@ -1,6 +1,6 @@
 **News**
 * one more fortnightly before the end of year. Skip Dec 31
-* Next meeting Jan 14 or keep Dec 17?
+* Next meeting Dec 17 then Jan 14
 
 **Status updates of ongoing projects**
 * ORNL upcoming student projects - Any updates? (Marie or Jeff)
@@ -10,18 +10,19 @@
 * [Pore size distribution and 3 phase invariant](https://github.com/orgs/SasView/projects/12) (Paul)
 * Including the full ausaxs including hydration layer, excluded volume, etc ...? (Kristian)
 
-**Camps/workshops**
-* Lund/SciLifeLab/LINXS
+**Lund/SciLifeLab/LINXS workshop**
   * Save the date! Jan 7-10 2025
   * Registration
     * Ollie and Piotr from ESS
     * Paul from NIST
     * Thomas from Denmark 
+  * Expected
     * Student from Chalmers, and one from Copenhagen
     * Expecting several students (5-7?) from Lund Uni (Nylander and Edler)
     * Expecting 2-3 students from Hanna Barriga's group (Karolinska Institute)
     * from ISIS? James and Greg?
-  * Think about "good first" issues 
+  * Trying to engage MAX4 more
+  * Think about "good first issues"
   * Registration: https://indico.linxs.lu.se/event/526/
 
 **Help Mailing list needs help - discussion**
@@ -33,6 +34,7 @@
   * any other thoughts besides rotation proposal 2 weeks ago?
   * For rotation proposal
     * What should the rotation frequency be? (weekly may be too much given above. Fortnightly? Once a month?
+    * How to select rotators? Make table on wikipages (basically a spreadsheet)? Other ideas?
     * Archiving - currently private in mailman … making FAQ if appropriate
     * Assignment question (managed by rotator in charge? Or do we also need a trouble ticket system … if so, who can set up?)
 
