@@ -15,6 +15,8 @@ Memos, tools, 'How to' guides, and other resources for developers can be found o
 
 [[Biweekly meeting minutes|DevNotes_Agenda]]
 
+[[Manning the Help Desk|DevNotes_HelpDesk]]
+
 For Tutorial Authors
 ====================
 The philosophy behind the Next-Generation Tutorials for SasView are here: [[TutorialsTNG]]
