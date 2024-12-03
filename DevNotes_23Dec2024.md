@@ -38,11 +38,18 @@
 
 **PRs Focus on** 
 * Numpy and scipy
-* 6.0.1
-* Merging release back to main
+  * https://github.com/SasView/sasview/pull/3141
+  * https://github.com/SasView/sasdata/pull/103
+* 6.0.1 https://github.com/SasView/sasview/pulls?q=is%3Apr+is%3Aopen+label%3A%22SasView+6.0.1%22
+* Merging release back to main https://github.com/SasView/sasview/pull/3133
+* sasdata long-standing?
+  * https://github.com/SasView/sasmodels/pull/608
+  * https://github.com/SasView/sasmodels/pull/449
+  * https://github.com/SasView/sasmodels/pull/570
+  * https://github.com/SasView/sasmodels/pull/590
 
-**QUESTION about 6.1 vs 6.2 and/or 7.0**
-* Immediate 6.1 .. by June?
+**QUESTION about 6.1 vs 6.2 and/or 7.0** 
+* Immediate 6.1 .. by June? https://github.com/SasView/sasview/pulls?q=is%3Apr+is%3Aopen+label%3A%22SasView+6.1.0%22
   * Mumag before ICNS?
   * 2D P(R) before ICNS?... and asap
   * Plugging model editors asap
