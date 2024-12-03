@@ -13,11 +13,13 @@
 **Lund/SciLifeLab/LINXS workshop**
   * Save the date! Jan 7-10 2025
   * Registration
-    * Ollie and Piotr from ESS
+    * Ollie from ESS
     * Paul from NIST
-    * Thomas from Denmark 
-  * Expected
+    * Thomas from Denmark
     * Student from Chalmers, and one from Copenhagen
+
+  * Expected
+    * Piotr from ESS
     * Expecting several students (5-7?) from Lund Uni (Nylander and Edler)
     * Expecting 2-3 students from Hanna Barriga's group (Karolinska Institute)
     * from ISIS? James and Greg?
