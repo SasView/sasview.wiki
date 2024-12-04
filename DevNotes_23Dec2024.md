@@ -22,9 +22,9 @@
   * Expected
     * Piotr from ESS
     * from ISIS James, Greg and Lucas
-    * Expecting several students (5-7?) from Lund Uni (Nylander and Edler)
-    * Expecting 2-3 students from Hanna Barriga's group (Karolinska Institute)
-  * Trying to engage MAX4 more
+    * Expecting several students (5-7?) from Lund Uni
+    * Expecting 2-3 students from Karolinska Institute
+  * Working to engage MAX4 more
   * Think about "good first issues"
   * Registration: https://indico.linxs.lu.se/event/526/
 
