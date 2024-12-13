@@ -1,6 +1,5 @@
 **News**
-* one more fortnightly before the end of year. Skip Dec 31
-* Next meeting Dec 17 then Jan 14
+* Next meeting Jan 14
 
 **Status updates of ongoing projects**
 * ORNL upcoming student projects - Any updates? (Marie or Jeff)
@@ -12,22 +11,7 @@
 * Including the full ausaxs including hydration layer, excluded volume, etc ...? (Kristian)
 
 **Lund/SciLifeLab/LINXS workshop**
-  * Save the date! Jan 7-10 2025
-  * Registration
-    * Ollie from ESS
-    * Paul from NIST
-    * Thomas from Denmark
-    * Student from Chalmers, and one from Copenhagen
-
-  * Expected
-    * Piotr from ESS
-    * from ISIS James, Greg and Lucas
-    * Expecting several students (5-7?) from Lund Uni
-    * Expecting 2-3 students from Karolinska Institute
-  * Working to engage MAX4 more
-  * Think about "good first issues"
-  * Registration: https://indico.linxs.lu.se/event/526/
-
+  
 **Help Mailing list needs help - discussion**
 * BACKGROUND
   * On average we get one new help request every 10 day - but some require quite a few follow ups
