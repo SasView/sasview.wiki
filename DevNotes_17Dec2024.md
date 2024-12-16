@@ -2,11 +2,12 @@
 * Next meeting Jan 14
 
 **Lund contributor camp**
-* 17 registered 
+* 17 registered participants
 * Started page with more practical information https://github.com/SasView/sasview/wiki/ContributorCampXIII
 * Questions:
   * Has anyone installed conda env recently?
-  * Is the main branch stable? 
+  * Is the main branch stable?
+  * Should we try to merge https://github.com/SasView/sasview/pull/3133 before the camp? 
 
 **Status updates of ongoing projects**
 * ORNL upcoming student projects - Any updates? (Marie or Jeff)
