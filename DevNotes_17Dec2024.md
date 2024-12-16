@@ -1,7 +1,7 @@
 **News**
 * Next meeting Jan 14
 
-**Lund/SciLifeLab/LINXS workshop**
+**Lund contributor camp**
 * 17 registered 
 * Started page with more practical information https://github.com/SasView/sasview/wiki/ContributorCampXIII
 * Questions:
