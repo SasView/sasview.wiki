@@ -50,6 +50,5 @@
   * How can we achieve the pace without causing problems given our resources. - can we use copilot? Other test infrastructure.
 
 **Any other thoughts**
-* Any other thoughts on the next contributor camp?
 * AOB?
 
