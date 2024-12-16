@@ -1,24 +1,23 @@
 **News**
 * Next meeting Jan 14
 
+**Lund/SciLifeLab/LINXS workshop**
+* 17 registered 
+* Started page with more practical information https://github.com/SasView/sasview/wiki/ContributorCampXIII
+* Questions:
+  * Has anyone installed conda env recently?
+  * Is the main branch stable? 
+
 **Status updates of ongoing projects**
 * ORNL upcoming student projects - Any updates? (Marie or Jeff)
 * Sasdata and Wayland Flatpack (James)
 * Shape2SAS Integration (Thomas)
 * [Pore size distribution and 3 phase invariant](https://github.com/orgs/SasView/projects/12) (Paul)
 * Including the full ausaxs including hydration layer, excluded volume, etc ...? (Kristian)
-
-**Lund/SciLifeLab/LINXS workshop**
-* 17 registered 
-* Started page with more practical information https://github.com/SasView/sasview/wiki/ContributorCampXIII
-* Questions:
-  * Has anyone installed fresh env recently?
-  * Is the main branch stable? 
  
 **Help Mailing list needs help - discussion**
 
 * DISCUSSION
-  * any other thoughts besides rotation proposal 2 weeks ago?
   * For rotation proposal
     * What should the rotation frequency be? (weekly may be too much given above. Fortnightly? Once a month?
       * Monthly but with a primary and backup. Backup becomes primary the following month.
@@ -53,5 +52,4 @@
 **Any other thoughts**
 * Any other thoughts on the next contributor camp?
 * AOB?
-  * PK and BM have been working on getting a tinycc version that can ship with Mac and Linux distributions - Jeff to test with SasView this afternoon
 
