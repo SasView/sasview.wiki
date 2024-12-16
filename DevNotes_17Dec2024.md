@@ -4,19 +4,19 @@
 **Status updates of ongoing projects**
 * ORNL upcoming student projects - Any updates? (Marie or Jeff)
 * Sasdata and Wayland Flatpack (James)
-  * Need to choose maintainers for https://github.com/flathub/org.sasview.sasview
-    * Start Jeff, Piotr, Wojciech, Butler, Miguel,Marie -- James to add 
 * Shape2SAS Integration (Thomas)
 * [Pore size distribution and 3 phase invariant](https://github.com/orgs/SasView/projects/12) (Paul)
 * Including the full ausaxs including hydration layer, excluded volume, etc ...? (Kristian)
 
 **Lund/SciLifeLab/LINXS workshop**
-  
+* 17 registered 
+* Started page with more practical information https://github.com/SasView/sasview/wiki/ContributorCampXIII
+* Questions:
+  * Has anyone installed fresh env recently?
+  * Is the main branch stable? 
+ 
 **Help Mailing list needs help - discussion**
-* BACKGROUND
-  * On average we get one new help request every 10 day - but some require quite a few follow ups
-  * Steve retires in 2 weeks
-  * Regardless we should spread the load better to be sustainable
+
 * DISCUSSION
   * any other thoughts besides rotation proposal 2 weeks ago?
   * For rotation proposal
@@ -29,9 +29,6 @@
       * leave as is for now
 
 **PRs Focus on** 
-* Numpy and scipy
-  * https://github.com/SasView/sasview/pull/3141
-  * https://github.com/SasView/sasdata/pull/103
 * 6.0.1 https://github.com/SasView/sasview/pulls?q=is%3Apr+is%3Aopen+label%3A%22SasView+6.0.1%22
 * Merging release back to main https://github.com/SasView/sasview/pull/3133
 * sasdata long-standing?
