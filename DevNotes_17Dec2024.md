@@ -51,5 +51,6 @@
   * How can we achieve the pace without causing problems given our resources. - can we use copilot? Other test infrastructure.
 
 **Any other thoughts**
+* Max number of fit pages in simultaneous fitting?
 * AOB?
 
