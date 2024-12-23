@@ -8,3 +8,12 @@ Two hotels are near the venue
 
 ### Venue 
 * https://www.linxs.se/how-to-get-to-linxs
+
+### WiFi
+* There is eduroam network available at the LINXS venue
+* If you don't have access to eduroam, LU GUEST network is also available. (To sign in follow instructions)
+
+### Lunches and dinners
+* Participation in both lunch and dinner is voluntary. However, it is a nice way to interact 
+* For lunches we will go to nearby restaurants 
+* For dinners will most likely go downtown 
