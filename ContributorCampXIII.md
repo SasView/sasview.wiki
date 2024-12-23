@@ -1,4 +1,4 @@
-### Agenda, registration and information about venue can be found at 
+### Agenda and registration can be found at 
 https://indico.linxs.lu.se/event/526/
 
 ### Hotels
