@@ -23,9 +23,6 @@ some of the pinning of dependencies in requirements.txt below may fail. In this 
     git clone https://github.com/SasView/sasdata.git
 
 ### Install dependencies:
-#### WARNING: For MAC OS you must FIRST run the following (as of Jan 11, 2024):
-
-    conda install conda-forge::pycairo
 
 #### NOW: for ALL OS(**including Mac**) - Navigate to the sasview repository directory and run the command
 
