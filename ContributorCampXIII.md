@@ -8,6 +8,7 @@ Two hotels are near the venue
 
 ### Venue 
 * https://www.linxs.se/how-to-get-to-linxs
+* On Day 1 we can meet outside (East facing entrance) at 9:00 AM
 
 ### WiFi
 * There is eduroam network available at the LINXS venue
