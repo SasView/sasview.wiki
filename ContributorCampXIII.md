@@ -17,3 +17,6 @@ Two hotels are near the venue
 * Participation in both lunch and dinner is voluntary. However, it is a nice way to interact 
 * For lunches we will go to nearby restaurants 
 * For dinners will most likely go downtown 
+
+### Project board
+* https://github.com/orgs/SasView/projects/18/views/1
