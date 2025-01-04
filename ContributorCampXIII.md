@@ -51,7 +51,7 @@ Two hotels are near the venue
 </tr>
 
 <tr class="odd">
-<td colspan="2"><h3 align="center">Tuesday January 7th</h3></td>
+<td colspan="2"><h3 align="center">Wednesday January 8th</h3></td>
 </tr>
 <tr class="even">
 <td><ul>
