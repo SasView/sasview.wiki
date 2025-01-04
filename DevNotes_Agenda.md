@@ -1,4 +1,9 @@
 ## Fortnightly Meeting Agenda Minutes
+* [January 14, 2025](DevNotes_14Jan2025)
+
+<details>
+  <summary>2024</summary>
+
 * [December 17, 2024](DevNotes_17Dec2024)
 * [December 3, 2024](DevNotes_3Dec2024)
 * [November 19, 2024](DevNotes_19Nov2024)
@@ -23,6 +28,7 @@
 * [February 13, 2024](DevNotes_13Feb2024)
 * [January 30, 2024](DevNotes_30Jan2024)
 * [January 9, 2024](DevNotes_09Jan2024)
+</details>
 
 <details>
   <summary>2023</summary>
