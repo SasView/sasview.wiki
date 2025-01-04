@@ -1,1 +1,2 @@
-Agenda yet to be made
+**News**
+* Next meeting Jan 14 - AGENDA TBD
