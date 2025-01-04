@@ -21,3 +21,53 @@ Two hotels are near the venue
 
 ### Project board
 * https://github.com/orgs/SasView/projects/18/views/1
+
+### Agenda
+
+<table>
+<colgroup>
+<col width="50%" />
+</colgroup>
+<tbody>
+
+<tr class="odd">
+<td colspan="2"><h3 align="center">Tuesday January 7th</h3></td>
+</tr>
+<tr class="even">
+<td><ul>
+<li>09:00 Set up and organization</li>
+<li>09:30 Start work</li>
+<li>12:30 Lunch break</li>
+<li>13:30 Work</li>
+<li>18:30 Dinner</li>
+</ul></td>
+<td><ul>
+<li>All Day: Breakout Group Discussions as needed</li>
+<ul>
+<li>Python wheels (https://github.com/orgs/SasView/discussions/3161)</li>
+<li>Improving release cycles</li>
+</ul>
+</ul></td>
+</tr>
+
+<tr class="odd">
+<td colspan="2"><h3 align="center">Tuesday January 7th</h3></td>
+</tr>
+<tr class="even">
+<td><ul>
+<li>09:00 Set up and organization</li>
+<li>09:30 Start work</li>
+<li>12:30 Lunch break</li>
+<li>13:30 Work</li>
+<li>18:30 Dinner</li>
+</ul></td>
+<td><ul>
+<li>All Day: Breakout Group Discussions as needed</li>
+<ul>
+<li>User support</li>
+<li>Coding/reviewing with coopilot</li>
+</ul>
+</ul></td>
+</tr>
+
+</table>
