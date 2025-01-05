@@ -70,4 +70,21 @@ Two hotels are near the venue
 </ul></td>
 </tr>
 
+<tr class="odd">
+<td colspan="2"><h3 align="center">Thursday January 9th</h3></td>
+</tr>
+<tr class="even">
+<td><ul>
+<li>09:00 Set up and organization</li>
+<li>09:15 Start work</li>
+<li>12:00 Lunch break</li>
+</ul></td>
+<td><ul>
+<li> Breakout Group Discussions as needed</li>
+<ul>
+<li>Integration with Databases</li>
+</ul>
+</ul></td>
+</tr>
+
 </table>
