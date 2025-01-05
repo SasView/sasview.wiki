@@ -95,4 +95,25 @@ Two hotels are near the venue
 </ul></td>
 </tr>
 
+<tr class="odd">
+<td colspan="2"><h3 align="center">Friday January 10th</h3></td>
+</tr>
+<tr class="even">
+<td><ul>
+<li>09:00 Work in groups: Scripting in SasView, Creating Custom Models,GUI developements</li>
+<li>12:00 Lunch break</li>
+</ul></td>
+<td><ul>
+<li> Breakout Group Discussions as needed</li>
+<ul>
+<li>Shapespyer</li>
+<li>SasView at SciLifeLab</li>
+</ul>
+</ul></td>
+</tr>
+<tr>
+<td colspan="2"><ul>
+<li>13:00 SAS Data Clinic</li>
+<li>17:00 End of activities</li>
+</tr>
 </table>
