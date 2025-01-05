@@ -86,5 +86,13 @@ Two hotels are near the venue
 </ul>
 </ul></td>
 </tr>
+<tr>
+<td colspan="2"><ul>
+<li>13:00 SasView General Presentation</li>
+<li>14:00 Introduction for new developers</li>
+<li>15:00 Work in groups: Scripting in SasView, Creating Custom Models,GUI developements</li>
+<li>18:00 Pizza dinner</li>
+</ul></td>
+</tr>
 
 </table>
