@@ -82,7 +82,7 @@ Two hotels are near the venue
 <td><ul>
 <li> Breakout Group Discussions as needed</li>
 <ul>
-<li>Integration with Databases</li>
+<li>User support?</li>
 </ul>
 </ul></td>
 </tr>
