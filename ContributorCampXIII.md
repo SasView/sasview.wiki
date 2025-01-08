@@ -89,8 +89,8 @@ Two hotels are near the venue
 <tr>
 <td colspan="2"><ul>
 <li>13:00 SasView General Presentation</li>
-<li>14:00 Introduction for new developers</li>
-<li>15:00 Work in groups: Scripting in SasView, Creating Custom Models,GUI developements</li>
+<li>14:00 Work in groups: Scripting in SasView, Creating Custom Models,GUI developements</li>
+<li>16:30 SasView integration with databases (Zoom, optional)</li>
 <li>18:00 Pizza dinner</li>
 </ul></td>
 </tr>
@@ -100,7 +100,8 @@ Two hotels are near the venue
 </tr>
 <tr class="even">
 <td><ul>
-<li>09:00 Work in groups: Scripting in SasView, Creating Custom Models,GUI developements</li>
+<li>09:00 Introduction to GitHub and code base (optional)</li>
+<li>10:00 Work in groups: Scripting in SasView, Creating Custom Models,GUI developements</li>
 <li>12:00 Lunch break</li>
 </ul></td>
 <td><ul>
