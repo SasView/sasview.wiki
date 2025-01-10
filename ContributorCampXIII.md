@@ -101,14 +101,14 @@ Two hotels are near the venue
 <tr class="even">
 <td><ul>
 <li>09:00 Introduction to GitHub and code base (optional)</li>
+<li>09:30 Scripting and Custom Models - short version</li>
 <li>10:00 Work in groups: Scripting in SasView, Creating Custom Models,GUI developements</li>
 <li>12:00 Lunch break</li>
 </ul></td>
 <td><ul>
 <li> Breakout Group Discussions as needed</li>
 <ul>
-<li>Shapespyer</li>
-<li>SasView at SciLifeLab</li>
+<li>Shapespyer at 11?</li>
 </ul>
 </ul></td>
 </tr>
