@@ -2,7 +2,7 @@
 * Contributor camp Part I (1.5 days)
   * testing/coding and lots of discussions
     * Release 6.0.1: Code Freeze mid February -- release end of February
-    * Release 6.1.0: Code Freeze end of April? -- **release end of June - PRIOR TO ICNS workshop**
+    * Release 6.1.0: Code Freeze mid? or end? of April? -- **release end of June - PRIOR TO ICNS workshop**
     * Other?
 * Contributor camp Part II (1 day)
   * Lots of interest in writing custom models. We must get Brayden's work out to simplify the process for the user
@@ -24,10 +24,9 @@
 **Help Mailing list needs help**
 * Need more volunteers for March and beyond!
 
-**PRs Focus on** 
+**PRs** 
 * 6.0.1 https://github.com/SasView/sasview/pulls?q=is%3Apr+is%3Aopen+label%3A%22SasView+6.0.1%22
-* Merging release back to main https://github.com/SasView/sasview/pull/3133
-* sasdata long-standing?
+* sasmodels long-standing?
   * https://github.com/SasView/sasmodels/pull/608
   * https://github.com/SasView/sasmodels/pull/449
   * https://github.com/SasView/sasmodels/pull/570
