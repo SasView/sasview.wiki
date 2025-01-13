@@ -25,12 +25,12 @@
 * Need more volunteers for March and beyond!
 
 **PRs** 
+* Question: Should we put out a point release of sasmodels to coincide with 6.0.1? Note several PR's could be appropriate for this -see below.
 * 6.0.1 https://github.com/SasView/sasview/pulls?q=is%3Apr+is%3Aopen+label%3A%22SasView+6.0.1%22
-* sasmodels long-standing?
-  * https://github.com/SasView/sasmodels/pull/608
-  * https://github.com/SasView/sasmodels/pull/449
-  * https://github.com/SasView/sasmodels/pull/570
-  * https://github.com/SasView/sasmodels/pull/590
+* sasmodels https://github.com/SasView/sasmodels/pulls
+* sasdata https://github.com/SasView/sasdata/pulls
+* sasview https://github.com/SasView/sasview/pulls
+
 
 **AS TIME PERMITS - General Discussion as time permits** 
 * What is a reasonable release pace
