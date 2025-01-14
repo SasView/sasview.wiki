@@ -56,6 +56,7 @@ Virtual Code Camps and other events
 
 Releases
 ========
+* [[v6.0.1 checklist| v6.0.1]]
 * [[v6.0.0 checklist| v6.0.0]]
 * [[v5.0.6 checklist| v5.0.6]]
 * [[v5.0.5 checklist| v5.0.5]]
