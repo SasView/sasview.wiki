@@ -1,4 +1,5 @@
 ## Fortnightly Meeting Agenda Minutes
+* [January 28, 2025](DevNotes_28Jan2025)
 * [January 14, 2025](DevNotes_14Jan2025)
 
 <details>
