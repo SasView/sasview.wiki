@@ -1,3 +1,7 @@
+**General updates**
+* ICNS MagSANS session? (Annika) 
+* Any news on the next contributor camp? 
+
 **Status updates of ongoing projects**
 * Database - Summer/Marie/Jeff
 * Flatpack (James)
