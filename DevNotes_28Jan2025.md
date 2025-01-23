@@ -1,0 +1,23 @@
+**Status updates of ongoing projects**
+* Database - Summer/Marie/Jeff
+* Flatpack (James)
+* Refactoring Project (James/Lucas/Jeff)
+* Including the full ausaxs including hydration layer, excluded volume, etc ...? (Kristian)
+* Shape2SAS Integration (Thomas)
+* [Pore size distribution and 3 phase invariant](https://github.com/orgs/SasView/projects/12) (Paul)
+ 
+**PRs** 
+* 6.0.1 https://github.com/SasView/sasview/pulls?q=is%3Apr+is%3Aopen+label%3A%22SasView+6.0.1%22
+* sasmodels https://github.com/SasView/sasmodels/pulls
+* sasdata https://github.com/SasView/sasdata/pulls
+* sasview https://github.com/SasView/sasview/pulls
+
+**Help Mailing list needs help**
+* Need more volunteers for March and beyond!
+
+**AS TIME PERMITS - General Discussion as time permits** 
+* What is a reasonable release pace
+* Why do we seem to always have issues (and the more changes the more serious and lengthy the process)
+* How can we achieve the pace without causing problems given our resources. - can we use copilot? Other test infrastructure.
+
+**AOB?**
