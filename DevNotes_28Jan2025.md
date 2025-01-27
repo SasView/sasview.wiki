@@ -11,7 +11,9 @@
 * [Pore size distribution and 3 phase invariant](https://github.com/orgs/SasView/projects/12) (Paul)
  
 **PRs** 
-* 6.0.1 https://github.com/SasView/sasview/pulls?q=is%3Apr+is%3Aopen+label%3A%22SasView+6.0.1%22
+* 6.0.1
+  * SasView: https://github.com/SasView/sasview/pulls?q=is%3Apr+is%3Aopen+label%3A%22SasView+6.0.1%22
+  * SasModels: https://github.com/SasView/sasmodels/pulls?q=is%3Aopen+is%3Apr+label%3A%22SasModels+1.0.9%22
 * sasmodels https://github.com/SasView/sasmodels/pulls
 * sasdata https://github.com/SasView/sasdata/pulls
 * sasview https://github.com/SasView/sasview/pulls
