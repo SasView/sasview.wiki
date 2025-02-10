@@ -1,5 +1,6 @@
 **General updates**
-* Any news on the next contributor camp? 
+* Any news on the next contributor camp?
+* SasView technical meeting - Every Friday 9am EST/2pm GMT/3pm CEST
 
 **Status updates of ongoing projects**
 * Database - Summer/Marie/Jeff
