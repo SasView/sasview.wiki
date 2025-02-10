@@ -25,7 +25,7 @@
   * Bug Fixes on New Features until End of May
   * Full Release - End of June
 * What branch to originate from?
-  * main (suggested) - Includes webfit, DEV menu, and Particle Editor (DEV only)
+  * main (suggested) - Includes: webfit, Particle Editor, CI changes (all will be replaced by Wheels work), full numpy 2.0+ compatibility, partial bumps 1.0 compatibility
 * Features desired
   * PRs - https://github.com/SasView/sasview/pulls?q=is%3Aopen+is%3Apr+label%3A%22SasView+6.1.0%22
   * Wheels - https://github.com/orgs/SasView/discussions/3161
