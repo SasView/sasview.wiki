@@ -29,6 +29,7 @@
 * Features desired
   * PRs - https://github.com/SasView/sasview/pulls?q=is%3Aopen+is%3Apr+label%3A%22SasView+6.1.0%22
   * Wheels - https://github.com/orgs/SasView/discussions/3161
+  * What is going to be featured in What's New?
  
 **PRs** 
 * sasmodels https://github.com/SasView/sasmodels/pulls
