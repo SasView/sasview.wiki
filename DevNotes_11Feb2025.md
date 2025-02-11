@@ -37,7 +37,7 @@
 * sasview https://github.com/SasView/sasview/pulls
 
 **Help Mailing list needs help**
-* Need more volunteers for March and beyond! (https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk)
+* Need more volunteers for April and beyond! (https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk)
 
 **AS TIME PERMITS - General Discussion as time permits** 
 * What is a reasonable release pace
