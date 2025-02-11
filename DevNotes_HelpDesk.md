@@ -18,7 +18,10 @@ Current Roster
 | January, 2025 | Paul Butler | Jeff Krzywon |
 | February, 2025 | Jeff Krzywon | Miguel Gonzalez |
 | March, 2025 | Miguel Gonzalez | Piotr Rozyczko |
-| April, 2025 | Piotr Rozyczko | TBD |
+| April, 2025 | Piotr Rozyczko | Yun Liu |
+| May, 2025 | Yun Liu | Wojciech Potrzebowski |
+| June, 2025 | Wojciech Potrzebowski | Greg Smith (Tentative) |
+| July, 2025 | Greg Smith (tentative) | TBD |
 
 What to do
 ----------
