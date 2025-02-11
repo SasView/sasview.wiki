@@ -45,3 +45,4 @@
 * How can we achieve the pace without causing problems given our resources. - can we use copilot? Other test infrastructure.
 
 **AOB?**
+* Reminder: SAXFELS meeting tomorrow at the same time. The agenda will be sent out after this meeting. 
