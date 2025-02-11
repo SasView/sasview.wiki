@@ -1,6 +1,7 @@
 **General updates**
-* Any news on the next contributor camp?
+* Next contributor camp - Meeting to discuss what is required of the host in planning
 * SasView technical meeting - Every Friday 9am EST/2pm GMT/3pm CEST
+* Reminder: SAXFELS meeting tomorrow at the same time. The agenda will be sent out after this meeting. 
 
 **Status updates of ongoing projects**
 * Database - Summer/Marie/Jeff
@@ -45,4 +46,3 @@
 * How can we achieve the pace without causing problems given our resources. - can we use copilot? Other test infrastructure.
 
 **AOB?**
-* Reminder: SAXFELS meeting tomorrow at the same time. The agenda will be sent out after this meeting. 
