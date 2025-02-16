@@ -1,26 +1,31 @@
 Code Camp Planning Page
 =======================
 
-In order to be more productive we need to commit to at least one of not two code camp locations and dates ahead. This page serves as a repository of information for the planning thereof.
+In order to be more productive we need to commit to at least one iff not two code camp locations and dates ahead. This page serves as a repository of information for the planning thereof.
 
 Requirements
 ------------
 
 Basic Requirements (as workshop gets larger will need to grow the number of rooms/seats):
 
--   Hotel/guest house with 10-15 room block and free wifi and large common space (bar/lounge/gathering)
--   At least two working rooms available preferably for the entire time of camp
+-   Period:
+    -    7 full days beginning Tuesday morning at 9ish and ending the following Tuesday evening
+    -    plan half day off over the weekend including optional group activity (e.g. hikes, board games, tourist visiting etc) 
+-   Hotel/guest house with 10-15 room block and free wifi and large common space (bar/lounge/gathering). This can be by pre-arranged block or just listed as the workshop hotel and folks encouraged to stay there. However, local organizers should discuss with hotel and understand what they can provide as facilities.
+-   At least two working rooms available preferably 3 and preferably available for the entire time of camp.
     -   One room should be able to hold at least 25 classroom style with room for 2 monitors each. Bigger the better to accommodate break-out groups
     -   Second room should hold at least 5 classroom and preferably larger
--   Strong wifi for group
--   Overhead projection available in rooms
+-   Good wifi for group.
+    -    work does not generally involve streaming so should be standardly available most places
+    -    One caveat is that Eduroam while very useful, is not sufficient as several people will likely not have eduroam access. So need a general "guest" wifi available.  This MAY be possible to set up ourselves if we can plug an access point into an ethernet port? 
+-   Overhead projection available in at least one room, both for meetings and possible hybrid meetings
 -   Preferably should be plenty of open gathering space nearby and or more rooms
 
 Other considerations
 
+-   Costs should be kept as low as reasonably achievable with above
 -   Variety of food options nearby venue/housing
 -   Interesting location to visit
--   Costs should be kept as low as reasonably achievable with above
 
 Potential Sites
 ---------------
