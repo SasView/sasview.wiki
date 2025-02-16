@@ -1,4 +1,4 @@
-Code Camp Planning Page
+Contibutor Camp Planning Page
 =======================
 
 In order to be more productive we need to commit to at least one iff not two code camp locations and dates ahead. This page serves as a repository of information for the planning thereof.
