@@ -11,9 +11,9 @@ Basic Requirements (as workshop gets larger will need to grow the number of room
 -   Period:
     -    7 full days beginning Tuesday morning at 9ish and ending the following Tuesday evening
     -    plan half day off over the weekend including optional group activity (e.g. hikes, board games, tourist visiting etc) 
--   Hotel/guest house with 10-15 room block and free wifi and large common space (bar/lounge/gathering). This can be by pre-arranged block or just listed as the workshop hotel and folks encouraged to stay there. However, local organizers should discuss with hotel and understand what they can provide as facilities.
+-   Hotel/guest house with 10-15 rooms available for the camp (small discounts would be great too) and free wifi and large common space (bar/lounge/gathering). This can be by pre-arranged block or just listed as the workshop hotel and folks encouraged to stay there. However, local organizers should discuss with hotel and understand what they can provide as facilities.
 -   At least two working rooms available preferably 3 and preferably available for the entire time of camp.
-    -   One room should be able to hold at least 25 classroom style with room for 2 monitors each. Bigger the better to accommodate break-out groups
+    -   One room should be able to hold at least 25 classroom style with enough space to code and have a notepad or a 2nd monitor each. Bigger the better to accommodate break-out groups
     -   Second room should hold at least 5 classroom and preferably larger
 -   Good wifi for group.
     -    work does not generally involve streaming so should be standardly available most places
