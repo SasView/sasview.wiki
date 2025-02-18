@@ -18,7 +18,7 @@ Basic Requirements (as workshop gets larger will need to grow the number of room
 -   Good wifi for group.
     -    work does not generally involve streaming so should be standardly available most places
     -    One caveat is that Eduroam while very useful, is not sufficient as several people will likely not have eduroam access. So need a general "guest" wifi available.  This MAY be possible to set up ourselves if we can plug an access point into an ethernet port? 
--   Overhead projection available in at least one room, both for meetings and possible hybrid meetings
+-   Presentation facilities available in at least one room (either a projector or large screens with computer video connection etc), both for meetings and possible hybrid meetings.
 -   Preferably should be plenty of open gathering space nearby and or more rooms
 
 Other considerations
