@@ -1,5 +1,5 @@
 **General updates**
-* Next contributor camp - October-ish(?) - Germany(?)
+* Next contributor camp - October-ish(?) - Germany(?), Czechia(?)
 * SasView technical meeting - Every Friday 9am EST/2pm GMT/3pm CEST
 
 **Status updates of ongoing projects**
@@ -7,7 +7,7 @@
 * Flatpack (James)
 * Refactoring Project (James/Lucas/Jeff)
 * Including the full ausaxs including hydration layer, excluded volume, etc ...? (Kristian)
-* Shape2SAS Integration (Thomas) [DEMO?]
+* Shape2SAS Integration (Thomas)
 * [Pore size distribution and 3 phase invariant](https://github.com/orgs/SasView/projects/12) (Paul)
  
 **6.0.1 release** 
