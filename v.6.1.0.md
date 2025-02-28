@@ -9,8 +9,8 @@
 ## Feature Pull Requests
 
 - [Mumag tool](https://github.com/SasView/sasview/pull/2825)
-- [Updates to model editor](https://github.com/SasView/sasview/pull/2825)
-- [Reparameterization Editor](https://github.com/SasView/sasview/pull/2825)
+- [Updates to model editor](https://github.com/SasView/sasview/pull/3135)
+- [Reparameterization Editor](https://github.com/SasView/sasview/pull/3136)
 - [Tabs, Batch Processing, Plots, Tables and 2D data slicing & processing for Pr](https://github.com/SasView/sasview/pull/3137)
 - [Undelete mechanism for fitting tabs](https://github.com/SasView/sasview/pull/3140)
 - [Bumps v1.* compatibility fix](https://github.com/SasView/sasview/pull/2825)
