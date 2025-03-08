@@ -1,0 +1,37 @@
+**General updates**
+* Next contributor camp
+* Current proposal
+  * Dates & Location: 
+    * Planned for November 11–18, 2025 in Garching, Germany at MLZ. 
+    * The proposed seminar room accommodates 20–25 people, though space might be tight. 
+    * Additional smaller rooms may be available but have restricted access.
+  * Hotel & Costs:
+    * Suggested hotel: Dorint Hotel München-Garching (~120€/night).
+    * Possible group discounts for hotel rooms or workshop rooms.
+* SasView technical meeting - Every Friday 9am EST/2pm GMT/3pm CEST
+
+**Status updates of ongoing projects**
+* Database - Summer/Marie/Jeff
+* Flatpack (James)
+* Refactoring Project (James/Lucas/Jeff)
+* Including the full ausaxs including hydration layer, excluded volume, etc ...? (Kristian)
+* Shape2SAS Integration (Thomas)
+* [Pore size distribution and 3 phase invariant](https://github.com/orgs/SasView/projects/12) (Paul)
+ 
+**6.0.1 release** 
+* SasView 6.0.1 Release - No later than March 14 but likely before then
+
+**6.1 release**
+* Schedule:
+  * Feature freeze - End of April
+  * Bug Fixes on New Features until End of May
+  * Full Release - End of June
+
+**ADRs**
+* Process 
+* Existing ADRs
+ 
+**Other business - As time permits**
+* Help Mailing List: We have volunteers into July (https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk)
+
+**AOB?**
