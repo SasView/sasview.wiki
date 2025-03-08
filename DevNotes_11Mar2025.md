@@ -29,7 +29,7 @@
 
 **ADRs**
 * Process 
-* Existing ADRs
+* Existing ADRs https://github.com/orgs/SasView/discussions/categories/ada
  
 **Other business - As time permits**
 * Help Mailing List: We have volunteers into July (https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk)
