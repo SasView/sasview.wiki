@@ -1,6 +1,5 @@
 **General updates**
-* Next contributor camp
-* Current proposal
+* Next contributor camp. Current proposal. (Paul)
   * Dates & Location: 
     * Planned for November 11–18, 2025 in Garching, Germany at MLZ. 
     * The proposed seminar room accommodates 20–25 people, though space might be tight. 
@@ -18,17 +17,17 @@
 * Shape2SAS Integration (Thomas)
 * [Pore size distribution and 3 phase invariant](https://github.com/orgs/SasView/projects/12) (Paul)
  
-**6.0.1 release** 
+**6.0.1 release** (Jeff) 
 * SasView 6.0.1 Release - No later than March 14 but likely before then
 
-**6.1 release**
+**6.1 release** (James)
 * Schedule:
   * Feature freeze - End of April
   * Bug Fixes on New Features until End of May
   * Full Release - End of June
 
-**ADRs**
-* Process 
+**ADRs** 
+* Process explanation (Piotr) 
 * Existing ADRs https://github.com/orgs/SasView/discussions/categories/ada
  
 **Other business - As time permits**
