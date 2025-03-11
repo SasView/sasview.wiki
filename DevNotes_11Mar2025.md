@@ -18,7 +18,10 @@
 * [Pore size distribution and 3 phase invariant](https://github.com/orgs/SasView/projects/12) (Paul)
  
 **6.0.1 release** (Jeff) 
-* SasView 6.0.1 Release - No later than March 14 but likely before then
+* SasView 6.0.1 Release - No later than March 14
+  * Equalize behaviour of Delete actions: https://github.com/SasView/sasview/pull/3236
+  * Error when clicking the 'help' button in the fitting widget: https://github.com/SasView/sasview/pull/3237
+  * SasModels - Fix Pickling Errors: https://github.com/SasView/sasmodels/pull/639 (Would require another sasmodels release v1.10)
 
 **6.1 release** (James)
 * Schedule:
