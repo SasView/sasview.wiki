@@ -26,6 +26,12 @@
   * Bug Fixes on New Features until End of May
   * Full Release - End of June
 
+* Proposed Feature Freeze Date - 22nd April
+
+* PRs
+  * [Initial implementation of the undelete mechanism for fitting tabs](https://github.com/SasView/sasview/pull/3140)
+  * [Bumps v1.* compatibility fix](https://github.com/SasView/sasview/pull/3165)
+
 **ADRs** 
 * Process explanation (Piotr) 
 * Existing ADRs https://github.com/orgs/SasView/discussions/categories/ada
