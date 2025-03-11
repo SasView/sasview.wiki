@@ -37,7 +37,8 @@
 
 **ADRs** 
 * Process explanation (Piotr) 
-* Existing ADRs https://github.com/orgs/SasView/discussions/categories/ada
+* Existing ADRs https://github.com/orgs/SasView/discussions/categories/adr
+* Ideas for ADRs will be brought up at the technical meetings
  
 **Other business - As time permits**
 * Help Mailing List: We have volunteers into July (https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk)
