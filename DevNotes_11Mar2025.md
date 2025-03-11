@@ -44,3 +44,4 @@
 
 **AOB?**
 * Tetrapod model?
+* FYI: https://www.vr.se/english/analysis/reports/our-reports/2025-03-05-bottlenecks-that-delay-the-benefits-of-large-scale-research-infrastructur.html
