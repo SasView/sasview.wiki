@@ -7,7 +7,7 @@ Will be posted in due course. However the dates will be in late October or early
 TBD
 
 ### Venue 
-TBD but venues currently under discussion are in Central Europe.
+On the top floor of the [ISA building](https://fritsch-tschaidse.de/de/projekte/technische-universitaet-muenchen-advanced-study.html) on the campus of Technical University Munich (TUM) in Garching Germany just north of Munich proper and next to the FRM2 research center.
 
 ### WiFi
 Details to come but eduroam access is expected among other things.
@@ -18,4 +18,4 @@ Details to come but eduroam access is expected among other things.
 
 ### Agenda
 
-will be posted closer to the date
+will be posted closer to the date but is planned to involve some contributor training sessions and breakout discussion sessions besides working directly on the SasView assets (code, documentation, tutorials, websites, etc).  There is also expected to be a big push in improving the support for hard condensed matter SAS analysis, particularly magnetic SANS. 
