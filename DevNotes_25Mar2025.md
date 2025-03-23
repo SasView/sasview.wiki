@@ -1,18 +1,27 @@
 **General updates**
-* Next contributor camp. Current proposal. (Paul)
+* Next contributor camp planning (Paul)
   * Dates & Location: 
-    * Planned for November 11–18, 2025 in Garching, Germany at MLZ. 
-* SasView technical meeting - Every Friday 9am EST/2pm GMT/3pm CEST
+    * Planned for November 11–18, 2025 in Garching, Germany at TU Munich.
+    * balcony + 1-2 Rooms (6 *4 tables setup and 4 * 6 setups currently)
+    * Currently keeping the original room but will likely cancel as time gets closer
+    * lots of common areas
+    * bottom floor catering/restaurant
+  * Hotels (Annika or Paul)
+    * several options now to consider (price, location, amenities, gathering space with beer, etc 
+    * Looks like Tuesday night at the end would be expensive for anybody staying over due to even in Munich?
+  * 
+
+* SasView technical meeting - Every Friday 9am EST/2pm GMT/3pm CEST (Jeff?)
 
 **Status updates of ongoing projects**
-* Database - Summer/Marie/Jeff
+* Database (Summer/Marie/Jeff)
 * Flatpack (James)
 * Refactoring Project (James/Lucas/Jeff)
-* Including the full ausaxs including hydration layer, excluded volume, etc ...? (Kristian)
-* Shape2SAS Integration (Thomas)
+* Including the full ausaxs including hydration layer, excluded volume, etc ...? (Kristian/Jeff)
+* Shape2SAS Integration (Thomas/Jeff)
 * [Pore size distribution and 3 phase invariant](https://github.com/orgs/SasView/projects/12) (Paul)
  
-**6.0.1 release** (Jeff) 
+**6.0.1 release** (Jeff?) 
 * it is now out
 
 **6.1 release** (James)
@@ -23,18 +32,21 @@
   * Full Release - End of June
 
 * PRs
-
+  * https://github.com/SasView/sasview/labels/Discuss%20At%20The%20Call
+  * https://github.com/SasView/sasmodels/labels/Discuss%20At%20The%20Call
+  * https://github.com/SasView/sasdata/labels/Discuss%20At%20The%20Call
+  * Any others?
 
 **ADRs** 
-* Discussion structure suggested at last meeteing established
-* Suggested ADR on ADR Process submitted - will be first ADR
-* Existing ADR proposals https://github.com/orgs/SasView/discussions/categories/adr-suggestions
+* ADR on ADR Process suggested at last call submitted - will be first ADR
+* Existing ADR proposals https://github.com/orgs/SasView/discussions/categories/adr-suggestions (Jeff)
 
  
 **Other business - As time permits**
 * Help Mailing List: We have volunteers into July (https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk)
 
 **AOB?**
-* Problem with fitting in 6.0? (help desk query)
-* Tetrapod model?
+* Questions from Help desk:
+  * Problem with fitting in 6.0? (help desk query)
+  * Tetrapod model?
 * FYI: [VR report on large scale infrastructure bottlenecks](https://www.vr.se/english/analysis/reports/our-reports/2025-03-05-bottlenecks-that-delay-the-benefits-of-large-scale-research-infrastructur.html)
