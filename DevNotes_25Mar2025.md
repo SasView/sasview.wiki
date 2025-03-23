@@ -1,12 +1,12 @@
 **General updates**
-* Next contributor camp planning (Paul)
-  * Dates & Location: 
+* Next contributor camp planning
+  * Dates & Location (Paul or Annika): 
     * Planned for November 11–18, 2025 in Garching, Germany at TU Munich.
     * balcony + 1-2 Rooms (6 *4 tables setup and 4 * 6 setups currently)
     * Currently keeping the original room but will likely cancel as time gets closer
     * lots of common areas
     * bottom floor catering/restaurant
-  * Hotels (Annika or Paul)
+  * Hotels (Annika or Paul):
     * several options now to consider (price, location, amenities, gathering space with beer, etc 
     * Looks like Tuesday night at the end would be expensive for anybody staying over due to even in Munich?
   * 
