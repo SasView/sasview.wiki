@@ -43,10 +43,10 @@
 
  
 **Other business - As time permits**
-* Help Mailing List: We have volunteers into July (https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk)
-
-**AOB?**
 * Questions from Help desk:
   * Problem with fitting in 6.0? (help desk query)
   * Tetrapod model?
+* Help Mailing List: We have volunteers into July (https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk)
+
+**AOB?**
 * FYI: [VR report on large scale infrastructure bottlenecks](https://www.vr.se/english/analysis/reports/our-reports/2025-03-05-bottlenecks-that-delay-the-benefits-of-large-scale-research-infrastructur.html)
