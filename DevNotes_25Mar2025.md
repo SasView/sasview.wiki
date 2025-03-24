@@ -2,16 +2,15 @@
 * Next contributor camp planning
   * Dates & Location (Paul or Annika): 
     * Planned for November 11–18, 2025 in Garching, Germany at TU Munich.
-    * balcony + 1-2 Rooms (6 *4 tables setup and 4 * 6 setups currently)
+    * balcony + 1-2 Rooms (6 * 4 tables setup and 4 * 6 setups currently)
     * Currently keeping the original room but will likely cancel as time gets closer
     * lots of common areas
     * bottom floor catering/restaurant
   * Hotels (Annika or Paul):
     * several options now to consider (price, location, amenities, gathering space with beer, etc)
     * Looks like Tuesday night at the end would be expensive for anybody staying over due to event in Munich?
-  * 
 
-* SasView technical meeting - Every Friday 9am EST/2pm GMT/3pm CEST (Jeff?)
+* SasView technical meeting - Every Friday 9am EDT/1pm GMT/2pm CET for March 28, 9am EDT/2pm GMT/3pm CEST From April 4 (Jeff)
 
 **Status updates of ongoing projects**
 * Database (Summer/Marie/Jeff) - Summer to Demo on April 22
@@ -22,7 +21,7 @@
 * [Pore size distribution and 3 phase invariant](https://github.com/orgs/SasView/projects/12) (Paul)
  
 **6.0.1 release** (Jeff?) 
-* Out! - Final steps https://github.com/SasView/sasview/wiki/v6.0.1
+* [Out!](https://github.com/SasView/sasview/releases/tag/v6.0.1) - Final steps https://github.com/SasView/sasview/wiki/v6.0.1
 
 **6.1 release** (James)
 * Schedule:
