@@ -31,7 +31,7 @@
   * Bug Fixes on New Features until End of May
   * Full Release - End of June
 
-* PRs
+**PRs**
   * https://github.com/SasView/sasview/labels/Discuss%20At%20The%20Call
   * https://github.com/SasView/sasmodels/labels/Discuss%20At%20The%20Call
   * https://github.com/SasView/sasdata/labels/Discuss%20At%20The%20Call
