@@ -27,7 +27,9 @@
 **6.1 release** (James)
 * Schedule:
   * Feature freeze - End of April
-    * 21st April is Easter Monday do we still try for 22 Or May 6? or somewhere between calls?
+    * 21st April is Easter Monday do we still try for 22?
+    * At the technical meeting, we discussed the potential for 30th April, which would be before I (James) go on leave. Would this work?
+    * Reluctant to go into May so that we don't bite into time for testing & bug fixing.
   * Bug Fixes on New Features until End of May
   * Full Release - End of June
 
