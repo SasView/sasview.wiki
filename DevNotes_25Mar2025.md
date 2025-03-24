@@ -7,8 +7,8 @@
     * lots of common areas
     * bottom floor catering/restaurant
   * Hotels (Annika or Paul):
-    * several options now to consider (price, location, amenities, gathering space with beer, etc 
-    * Looks like Tuesday night at the end would be expensive for anybody staying over due to even in Munich?
+    * several options now to consider (price, location, amenities, gathering space with beer, etc)
+    * Looks like Tuesday night at the end would be expensive for anybody staying over due to event in Munich?
   * 
 
 * SasView technical meeting - Every Friday 9am EST/2pm GMT/3pm CEST (Jeff?)
