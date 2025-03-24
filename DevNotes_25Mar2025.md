@@ -14,15 +14,15 @@
 * SasView technical meeting - Every Friday 9am EST/2pm GMT/3pm CEST (Jeff?)
 
 **Status updates of ongoing projects**
-* Database (Summer/Marie/Jeff)
+* Database (Summer/Marie/Jeff) - Summer to Demo on April 22
 * Flatpack (James)
-* Refactoring Project (James/Lucas/Jeff)
+* Refactoring Project (James/Lucas/Jeff) - James to Demo Data Explorer and On-Demand Perspectives, April 8
 * Including the full ausaxs including hydration layer, excluded volume, etc ...? (Kristian/Jeff)
-* Shape2SAS Integration (Thomas/Jeff)
+* Shape2SAS Integration (Thomas/Jeff) - Thomas to Demo Shape2SAS GUI, March 25
 * [Pore size distribution and 3 phase invariant](https://github.com/orgs/SasView/projects/12) (Paul)
  
 **6.0.1 release** (Jeff?) 
-* it is now out
+* Out! - Final steps https://github.com/SasView/sasview/wiki/v6.0.1
 
 **6.1 release** (James)
 * Schedule:
@@ -40,7 +40,7 @@
   * Any others?
 
 **ADRs** 
-* ADR on ADR Process suggested at last call submitted - will be first ADR
+* ADR on ADR Process suggested at last call submitted - will be first ADR - https://github.com/orgs/SasView/discussions/3243
 * Existing ADR proposals https://github.com/orgs/SasView/discussions/categories/adr-suggestions (Jeff)
 
  
