@@ -9,7 +9,7 @@
   * Hotels (Annika or Paul):
     * several options now to consider (price, location, amenities, gathering space with beer, etc)
     * Looks like Tuesday night at the end would be expensive for anybody staying over due to event in Munich?
-
+  * Hoping for an "advanced topics" SasView tutorial this summer focused on 1D fitting in the GUI (constraints, batch fitting, combined models etc)
 * SasView technical meeting - Every Friday 9am EDT/1pm GMT/2pm CET for March 28, 9am EDT/2pm GMT/3pm CEST From April 4 (Jeff)
 
 **Status updates of ongoing projects**
