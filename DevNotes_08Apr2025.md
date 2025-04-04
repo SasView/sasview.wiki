@@ -11,13 +11,16 @@
 * Shape2SAS Integration (Thomas/Jeff)
 * [Pore size distribution and 3 phase invariant](https://github.com/SasView/sasview/pull/3247)
 
+**ADRs**
+* [ADR for creating ADRs](https://github.com/orgs/SasView/discussions/3243)
+* [Freezing dependency versions on release](https://github.com/orgs/SasView/discussions/3245)
+  * Proposal that our 6.1.0 release is used as a testbed for this ADR from which we can gauge whether we want to use it for future releases.
+
 **6.1 release** (James)
 * Schedule
   * Feature freeze - 30th April
   * Bug Fixes on New Features until End of May
   * Full Release - End of June
-* Updates on PRs going into 6.1.0
-  * [Tabs, and batch processing for p(r) inversion](https://github.com/SasView/sasview/pull/3137) (James)
 
 **PRs**
   * https://github.com/SasView/sasview/labels/Discuss%20At%20The%20Call
