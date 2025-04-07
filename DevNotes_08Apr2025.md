@@ -32,6 +32,7 @@
 * Questions from Help desk:
   * Problem with fitting in 6.0? (help desk query)
 * Help Mailing List: We have volunteers into July (https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk)
+* Codescene pull request checks 
 
 **AOB?**
 
