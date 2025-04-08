@@ -8,7 +8,7 @@ Where and When
 
 The twelfth SasView Contributor Camp (formerly known as code camp) will be held in Newark, DE, US, starting Jan 16 on [the University of Delaware](https://www.udel.edu/) campus and is sponsored by the [UD Center for Neutron Sciences](https://cns.che.udel.edu/). The full camp runs from the morning of Tuesday Jan 16 through Monday afternoon Jan 22.
 
-The camp is now over and we hope to post a summary soon. In the meantime here is a living list of [projects worked on](ContributorCampXII_Projects)
+The camp is now over. Here is a living list of [projects worked on](ContributorCampXII_Projects)
 
 Overview
 --------
@@ -19,7 +19,7 @@ All are welcome, especially students and postdocs. For those brand new to the ca
 
 Registration
 ------------
-**[Registration is now OPEN!](https://indico.esss.lu.se/event/3405/)**
+**[Registration is now CLOSED!](https://indico.esss.lu.se/event/3405/)**
 
 There is NO FEE for registration. However, we need to have a head count in order to ensure appropriate space and maximum productivity.
 
