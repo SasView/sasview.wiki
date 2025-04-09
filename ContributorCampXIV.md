@@ -10,7 +10,9 @@ The fourteenth SasView Contributor Camp (formerly known as code camp) will be he
 
 Overview
 --------
-The camp is in the planning stages so there are few details fleshed out below. Things will be added as they are firmed up. However, the aim is for the camp to have a serious emphasis on improving support for magnetic SANS along with the usual topics of addressing issues, training new contributors and holding discussion round tables. The emphasis however is not meant to be exclusionary: As always, folks with other interests to contribute are **always** welcome!
+The camp is in the planning stages and more details will be added as they are firmed up. So please keep checking this page for the latest information.
+
+The aim is for the camp to have a serious emphasis on improving support for magnetic SANS in SasView, but alongside the customary topics of addressing issues, training new contributors and holding discussion round tables. The emphasis on magnetic SANS is, however, not meant to be exclusionary: As always, folks with other interests they wish to contribute are **always** welcome!
 
 Registration
 ------------
@@ -20,28 +22,38 @@ Travel and Accommodations
 ----------
 Attendees are responsible for their own travel, accommodation and subsistence.
 
+### Location
+Garching is about 10 km northeast of Munich, Germany, and home to the largest campus of the Technical University of Munich (TUM) and the FRM2 research reactor. The nearest international airport is [Munich Franz Josef Strauss (MUC)](https://www.munich-airport.com/) a further 15 km to the northeast.
+
 ### Accommodations
-A block of rooms has been reserved at the [Dorint Business Hotel](https://hotel-muenchen-garching.dorint.com/en) two tram stops away from venue. Participants can either sign up here (page to be created) for the block booking at the [Dorint Business Hotel] for 139 Euro per person/night including breakfast, or book their own accommodation around. Further convenient hotel options are the [Motel One Muenchen-Garching](https://www.motel-one.com/de/hotels/muenchen/hotel-muenchen-garching/), the [Hoyacker Hof](https://www.hoyackerhof.de/de/startseite/) or further hotels within Garching or Garching-Hochbrueck. Directly on the TUM campus is the [Courtyard by Marriott Munich Garching](https://www.marriott.com/en-us/hotels/muccg-courtyard-munich-garching/overview/).
+A block of rooms has been reserved at the [Dorint Business Hotel](https://hotel-muenchen-garching.dorint.com/en) two tram stops away from the venue. Participants can either register here _(page to be created)_ to be part of the block booking at the [Dorint Business Hotel] for 139 Euro per person/night including breakfast, or book their own accommodation.
+
+Registrations for the block booking will be accepted on a 'first come, first served' basis and can be cancelled without penalty up until Oct 1.
+
+Further convenient hotel options are the [Motel One Muenchen-Garching](https://www.motel-one.com/de/hotels/muenchen/hotel-muenchen-garching/) and the [Hoyacker Hof](https://www.hoyackerhof.de/de/startseite/), but there are other hotels within Garching or Garching-Hochbrueck. Alternatively, on the TUM campus itself, there is the [Courtyard by Marriott Munich Garching](https://www.marriott.com/en-us/hotels/muccg-courtyard-munich-garching/overview/).
  
-It turns out this is a busy time in Munich and the hotels are filling up fast, hence we recommend booking early though, as long as there is space available in the block. Cancellations to the block booking can be made till a month before the camp.
+It turns out that mid-late Nov is a busy time in Munich this year and the hotels are filling up fast, hence early booking is strongly recommended.
 
 ### Meals
-The hotel rooms reserved in the block include a complementary breakfast. There is a restaurant on the ground floor of the ISA building and several restaurants nearby the venue for lunch though not open on the weekend in most cases. There are a variety of restaurants around the hotel area for dinner.
+The hotel rooms reserved in the block include a complimentary breakfast.
+
+There is a restaurant on the ground floor of the venue (see below) and several restaurants nearby the venue for lunch, although these are not generally open on the weekend. There are a variety of restaurants around the hotel area for dinner.
 
 ### Getting to the hotel
-From the Munich airport
-The most convenient connection is by train (S8 towards Herrsching) from the airport to Ismaning and further by bus (S230 towards Garching, Forschungszentrum). There are further connection possibilities that pass either Eching (train S1 towards M. Leuchtenbergring and then bus 695 towards Garching-Hochbrueck) or which pass Munich city center, which is a bit off-way.
+**From Munich airport**
 
-Arriving by train
-From Munich main station one has to take the underground line U6 towards Garching, Forschungszentrum. However, this line does not stop at the main station but nearby stops like Odeonsplatz or Sendlinger Tor, to which a number of underground lines is connected to the main station.
+The most convenient connection is by train/S-Bahn (S8 towards Herrsching) from the airport to Ismaning and onward by bus (S230 towards Garching, Forschungszentrum). There are further connection possibilities that pass through either Eching (train S1 towards M. Leuchtenbergring and then bus 695 towards Garching-Hochbrueck), or which pass through Munich city center, but these are more out of the way.
 
-### Getting to and from the Venue
-The venue is two train stops north of the hotel on the U6 underground line. THe Dorint Hotel is located nearby stop Garching-Hochbrueck, and the venue at Garching, Forschungszentrum (end-stop).
+**Arriving by train**
 
+From Munich Hauptbahnhof (Central Station) take an underground/U-Bahn line to either Odeonsplatz (U4/5) or Sendlinger Tor (U1/7 or U2/8) and then take the U6 towards Garching, Forschungszentrum.
 
 Venue
 ----- 
-On the top floor of the [ISA building](https://fritsch-tschaidse.de/de/projekte/technische-universitaet-muenchen-advanced-study.html) on the campus of Technical University Munich (TUM) in Garching Germany just north of Munich proper and next to the FRM2 research center. This is an great space well suited for our type of event
+### Getting to and from the venue
+The venue is two train stops north of the Dorint hotel on the U6 underground line. The Dorint Hotel is located nearby stop Garching-Hochbrueck, and the venue is at Garching, Forschungszentrum (end-stop).
+
+The venue is on the top floor of the [ISA building](https://fritsch-tschaidse.de/de/projekte/technische-universitaet-muenchen-advanced-study.html) on the campus of Technical University Munich (TUM) in Garching. This is an great space well suited for our type of event
 
 WiFi
 ----
@@ -61,4 +73,4 @@ Project board
 
 Agenda
 ------
-will be posted closer to the date but is planned to involve some contributor training sessions and breakout discussion sessions besides working directly on the SasView assets (code, documentation, tutorials, websites, etc).  There is also expected to be a big push in improving the support for hard condensed matter SAS analysis, particularly magnetic SANS. 
+* will be posted closer to the date but is planned to involve some contributor training sessions and breakout discussion sessions besides working directly on the SasView assets (code, documentation, tutorials, websites, etc).  There is also expected to be a big push in improving the support for hard condensed matter SAS analysis, particularly magnetic SANS. 
