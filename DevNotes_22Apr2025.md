@@ -4,8 +4,8 @@
 * SasView technical meeting - Every Friday 9am EDT/2pm GMT/3pm CEST (Jeff)
 
 **Status updates of ongoing projects**
-* Refactoring Project (James/Lucas/Adam/Jeff)
 * Database (Summer/Marie/Jeff) - Summer to demo
+* Refactoring Project (James/Lucas/Adam/Jeff)
 * Flatpak (James)
 * Including the full ausaxs including hydration layer, excluded volume, etc ...? (Kristian/Jeff)
 * Shape2SAS Integration (Thomas/Jeff)
@@ -14,13 +14,16 @@
 **ADRs**
 * [ADR for creating ADRs](https://github.com/orgs/SasView/discussions/3243)
 * [Freezing dependency versions on release](https://github.com/orgs/SasView/discussions/3245)
-  * Proposal that our 6.1.0 release is used as a testbed for this ADR from which we can gauge whether we want to use it for future releases.
+  * Pins will be generated based on the latest versions of packages on the day of the code freeze
+  * Pins are generated separately for each platform. macOS Intel, and ARM count as **separate platforms** for this purpose.
+  * To avoid issues around Python versions, we will **only build for Python 3.11** for this release.
 
 **6.1 release** (James)
 * Schedule
   * Feature freeze - 30th April
   * Bug Fixes on New Features until End of May
-  * Full Release - End of June
+    * Proposed code freeze date: 30th May. Last working day of May, and same day as the technical meeting.
+  * Full Release - End of June. Release date TBD but should be set in mid-June.
 
 **PRs**
   * https://github.com/SasView/sasview/labels/Discuss%20At%20The%20Call
