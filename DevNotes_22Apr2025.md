@@ -24,6 +24,15 @@
   * Bug Fixes on New Features until End of May
     * Proposed code freeze date: 30th May. Last working day of May, and same day as the technical meeting.
   * Full Release - End of June. Release date TBD but should be set in mid-June.
+* sasmodels and sasdata
+  * There will be a new sasmodels 1.0.10 release to coincide with SasView 6.1.0
+  * This release will follow the same schedule as 6.1.0, meaning code freeze dates will be the same.
+  * The exception is the release date which will happen before SasView 6.1.0 is released.
+  * Do we need a new sasdata release? There doesn't seem to be any recent activity on this repository (aside from the refactoring branch).
+* PRs
+  * https://github.com/SasView/sasview/pulls?q=is%3Aopen+is%3Apr+label%3A%22SasView+6.1.0%22
+  * https://github.com/SasView/sasmodels/pulls?q=is%3Aopen+is%3Apr+label%3A%22SasModels+1.0.10%22
+
 
 **PRs**
   * https://github.com/SasView/sasview/labels/Discuss%20At%20The%20Call
