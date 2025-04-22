@@ -21,6 +21,7 @@
 **6.1 release** (James)
 * Schedule
   * Feature freeze - 30th April
+    * Alpha release following this release?
   * Bug Fixes on New Features until End of May
     * Proposed code freeze date: 30th May. Last working day of May, and same day as the technical meeting.
   * Full Release - End of June. Release date TBD but should be set in mid-June.
