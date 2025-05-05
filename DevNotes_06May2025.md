@@ -17,7 +17,7 @@
   * [ADR GSC GUI Will Be Redesigned](https://github.com/orgs/SasView/discussions/3177) - should it be moved?
   * Anything else?
 
-** Help Mailing List**: We have volunteers into July (https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk)
+**Help Mailing List**: We have volunteers into July (https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk)
 * can we remove the "tentative" in front of Greg or do we need someone else for next month secondary?
 * Need a secondary for July (coming fast)
 * Questions from Help desk:
