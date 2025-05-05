@@ -3,12 +3,12 @@
 * SasView technical meeting - Every Friday 9am EDT/2pm GMT/3pm CEST (Jeff)
 
 **Status updates of ongoing projects**
-* Database (Summer/Marie/Jeff)
+* Database (Marie/Jeff)
 * Refactoring Project (James/Lucas/Adam/Jeff)
 * Flatpak (James)
 * Including the full ausaxs including hydration layer, excluded volume, etc ...? (Kristian/Jeff)
 * Shape2SAS Integration (Thomas/Jeff)
-* [Pore size distribution and 3 phase invariant](https://github.com/SasView/sasview/pull/3247)
+* Size distribution
 
 **ADRs**
 * [ADR for creating ADRs](https://github.com/orgs/SasView/discussions/3243)
