@@ -6,7 +6,7 @@ Where and When
 
 **November 11-17 2025 at the Technical University of Munich**
 
-The fourteenth SasView Contributor Camp (formerly known as code camp) will be held in Garching, Germany, starting Nov 10 on [the Technical University of Munich (TUM)](https://tum.de/en) campus and is sponsored by the [Heinz Maier-Leibnitz Zentrum Neutronen für Forschung und Innovation](https://mlz-garching.de/) and the [ESS](https://www.ess.eu). The full camp runs from the morning of Tuesday Nov 11 through Monday afternoon Nov 17.
+The fourteenth SasView Contributor Camp (formerly known as code camp) will be held in Garching, Germany, starting Nov 10 on [the Technical University of Munich (TUM)](https://tum.de/en) campus and is sponsored by the [Heinz Maier-Leibnitz Zentrum Neutronen für Forschung und Innovation](https://mlz-garching.de/) and the [ESS](https://www.ess.eu). The full camp runs from the morning of Tuesday Nov 11 through Monday afternoon Nov 17. For registration, please fill in following [indico page](https://indico.ess.eu/event/3800/).
 
 Overview
 --------
