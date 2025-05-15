@@ -20,8 +20,8 @@ Current Roster
 | March, 2025 | Miguel Gonzalez | Piotr Rozyczko |
 | April, 2025 | Piotr Rozyczko | Yun Liu |
 | May, 2025 | Yun Liu | Wojciech Potrzebowski |
-| June, 2025 | Wojciech Potrzebowski | Greg Smith (Tentative) |
-| July, 2025 | Greg Smith (tentative) | TBD |
+| June, 2025 | Wojciech Potrzebowski | Greg Smith |
+| July, 2025 | Greg Smith | TBD |
 
 What to do
 ----------
