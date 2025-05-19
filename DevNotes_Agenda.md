@@ -1,4 +1,5 @@
 ## Fortnightly Meeting Agenda Minutes
+* [May 20, 2025](DevNotes_20May2025)
 * [May 6, 2025](DevNotes_06May2025)
 * [April 22, 2025](DevNotes_22Apr2025)
 * [April 8, 2025](DevNotes_08Apr2025)
