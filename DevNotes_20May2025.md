@@ -47,4 +47,7 @@ I'm removing Flatpak from ongoing projects. This will now be discussed as part o
   * https://github.com/SasView/sasdata/labels/Discuss%20At%20The%20Call
   * Any others?
 
+**Other business - As time permits**
+  * Do we need to ship all example data with SasView? (https://github.com/SasView/sasview/issues/3383)
+
 **AOB?**
