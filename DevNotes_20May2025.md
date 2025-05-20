@@ -34,7 +34,7 @@ I'm removing Flatpak from ongoing projects. This will now be discussed as part o
   * The final releases will happen shortly before SasView 6.1.0 is released.
 * Questions/issues to raise?
 * Issues
-  * Currently 41 outstanding issues on the main repository
+  * Currently 42 outstanding issues on the main repository
   * https://github.com/SasView/sasview/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22SasView%206.1.0%22
 * PRs
   * https://github.com/SasView/sasview/pulls?q=is%3Aopen+is%3Apr+label%3A%22SasView+6.1.0%22
