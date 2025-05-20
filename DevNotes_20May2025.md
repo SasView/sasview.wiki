@@ -6,7 +6,6 @@
 
 I'm removing Flatpak from ongoing projects. This will now be discussed as part of the release.
 
-* Database (Marie/Jeff)
 * Refactoring Project (James/Lucas/Adam/Jeff)
 * Inversion perspective rewrite with batch processing (James)
 * Including the full ausaxs including hydration layer, excluded volume, etc ...? (Kristian/Jeff/Paul K.)
