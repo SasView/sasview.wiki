@@ -39,3 +39,4 @@
   * Any others?
 
 **AOB?**
+  * https://cse-rdyer-05.unl.edu/tcbot/: `Understanding Developers' Addition and Removal of Type Annotations` study and a request to monitor SasView - Jeff
