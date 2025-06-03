@@ -22,7 +22,7 @@
 * Status
   * We are at the end of the bug fix code freeze but some major issues have persisted
   * Fixes for these issues need to be merged at the end of the week. If we're not able to do so then we may need to disable features so that we are able to release on time.
-  * Beta 1 is imminent.
+  * Beta 1 is out.
   * sasdata, and sasmodel releases are also imminent, as it appears there are no outstanding issues in these repositories.
 * Questions/issues to raise?
 * Issues
