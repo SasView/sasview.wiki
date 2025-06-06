@@ -22,6 +22,10 @@ Current Roster
 | May, 2025 | Yun Liu | Wojciech Potrzebowski |
 | June, 2025 | Wojciech Potrzebowski | Greg Smith |
 | July, 2025 | Greg Smith | Marie Backman |
+| August, 2025 | James Crake-Merani | Paul Butler |
+| September, 2025 | Paul Butler | Jeff Krzywon |
+| October, 2025 | Jeff Kryzwon | Dirk Honecker |
+| November, 2025 | Dirk Honecker | ... |
 
 What to do
 ----------
