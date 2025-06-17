@@ -2,7 +2,9 @@
 
 * Welcome to Paul Sharp!
 * Next contributor camp planning - any updates?
-* SasView technical meeting - Every Friday 9am EDT/2pm GMT/3pm CEST (Jeff)
+* SasView technical meeting (Jeff)
+  * Moving to biweekly - every Friday where there's no fortnightly meeting
+  * Time still the same (9am EDT/2pm GMT/3pm CEST)
 
 **Status updates of ongoing projects**
 
