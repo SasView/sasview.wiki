@@ -26,6 +26,7 @@
   * https://github.com/SasView/sasview/pull/3467
 * Whats new window
   * https://github.com/SasView/sasview/pull/3454
+  * Lucas wants to redo the images in better quality, but he doesn't have the data to reproduce the plots? Can we provide this to him?
   * Which order should these go in?
 * Questions/issues to raise?
 
