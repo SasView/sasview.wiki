@@ -28,6 +28,9 @@
   * https://github.com/SasView/sasview/pull/3454
   * Lucas wants to redo the images in better quality, but he doesn't have the data to reproduce the plots? Can we provide this to him?
   * Which order should these go in?
+* Release notes
+  * These are done, but could do with a second pair of eyes.
+  * Any volunteers?
 * Questions/issues to raise?
 
 **ausaxs package**
