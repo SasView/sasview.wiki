@@ -22,6 +22,9 @@
   * Changes have been made to the contributors list to update details, and add new contributors.
   * Please check your entry to the contributors list to make sure it is accurate, and up to date (particularly if you are a new contributor).
   * https://github.com/SasView/sasview/pull/3467
+* Whats new window
+  * https://github.com/SasView/sasview/pull/3454
+  * Which order should these go in?
 * Questions/issues to raise?
 
 **ausaxs package**
