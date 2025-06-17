@@ -1,4 +1,6 @@
 **General updates**
+
+* Welcome to Paul Sharp!
 * Next contributor camp planning - any updates?
 * SasView technical meeting - Every Friday 9am EDT/2pm GMT/3pm CEST (Jeff)
 
