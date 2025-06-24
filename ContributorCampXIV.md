@@ -16,7 +16,7 @@ The aim is for the camp to have a serious emphasis on improving support for magn
 
 Registration
 ------------
-Coming soon.
+Please register at [indico page](https://indico.ess.eu/event/3800/).
 
 Travel and Accommodations
 ----------
