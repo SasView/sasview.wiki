@@ -32,17 +32,28 @@
   * Jeff's proposal:
     * The release manager's name is first
     * This is followed by everyone who has made a contribution to **this particular release** (in alphabetical order)
+    * A contribution is defined as either making a commit to any of the SasView repositories, or other significant contributions e.g. leading meetings, reviewing PRs, extensive testing
     * Followed finally by contributors who have made a contribution in any prior release (again in alphabetical order)
+
   * Are we happy to accept this proposal for 6.1.1? Does anyone have an alternative proposal?
   * Currently, a DOI is not generated for pre-releases. Should this change?
 
+**CI automation**
+* There are many tasks that need to be done manually now, but could be automated
+* https://github.com/orgs/SasView/discussions/3475
+
+**Ruff, and codescene**
+* Codescene was disabled before the release.
+* Are we ready to re-enable it?
+* If so, at which level?
+* At what level are we ready to integrate Ruff
+  * Pre-commit hooks for Ruff formatting?
+  * Ruff checks on PR?
 
 **PRs**
   * https://github.com/SasView/sasview/labels/Discuss%20At%20The%20Call
   * https://github.com/SasView/sasmodels/labels/Discuss%20At%20The%20Call
   * https://github.com/SasView/sasdata/labels/Discuss%20At%20The%20Call
   * Any others?
-
-**Other discussions if term permits**
 
 **AOB?**
