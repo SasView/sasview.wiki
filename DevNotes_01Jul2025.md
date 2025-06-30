@@ -27,6 +27,14 @@
 * Previously, we have discussed an August release. We should now determine a more concrete release schedule.
   ** Proposed code freeze: mid-August
   ** Final release: end of August. This coincides with the end of my contract.
+* Zenodo
+  * Ordering  on the author list is currently alphabetical of everyone who has ever contributed to SasView
+  * Jeff's proposal:
+    * The release manager's name is first
+    * This is followed by everyone who has made a contribution to **this particular release** (in alphabetical order)
+    * Followed finally by contributors who have made a contribution in any prior release (again in alphabetical order)
+  * Are we happy to accept this proposal for 6.1.1? Does anyone have an alternative proposal?
+  * Currently, a DOI is not generated for pre-releases. Should this change?
 
 
 **PRs**
