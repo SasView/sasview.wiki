@@ -1,0 +1,40 @@
+**General updates**
+
+* Next contributor camp planning - any updates?
+* SasView technical meeting (Jeff)
+  * Moved to biweekly
+  * Next technical meeting on 11th July
+  * Time still the same (9am EDT/2pm GMT/3pm CEST)
+
+**Status updates of ongoing projects**
+
+* Refactoring Project (James/Lucas/Adam/Jeff)
+
+**Questions from Help desk**
+  * Anything new?
+
+**6.1 release**
+* Status
+  * SasView RC 1 is now out.
+  * So far, no major issues have been identified.
+  * Are we all happy to proceed with the final release?
+  * If so, the final release will happen on Wednesday.
+* Questions/issues to raise?
+
+**6.1.1 release** (James to continue as release manager)
+* This is a bug fix release
+* Focus is to address outstanding issues we did not have enough time to fix in 6.1.0
+* Previously, we have discussed an August release. We should now determine a more concrete release schedule.
+  ** Proposed code freeze: mid-August
+  ** Final release: end of August. This coincides with the end of my contract.
+
+
+**PRs**
+  * https://github.com/SasView/sasview/labels/Discuss%20At%20The%20Call
+  * https://github.com/SasView/sasmodels/labels/Discuss%20At%20The%20Call
+  * https://github.com/SasView/sasdata/labels/Discuss%20At%20The%20Call
+  * Any others?
+
+**Other discussions if term permits**
+
+**AOB?**
