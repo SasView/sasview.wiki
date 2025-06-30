@@ -25,8 +25,8 @@
 * This is a bug fix release
 * Focus is to address outstanding issues we did not have enough time to fix in 6.1.0
 * Previously, we have discussed an August release. We should now determine a more concrete release schedule.
-  ** Proposed code freeze: mid-August
-  ** Final release: end of August. This coincides with the end of my contract.
+  * Proposed code freeze: mid-August
+  * Final release: end of August. This coincides with the end of my contract.
 * Zenodo
   * Ordering  on the author list is currently alphabetical of everyone who has ever contributed to SasView
   * Jeff's proposal:
