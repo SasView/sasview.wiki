@@ -19,6 +19,10 @@
   * So far, no major issues have been identified.
   * Are we all happy to proceed with the final release?
   * If so, the final release will happen on Wednesday.
+* Branches
+  * Are the sasdata, and sasmodels release branches ready to merge?
+  * https://github.com/SasView/sasdata/pull/121
+  * https://github.com/SasView/sasmodels/pull/649
 * Questions/issues to raise?
 
 **6.1.1 release** (James to continue as release manager)
