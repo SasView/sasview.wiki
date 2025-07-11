@@ -31,7 +31,7 @@
         * Followed finally by contributors who have made a contribution in any prior release (again in alphabetical order)
       * Discussion: benefits, costs and contraindications
 * Code Quality
-  * Reminder: [Current Rules](https://github.com/SasView/sasview/wiki/DevNotes_DevGuide_CodingRules)*
+  * Reminder: [Current Rules](https://github.com/SasView/sasview/wiki/DevNotes_DevGuide_CodingRules)
   * Status/plans/thoughts on Ruff integration?
   * Status/plans/thoughts on Ruff integration?
 
