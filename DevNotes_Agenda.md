@@ -1,4 +1,5 @@
 ## Fortnightly Meeting Agenda Minutes
+* [July 15, 2015](https://github.com/SasView/sasview/wiki/DevNotes_15Jul2025)
 * [July 1, 2025](https://github.com/SasView/sasview/wiki/DevNotes_01Jul2025)
 * [June 17, 2025](DevNotes_17June2025)
 * [June 3, 2025](DevNotes_03June2025)
