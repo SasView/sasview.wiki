@@ -1,5 +1,6 @@
 **General updates**
 * Next contributor camp planning - any updates?
+* Hybrid SasView Tutorial (Tentative Oct 6-7) with Munich
 * Technical group still meeting but every other week on alternate weeks to regular developer meeting
 
 **Questions from Help desk**
@@ -35,7 +36,7 @@
 
 ** Code Quality
 * Reminder: [Current Rules](https://github.com/SasView/sasview/wiki/DevNotes_DevGuide_CodingRules)*
-* Ruff, and codescene
+  * Ruff, and codescene
 * Codescene was disabled before the release.
 * Are we ready to re-enable it?
 * If so, at which level?
