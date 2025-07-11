@@ -8,6 +8,7 @@
 
 **Status updates of ongoing projects**
 * Refactoring Project (James/Lucas/Adam/Jeff)
+* Status of CI automation
 
 **release work**
 * 6.1.0 came out just before ICNS (congratulations all!!)
@@ -29,20 +30,10 @@
         * A contribution is defined as either making a commit to any of the SasView repositories, or other significant contributions e.g. leading meetings, reviewing PRs, extensive testing
         * Followed finally by contributors who have made a contribution in any prior release (again in alphabetical order)
       * Discussion: benefits, costs and contraindications
-
-**CI automation**
-* There are many tasks that need to be done manually now, but could be automated
-* Discussion: https://github.com/orgs/SasView/discussions/3475
-
-** Code Quality
-* Reminder: [Current Rules](https://github.com/SasView/sasview/wiki/DevNotes_DevGuide_CodingRules)*
-  * Ruff, and codescene
-* Codescene was disabled before the release.
-* Are we ready to re-enable it?
-* If so, at which level?
-* At what level are we ready to integrate Ruff
-  * Pre-commit hooks for Ruff formatting?
-  * Ruff checks on PR?
+* Code Quality
+  * Reminder: [Current Rules](https://github.com/SasView/sasview/wiki/DevNotes_DevGuide_CodingRules)*
+  * Status/plans/thoughts on Ruff integration?
+  * Status/plans/thoughts on Ruff integration?
 
 **PRs**
   * https://github.com/SasView/sasview/labels/Discuss%20At%20The%20Call
