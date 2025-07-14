@@ -1,6 +1,6 @@
 **General updates**
 * Next contributor camp planning - any updates?
-* Hybrid SasView Tutorial (Tentative Oct 6-7) with Munich
+* Hybrid SasView Tutorial with Munich (Dates still being negotiated but in Sep/Oct time frame) 
 * Technical group still meeting but every other week on alternate weeks to regular developer meeting
 
 **Questions from Help desk**
