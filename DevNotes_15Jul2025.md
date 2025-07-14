@@ -8,6 +8,7 @@
 
 **Status updates of ongoing projects**
 * Two Yukawa S(Q) (Yun, Paul K.)
+* Shape2SAS (Kristian)
 * Status of CI automation (Jeff/James)
 * Refactoring Project (James/Lucas/Adam/Jeff)
 
