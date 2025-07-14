@@ -7,8 +7,9 @@
   * Any new issues needing broader discussion?
 
 **Status updates of ongoing projects**
+* Two Yukawa S(Q) (Yun, Paul K.)
+* Status of CI automation (Jeff/James)
 * Refactoring Project (James/Lucas/Adam/Jeff)
-* Status of CI automation
 
 **release work**
 * 6.1.0 came out just before ICNS (congratulations all!!)
@@ -33,7 +34,7 @@
 * Code Quality
   * Reminder: [Current Rules](https://github.com/SasView/sasview/wiki/DevNotes_DevGuide_CodingRules)
   * Status/plans/thoughts on Ruff integration?
-  * Status/plans/thoughts on Ruff integration?
+  * Status/plans/thoughts on CodeScene integration?
 
 **PRs**
   * https://github.com/SasView/sasview/labels/Discuss%20At%20The%20Call
