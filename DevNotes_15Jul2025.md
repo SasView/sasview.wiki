@@ -12,17 +12,22 @@
 * Status of CI automation (Jeff/James)
 * Refactoring Project (James/Lucas/Adam/Jeff)
 
-**release work**
+**Release work**
 * 6.1.0 came out just before ICNS (congratulations all!!)
 * 6.1.1 release updates (James)
-  * code freeze target: mid-August
+  * Code freeze target: mid-August
   * Final release: end of August. This coincides with the end of James' contract.
+  * Expectation is that **no** new features will be needing to be merged to main before mid-August
+    * merge all 6.1.1 PRs to main
+  * Currently expecting no changes to sasmodels or sasdata
 
 **Discussions items**
 * Dependabot issues
   * https://github.com/orgs/SasView/discussions/3245#discussioncomment-13756949
+    * Leave PRs for now as we try to figure out our right approach going forward.
 * providing DOI for betas and rc
   * The argument at last meeting was to not do so. Further thoughts since then? (benefits, costs and contraindications)
+    * Noted that once automation is fully working, adding a doi will become automatic for all tags?
 * providing independent DOI's for every individual sasview products (sasmodels, sasdata, sascalc? etc?)
   * There is a proposal on the table to do this ([sasmodels issue #650](https://github.com/SasView/sasmodels/issues/650))
     * Discussion of benefits, costs and contraindications
@@ -38,6 +43,16 @@
   * Reminder: [Current Rules](https://github.com/SasView/sasview/wiki/DevNotes_DevGuide_CodingRules)
   * Status/plans/thoughts on Ruff integration?
   * Status/plans/thoughts on CodeScene integration?
+
+
+**DOI Discussion Notes:**
+* It is pointed out that Zenodo provides a separate project DOI
+* Two purposes identified for DOI: as the identifier of the code used and as recognition of the people who worked on it
+  * PK points out that DOI is imperfect as an identifier and that the commit hash is the only sure method
+  * The above seems awkward and DOI is the way things are moving now?
+* The separate SasView products (sasmodels etc) are used independently, sometimes as downstream dependencies so a separate DOI seems reasonable? However, for strict recognition purposes the general SasView project DOI should suffice?
+* Jeff withdraws his proposal for separating the creator list into two alphabetical lists based on active work during current release cycle.
+* Jeff suggests we implement his proposal to make the release manager name as the first author - there seems to be some consensus on that? Certainly the current citation suggestion in "cite SasView" needs to be changed.
 
 **PRs**
   * https://github.com/SasView/sasview/labels/Discuss%20At%20The%20Call
