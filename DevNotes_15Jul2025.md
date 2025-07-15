@@ -49,8 +49,8 @@
 * It is pointed out that Zenodo provides a separate project DOI
 * Two purposes identified for DOI: as the identifier of the code used and as recognition of the people who worked on it
   * PK points out that DOI is imperfect as an identifier and that the commit hash is the only sure method
-  * The above seems awkward and DOI is the way things are moving now?
-* The separate SasView products (sasmodels etc) are used independently, sometimes as downstream dependencies so a separate DOI seems reasonable? However, for strict recognition purposes the general SasView project DOI should suffice?
+  * Not clear how practical the above would be. DOI seems to be used for the purpose these days?
+* The separate SasView products (sasmodels etc) are used independently, sometimes as downstream dependencies so a separate DOI seems reasonable? However, for strict recognition purposes the general SasView project DOI should suffice? No clear consensus
 * Jeff withdraws his proposal for separating the creator list into two alphabetical lists based on active work during current release cycle.
 * Jeff suggests we implement his proposal to make the release manager name as the first author - there seems to be some consensus on that? Certainly the current citation suggestion in "cite SasView" needs to be changed.
 
