@@ -20,7 +20,7 @@
   * Expectation is that **no** new features will be needing to be merged to main before mid-August
     * merge all 6.1.1 PRs to main
   * Issues and PRs labelled 6.1.1:
-    * 32 Issues: https://github.com/SasView/sasview/issues?q=state%3Aopen%20label%3A%22SasView%206.1.1%22
+    * 25 Issues: https://github.com/SasView/sasview/issues?q=state%3Aopen%20label%3A%22SasView%206.1.1%22%20is%3Aissue
     * 7 PRs: https://github.com/SasView/sasview/pulls?q=is%3Apr+is%3Aopen+label%3A%22SasView+6.1.1%22
   * Currently expecting no changes to sasmodels or sasdata
 
