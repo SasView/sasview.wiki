@@ -1,5 +1,5 @@
 **General updates**
-* Next contributor camp planning - any updates?
+* Next contributor camp planning - https://indico.ess.eu/event/3800/overview
 * Hybrid SasView Tutorial with Munich (Dates still being negotiated but in Sep/Oct time frame) 
 * Technical group still meeting but every other week on alternate weeks to regular developer meeting
 
