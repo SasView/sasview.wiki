@@ -15,8 +15,8 @@
 
 **Release work**
 * 6.1.1 release updates (James)
-  * Code freeze target: mid-August
-  * Final release: end of August. This coincides with the end of James' contract.
+  * Proposed code freeze date: 15th August (PRs should be merged by the end of the day).
+  * Final release: By the 22nd August, which is James' last day.
   * Expectation is that **no** new features will be needing to be merged to main before mid-August
     * merge all 6.1.1 PRs to main
   * Issues and PRs labelled 6.1.1:
