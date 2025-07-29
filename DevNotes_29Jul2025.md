@@ -30,7 +30,7 @@
   * Technical meeting suggestion: Disable Dependabot (https://github.com/SasView/sasview/pull/3517)
 * Citing SasView (and sasmodels? and sasdata?)
   * https://www.sasview.org/cite/
-  * Correct the Zenodo records to match SasView?
+  * Correct the Zenodo records to match SasView? Zenodo currently Adams, et. al., but SasView giives Doucet, et. al.
 * Providing independent DOI's for every individual sasview products (sasmodels, sasdata, sascalc? etc?)
   * There is a proposal on the table to do this ([sasmodels issue #650](https://github.com/SasView/sasmodels/issues/650))
     * Discussion of benefits, costs and contraindications
@@ -42,8 +42,8 @@
     * Discussion: benefits, costs and contraindications
 * Code Quality
   * Reminder: [Current Rules](https://github.com/SasView/sasview/wiki/DevNotes_DevGuide_CodingRules)
-  * Status/plans/thoughts on Ruff integration?
-  * Status/plans/thoughts on CodeScene integration?
+  * Ruff, using pre-commit, is integrated into CI - Currently applying new rules to entire codebase
+  * CodeScene integrated into SasData as a start using the most basic rules - Extend to sasmodels and sasview post 6.1.1 release
 
 **DOI Discussion Notes from July 15, 2025:**
 * It is pointed out that Zenodo provides a separate project DOI
