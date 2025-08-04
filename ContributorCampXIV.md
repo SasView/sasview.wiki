@@ -26,7 +26,7 @@ Attendees are responsible for their own travel, accommodation and subsistence.
 Garching is about 10 km northeast of Munich, Germany, and home to the largest campus of the Technical University of Munich (TUM) and the FRM2 research reactor. The nearest international airport is [Munich Franz Josef Strauss (MUC)](https://www.munich-airport.com/) a further 15 km to the northeast.
 
 ### Accommodations
-A block of rooms has been reserved at the [Dorint Business Hotel](https://hotel-muenchen-garching.dorint.com/en) two tram stops away from the venue. Participants can either register here _(page to be created)_ to be part of the block booking at the [Dorint Business Hotel] for 139 Euro per person/night including breakfast, or book their own accommodation.
+A block of rooms has been reserved at the [Dorint Business Hotel](https://hotel-muenchen-garching.dorint.com/en) two tram stops away from the venue. Participants can either register here [Indico Registration Page](https://indico.ess.eu/event/3800/registrations/participants) to be part of the block booking at the [Dorint Business Hotel](https://hotel-muenchen-garching.dorint.com/en) for 139 Euro per person/night including breakfast, or book their own accommodation.
 
 Registrations for the block booking will be accepted on a 'first come, first served' basis and can be cancelled without penalty up until Oct 1.
 
