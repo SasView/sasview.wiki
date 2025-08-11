@@ -1,4 +1,5 @@
 **General Updates**
+* Welcome to Sujaya - new placement student at ISIS
 * Next contributor camp planning - https://indico.ess.eu/event/3800/overview 
 * Hybrid SasView Tutorial with Munich (Oct 23/24?) 
 * Technical group still meeting but every other week on alternate weeks to regular developer meeting
