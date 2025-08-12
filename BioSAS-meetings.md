@@ -5,6 +5,7 @@
 
 Agenda:
 * Overview of current SasView functionality from the Life Science perspective
+* Participants: Open to everyone. Invitations will be sent to the developers' list and a few individuals (at least listed below). 
 * Short presentations/discussion by invited experts and users (e.g. Jan Skov Pedersen, Jochen Hub/Kristian, Andreas Larsen, Allan Hicks, Yun Liu, Clement Blanchet/Dmytro Soloviov, Sylvain Prevost, Najet Mahmoudi?, Jill Trewhella?)
 * Identify: Common pain points or gaps in current SasView use for life sciences.Specific use cases or research workflows to support. Early candidate features or tools to focus on
 * Output: Prioritized themes or tools to target. Draft candidate project list with names of potential mentors/leads. Set up a dedicated Slack thread or GitHub Discussion for async planning
