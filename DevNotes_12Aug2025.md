@@ -32,3 +32,8 @@ The following ADRs have been discussed at the technical meeting, and are now rea
 * https://github.com/orgs/SasView/discussions/3245: Dependency Freezing
 * https://github.com/orgs/SasView/discussions/3171: Linter
 * https://github.com/orgs/SasView/discussions/3170: Type hints
+
+**Other discussions (if time permits)**
+* BIOSAS meetings for contributor camp: https://github.com/SasView/sasview/wiki/BioSAS-meetings
+
+**AOB?**
