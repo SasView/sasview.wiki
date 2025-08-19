@@ -88,7 +88,6 @@ Agenda
 <tr class="even">
 <td><ul>
 <li>16:00 Arrival and meet and greet </li>
-<li>19:00 </li>
 </ul></td>
 <td>
 </td>
