@@ -71,9 +71,9 @@ Project board
 -------------
 * will be posted as the time approaches
 
-Agenda
+Tentative Agenda
 ------
-* will be posted closer to the date but is planned to involve some contributor training sessions and breakout discussion sessions besides working directly on the SasView assets (code, documentation, tutorials, websites, etc).  There is also expected to be a big push in improving the support for hard condensed matter SAS analysis, particularly magnetic SANS. 
+A tentative outline is posted below. The detailed agenda will be fleshed out over the course of the next few months. The expectation is that besides working on specific tasks (code, documentation, tutorials, websites, etc), there will be a roadmap discussion, some tutorials and breakout discussions/design planning. There is also expected to be a big push in improving the support for hard condensed matter SAS analysis, particularly magnetic SANS, and possibly also improving bioSAS support.
 
 <table>
 <colgroup>
