@@ -74,3 +74,165 @@ Project board
 Agenda
 ------
 * will be posted closer to the date but is planned to involve some contributor training sessions and breakout discussion sessions besides working directly on the SasView assets (code, documentation, tutorials, websites, etc).  There is also expected to be a big push in improving the support for hard condensed matter SAS analysis, particularly magnetic SANS. 
+
+<table>
+<colgroup>
+<col width="50%" />
+</colgroup>
+<tbody>
+<th> Room TBA - Working groups</th>
+<th>Room TBA - training/tutorials/discussion groups</th>
+<tr class="odd">
+<td colspan="2"><h3 align="center">Monday November 10th</h3></td>
+</tr>
+<tr class="even">
+<td><ul>
+<li>16:00 Arrival and meet and greet </li>
+<li>19:00 </li>
+</ul></td>
+<td>
+</td>
+</tr>
+<tr class="odd">
+<td colspan="2"><h3 align="center">Tuesday November 11th</h3></td>
+</tr>
+<tr class="even">
+<td colspan="2"><ul>
+<li>9:00 Welcome and orientation and general organizational stuff</li>
+</ul></td>
+</tr class="odd">
+<td><ul>
+<li>10:00 Set up and start work</li>
+<li>12:30 Lunch break</li>
+<li>13:30 Work</li>
+<li>18:30 Dinner</li>
+<li>20:00 Social at the hotel bar/lounge </li>
+</ul></td>
+<td><ul>
+<li>11:00 Introduction to using github and slack with SasView (repos, branches, issues, discussions, pull requests, wikis, etc) - Paul Butler</li>
+<li>13:30 Introduction to basic SasView code structure - Jeff Krzywon</li>
+<li>16:00 Introduction to model and documentation writing (SasView editors, rst and latex) - Paul Butler</li>
+</ul></td>
+</tr>
+<tr class="odd">
+<td colspan="2"><h3 align="center">Wednesday November 12th</h3></td>
+</tr>
+<tr class="even">
+<td><ul>
+<li>09:00 Start work</li>
+<li>12:30 Lunch break</li>
+<li>13:30 Work</li>
+<li>18:30 Dinner</li>
+<li>20:00 Social at the hotel bar/lounge </li>
+</ul></td>
+<td><ul>
+<li>All Day: Breakout Group Discussions as needed</li>
+<ul>
+<li>TBA</li>
+<li>TBA</li>
+</ul>
+</ul></td>
+</tr>
+<tr class="odd">
+<td colspan="2"><h3 align="center">Thursday November 13th</h3></td>
+</tr>
+<tr class="even">
+<td><ul>
+<li>09:00 Functionality and code review of pull requests from previous days</li>
+<li>11:00 Regular work</li>
+<li>12:30 Lunch break</li>
+<li>13:30 Work</li>
+<li>18:30 Dinner</li>
+<li>20:00 Social at the hotel bar/lounge </li>
+</ul></td>
+<td><ul>
+<li>09:30 The review process and pull requests: a worked example - Paul Butler and Jeff Krzywon</li>
+<li>Rest of the Day: Breakout Group Discussions as needed</li>
+<ul>
+<li>TBA</li>
+<li>TBA</li>
+</ul>
+</ul></td>
+</tr>
+<tr class="odd">
+<td colspan="2"><h3 align="center">Friday Friday November 14th</h3></td>
+</tr>
+<tr class="even">
+<td><ul>
+<li>09:00 Functionality and code review of pull requests from previous days</li>
+<li>11:00 Regular work</li>
+<li>12:30 Lunch break</li>
+<li>13:30 Work</li>
+<li>18:30 Steak night = TBA</li>
+<li>20:30 Social at the hotel bar/lounge</li>
+</ul></td>
+<td><ul>
+<li>All Day: Breakout Group Discussions as needed</li>
+<ul>
+<li>TBA</li>
+<li>TBA</li>
+</ul>
+</ul></td>
+<tr class="odd">
+<td colspan="2"><h3 align="center">Saturday November 15th</h3></td>
+</tr>
+<tr class="even">
+<td><ul>
+<li>9:00 Start Work</li>
+<li>12:45 Lunch break</li>
+<li>14:00 Activity (TBA)
+<li>20:00 Dinner</li>
+</ul></td>
+<td><ul>
+<li>9:00 DISUCSSION GROUPS?</li>
+</ul></td>
+</tr>
+<tr class="odd">
+<td colspan="2"><h3 align="center">Sunday November 16th</h3></td>
+</tr>
+<tr class="even">
+<td><ul>
+<li>09:00 Functionality and code review of pull requests from previous days</li>
+<li>11:00 Regular work</li>
+<li>12:30 Lunch break</li>
+<li>13:30 Work</li>
+</ul></td>
+<td><ul>
+<li>09:00 POSSIBLE tutorial?</li>
+<li>Rest of the Day: Breakout Group Discussions as needed</li>
+<ul>
+<li>TBA</li>
+<li>TBA</li>
+</ul>
+</ul></td>
+</tr>
+<tr class="odd">
+<td colspan="2"><ul>
+<li>16:00 <a href="ContributorCampXIV_RoadmapDiscuss"> General Roadmap Discussion</a> - ROOM TBA</li>
+</ul></td>
+</tr>
+<tr>
+<td><ul>
+<li>18:30 Dinner</li>
+<li>20:00 Social at the hotel bar/lounge </li>
+</ul></td>
+<td>
+</td>
+</tr>
+<tr class="odd">
+<td colspan="2"><h3 align="center">Monday November 18th</h3></td>
+</tr>
+<tr class="even">
+<td><ul>
+<li>09:00 Pull Request reviews/discussions </li>
+<li>11:30 FINAL SPRINT</li>
+<li>12:15 Pizza working lunch</li>
+<li>13:00 FINAL SPRINT</li>
+<li>18:30 Dinner</li>
+<li>19:00 </li>
+</ul></td>
+<td>
+</td>
+</tr>
+</tbody>
+</table>
