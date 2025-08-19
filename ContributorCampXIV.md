@@ -108,8 +108,9 @@ A tentative outline is posted below. The detailed agenda will be fleshed out ove
 <li>20:00 Social at the hotel bar/lounge </li>
 </ul></td>
 <td><ul>
-<li>11:00 Introduction to using github and slack with SasView (repos, branches, issues, discussions, pull requests, wikis, etc) - Paul Butler</li>
+<li>10:00 Introduction to using github and slack with SasView (repos, branches, issues, discussions, pull requests, wikis, etc) - Paul Butler</li>
 <li>13:30 Introduction to model and documentation writing (SasView editors, rst and latex) - Paul Butler</li>
+<li>Rest of the Day: Breakout Group Discussions as needed</li>
 </ul></td>
 </tr>
 <tr class="odd">
@@ -125,8 +126,8 @@ A tentative outline is posted below. The detailed agenda will be fleshed out ove
 </ul></td>
 <td><ul>
 <li>09:00 Functionality and code review of pull requests from previous days</li>
-<li>16:00 Introduction to basic SasView code structure - Jeff Krzywon</li>
-<li>All Day: Breakout Group Discussions as needed</li>
+<li>13:30 Introduction to basic SasView code structure - Jeff Krzywon</li>
+<li>Rest of the Day: Breakout Group Discussions as needed</li>
 <ul>
 <li>TBA</li>
 <li>TBA</li>
