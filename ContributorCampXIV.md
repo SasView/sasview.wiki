@@ -97,18 +97,18 @@ A tentative outline is posted below. The detailed agenda will be fleshed out ove
 </tr>
 <tr class="even">
 <td colspan="2"><ul>
-<li>9:00 Welcome and orientation and general organizational stuff</li>
+<li>09:00 Welcome and orientation and general organizational stuff</li>
 </ul></td>
 </tr class="odd">
 <td><ul>
-<li>10:00 Set up and start work</li>
+<li>09:30 Set up and start work</li>
 <li>12:30 Lunch break</li>
 <li>13:30 Work</li>
 <li>18:30 Dinner</li>
 <li>20:00 Social at the hotel bar/lounge </li>
 </ul></td>
 <td><ul>
-<li>10:00 Introduction to using github and slack with SasView (repos, branches, issues, discussions, pull requests, wikis, etc) - Paul Butler</li>
+<li>09:30 Introduction to using github and slack with SasView (repos, branches, issues, discussions, pull requests, wikis, etc) - Paul Butler</li>
 <li>13:30 Introduction to model and documentation writing (SasView editors, rst and latex) - Paul Butler</li>
 <li>Rest of the Day: Breakout Group Discussions as needed</li>
 </ul></td>
