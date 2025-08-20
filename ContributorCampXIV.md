@@ -48,16 +48,40 @@ The most convenient connection is by train/S-Bahn (S8 towards Herrsching) from t
 
 From Munich Hauptbahnhof (Central Station) take an underground/U-Bahn line to either Odeonsplatz (U4/5) or Sendlinger Tor (U1/7 or U2/8) and then take the U6 towards Garching, Forschungszentrum.
 
-Venue
------ 
 ### Getting to and from the venue
 The venue is two train stops north of the Dorint hotel on the U6 underground line. The Dorint Hotel is located nearby stop Garching-Hochbrueck, and the venue is at Garching, Forschungszentrum (end-stop).
 
+Venue
+----- 
+
 The venue is on the top floor of the [ISA building](https://fritsch-tschaidse.de/de/projekte/technische-universitaet-muenchen-advanced-study.html) on the campus of Technical University Munich (TUM) in Garching. This is an great space well suited for our type of event
 
-WiFi
-----
+### WiFi
 Details to come but eduroam access is expected among other things.
+
+Organizing
+---------
+Contact Information:
+<table>
+<tr>
+<td>
+Annika Stellhorn<br>
+phone: xxxx<br>
+email: annika.stellhorn@ess.eu<br>
+</td>
+<td>ESS<br>
+XXX<br>
+Lund, Sweden
+</td>
+</table>
+
+
+Organizing Committee:
+-   Annika Stellhorn
+-   Paul Butler 
+-   Neelima Paul
+-   Sebastian Muehlbauer
+
 
 Participants (current list)
 ---------------------------
