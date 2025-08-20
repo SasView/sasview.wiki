@@ -62,6 +62,8 @@ Details to come but eduroam access is expected among other things.
 Participants (current list)
 ---------------------------
 
+[Current registered participants](https://indico.ess.eu/event/3800/registrations/participants)
+
 | Participant         | Affiliation | Arrival    | Departure  | Hotel                            | Notes                                                |                                
 | ------------------- | ----------- | ---------- | ---------- | -------------------------------- | ---------------------------------------------------- |
 | Paul Butler           | NIST         | 2025-11-09 | 2025-11-18 | Dorint (expected)             |    expected - no travel arrangements made yet |      
