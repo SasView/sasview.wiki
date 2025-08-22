@@ -18,7 +18,7 @@
   * Issues: https://github.com/SasView/sasview/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22SasView%206.1.1%22
 
 **ADRs**
-  *continue discussion:
+  * continue discussion:
     * https://github.com/orgs/SasView/discussions/3245: Dependency Freezing
     * https://github.com/orgs/SasView/discussions/3171: Linter
     * https://github.com/orgs/SasView/discussions/3170: Type hints
