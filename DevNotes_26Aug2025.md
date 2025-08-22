@@ -1,6 +1,6 @@
 **General Updates**
 * Next contributor camp planning - https://github.com/SasView/sasview/wiki/ContributorCampXIV
-* Hybrid SasView Tutorial with Munich (Oct 23/24) 
+* Hybrid SasView Tutorial with Munich (Oct 23/24) - https://indico.frm2.tum.de/event/594/
 * Technical group still meeting but every other week on alternate weeks to regular developer meeting
 
 **Status updates of ongoing projects**
