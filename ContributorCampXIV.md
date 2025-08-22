@@ -88,11 +88,6 @@ Participants (current list)
 
 [Current registered participants](https://indico.ess.eu/event/3800/registrations/participants)
 
-| Participant         | Affiliation | Arrival    | Departure  | Hotel                            | Notes                                                |                                
-| ------------------- | ----------- | ---------- | ---------- | -------------------------------- | ---------------------------------------------------- |
-| Paul Butler           | NIST         | 2025-11-09 | 2025-11-18 | Dorint (expected)             |    expected - no travel arrangements made yet |      
-|Annika Stellhorn          | ESS         | 2025-11-10 | 2025-11-18 | Dorint              |    expected - no travel arrangements made yet |                                                 
-
 Project board
 -------------
 * will be posted as the time approaches
@@ -165,7 +160,7 @@ A tentative outline is posted below. The detailed agenda will be fleshed out ove
 </tr>
 <tr class="even">
 <td><ul>
-<li>11:00 Regular work</li>
+<li>09:00 Regular work</li>
 <li>12:30 Lunch break</li>
 <li>13:30 Work</li>
 <li>18:30 Dinner</li>
@@ -245,7 +240,7 @@ A tentative outline is posted below. The detailed agenda will be fleshed out ove
 </td>
 </tr>
 <tr class="odd">
-<td colspan="2"><h3 align="center">Monday November 18th</h3></td>
+<td colspan="2"><h3 align="center">Monday November 17th</h3></td>
 </tr>
 <tr class="even">
 <td><ul>
