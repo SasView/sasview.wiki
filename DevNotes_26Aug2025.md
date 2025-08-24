@@ -1,12 +1,14 @@
 **General Updates**
-* Next contributor camp planning - https://github.com/SasView/sasview/wiki/ContributorCampXIV
-* Hybrid SasView Tutorial with Munich (Oct 23/24) - https://indico.frm2.tum.de/event/594/
 * Technical group still meeting but every other week on alternate weeks to regular developer meeting
 
 **6.1.1 Release Status**
   * Last minute blocker issues status
   * PRs: https://github.com/SasView/sasview/pulls?q=is%3Aopen+is%3Apr+label%3A%22SasView+6.1.1%22
   * Issues: https://github.com/SasView/sasview/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22SasView%206.1.1%22
+
+**Upcoming events
+* Next contributor camp planning - https://github.com/SasView/sasview/wiki/ContributorCampXIV
+* Hybrid SasView Tutorial with Munich (Oct 23/24) - https://indico.frm2.tum.de/event/594/
 
 **Status updates of ongoing projects**
 * Two Yukawa S(Q) (Yun/Paul K.)
