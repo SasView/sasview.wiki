@@ -8,10 +8,13 @@
     * Example Data location in installer: [Issue #3577](https://github.com/SasView/sasview/issues/3577) - Jeff in progress
   * PRs: https://github.com/SasView/sasview/pulls?q=is%3Aopen+is%3Apr+label%3A%22SasView+6.1.1%22
   * Issues: https://github.com/SasView/sasview/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22SasView%206.1.1%22
+  * Mac ARM vs Intel confusion?
   * Final release date: No later than September 4
 
 **Upcoming events**
 * Next contributor camp planning - https://github.com/SasView/sasview/wiki/ContributorCampXIV
+  * BIOSAS meetings for contributor camp: https://github.com/SasView/sasview/wiki/BioSAS-meetings
+  * magSANS meetings for contributor camp: In progress
 * Hybrid SasView Tutorial with Munich (Oct 23/24) - https://indico.frm2.tum.de/event/594/
 
 **Status updates of ongoing projects**
@@ -30,7 +33,6 @@
     * https://github.com/orgs/SasView/discussions/3170: Type hints
 
 **Other discussions (if time permits)**
-* BIOSAS meetings for contributor camp: https://github.com/SasView/sasview/wiki/BioSAS-meetings
 * Mac Intel support
 
 **AOB?**
