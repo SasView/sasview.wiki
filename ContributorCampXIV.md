@@ -129,7 +129,7 @@ A tentative outline is posted below. The detailed agenda will be fleshed out ove
 <li>20:00 Social at the hotel bar/lounge </li>
 </ul></td>
 <td><ul>
-<li>09:30 Introduction to using github and slack with SasView (repos, branches, issues, discussions, pull requests, wikis, etc) - <b>Paul Butler</b></li>
+<li>09:30 <span style="color:blue;">Introduction to using github and slack with SasView (repos, branches, issues, discussions, pull requests, wikis, etc)</span> - <b>Paul Butler</b></li>
 <li>13:30 Introduction to model and documentation writing (SasView editors, rst and latex) - <b>Paul Butler</b></li>
 <li>Rest of the Day: Breakout Group Discussions as needed</li>
 </ul></td>
