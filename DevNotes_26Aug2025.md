@@ -23,6 +23,7 @@
 * Release Automation
 
 **ADRs**
+  * Jeff to write draft ADR in each discussion
   * continue discussion:
     * https://github.com/orgs/SasView/discussions/3245: Dependency Freezing
     * https://github.com/orgs/SasView/discussions/3171: Linter
@@ -30,6 +31,6 @@
 
 **Other discussions (if time permits)**
 * BIOSAS meetings for contributor camp: https://github.com/SasView/sasview/wiki/BioSAS-meetings
-* Mac Intel based support
+* Mac Intel support
 
 **AOB?**
