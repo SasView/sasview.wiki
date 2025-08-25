@@ -146,7 +146,7 @@ A tentative outline is posted below. The detailed agenda will be fleshed out ove
 <li>20:00 Social at the hotel bar/lounge </li>
 </ul></td>
 <td><ul>
-<li>09:00 Functionality and code review of pull requests from previous days</li>
+<li>09:00 Pull Request reviews: functionality and code reviews - Marie Backman</li>
 <li>13:30 Introduction to basic SasView code structure - Jeff Krzywon</li>
 <li>Rest of the Day: Breakout Group Discussions as needed</li>
 <ul>
