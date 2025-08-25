@@ -3,9 +3,12 @@
 
 **6.1.1 Release Status**
   * Last minute blocker issues status
+    * Magnetic Fitting: [Issue #3557](https://github.com/SasView/sasview/issues/3557), [PR #3581](https://github.com/SasView/sasview/pull/3581) - Piotr
+    * PD Display: [Issue #3576](https://github.com/SasView/sasview/issues/3576) - Jeff in progress
+    * Example Data location in installer: [Issue #3577](https://github.com/SasView/sasview/issues/3577) - Jeff to fix
   * PRs: https://github.com/SasView/sasview/pulls?q=is%3Aopen+is%3Apr+label%3A%22SasView+6.1.1%22
   * Issues: https://github.com/SasView/sasview/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22SasView%206.1.1%22
-  * Final release date?
+  * Final release date: No later than September 4
 
 **Upcoming events**
 * Next contributor camp planning - https://github.com/SasView/sasview/wiki/ContributorCampXIV
@@ -14,9 +17,9 @@
 **Status updates of ongoing projects**
 * Two Yukawa S(Q) (Yun/Paul K.)
 * Shape2SAS (Kristian)
-* CI automation (Jeff/James)
+* CI automation (Jeff)
 * CodeScene and Ruff (Paul S./Jeff)
-* Refactoring Project (Lucas/Adam/Jeff)
+* Refactoring Project (Lucas/Paul S./Jeff)
 * Release Automation
 
 **ADRs**
@@ -27,5 +30,6 @@
 
 **Other discussions (if time permits)**
 * BIOSAS meetings for contributor camp: https://github.com/SasView/sasview/wiki/BioSAS-meetings
+* Mac Intel based support
 
 **AOB?**
