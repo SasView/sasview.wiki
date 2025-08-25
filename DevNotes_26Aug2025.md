@@ -4,8 +4,8 @@
 **6.1.1 Release Status**
   * Last minute blocker issues status
     * Magnetic Fitting: [Issue #3557](https://github.com/SasView/sasview/issues/3557), [PR #3581](https://github.com/SasView/sasview/pull/3581) - Piotr
-    * PD Display: [Issue #3576](https://github.com/SasView/sasview/issues/3576) - Jeff in progress
-    * Example Data location in installer: [Issue #3577](https://github.com/SasView/sasview/issues/3577) - Jeff to fix
+    * PD Display: [Issue #3576](https://github.com/SasView/sasview/issues/3576), [PR #3582](https://github.com/SasView/sasview/pull/358) - Jeff
+    * Example Data location in installer: [Issue #3577](https://github.com/SasView/sasview/issues/3577) - Jeff in progress
   * PRs: https://github.com/SasView/sasview/pulls?q=is%3Aopen+is%3Apr+label%3A%22SasView+6.1.1%22
   * Issues: https://github.com/SasView/sasview/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22SasView%206.1.1%22
   * Final release date: No later than September 4
