@@ -218,8 +218,7 @@ A tentative outline is posted below. The detailed agenda will be fleshed out ove
 <li>13:30 Work</li>
 </ul></td>
 <td><ul>
-<li>09:00 POSSIBLE tutorial?</li>
-<li>Rest of the Day: Breakout Group Discussions as needed</li>
+<li>All Day: Breakout Group Discussions as needed</li>
 <ul>
 <li>TBA</li>
 <li>TBA</li>
