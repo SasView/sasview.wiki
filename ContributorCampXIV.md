@@ -245,7 +245,7 @@ A tentative outline is posted below. The detailed agenda will be fleshed out ove
 <td><ul>
 <li>09:00 Pull Request reviews/discussions </li>
 <li>11:30 FINAL SPRINT</li>
-<li>12:15 Pizza working lunch</li>
+<li>12:15 Working Lunch (catered somehow)</li>
 <li>13:00 FINAL SPRINT</li>
 <li>18:30 Dinner</li>
 <li>19:00 </li>
