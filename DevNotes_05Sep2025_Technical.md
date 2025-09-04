@@ -33,6 +33,8 @@
   * Ongoing discussion:
     * https://github.com/orgs/SasView/discussions/3511: Use web browser instead of built-in window
     * https://github.com/orgs/SasView/discussions/3503: Citing SasView and Parallel Projects
+  * New ADRS:
+    * https://github.com/orgs/SasView/discussions/3583: Revised ADR Process
 
 **Other discussions (if time permits)**
   * Mac Intel support
