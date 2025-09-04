@@ -66,21 +66,22 @@ Contact Information:
 <tr>
 <td>
 Annika Stellhorn<br>
-phone: xxxx<br>
+phone: +46 72 179 2628<br>
 email: annika.stellhorn@ess.eu<br>
 </td>
 <td>ESS<br>
-XXX<br>
 Lund, Sweden
 </td>
 </table>
 
 
 Organizing Committee:
--   Annika Stellhorn
--   Paul Butler 
--   Neelima Paul
--   Sebastian Muehlbauer
+-   Annika Stellhorn - ESS
+-   Martina Kretzer - FRM2/TUM
+-   Paul Butler - NIST
+-   Neelima Paul - FRM2/TUM
+-   Sebastian Muehlbauer - FRM2/TUM
+
 
 
 Participants (current list)
@@ -183,8 +184,6 @@ A tentative outline is posted below. The detailed agenda will be fleshed out ove
 <li>11:00 Regular work</li>
 <li>12:30 Lunch break</li>
 <li>13:30 Work</li>
-<li>18:30 Steak night = TBA</li>
-<li>20:30 Social at the hotel bar/lounge</li>
 </ul></td>
 <td><ul>
 <li>All Day: Breakout Group Discussions as needed</li>
@@ -193,6 +192,20 @@ A tentative outline is posted below. The detailed agenda will be fleshed out ove
 <li>TBA</li>
 </ul>
 </ul></td>
+</tr>
+<tr class="odd">
+<td colspan="2">
+<li>16:00 <a href="ContributorCampXIV_RoadmapDiscuss"> General Roadmap Discussion</a> - ROOM TBA</li>
+</ul></td>
+</tr>
+<tr class="even">
+<td><ul>
+<li>18:30 Bavarian night @ <a href="http://www.garchinger-augustiner.com/angebot.php">Garchinger Augustiner</a><br></br>
+<a href="https://www.tripadvisor.com/Restaurant_Review-g1010802-d9999983-Reviews-Garchinger_Augustiner-Garching_bei_Munchen_Upper_Bavaria_Bavaria.html">trip advisor reviews</a> </li>
+<li>20:30 Social at the hotel bar/lounge</li>
+</ul></td>
+<td></td>
+</tr>
 <tr class="odd">
 <td colspan="2"><h3 align="center">Saturday November 15th</h3></td>
 </tr>
@@ -216,6 +229,8 @@ A tentative outline is posted below. The detailed agenda will be fleshed out ove
 <li>11:00 Regular work</li>
 <li>12:30 Lunch break</li>
 <li>13:30 Work</li>
+<li>18:30 Dinner</li>
+<li>20:00 Social at the hotel bar/lounge </li>
 </ul></td>
 <td><ul>
 <li>All Day: Breakout Group Discussions as needed</li>
@@ -224,19 +239,6 @@ A tentative outline is posted below. The detailed agenda will be fleshed out ove
 <li>TBA</li>
 </ul>
 </ul></td>
-</tr>
-<tr class="odd">
-<td colspan="2"><ul>
-<li>16:00 <a href="ContributorCampXIV_RoadmapDiscuss"> General Roadmap Discussion</a> - ROOM TBA</li>
-</ul></td>
-</tr>
-<tr>
-<td><ul>
-<li>18:30 Dinner</li>
-<li>20:00 Social at the hotel bar/lounge </li>
-</ul></td>
-<td>
-</td>
 </tr>
 <tr class="odd">
 <td colspan="2"><h3 align="center">Monday November 17th</h3></td>
