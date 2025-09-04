@@ -10,9 +10,11 @@ The fourteenth SasView Contributor Camp (formerly known as code camp) will be he
 
 Overview
 --------
-The camp is in the planning stages and more details will be added as they are firmed up. So please keep checking this page for the latest information.
+As usual, the camp will include the customary topics of addressing issues, training new contributors, adding new features, editing/adding documentation and tutorial, updating website and/or other services, and holding discussion round tables around GUI or code designs or more generally.
 
-The aim is for the camp to have a serious emphasis on improving support for magnetic SANS in SasView, but alongside the customary topics of addressing issues, training new contributors and holding discussion round tables. The emphasis on magnetic SANS is, however, not meant to be exclusionary: As always, folks with other interests they wish to contribute are **always** welcome!
+For this camp there will also be a serious emphasis on improving support for the hard matter community in SasView. Something to note is that many of the needs of the hard matter community are relevant to materials and soft matter communities as well, such as the ability to fit 1D data from anisotropic scattering or handling Qz properly when analyzing 2D anisotropic data. Another area of emphasis will be in improving support for the [life sciences](https://github.com/SasView/sasview/wiki/BioSAS-meetings).
+
+However, none of these targets are meant to be exclusionary: As always, anybody with interests in improving SasView, from whatever science areas they wish to contribute to, are **always** welcome!
 
 Registration
 ------------
@@ -37,7 +39,15 @@ It turns out that mid-late Nov is a busy time in Munich this year and the hotels
 ### Meals
 The hotel rooms reserved in the block include a complimentary breakfast.
 
-There is a restaurant on the ground floor of the venue (see below) and several restaurants nearby the venue for lunch, although these are not generally open on the weekend. There are a variety of restaurants around the hotel area for dinner.
+There is a restaurant on the ground floor of the venue and several restaurants nearby the venue for lunch, although these are not generally open evenings and weekends. Some options are:
+* https://novumon.de/tageskarte/
+* https://gate-kitchen.de/speisekarte.html
+* https://crazy-bean.de/de/pages/wochenkarte
+* https://goldbraun.de/wp-content/uploads/2021/05/goldbraun_Karte_20seitig_29032021_v41.pdf
+
+Note that as school will be in session, groups of more than 3 or 4 will likely want to make reservations. The organizers will help with this as the time gets closer.
+
+In the evening we will return to the hotel area in downtown Garching where there are a number of restaurants. Most likely groups will head out together. We will create a whatsapp group for the event. Note that Friday night we plan to reserve space for all of us at the Augustiner for a Bavarian dinner together after the roadmap discussion Friday afternoon.
 
 ### Getting to the hotel
 **From Munich airport**
