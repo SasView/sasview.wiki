@@ -47,7 +47,7 @@ There is a restaurant on the ground floor of the venue and several restaurants n
 
 Note that as school will be in session, groups of more than 3 or 4 will likely want to make reservations. The organizers will help with this as the time gets closer.
 
-In the evening we will return to the hotel area in downtown Garching where there are a number of restaurants. Most likely groups will head out together. We will create a whatsapp group for the event. Note that Friday night we plan to reserve space for all of us at the Augustiner for a Bavarian dinner together after the roadmap discussion Friday afternoon.
+In the evening we will return to the hotel area in downtown Garching where there are a number of restaurants. Most likely groups will head out together. Note that Friday night we plan to reserve space for all of us at the Augustiner for a Bavarian dinner together after the roadmap discussion Friday afternoon.
 
 ### Getting to the hotel
 **From Munich airport**
