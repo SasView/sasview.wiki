@@ -4,7 +4,6 @@
 **6.1.1 Release Status**
   * Last-minute blocker issues status
     * Magnetic Fitting: [Issue #3557](https://github.com/SasView/sasview/issues/3557), [PR #3581](https://github.com/SasView/sasview/pull/3581) - Piotr working on, but outstanding issues
-    * PD Display: [Issue #3576](https://github.com/SasView/sasview/issues/3576), [PR #3582](https://github.com/SasView/sasview/pull/358) - Paul Butler to review and merge if ready
   * Flatpak processes - Writeup?
   * Final release date: ASAP
 
