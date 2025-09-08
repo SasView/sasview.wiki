@@ -1,10 +1,6 @@
 **General Updates**
 * Technical group still meeting but every other week on alternate weeks to regular developer meeting
 
-** Future Conda Support **
-We switched to the conda-forge channel, and are using [miniforge](https://github.com/conda-forge/miniforge) or [pixi](https://pixi.sh/latest/) to have a fully open-source approach, which does not fall under the Anaconda Inc licensing. Those tools “prefer” conda-forge by default.
-Pixi, a new tool getting a lot of popularity in the scientific Python community. It actually “prefers” to use conda-forge packages over the PyPI ones due to the more consistent binary compatibility, as the conda-forge folks make sure their toolchain for compiling the fleet of packages is compatible across them. That’s not necessarily true for the PyPI wheels when mixed with other packages coming from conda-forge (some dependencies may use incompatible compiler versions, etc. that may cause failures such as segfaults – very famous one is the mix of pyqt5 and qt5 from conda-forge with pyqt5 from PyPI, installed on top of the conda-forge provided packages.)
-
 **6.1.1 Release Status**
   * Last-minute blocker issues status
     * Magnetic Fitting: [Issue #3557](https://github.com/SasView/sasview/issues/3557), [PR #3581](https://github.com/SasView/sasview/pull/3581) - Piotr working on, but outstanding issues
@@ -26,6 +22,10 @@ Pixi, a new tool getting a lot of popularity in the scientific Python community.
 * CodeScene and Ruff (Paul S./Jeff)
 * Refactoring Project (Lucas/Paul S./Jeff)
 * Release Automation
+
+**Future Conda Support**
+We switched to the conda-forge channel, and are using [miniforge](https://github.com/conda-forge/miniforge) or [pixi](https://pixi.sh/latest/) to have a fully open-source approach, which does not fall under the Anaconda Inc licensing. Those tools “prefer” conda-forge by default.
+Pixi, a new tool getting a lot of popularity in the scientific Python community. It actually “prefers” to use conda-forge packages over the PyPI ones due to the more consistent binary compatibility, as the conda-forge folks make sure their toolchain for compiling the fleet of packages is compatible across them. That’s not necessarily true for the PyPI wheels when mixed with other packages coming from conda-forge (some dependencies may use incompatible compiler versions, etc. that may cause failures such as segfaults – very famous one is the mix of pyqt5 and qt5 from conda-forge with pyqt5 from PyPI, installed on top of the conda-forge provided packages.)
 
 **ADRs**
   * To be sent to the mailing list unless more discussion required:
