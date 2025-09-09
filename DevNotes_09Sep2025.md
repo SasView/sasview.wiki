@@ -16,7 +16,7 @@
 
 
 **Status updates of ongoing projects**
-* Two Yukawa S(Q) (Yun/Paul K.)
+* Two Yukawa S(Q) (Yun/Paul K.) - PR merged but still requires some work. Can be removed from the project list
 * Shape2SAS (Kristian)
 * CI automation (Jeff)
 * CodeScene and Ruff (Paul S./Jeff)
