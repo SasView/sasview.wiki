@@ -183,6 +183,7 @@ A tentative outline is posted below. The detailed agenda will be fleshed out ove
 <li>TBA</li>
 <li>TBA</li>
 </ul>
+<li>Nanomagnetism presentation in Glaspalast - <b>Cristian Pilloni, Romain Conan, Stefan Hricov</b></li>
 </ul></td>
 </tr>
 <tr class="odd">
