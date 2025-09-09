@@ -32,11 +32,11 @@ Pixi, a new tool getting a lot of popularity in the scientific Python community.
   * To be sent to the mailing list unless more discussion required:
     * https://github.com/orgs/SasView/discussions/3245: Dependency Freezing
     * https://github.com/orgs/SasView/discussions/3170: Type hints
+    * https://github.com/orgs/SasView/discussions/3583: Revised ADR Process
   * Ongoing discussion:
     * https://github.com/orgs/SasView/discussions/3171: Linter
     * https://github.com/orgs/SasView/discussions/3511: Use web browser instead of built-in window
     * https://github.com/orgs/SasView/discussions/3503: Citing SasView and Parallel Projects
-  * New ADRS:
-    * https://github.com/orgs/SasView/discussions/3583: Revised ADR Process
+    
 
 **AOB?**
