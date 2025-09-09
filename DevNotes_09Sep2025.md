@@ -1,5 +1,5 @@
 **General Updates**
-* Welcome Paul
+* Welcome Paul!
 * Technical group still meeting but every other week on alternate weeks to regular developer meeting
 
 **6.1.1 Release Status**
