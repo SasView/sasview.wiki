@@ -11,6 +11,7 @@
 * Next contributor camp planning - https://github.com/SasView/sasview/wiki/ContributorCampXIV
   * BIOSAS meetings for contributor camp: https://github.com/SasView/sasview/wiki/BioSAS-meetings - First meeting Sept. 17
   * magSANS meetings for contributor camp: In progress
+  * Introduction for new devs (GitHub, CodeScene, etc). 
 * Hybrid SasView Tutorial with Munich (Oct 23/24) - https://indico.frm2.tum.de/event/594/
 
 
