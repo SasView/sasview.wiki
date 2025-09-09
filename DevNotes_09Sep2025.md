@@ -1,10 +1,10 @@
 **General Updates**
+* Welcome Paul
 * Technical group still meeting but every other week on alternate weeks to regular developer meeting
 
 **6.1.1 Release Status**
   * Last-minute blocker issues status
     * Magnetic Fitting: [Issue #3557](https://github.com/SasView/sasview/issues/3557), [PR #3581](https://github.com/SasView/sasview/pull/3581) - Piotr working on, but outstanding issues
-  * Flatpak processes - Writeup?
   * Final release date: ASAP
 
 **Upcoming events**
@@ -31,9 +31,9 @@ Pixi, a new tool getting a lot of popularity in the scientific Python community.
 **ADRs**
   * To be sent to the mailing list unless more discussion required:
     * https://github.com/orgs/SasView/discussions/3245: Dependency Freezing
-    * https://github.com/orgs/SasView/discussions/3171: Linter
     * https://github.com/orgs/SasView/discussions/3170: Type hints
   * Ongoing discussion:
+    * https://github.com/orgs/SasView/discussions/3171: Linter
     * https://github.com/orgs/SasView/discussions/3511: Use web browser instead of built-in window
     * https://github.com/orgs/SasView/discussions/3503: Citing SasView and Parallel Projects
   * New ADRS:
