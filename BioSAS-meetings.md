@@ -1,6 +1,6 @@
 ## Meeting 1: Use Case Discovery & Direction Setting
 * When: September
-* Duration: 75-90 min
+* Duration: 60 min
 * Goal: Define target areas in SasView relevant to Life Science, based on user needs and expert input.
 
 Agenda:
