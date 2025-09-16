@@ -1,7 +1,7 @@
 ## Fortnightly Meeting Agenda Minutes
 * [October 21, 2025]
-* [October 7, 2025](https://github.com/SasView/sasview/wiki/DevNotes_09Sep2025) - Paul Butler
-* [September 26, 2025](https://github.com/SasView/sasview/wiki/DevNotes_09Sep2025) - Jeff Krzywon
+* [October 7, 2025] - Paul Butler
+* [September 26, 2025] - Jeff Krzywon
 * [September 09, 2025](https://github.com/SasView/sasview/wiki/DevNotes_09Sep2025) - Wojciech Potrzebowski
 * [August 26, 2025](https://github.com/SasView/sasview/wiki/DevNotes_26Aug2025) - Paul Butler
 * [August 12, 2025](https://github.com/SasView/sasview/wiki/DevNotes_12Aug2025)
