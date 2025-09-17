@@ -2,12 +2,12 @@
 * [October 21, 2025]
 * [October 7, 2025] - Paul Butler
 * [September 26, 2025] - Jeff Krzywon
-* [September 09, 2025](https://github.com/SasView/sasview/wiki/DevNotes_09Sep2025) - Wojciech Potrzebowski
-* [August 26, 2025](https://github.com/SasView/sasview/wiki/DevNotes_26Aug2025) - Paul Butler
-* [August 12, 2025](https://github.com/SasView/sasview/wiki/DevNotes_12Aug2025)
-* [July 29, 2025](https://github.com/SasView/sasview/wiki/DevNotes_29Jul2025)
-* [July 15, 2025](https://github.com/SasView/sasview/wiki/DevNotes_15Jul2025)
-* [July 1, 2025](https://github.com/SasView/sasview/wiki/DevNotes_01Jul2025)
+* [September 09, 2025](DevNotes_09Sep2025) - Wojciech Potrzebowski
+* [August 26, 2025](DevNotes_26Aug2025) - Paul Butler
+* [August 12, 2025](DevNotes_12Aug2025)
+* [July 29, 2025](DevNotes_29Jul2025)
+* [July 15, 2025](DevNotes_15Jul2025)
+* [July 1, 2025](DevNotes_01Jul2025)
 * [June 17, 2025](DevNotes_17June2025)
 * [June 3, 2025](DevNotes_03June2025)
 * [May 20, 2025](DevNotes_20May2025)
