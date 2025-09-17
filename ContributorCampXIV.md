@@ -12,7 +12,7 @@ Overview
 --------
 As usual, the camp will include the customary topics of addressing issues, training new contributors, adding new features, editing/adding documentation and tutorial, updating website and/or other services, and holding discussion round tables around GUI or code designs or more generally.
 
-For this camp there will also be a serious emphasis on improving support for the hard matter community in SasView. Something to note is that many of the needs of the hard matter community are relevant to materials and soft matter communities as well, such as the ability to fit 1D data from anisotropic scattering or handling Qz properly when analyzing 2D anisotropic data. Another area of emphasis will be in improving support for the [life sciences](https://github.com/SasView/sasview/wiki/BioSAS-meetings).
+For this camp there will also be a serious emphasis on improving support for the [hard matter community]() in SasView. Something to note is that many of the needs of the hard matter community are relevant to materials and soft matter communities as well, such as the ability to fit 1D data from anisotropic scattering or handling Qz properly when analyzing 2D anisotropic data. Another area of emphasis will be in improving support for the [life sciences](BioSAS-meetings).
 
 However, none of these targets are meant to be exclusionary: As always, anybody with interests in improving SasView, from whatever science areas they wish to contribute to, are **always** welcome!
 
