@@ -98,7 +98,8 @@ The ESS developers will be following the SINE2020 project plan, with the next st
 Photos
 ------
 
-[​All photos from the code camp on Flickr](https://www.flickr.com/gp/andrewjjackson/ZL874e)
+<!--[​All photos from the code camp on Flickr](https://www.flickr.com/gp/andrewjjackson/ZL874e) -->
+[All photos from the code camp](https://photos.app.goo.gl/mQ6u1fiCUxoso5TCA)
 
 [![](https://farm2.staticflickr.com/1570/25886176391_4fdc8fc3d6_n.jpg)](https://farm2.staticflickr.com/1570/25886176391_4fdc8fc3d6_n.jpg) [![](https://farm2.staticflickr.com/1683/25348441694_9f093a9ecc_n.jpg)](https://farm2.staticflickr.com/1683/25348441694_9f093a9ecc_n.jpg) [![](https://farm2.staticflickr.com/1694/25680359950_9e12bfe165_n.jpg)](https://farm2.staticflickr.com/1694/25680359950_9e12bfe165_n.jpg)
 
