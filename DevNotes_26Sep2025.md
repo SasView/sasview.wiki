@@ -5,6 +5,7 @@
   * Last-minute blocker issues status
     * Magnetic Fitting: [Issue #3557](https://github.com/SasView/sasview/issues/3557), [PR #3581](https://github.com/SasView/sasview/pull/3581) - Piotr working on, but outstanding issues
     * Release note: [PR #3594](https://github.com/SasView/sasview/pull/3594)
+    * Flatpak!
   * Final release date: ASAP
 
 **Upcoming events**
@@ -22,11 +23,9 @@
 
 **Future Conda Support**
 TODO: Update this after the meeting on Wednesday.
-We switched to the conda-forge channel, and are using [miniforge](https://github.com/conda-forge/miniforge) or [pixi](https://pixi.sh/latest/) to have a fully open-source approach, which does not fall under the Anaconda Inc licensing. Those tools “prefer” conda-forge by default.
-Pixi, a new tool getting a lot of popularity in the scientific Python community. It actually “prefers” to use conda-forge packages over the PyPI ones due to the more consistent binary compatibility, as the conda-forge folks make sure their toolchain for compiling the fleet of packages is compatible across them. That’s not necessarily true for the PyPI wheels when mixed with other packages coming from conda-forge (some dependencies may use incompatible compiler versions, etc. that may cause failures such as segfaults – very famous one is the mix of pyqt5 and qt5 from conda-forge with pyqt5 from PyPI, installed on top of the conda-forge provided packages.)
 
 **ADRs**
-  * Sent to the mailing list unless more discussion required:
+  * Sent to the mailing list - any new discussion?:
     * https://github.com/orgs/SasView/discussions/3245: Dependency Freezing
     * https://github.com/orgs/SasView/discussions/3170: Type hints
     * https://github.com/orgs/SasView/discussions/3583: Revised ADR Process
