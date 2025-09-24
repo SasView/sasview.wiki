@@ -3,7 +3,7 @@
 
 **6.1.1 Release Status**
   * Blocker issue
-    * Magnetic Fitting: [Issue #3557](https://github.com/SasView/sasview/issues/3557), [PR #3581](https://github.com/SasView/sasview/pull/3581) - Piotr working on, but outstanding issues
+    * Magnetic Fitting: [Issue #3557](https://github.com/SasView/sasview/issues/3557), [PR #3581](https://github.com/SasView/sasview/pull/3581) - Ready to merge?
     * Flatpak support - help wanted
   * Final release date: ASAP
 
