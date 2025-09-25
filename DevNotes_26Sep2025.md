@@ -12,7 +12,7 @@
   * SCAM ALERT - Participants receiving emails from GT Events - Not a contracted company
   * Annika to send updated hotel bookings list out soon - Please check the dates!
   * BIOSAS meetings for contributor camp: https://github.com/SasView/sasview/wiki/BioSAS-meetings - First meeting held on Sept. 17 (Wojtek)
-  * magSANS meetings for contributor camp: https://github.com/SasView/sasview/wiki/MagSAS-meetings - First meeting in planning (Paul/Annika/Jeff)
+  * magSANS meetings for contributor camp: https://github.com/SasView/sasview/wiki/MagSAS-meetings - First meeting in planning - https://www.when2meet.com/?32456329-kK8Yf (Paul/Annika)
   * Introduction for new devs (GitHub, CodeScene, etc). - In planning for just prior to the camp
 * Hybrid SasView Tutorial with Munich (Oct 23/24) - https://indico.frm2.tum.de/event/594/ - Larger announcement made yet?
 
