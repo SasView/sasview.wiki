@@ -30,6 +30,7 @@
   * Long-term planning - Facility ownership, process for adding/removing support, CI integration, gaps in documentation
   * CI support and automation
   * OS-specific support
+  * Python version support for each package
 * Likely to kick-off December/January
 
 **ADRs**
