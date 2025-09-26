@@ -3,7 +3,7 @@
 * When: Late September/Early October
 * Duration: 75-90 min
 * Participants: Open to any interested persons.
-* Goal: Refine the list of hard matter SAS data analysis needs currently missing from SasView, and prioritize based on contributor skills and interests.  The ultimate aim is to create a few projects to be “shovel ready” by the time of the contributor camp.
+* Goal: Refine the list of hard matter SAS data analysis needs currently missing from SasView, and prioritize based on contributor skills and interests.  The ultimate aim is to create a few projects to be “shovel ready” by the time of the contributor camp. Here is a [DRAFT Roadmap](HardMatter_Roadmap) we can work on.
 
 Agenda:
 * Overview of the SasView project and current functionality from the Hard Matter perspective, followed by topics and needs identified to date from 2 workshops and numerous discussions.
