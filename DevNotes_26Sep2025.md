@@ -42,4 +42,9 @@
     * https://github.com/orgs/SasView/discussions/3511: Use web browser instead of built-in window
     * https://github.com/orgs/SasView/discussions/3503: Citing SasView and Parallel Projects
 
+**Pull Requests**
+ * SasView: https://github.com/SasView/sasview/pulls
+ * SasModels: https://github.com/SasView/sasmodels/pulls
+ * SasData: https://github.com/SasView/sasdata/pulls
+
 **AOB?**
