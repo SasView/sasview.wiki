@@ -6,11 +6,13 @@
 * Goal: Refine the list of hard matter SAS data analysis needs currently missing from SasView, and prioritize based on contributor skills and interests.  The ultimate aim is to create a few projects to be “shovel ready” by the time of the contributor camp. Here is a [DRAFT Roadmap](HardMatter_Roadmap) we can work on.
 
 Agenda:
-* Overview of the SasView project and current functionality from the Hard Matter perspective, followed by topics and needs identified to date from 2 workshops and numerous discussions.
-* Short presentations (1 or 2 slides) from members of the community to present their analysis needs
-* Status of data and plot refactoring projects
-* Questions and clarifications
-* Discussion:
+* Brief overview of the SasView project (5 min)
+* Brief overview of current functionality from the Hard Matter perspective (5 min)
+* Short presentations (1 or 2 slides) from members of the community to present their analysis needs (3-5 min @)
+* Status of data and plot refactoring projects (8 min)
+* Presentation of the current list of needs identified from 2 workshops and numerous discussions. (5 min)
+* Questions and clarifications (8 min)
+* Discussion:(up to 10-40 min)
   * What is missing from the master chart of needs?
   * Which areas of of most interest to the participants/contributors
   * Where can we get the “biggest bang for the buck”
