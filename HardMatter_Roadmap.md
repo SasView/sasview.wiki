@@ -38,3 +38,4 @@ IV. **Diffraction tools and workflows in Real space?(is this relevant to SANS?)*
   * Mag2pol, JANA, GSAS II, FULLPROF, SimXRD, SHELX/SHELT, DEBUSSY
   * RMC tools?
 
+NOTE: Here is a [DRAFT](HardMatter_Projects) project list with high level details 
