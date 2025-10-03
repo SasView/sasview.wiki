@@ -8,7 +8,7 @@
 Agenda:
 * Brief overview of the SasView project (5 min)
 * Brief overview of current functionality from the Hard Matter perspective (5 min)
-* Short presentations (1 or 2 slides) from members of the community to present their analysis needs (3-5 min @)
+* Short presentations (1 or 2 slides) from members of the community to present their analysis needs (3 min @)
 * Status of data and plot refactoring projects (8 min)
 * Presentation of the current list of needs identified from 2 workshops and numerous discussions. (5 min)
 * Questions and clarifications (8 min)
