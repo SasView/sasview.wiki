@@ -11,7 +11,7 @@
 **6.1.1 Release Status**
 * Out with help from Steve King, but
   * Still an unresolved issue [#3053](sasview/issues/3053) that would be really good to fix
-  * Flatpack is still  not working - Jame working on
+  * Flatpack is still  not working - James Crake-Merani working on it
   * Issue with inversion perspective scripting reported by Alan Hicks (developer emails)
   * Pending 6.1.1 merge into main without release managers PR - status/who/how?
  * Question: Do we proceed with merging PRs as ready to main before or after merging 6.1.1 into main?
