@@ -10,7 +10,7 @@
 
 **6.1.1 Release Status**
 * Out with help from Steve King, but
-  * Still an unresolved issue [#3053](sasview/issues/3053) that would be really good to fix
+  * Still an unresolved issue [#3053](https://github.com/SasView/sasview/issues/3053) that would be really good to fix
   * Flatpack is still  not working - James Crake-Merani working on it
   * Issue with inversion perspective scripting reported by Alan Hicks (developer emails)
   * Pending 6.1.1 merge into main without release managers PR - status/who/how?
