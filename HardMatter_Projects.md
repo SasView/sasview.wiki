@@ -68,3 +68,8 @@
   * Storyboarding visuals for various use cases
   * Choice of entry - part of fitting? Or does it have to be a separate fitting perspective? Preferably not for sustainability but … 
   * Outline of modules that need to be written or edited.
+
+### GSC refactor (Roadmap Section II)
+* Design work to produce at camp
+
+
