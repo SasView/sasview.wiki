@@ -70,7 +70,7 @@
   * Choice of entry - part of fitting? Or does it have to be a separate fitting perspective? Preferably not for sustainability but … 
   * Outline of modules that need to be written or edited.
 
-### GSC refactor to simplify user interface and allow for easier extensions (Roadmap Section II)
+### GSC refactor: simplify user interface and allow for easier extensions (Roadmap Section II) - Cross-domain project
 * Design work to produce at camp
   * What are the separation points? e.g. creating real space model vs calculations? different methods of calculating? different communities (e.g. proteins in solution vs colloid vs magnetic materials)? How would parameterization of real space models fit? etc
   * Storyboarding visuals for various use cases: how does the GUI and choices present to the user?
