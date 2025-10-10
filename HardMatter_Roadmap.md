@@ -23,7 +23,6 @@ III. **Diffraction tools and workflows in Fourier space (GRASP/GRIP - and beyond
   * New workflow required (to be defined)
   * Must handle Qz (properly). What about Qz resolution?
   * Slicers need significant extensions and enhancements
-    * exporting peak intensities in a standard format
   * Data math/manipulations
   * add/sub/mul/div of 2 data sets or 1 data set and one scalar
   * Define how to build more extensive math by easy combination of above.
