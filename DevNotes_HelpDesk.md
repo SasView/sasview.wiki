@@ -14,18 +14,22 @@ Current Roster
 
 | Month | Primary | Secondary |
 | ----- | ------- | --------- | 
-| December, 2024 | Steve King | Paul Butler |
-| January, 2025 | Paul Butler | Jeff Krzywon |
-| February, 2025 | Jeff Krzywon | Miguel Gonzalez |
-| March, 2025 | Miguel Gonzalez | Piotr Rozyczko |
-| April, 2025 | Piotr Rozyczko | Yun Liu |
-| May, 2025 | Yun Liu | Wojciech Potrzebowski |
-| June, 2025 | Wojciech Potrzebowski | Greg Smith |
-| July, 2025 | Greg Smith | Marie Backman |
-| August, 2025 | James Crake-Merani | Paul Butler |
-| September, 2025 | Paul Butler | Jeff Krzywon |
-| October, 2025 | Jeff Kryzwon | Dirk Honecker |
+| March, 2026 | ... | ... |
+| February, 2026 | ... | ... |
+| January, 2026 | ... | ... |
+| December, 2025 | ... | ... |
 | November, 2025 | Dirk Honecker | ... |
+| October, 2025 | Jeff Kryzwon | Dirk Honecker |
+| September, 2025 | Paul Butler | Jeff Krzywon |
+| August, 2025 | James Crake-Merani | Paul Butler |
+| July, 2025 | Greg Smith | Marie Backman |
+| June, 2025 | Wojciech Potrzebowski | Greg Smith |
+| May, 2025 | Yun Liu | Wojciech Potrzebowski |
+| April, 2025 | Piotr Rozyczko | Yun Liu |
+| March, 2025 | Miguel Gonzalez | Piotr Rozyczko |
+| February, 2025 | Jeff Krzywon | Miguel Gonzalez |
+| January, 2025 | Paul Butler | Jeff Krzywon |
+| December, 2024 | Steve King | Paul Butler |
 
 What to do
 ----------
