@@ -1,4 +1,4 @@
-Manning the Help Desk
+Staffing the Help Desk
 =====================
 On average, help@sasview.org receives a new query about every 10 days. But note that we have also started to see a handful of Users posting queries as GitHub issues, so do keep an eye on the repos too!
 
