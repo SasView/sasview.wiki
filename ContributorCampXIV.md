@@ -158,7 +158,7 @@ A tentative outline is posted below. The detailed agenda will be fleshed out ove
 </ul></td>
 <td><ul>
 <li>09:00 Pull Request reviews: functionality and code reviews - <b>Marie Backman</b></li>
-<li>13:30 Introduction to basic SasView code structure - <b>Jeff Krzywon</b></li>
+<li>13:30 Introduction to basic SasView code structure - <b>Piotr Rozyczko</b></li>
 <li>Rest of the Day: Breakout Group Discussions as needed</li>
 <ul>
 <li>TBA</li>
