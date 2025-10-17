@@ -17,7 +17,7 @@ Memos, tools, 'How to' guides, and other resources for developers can be found o
 
 [[Technical meeting agendas|DevNotes_TechnicalMeetingAgenda]]
 
-[[Manning the Help Desk|DevNotes_HelpDesk]]
+[[Staffing the Help Desk|DevNotes_HelpDesk]]
 
 For Tutorial Authors
 ====================
