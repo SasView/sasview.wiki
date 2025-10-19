@@ -7,7 +7,7 @@
 * Hybrid SasView Tutorial with Munich (Oct 23/24) - https://indico.frm2.tum.de/event/594/
   * announcement sent to user list - good response apparently -- also cleaned up several names from bounces.
   * Participation was capped at 40 which has been reached
-  * Paul B. is planning to cover Jeff's session on "review of lessor known features" 
+  * Paul B. is planning to cover Jeff's session on "review of lesser known features" 
 
 **6.1.1 Release cleanup Status**
 * As suggested last meeting, we need to merge 6.1.1 release back into main ASAP, particularly with the upcoming camp
