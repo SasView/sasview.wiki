@@ -4,7 +4,7 @@
 * [December 2, 2025] - ...
 * [November 18, 2025] - ...
 * [November 4, 2025] - Paul Sharp
-* [October 21, 2025] - Paul Butler
+* [October 21, 2025](DevNotes_21Oct2025) - Paul Butler
 * [October 7, 2025](DevNotes_07Oct2025) - Paul Butler
 * [September 26, 2025](DevNotes_26Sep2025) - Jeff Krzywon
 * [September 09, 2025](DevNotes_09Sep2025) - Wojciech Potrzebowski
