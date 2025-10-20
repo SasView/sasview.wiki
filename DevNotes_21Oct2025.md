@@ -10,7 +10,7 @@
   * Paul B. is planning to cover Jeff's session on "review of lesser known features" 
 
 **6.1.1 Release cleanup Status**
-* As suggested last meeting, we need to merge 6.1.1 release back into main ASAP, particularly with the upcoming camp
+* As suggested last meeting, we need to merge [6.1.1 release](https://github.com/SasView/sasview/pull/3569) back into main ASAP, particularly with the upcoming camp.
   * How do we proceed?
 * a couple of things were identified which we really wanted addressed for the camp in a 6.1.2
   * ISSUES:
