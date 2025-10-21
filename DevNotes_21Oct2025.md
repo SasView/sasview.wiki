@@ -42,6 +42,16 @@
   * Decision: Punt on hooking up codescence to sasmodels and sasview till after the camp?
     * The original agreement was to activate CodeScene at the lowest level for sasmodels and sasview, as it has been for sasdata, once 6.1.1 
 
+**Pull Requests**
+* prioritize -- approved/ready to merge, high priority for camp, Lower priority for camp, others
+  * Approved: [SAS models #652](https://github.com/SasView/sasmodels/pull/652), [sasview #3634](https://github.com/SasView/sasview/pull/3634), [sasview #3596](https://github.com/SasView/sasview/pull/3596), [sasview #3534](https://github.com/SasView/sasview/pull/3534), [sasview #3504](https://github.com/SasView/sasview/pull/3504)
+  * Priority?: [sasdata #47](https://github.com/SasView/sasdata/pull/47),[sasdata # 62](https://github.com/SasView/sasdata/pull/62), [SAS models #673](https://github.com/SasView/sasmodels/pull/673), [sasview #3601](https://github.com/SasView/sasview/pull/3601), [sasview #3554](https://github.com/SasView/sasview/pull/3544)
+  * 2nd tier?: [sasview #3642](https://github.com/SasView/sasview/pull/3642), [sasview #3602](https://github.com/SasView/sasview/pull/3602), [sasview #3587](https://github.com/SasView/sasview/pull/3587), [sasmodels #679](https://github.com/SasView/sasmodels/pull/679), [sasmodels #677](https://github.com/SasView/sasmodels/pull/677), [sasmodels #668](https://github.com/SasView/sasmodels/pull/668), [sasmodels #658](https://github.com/SasView/sasmodels/pull/658),
+* Other pull requests?
+  * SasView: https://github.com/SasView/sasview/pulls
+  * SasModels: https://github.com/SasView/sasmodels/pulls
+  * SasData: https://github.com/SasView/sasdata/pulls
+
 **Status updates of ongoing projects**
 * Shape2SAS (Kristian)?
 * Others?
@@ -59,10 +69,5 @@
     * https://github.com/orgs/SasView/discussions/3503: Citing SasView and Parallel Projects
   * Discussion on the first three items was added to the proposed ADR. Only Dependency Freezing (discussion 3245) was given final approval.
   * There was no time for further discussion on the remaining 3 items above
-
-**Pull Requests**
- * SasView: https://github.com/SasView/sasview/pulls
- * SasModels: https://github.com/SasView/sasmodels/pulls
- * SasData: https://github.com/SasView/sasdata/pulls
 
 **AOB?**
