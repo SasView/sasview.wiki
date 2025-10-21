@@ -11,7 +11,7 @@
 
 **6.1.1 Release cleanup Status**
 * As suggested last meeting, we need to merge [6.1.1 release](https://github.com/SasView/sasview/pull/3569) back into main ASAP, particularly with the upcoming camp.
-  * How do we proceed?
+  * How do we proceed? AGREED: Paul Sharp and Stuart Prescott have a plan that works and will proceed to finish merging 6.1.1 back into main ASAP
 * a couple of things were identified which we really wanted addressed for the camp in a 6.1.2
   * ISSUES:
     * [#3053](https://github.com/SasView/sasview/issues/3053) 2D fitting does not really work-as soon as an angle is set to zero it gets stuck there
@@ -21,6 +21,7 @@
     * What about the inversion perspective scripting question Alan Hicks brought up? was that introduced in 6.1.1? should it be in a 6.1.2?  
   * this seems out of reach at this point (even for a wildly aspirational project)?
   * How to proceed? We probably need to get 6.1.2 out well before all the contributor camp changes to main are ready for another release?
+    * Agreed: Paul Sharp will create a 6.1.2 branch off of main Friday Nov 7 (just before the contributor camp)
 
 **Help Desk Staffing needs**
 * currently Jeff is primary and Paul and Steve watching and jumping it to support Dirk as secondary
@@ -38,8 +39,9 @@
   * Original plan was for zoom based training, particularly on all the changes, just prior to the camp
     * Probably not possible at this point?
     * Or is someone willing to volunteer?
+    * AGREED: Punt on this effort. Not possible given time and resources.
 * CodeScene and Ruff (Paul S.)
-  * Decision: Punt on hooking up codescence to sasmodels and sasview till after the camp?
+  * Decision: Punt on hooking up codescence to sasmodels and sasview till after the camp.YES.
     * The original agreement was to activate CodeScene at the lowest level for sasmodels and sasview, as it has been for sasdata, once 6.1.1 
 
 **Pull Requests**
@@ -47,10 +49,13 @@
   * Approved: [SAS models #652](https://github.com/SasView/sasmodels/pull/652), [sasview #3634](https://github.com/SasView/sasview/pull/3634), [sasview #3596](https://github.com/SasView/sasview/pull/3596), [sasview #3534](https://github.com/SasView/sasview/pull/3534), [sasview #3504](https://github.com/SasView/sasview/pull/3504)
   * Priority?: [sasdata #47](https://github.com/SasView/sasdata/pull/47),[sasdata # 62](https://github.com/SasView/sasdata/pull/62), [SAS models #673](https://github.com/SasView/sasmodels/pull/673), [sasview #3601](https://github.com/SasView/sasview/pull/3601), [sasview #3554](https://github.com/SasView/sasview/pull/3544)
   * 2nd tier?: [sasview #3642](https://github.com/SasView/sasview/pull/3642), [sasview #3602](https://github.com/SasView/sasview/pull/3602), [sasview #3587](https://github.com/SasView/sasview/pull/3587), [sasmodels #679](https://github.com/SasView/sasmodels/pull/679), [sasmodels #677](https://github.com/SasView/sasmodels/pull/677), [sasmodels #668](https://github.com/SasView/sasmodels/pull/668), [sasmodels #658](https://github.com/SasView/sasmodels/pull/658),
+
+--- MEETING ENDED HERE ---
 * Other pull requests?
   * SasView: https://github.com/SasView/sasview/pulls
   * SasModels: https://github.com/SasView/sasmodels/pulls
   * SasData: https://github.com/SasView/sasdata/pulls
+
 
 **Status updates of ongoing projects**
 * Shape2SAS (Kristian)?
