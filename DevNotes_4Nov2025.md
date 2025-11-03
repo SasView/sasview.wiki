@@ -15,8 +15,7 @@
 * Thoughts on this?
 
 **Pull Requests**
-* Reminder: following the changes in [sasview #3596](https://github.com/SasView/sasview/pull/3596), SasView is launched by either running `python -m sas` or `sasview` in a terminal
-* Following [sasview #3656](https://github.com/SasView/sasview/pull/3656), you can also run the file `__main__.py` from a IDE.
+* Reminder: following the changes in [sasview #3596](https://github.com/SasView/sasview/pull/3596), SasView is launched by either running `python -m sas` or `sasview` in a terminal. Following [sasview #3656](https://github.com/SasView/sasview/pull/3656), you can also run the file `__main__.py` from a IDE.
 
 * Discussed at the last meeting
   * Merged since last meeting
