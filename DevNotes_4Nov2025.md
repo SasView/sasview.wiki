@@ -65,6 +65,13 @@
 * The refactoring roadmap is available [here](https://github.com/SasView/sasdata/blob/refactor_24/sasdata/refactor_roadmap.rst)
 * Plotting refactor [branch](https://github.com/SasView/sasview/tree/plotting_refactor_tabs) has been rebased, are we able to review and merge?
 
+**CodeScene and Ruff**
+* Ruff is setup on SasView, SasData and SasModels. Codescene is only enabled for SasData.
+  * Decision: Punt on hooking up codescence to sasmodels and sasview till after the camp. YES.
+    * The original agreement was to activate CodeScene at the lowest level for sasmodels and sasview, as it has been for sasdata, once 6.1.1 was released.
+* I have found codescene quite inflexible when working on merging the refactoring project into main - we should review the requirements at a later date, and before applying codescene to the other repositories.
+  * Unlike ruff which will automatically change things on the CI, codescene demands unspecific changes and fails the CI.
+
 **Help Desk Staffing needs**
 * Dirk is primary and Steve is secondary for November.
 * We have holes in the schedule from December onwards. Anybody willing and able?
