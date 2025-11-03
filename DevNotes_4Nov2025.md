@@ -32,8 +32,8 @@
     * [sasdata #47](https://github.com/SasView/sasdata/pull/47) - Finishing the manipulations.py Rewrite - rebased, codescene issues and tests fail
     * [sasdata #62](https://github.com/SasView/sasdata/pull/62) - Interpolations for data operations - draft, still to be decided whether to merge or close
     * [sasmodels #673](https://github.com/SasView/sasmodels/pull/673) - Fix limits on angles and angular dispersity - @dehoni to review
-    * [sasview #3601](https://github.com/SasView/sasview/pull/3601) - Qwedge - @butlerpd to review
-    * [sasview #3544](https://github.com/SasView/sasview/pull/3544) - shape2sas plugin models - @butlerpd to review
+    * [sasview #3601](https://github.com/SasView/sasview/pull/3601) - Qwedge - [@butlerpd] to review
+    * [sasview #3544](https://github.com/SasView/sasview/pull/3544) - shape2sas plugin models - [@butlerpd] to review
     * [sasview #3602](https://github.com/SasView/sasview/pull/3602) - Dependabot: Include all action updates in one PR - discussion required
     * [sasmodels #679](https://github.com/SasView/sasmodels/pull/679) - Cache figures between CI builds to speed up runs - requires review
     * [sasmodels #677](https://github.com/SasView/sasmodels/pull/677) - Fix RepeatedKernelRetrieval error in OpenCL - rebase and review required
@@ -54,10 +54,10 @@
 
   * Outstanding
     * [sasview #3652](https://github.com/SasView/sasview/pull/3652) - Use Python 3.13 for next release - discussion required
-    * [sasview #3653](https://github.com/SasView/sasview/pull/3653) - Rework CI variables - @rozyczko to review
-    * [sasview #3657](https://github.com/SasView/sasview/pull/3657) - Modifies installation documentation - approved, @DrPaulSharp to merge
-    * [sasview #3666](https://github.com/SasView/sasview/pull/3666) - Make ruff more verbose about what it doesn't like - @DrPaulSharp to review
-    * [sasview #3667](https://github.com/SasView/sasview/pull/3667) - Factor out documentation-locating code to be portable@DrPaulSharp to review
+    * [sasview #3653](https://github.com/SasView/sasview/pull/3653) - Rework CI variables - [@rozyczko] to review
+    * [sasview #3657](https://github.com/SasView/sasview/pull/3657) - Modifies installation documentation - approved, [@DrPaulSharp] to merge
+    * [sasview #3666](https://github.com/SasView/sasview/pull/3666) - Make ruff more verbose about what it doesn't like - [@DrPaulSharp] to review
+    * [sasview #3667](https://github.com/SasView/sasview/pull/3667) - Factor out documentation-locating code to be portable - [@DrPaulSharp] to review
 
 **Refactoring Project**
 * I have merged the Quantities work from the refactoring project into the main branch of sasdata [sasdata #167](https://github.com/SasView/sasdata/pull/167)
