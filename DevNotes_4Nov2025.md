@@ -36,8 +36,8 @@
     * [sasview #3544](https://github.com/SasView/sasview/pull/3544) - shape2sas plugin models - [@butlerpd](https://github.com/butlerpd) to review
     * [sasview #3602](https://github.com/SasView/sasview/pull/3602) - Dependabot: Include all action updates in one PR - discussion required
     * [sasmodels #679](https://github.com/SasView/sasmodels/pull/679) - Cache figures between CI builds to speed up runs - requires review
-    * [sasmodels #677](https://github.com/SasView/sasmodels/pull/677) - Fix RepeatedKernelRetrieval error in OpenCL - rebase and review required
-    * [sasmodels #658](https://github.com/SasView/sasmodels/pull/658) - Simple adaptive integration - rebase and review required
+    * [sasmodels #677](https://github.com/SasView/sasmodels/pull/677) - Fix RepeatedKernelRetrieval error in OpenCL - review required
+    * [sasmodels #658](https://github.com/SasView/sasmodels/pull/658) - Simple adaptive integration - review required
 
 * Created since last meeting
   * Merged
