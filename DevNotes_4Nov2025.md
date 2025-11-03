@@ -31,7 +31,7 @@
     * [sasview #3534](https://github.com/SasView/sasview/pull/3534) - Fetching of the license file from relative path - disagreement over what to do
     * [sasdata #47](https://github.com/SasView/sasdata/pull/47) - Finishing the manipulations.py Rewrite - rebased, codescene issues and tests fail
     * [sasdata #62](https://github.com/SasView/sasdata/pull/62) - Interpolations for data operations - draft, still to be decided whether to merge or close
-    * [sasmodels #673](https://github.com/SasView/sasmodels/pull/673) - Fix limits on angles and angular dispersity - @dehoni to review
+    * [sasmodels #673](https://github.com/SasView/sasmodels/pull/673) - Fix limits on angles and angular dispersity - [@dehoni](https://github.com/dehoni) to review
     * [sasview #3601](https://github.com/SasView/sasview/pull/3601) - Qwedge - [@butlerpd](https://github.com/butlerpd) to review
     * [sasview #3544](https://github.com/SasView/sasview/pull/3544) - shape2sas plugin models - [@butlerpd](https://github.com/butlerpd) to review
     * [sasview #3602](https://github.com/SasView/sasview/pull/3602) - Dependabot: Include all action updates in one PR - discussion required
