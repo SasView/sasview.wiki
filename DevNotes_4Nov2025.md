@@ -10,7 +10,7 @@
 **6.1.2 Release**
 * Last meeting we agreed that Paul Sharp will create a 6.1.2 branch off of main Friday Nov 7 (just before the contributor camp)
 * However, we have since found issues with the 6.1.1 bug fix release - see [#3648](https://github.com/SasView/sasview/issues/3648), [#3658](https://github.com/SasView/sasview/issues/3658), [#3660](https://github.com/SasView/sasview/issues/3660), [#3663](https://github.com/SasView/sasview/issues/3663).
-  * PRs are in to fix these, see [#3659](https://github.com/SasView/sasview/pull/3659), [#3661](https://github.com/SasView/sasview/pull/3661), [#3665](https://github.com/SasView/sasview/pull/3665) (all merged) and [#3667](https://github.com/SasView/sasview/pull/3667) (requires review)
+  * PRs are in to fix these, see [#3659](https://github.com/SasView/sasview/pull/3659), [#3661](https://github.com/SasView/sasview/pull/3661), [#3665](https://github.com/SasView/sasview/pull/3665) (all merged) and [#3667](https://github.com/SasView/sasview/pull/3667) (now merged)
 * Paul Butler has proposed we add these fixes to the documentation and plugins ONLY to a quick 6.1.2 release (potentially to go out this week), and then create a 6.1.3 release branch for other bug fixes on Friday Nov 7.
 * Thoughts on this?
 
