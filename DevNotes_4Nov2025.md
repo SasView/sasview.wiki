@@ -26,6 +26,7 @@
     * [sasview #3642](https://github.com/SasView/sasview/pull/3642) - Reduce duplicate building on CI (plus other CI improvements)
     * [sasview #3587](https://github.com/SasView/sasview/pull/3587) - Corfunc fix
     * [sasmodels #668](https://github.com/SasView/sasmodels/pull/668) - Update docstrings for sasmodels data functions
+    * [sasmodels #680](https://github.com/SasView/sasmodels/pull/680) - Update Python versions in test matrix
 
   * Outstanding from the last meeting
     * [sasview #3534](https://github.com/SasView/sasview/pull/3534) - Fetching of the license file from relative path - disagreement over what to do
