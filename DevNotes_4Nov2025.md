@@ -58,6 +58,7 @@
     * [sasview #3657](https://github.com/SasView/sasview/pull/3657) - Modifies installation documentation - approved, [@DrPaulSharp](https://github.com/DrPaulSharp) to merge
     * [sasview #3666](https://github.com/SasView/sasview/pull/3666) - Make ruff more verbose about what it doesn't like - [@DrPaulSharp](https://github.com/DrPaulSharp) to review
     * [sasview #3667](https://github.com/SasView/sasview/pull/3667) - Factor out documentation-locating code to be portable - [@DrPaulSharp](https://github.com/DrPaulSharp) to review
+    * [sasview #3678](https://github.com/SasView/sasview/pull/3678) - Remove uses (and traces!) of pkg_resources - review required
 
 **Refactoring Project**
 * I have merged the Quantities work from the refactoring project into the main branch of sasdata [sasdata #167](https://github.com/SasView/sasdata/pull/167)
