@@ -16,8 +16,8 @@ Current Roster
 | ----- | ------- | --------- | 
 | March, 2026 | ... | ... |
 | February, 2026 | ... | ... |
-| January, 2026 | ... | ... |
-| December, 2025 | Steve King | ... |
+| January, 2026 | Miguel Gonzalez | ... |
+| December, 2025 | Steve King | Miguel Gonzalez |
 | November, 2025 | Dirk Honecker | Steve King |
 | October, 2025 | Jeff Kryzwon | Dirk Honecker |
 | September, 2025 | Paul Butler | Jeff Krzywon |
