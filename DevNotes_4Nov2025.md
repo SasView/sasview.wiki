@@ -12,7 +12,7 @@
 * However, we have since found issues with the 6.1.1 bug fix release - see [#3648](https://github.com/SasView/sasview/issues/3648), [#3658](https://github.com/SasView/sasview/issues/3658), [#3660](https://github.com/SasView/sasview/issues/3660), [#3663](https://github.com/SasView/sasview/issues/3663).
   * PRs are in to fix these, see [#3659](https://github.com/SasView/sasview/pull/3659), [#3661](https://github.com/SasView/sasview/pull/3661), [#3665](https://github.com/SasView/sasview/pull/3665) (all merged) and [#3667](https://github.com/SasView/sasview/pull/3667) (now merged)
 * Paul Butler has proposed we add these fixes to the documentation and plugins ONLY to a quick 6.1.2 release (potentially to go out this week), and then create a 6.1.3 release branch for other bug fixes on Friday Nov 7.
-* Thoughts on this?
+* Thoughts on this? - Agreement that a small 6.1.2 release is a good idea, thoughts that we should consider after the contributor camp whether a 6.1.3 release is necessary or whether we should go to a later 6.2 release.
 
 **Pull Requests**
 * Reminder: following the changes in [sasview #3596](https://github.com/SasView/sasview/pull/3596), including the removal of `run.py`, SasView is launched by either running `python -m sas` or `sasview` in a terminal. Following [sasview #3656](https://github.com/SasView/sasview/pull/3656), you can also run the file `__main__.py` from a IDE.
@@ -29,16 +29,16 @@
     * [sasmodels #680](https://github.com/SasView/sasmodels/pull/680) - Update Python versions in test matrix
 
   * Outstanding from the last meeting
-    * [sasview #3534](https://github.com/SasView/sasview/pull/3534) - Fetching of the license file from relative path - disagreement over what to do
-    * [sasdata #47](https://github.com/SasView/sasdata/pull/47) - Finishing the manipulations.py Rewrite - rebased, codescene issues and tests fail
-    * [sasdata #62](https://github.com/SasView/sasdata/pull/62) - Interpolations for data operations - draft, still to be decided whether to merge or close
+    * [sasview #3534](https://github.com/SasView/sasview/pull/3534) - Fetching of the license file from relative path - disagreement over what to do - leave for now
+    * [sasdata #47](https://github.com/SasView/sasdata/pull/47) - Finishing the manipulations.py Rewrite - rebased, codescene issues and tests fail - consider further at contributor camp
+    * [sasdata #62](https://github.com/SasView/sasdata/pull/62) - Interpolations for data operations - draft, still to be decided whether to merge or close  - consider further at contributor camp
     * [sasmodels #673](https://github.com/SasView/sasmodels/pull/673) - Fix limits on angles and angular dispersity - [@dehoni](https://github.com/dehoni) to review
     * [sasview #3601](https://github.com/SasView/sasview/pull/3601) - Qwedge - [@butlerpd](https://github.com/butlerpd) to review
     * [sasview #3544](https://github.com/SasView/sasview/pull/3544) - shape2sas plugin models - [@butlerpd](https://github.com/butlerpd) to review
-    * [sasview #3602](https://github.com/SasView/sasview/pull/3602) - Dependabot: Include all action updates in one PR - discussion required
-    * [sasmodels #679](https://github.com/SasView/sasmodels/pull/679) - Cache figures between CI builds to speed up runs - requires review
+    * [sasview #3602](https://github.com/SasView/sasview/pull/3602) - Dependabot: Include all action updates in one PR - discussion required - leave for now
+    * [sasmodels #679](https://github.com/SasView/sasmodels/pull/679) - Cache figures between CI builds to speed up runs - [@rozyczko](https://github.com/rozyczko) to review
     * [sasmodels #677](https://github.com/SasView/sasmodels/pull/677) - Fix RepeatedKernelRetrieval error in OpenCL - review required
-    * [sasmodels #658](https://github.com/SasView/sasmodels/pull/658) - Simple adaptive integration - review required
+    * [sasmodels #658](https://github.com/SasView/sasmodels/pull/658) - Simple adaptive integration - review required (large PR so unlikely to merge before contributor camp)
 
 * Created since last meeting
   * Merged
@@ -54,7 +54,7 @@
     * [sasview #3665](https://github.com/SasView/sasview/pull/3665) - Updates location of plugin models in docs
 
   * Outstanding
-    * [sasview #3652](https://github.com/SasView/sasview/pull/3652) - Use Python 3.13 for next release - discussion required
+    * [sasview #3652](https://github.com/SasView/sasview/pull/3652) - Use Python 3.13 for next release - discussion required - we want to support older python versions, will consider further when we get to 6.2 release
     * [sasview #3653](https://github.com/SasView/sasview/pull/3653) - Rework CI variables - [@rozyczko](https://github.com/rozyczko) to review
     * [sasview #3657](https://github.com/SasView/sasview/pull/3657) - Modifies installation documentation - approved, [@DrPaulSharp](https://github.com/DrPaulSharp) to merge
     * [sasview #3666](https://github.com/SasView/sasview/pull/3666) - Make ruff more verbose about what it doesn't like - [@DrPaulSharp](https://github.com/DrPaulSharp) to review
@@ -66,6 +66,7 @@
 * I will work on other branches this week, likely focussing on trends, operations on datasets, and loading and saving data.
 * The refactoring roadmap is available [here](https://github.com/SasView/sasdata/blob/refactor_24/sasdata/refactor_roadmap.rst)
 * Plotting refactor [branch](https://github.com/SasView/sasview/tree/plotting_refactor_tabs) has been rebased, are we able to review and merge?
+   * We will consider this further at the contributor camp
 
 **CodeScene and Ruff**
 * Ruff is setup on SasView, SasData and SasModels. Codescene is only enabled for SasData.
@@ -73,6 +74,8 @@
     * The original agreement was to activate CodeScene at the lowest level for sasmodels and sasview, as it has been for sasdata, once 6.1.1 was released.
 * I have found codescene quite inflexible when working on merging the refactoring project into main - we should review the requirements at a later date, and before applying codescene to the other repositories.
   * Unlike ruff which will automatically change things on the CI, codescene demands unspecific changes and fails the CI.
+  * Agreement that codescene is a useful developer tool, but we do not want to present a barrier to an everyday developer
+  * We may be able to resolve problems through adjusting settings.
 
 **Contributor Camp [Planning](https://github.com/SasView/sasview/wiki/ContributorCampXIV)**
 * Update from Nov 3rd BIOSAS meeting: https://github.com/SasView/sasview/wiki/BioSAS-meetings (Wojtek)
