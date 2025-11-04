@@ -72,6 +72,9 @@
 * I have found codescene quite inflexible when working on merging the refactoring project into main - we should review the requirements at a later date, and before applying codescene to the other repositories.
   * Unlike ruff which will automatically change things on the CI, codescene demands unspecific changes and fails the CI.
 
+**Contributor Camp [Planning](https://github.com/SasView/sasview/wiki/ContributorCampXIV)**
+* Update from Nov 3rd BIOSAS meeting: https://github.com/SasView/sasview/wiki/BioSAS-meetings (Wojtek)
+
 **Help Desk Staffing needs**
 * Dirk is primary and Steve is secondary for November.
 * We have holes in the schedule from December onwards. Anybody willing and able?
