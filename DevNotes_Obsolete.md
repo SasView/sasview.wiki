@@ -1,8 +1,9 @@
 Historical Archive of Obsolete Wiki Pages
 =========================================
 
-As the project advances some pages become completely obsolete and clutter up the wiki site. However one is loathe to delete artifacts which may be useful some day in trying to figure out something that we vaguely remember happened in the dim past. This page then is a place to store rather than destroy such historical information
+As the project advances some pages become completely obsolete and clutter up the wiki site. However one is loathe to delete artifacts which may be useful some day in trying to figure out something that we vaguely remember happened in the dim past. This page then is a place to store rather than destroy such historical information.
 
+-   [Old Conda Developer environment set up Instructions](https://github.com/SasView/sasview/wiki/DevNotes_CondaDevEnviroment) **OBSOLETE**
 -   [How to write Commit messages to integrate with Trac](DevNotes_Obsolete_CommitMessage) **OBSOLETE**
 -   [Use cases and ideas for new gui, plotting etc.](IdeasNewGui) **OBSOLETE**
 -   [Web Page Update Project](DevNotes_Obsolete_WebsiteUpgrade) **CLOSED**
