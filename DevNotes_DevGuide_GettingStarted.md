@@ -15,7 +15,7 @@ Sign up for the SasView Slack channel; [follow this link](https://sasview.slack.
 
 ## Developer environment
 
-To set up developer environment [Follow this link](https://github.com/SasView/sasview/wiki/DevNotes_CondaDevEnviroment) 
+To set up developer environment [Follow this link](https://github.com/SasView/sasview/wiki/DevNotes_DevEnvironmentInstall) 
 
 ## Code overview
 
