@@ -64,7 +64,7 @@ The venue is two train stops north of the Dorint hotel on the U6 underground lin
 Venue
 ----- 
 
-The venue is on the top floor of the [IAS building](https://fritsch-tschaidse.de/de/projekte/technische-universitaet-muenchen-advanced-study.html) on the campus of Technical University Munich (TUM) in Garching. This is an great space well suited for our type of event
+The venue is on the top floor of the [IAS building](https://fritsch-tschaidse.de/de/projekte/technische-universitaet-muenchen-advanced-study.html) on the campus of Technical University Munich (TUM) in Garching, in the "Faculty Club". It is a great space well suited for our type of event!
 
 ### WiFi
 Details to come but eduroam access is expected among other things.
