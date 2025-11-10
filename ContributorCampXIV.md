@@ -119,7 +119,7 @@ A tentative outline is posted below. The detailed agenda will be fleshed out ove
 </tr>
 <tr class="even">
 <td><ul>
-<li>16:00 Participant Check-in and welcome reception </li>
+<li>16:00 Informal gathering at Dorint Bar for those arriving early </li>
 </ul></td>
 <td>
 </td>
