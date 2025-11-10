@@ -1,3 +1,5 @@
+(Obsolete)
+
 Example for setting up developers environment using pip and conda.
 
 Note 1: This assumes that you have a free conda installer e.g. [miniforge](https://github.com/conda-forge/miniforge) and [git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) available
