@@ -142,7 +142,7 @@ A tentative outline is posted below. The detailed agenda will be fleshed out ove
 <td><ul>
 <li>09:30 Introduction to using github and slack with SasView (repos, branches, issues, discussions, pull requests, wikis, etc) - <b>Paul Butler</b></li>
 <li>13:30 Introduction to model and documentation writing (SasView editors, rst and latex) - <b>Paul Butler</b></li>
-<li>[Posters](https://github.com/SasView/sasview/wiki/ContributorCampXIV_Posters) all day</li>
+<li><a href="ContributorCampXIV_Posters">Posters</a> all day</li>
 <li>Breakout Group Discussions as needed</li>
 </ul></td>
 </tr>
