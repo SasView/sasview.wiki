@@ -129,7 +129,7 @@ A tentative outline is posted below. The detailed agenda will be fleshed out ove
 </tr>
 <tr class="even">
 <td colspan="2"><ul>
-<li>09:00 Welcome and orientation and general organizational stuff</li>
+<li>09:00 Start with orientation and general organizational stuff</li>
 </ul></td>
 </tr class="odd">
 <td><ul>
