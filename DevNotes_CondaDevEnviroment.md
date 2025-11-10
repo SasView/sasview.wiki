@@ -1,4 +1,4 @@
-(Obsolete)
+# **(Obsolete)**
 
 Example for setting up developers environment using pip and conda.
 
