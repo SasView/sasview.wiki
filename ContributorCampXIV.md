@@ -160,7 +160,8 @@ A tentative outline is posted below. The detailed agenda will be fleshed out ove
 <td><ul>
 <li>09:00 Pull Request reviews: functionality and code reviews - <b>Marie Backman</b></li>
 <li>13:30 Introduction to basic SasView code structure - <b>Piotr Rozyczko</b></li>
-<li>Rest of the Day: Breakout Group Discussions as needed</li>
+<li><a href="ContributorCampXIV_Posters">Posters</a> all day</li>
+<li>Breakout Group Discussions as needed</li>
 <ul>
 <li>TBA</li>
 <li>TBA</li>
@@ -179,12 +180,12 @@ A tentative outline is posted below. The detailed agenda will be fleshed out ove
 <li>20:00 Social at the hotel bar/lounge </li>
 </ul></td>
 <td><ul>
-<li>All Day: Breakout Group Discussions as needed</li>
+<li><a href="ContributorCampXIV_Posters">Posters</a> all day</li>
+<li>Breakout Group Discussions as needed</li>
 <ul>
 <li>TBA</li>
 <li>TBA</li>
 </ul>
-<li>Nanomagnetism presentation in Glaspalast - <b>Cristian Pilloni, Romain Conan, Stefan Hricov</b></li>
 </ul></td>
 </tr>
 <tr class="odd">
@@ -198,7 +199,8 @@ A tentative outline is posted below. The detailed agenda will be fleshed out ove
 <li>13:30 Work</li>
 </ul></td>
 <td><ul>
-<li>All Day: Breakout Group Discussions as needed</li>
+<li><a href="ContributorCampXIV_Posters">Posters</a> all day</li>
+<li>Breakout Group Discussions as needed</li>
 <ul>
 <li>TBA</li>
 <li>TBA</li>
@@ -230,6 +232,7 @@ A tentative outline is posted below. The detailed agenda will be fleshed out ove
 </ul></td>
 <td><ul>
 <li>9:00 DISUCSSION GROUPS?</li>
+<li><a href="ContributorCampXIV_Posters">Posters</a> all day</li>
 </ul></td>
 </tr>
 <tr class="odd">
@@ -245,7 +248,8 @@ A tentative outline is posted below. The detailed agenda will be fleshed out ove
 <li>20:00 Social at the hotel bar/lounge </li>
 </ul></td>
 <td><ul>
-<li>All Day: Breakout Group Discussions as needed</li>
+<li><a href="ContributorCampXIV_Posters">Posters</a> all day</li>
+<li>Breakout Group Discussions as needed</li>
 <ul>
 <li>TBA</li>
 <li>TBA</li>
@@ -265,7 +269,14 @@ A tentative outline is posted below. The detailed agenda will be fleshed out ove
 <li>19:00 </li>
 </ul></td>
 <td>
-</td>
+<ul>
+<li><a href="ContributorCampXIV_Posters">Posters</a> all day</li>
+<li>Breakout Group Discussions as needed</li>
+<ul>
+<li>TBA</li>
+<li>TBA</li>
+</ul>
+</ul></td>
 </tr>
 </tbody>
 </table>
