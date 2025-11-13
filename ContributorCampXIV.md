@@ -217,13 +217,17 @@ A tentative outline is posted below. The detailed agenda will be fleshed out ove
 <tr class="even">
 <td><ul>
 <li>9:00 Start Work</li>
-<li>12:45 Lunch break</li>
-<li>14:00 Activity (TBA)
-<li>20:00 Dinner</li>
+<li>12:30 Lunch break</li>
+<li>13:30 Work</li>
+<li>18:30 Dinner</li>
+<li>20:30 Social at the hotel bar/lounge</li>
 </ul></td>
 <td><ul>
-<li>9:00 DISUCSSION GROUPS?</li>
 <li><a href="ContributorCampXIV_Posters">Posters</a> all day</li>
+<li>Breakout Group Discussions as needed</li>
+<ul>
+<li>TBA</li>
+<li>TBA</li>
 </ul></td>
 </tr>
 <tr class="odd">
@@ -233,10 +237,9 @@ A tentative outline is posted below. The detailed agenda will be fleshed out ove
 <td><ul>
 <li>09:00 Functionality and code review of pull requests from previous days</li>
 <li>11:00 Regular work</li>
-<li>12:30 Lunch break</li>
-<li>13:30 Work</li>
-<li>18:30 Dinner</li>
-<li>20:00 Social at the hotel bar/lounge </li>
+<li>12:45 Lunch break</li>
+<li>14:00 Activity (TBA)
+<li>20:00 Dinner</li>
 </ul></td>
 <td><ul>
 <li><a href="ContributorCampXIV_Posters">Posters</a> all day</li>
