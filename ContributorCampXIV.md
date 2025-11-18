@@ -88,7 +88,7 @@ Lund, Sweden
 Organizing Committee:
 -   Annika Stellhorn - ESS
 -   Martina Kretzer - FRM2/TUM
--   Paul Butler - NIST
+-   Paul Butler - UDel and UTK
 -   Neelima Paul - FRM2/TUM
 -   Sebastian Muehlbauer - FRM2/TUM
 
