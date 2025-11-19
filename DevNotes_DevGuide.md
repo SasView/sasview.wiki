@@ -8,5 +8,5 @@ Developer Guides and SasView API
 -   [How to build the model docs from the command line](DevNotes_DevGuide_BuildDocs)
 -   [How to write Commit and pull request messages to ref and close issues](DevNotes_DevGuide_CommitMessage)
 -   [Conda Forge deployment](DevNotes_CondaForgeDeployment)
--   [Custom Branch Building](Building custom branches from CI) 
+-   [Building custom branches from CI](Building_custom_branches_from_CI) 
 -   [Code of Conduct](DevNotes_DevGuide_CodeOfConduct) (Proposal)
