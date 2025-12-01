@@ -1,7 +1,7 @@
 ## Fortnightly Meeting Agenda Minutes
 * [December 30, 2025] - HAPPY HOLIDAYS
 * [December 16, 2025] - ...
-* [December 2, 2025] - ...
+* [December 2, 2025]() - Paul Sharp
 * [November 4, 2025](DevNotes_4Nov2025) - Paul Sharp
 * [October 21, 2025](DevNotes_21Oct2025) - Paul Butler
 * [October 7, 2025](DevNotes_07Oct2025) - Paul Butler
