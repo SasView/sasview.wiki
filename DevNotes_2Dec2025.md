@@ -19,7 +19,7 @@
   * [#3761](https://github.com/SasView/sasview/pull/3761) - Keep the tabbed plot widget inside the main window
   * [#3763](https://github.com/SasView/sasview/pull/3763) - New NavigationTool button for 1D plot
   * [#3772](https://github.com/SasView/sasview/pull/3772) - unify behaviour of ViewDelegate when changing models
-  * [#3773](https://github.com/SasView/sasview/pull/3773) - Fitting widget refactor part3
+  * [#3776](https://github.com/SasView/sasview/pull/3776) - Fitting widget refactor part3
   * [#3779](https://github.com/SasView/sasview/pull/3779) - Fixing name for dispersity parameter for multishell modells
 
 * SasData
