@@ -30,16 +30,15 @@
 
 * SasModels
 
-* [#687](https://github.com/SasView/sasmodels/pull/687) - Adding truncated octahedron model (python and c)
-* [#689](https://github.com/SasView/sasmodels/pull/689) - Model for a mixture of two homopolymers (case 0 in rpa model)
+  * [#687](https://github.com/SasView/sasmodels/pull/687) - Adding truncated octahedron model (python and c)
+  * [#689](https://github.com/SasView/sasmodels/pull/689) - Model for a mixture of two homopolymers (case 0 in rpa model)
 
 * Any other comments on projected worked on at the camp?
 
 **Refactoring Project**
-* I have merged the Quantities, load/save, and trend work from the refactoring project into the main branch of sasdata [sasdata #167](https://github.com/SasView/sasdata/pull/167), [sasdata #168](https://github.com/SasView/sasdata/pull/168), [sasdata #169](https://github.com/SasView/sasdata/pull/169).
+* I have merged the quantities, load/save, and trend work from the refactoring project into the main branch of sasdata [sasdata #167](https://github.com/SasView/sasdata/pull/167), [sasdata #168](https://github.com/SasView/sasdata/pull/168), [sasdata #169](https://github.com/SasView/sasdata/pull/169).
 * The refactoring roadmap is available [here](https://github.com/SasView/sasdata/blob/refactor_24/sasdata/refactor_roadmap.rst)
-* Plotting refactor [branch](https://github.com/SasView/sasview/tree/plotting_refactor_tabs) has been rebased, are we able to review and merge?
-   * We will consider this further at the contributor camp
+* Plotting refactor [branch](https://github.com/SasView/sasview/tree/plotting_refactor_tabs) - what is the current status?
 
 **CodeScene and Ruff**
 * Ruff is setup on SasView, SasData and SasModels. Codescene is only enabled for SasData.
