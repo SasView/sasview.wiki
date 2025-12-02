@@ -1,5 +1,6 @@
 **General Updates**
 * The contributor camp took place on Nov 10th-17th - please share the LinkedIn posts with your networks.
+* The US government shutdown was resolved on Nov 12th.
 
 **6.1.2 Release**
 * We have a [6.1.2 branch](https://github.com/SasView/sasview/tree/release-6.1.2) containing three commits fixing bugs in the 6.1.1 release.
