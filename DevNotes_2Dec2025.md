@@ -53,6 +53,9 @@
     * The original agreement was to activate CodeScene at the lowest level for sasmodels and sasview, as it has been for sasdata, once 6.1.1 was released.
     * However, difficulties encountered when merging refactoring work and discussions on [4th Nov](DevNotes_4Nov2025) suggest that we should carefully consider what to do next.
 * Paul S. and Jeff will discuss how to proceed this week.
+  * It was agreed to move to having a config file to fine tune Codescene settings, with an early implementation relaxing some requirements.
+  * Jeff will write docs explaining some of the Codescene terminology.
+  * Also look into other projects using Codescene to see how they make use of it.
 
 **ADRs**
   * Sent to the mailing list - any new discussion?
