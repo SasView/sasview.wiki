@@ -17,6 +17,9 @@
 * CodeScene and Ruff (Paul S./Jeff)
   * Linting work complete?
   * CodeScene integration - Enabled on SasData, but with no rules set
+* Perspective Refactoring
+  * Fitting refactor #3 - https://github.com/SasView/sasview/pull/3776 - Constraints issue
+  * Invariant refactor - https://github.com/SasView/sasview/pull/3789 - One review with issues noted
 * Refactoring Project (Paul S./Marie/Jeff)
   * [Refactor roadmap](https://github.com/SasView/sasdata/blob/refactor_24/sasdata/refactor_roadmap.rst)
   * Availability to work on the project? Need a timeline
