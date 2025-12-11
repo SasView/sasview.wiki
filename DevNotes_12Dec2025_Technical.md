@@ -1,8 +1,13 @@
 **6.1.2 Release Status**
-  * Final release date: December 16?
-  * Flatpak - https://github.com/flathub/org.sasview.sasview/pull/14
-  * Mac Intel Support?
-  * run.py removal - keep in? - needs documentation
+  * Final release date: December 16 after the call?
+  * Builds and issues:
+    * Flatpak is building successfully! - https://github.com/flathub/org.sasview.sasview/pull/14
+    * Mac Intel Support - [macos13 is closing down](https://github.blog/changelog/2025-09-19-github-actions-macos-13-runner-image-is-closing-down/) so macos-13 removed - use [macos-15-intel](https://github.com/actions/runner-images/blob/main/images/macos/macos-15-Readme.md) instead?
+    * Windows build not signed when tag created - needs investigating or individual to sign
+  * Other work included in the release branch
+    * run.py removed- keep in? - needs documentation if kept
+    * Inversion and Inversion bug fixes by @jellybean2004
+    * pyAUSAXS pypi package instead of AUSAXS C library
   * Other things to include at this point?
     * Documentation locator fixes - [#3667](https://github.com/SasView/sasview/pull/3667), and [#3689](https://github.com/SasView/sasview/pull/3689)
     * Complex constraint fixes - [#3811](https://github.com/SasView/sasview/pull/3811), [#3809](https://github.com/SasView/sasview/pull/3809), and [#3808](https://github.com/SasView/sasview/pull/3808)
@@ -11,24 +16,34 @@
 * Shape2SAS and SAXS fitting (Kristian)
 * CodeScene and Ruff (Paul S./Jeff)
   * Linting work complete?
-  * CodeScene integration - Enabled on SasData in minimal manner now
+  * CodeScene integration - Enabled on SasData, but with no rules set
 * Refactoring Project (Paul S./Marie/Jeff)
-  * https://github.com/SasView/sasdata/blob/refactor_24/sasdata/refactor_roadmap.rst
+  * [Refactor roadmap](https://github.com/SasView/sasdata/blob/refactor_24/sasdata/refactor_roadmap.rst)
   * Availability to work on the project? Need a timeline
-  * Any chance to get interns to help?
-  * SasData, Data Explorer, and Plotting in the works
-  * Analysis integration
+    * Intern availability or good projects?
+      * NIST deadline for project submission is Monday, Jan. 5, 2026
+    * Schedule a virtual hackathon for early spring?
+      * 2-3 days to work on specific projects and reestablish consistent work
+  * Current status:
+    * SasData pretty far along and some already integrated into master branch
+    * Data Explorer, and Plotting in the works, but nothing in sasview main
+    * Analysis integration not started
 
 **ADRs**
   * To be finalized:
     * https://github.com/orgs/SasView/discussions/3245: Dependency Freezing
+      * Jeff to write final ADR and close discussion
     * https://github.com/orgs/SasView/discussions/3171: Linter
+      * This would only apply to ruff and ruff configs
+      * Need a write-up on activating for developer systems (one line command, but I don't see it anywhere in our dev docs)
     * https://github.com/orgs/SasView/discussions/3170: Type hints
+      * Anything else needed here?
+    * https://github.com/orgs/SasView/discussions/3583: Revised ADR Process
+      * Propose finalizing?
   * Ongoing discussion:
     * https://github.com/orgs/SasView/discussions/3511: Use web browser instead of built-in window
     * https://github.com/orgs/SasView/discussions/3503: Citing SasView and Parallel Projects
-  * New ADRS:
-    * https://github.com/orgs/SasView/discussions/3583: Revised ADR Process
+      * Need recommendation for parallel projects
 
 **Other discussions (if time permits)**
   * Long-term Mac Intel support
