@@ -3,7 +3,7 @@
 * Wojtek setting up a working group to redesign the generic scattering calculator
 
 **6.1.2 Release**
-* 6.1.2 RC1 is available for testing: https://github.com/SasView/sasview/releases/tag/v6.1.2rc1
+* Final release - today?
 * The release branch included other work (see release notes)
 * Major fixes included:
   * Plugin models
@@ -11,11 +11,28 @@
 * Other features included:
   * Removal of run.py
   * Use pyAUSAXS package instead of AUSAXS library
-  * Build issues:
-    * No MacOS build for Intel architecture
-    * Windows build generated on tag is unsigned (suggesting https://github.com/SasView/sasview/pull/3617 may be too aggressive)
+  * Build issues in release candidate:
+    * No MacOS build for Intel architecture - fixed in https://github.com/SasView/sasview/pull/3818 with macos-15-intel
+    * Windows build generated on tag is unsigned - fixed in https://github.com/SasView/sasview/pull/3817 and cherry-picked into release branch
 * Issues noted during testing: https://github.com/SasView/sasview/issues/3793
-* 6.1.3 release for early next year (Feb/Mar) to fix other issues noted?
+* 6.1.3 release for early next year (Feb/Mar)?:
+  * Proposal - create new release branch off of release-6.1.2 immediately after 6.1.2 is released and cherry-pick fixes suggested for 6.1.2
+  * Potential bug fixes to include (54 commits across 18 PRs):
+    * Documentation locator fixes - [#3667](https://github.com/SasView/sasview/pull/3667), and [#3689](https://github.com/SasView/sasview/pull/3689)
+    * Complex constraint fixes - [#3811](https://github.com/SasView/sasview/pull/3811), [#3809](https://github.com/SasView/sasview/pull/3809), and [#3808](https://github.com/SasView/sasview/pull/3808)
+    * Project loading breaks 'Send to button' - [#3816](https://github.com/SasView/sasview/pull/3816)
+    * Dispersity parameter name for shell models - [#3779](https://github.com/SasView/sasview/pull/3779)
+    * Name selector bug in data operations panel - [#3810](https://github.com/SasView/sasview/pull/3810)
+    * Axis scale issue logging - [#3778](https://github.com/SasView/sasview/pull/3778)
+    * Use proper PySide6 signal checks on disconnect - [#3771](https://github.com/SasView/sasview/pull/3771)
+    * Reset PD parameters on model change - [#3768](https://github.com/SasView/sasview/pull/3768)
+    * Fix typo in Keissig calculator docs - [#3751](https://github.com/SasView/sasview/pull/3751)
+    * Quick plot fixes - [#3749](https://github.com/SasView/sasview/pull/3749)
+    * Warning for large structures in GSC - [#3737](https://github.com/SasView/sasview/pull/3737)
+    * Fix typo in fitting options docs - [#3736](https://github.com/SasView/sasview/pull/3736)
+    * File cleanup - [#3735](https://github.com/SasView/sasview/pull/3735)
+    * Fix startup issue - [#3732](https://github.com/SasView/sasview/pull/3732)
+    * Plugin model doc fixes - [#3665](https://github.com/SasView/sasview/pull/3665)
 
 **Open Pull Requests**
 
