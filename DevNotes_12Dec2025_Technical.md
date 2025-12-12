@@ -50,5 +50,6 @@
 
 **Other discussions (if time permits)**
   * Long-term Mac Intel support
+    * Jeff to poll NIST summer students to see how much use we have from Mac Intel - summer 2026
 
 **AOB?**
