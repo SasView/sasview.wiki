@@ -3,7 +3,7 @@
   * Builds and issues:
     * Flatpak is building successfully! - https://github.com/flathub/org.sasview.sasview/pull/14
     * Mac Intel Support - [macos13 is closing down](https://github.blog/changelog/2025-09-19-github-actions-macos-13-runner-image-is-closing-down/) so macos-13 removed - use [macos-15-intel](https://github.com/actions/runner-images/blob/main/images/macos/macos-15-Readme.md) instead?
-    * Windows build not signed when tag created - needs investigating or individual to sign
+    * ~~Windows build not signed when tag created - needs investigating or individual to sign~~ - Fixed in [#3817](https://github.com/SasView/sasview/pull/3817)
   * Other work included in the release branch
     * run.py removed- keep in? - needs documentation if kept
     * Inversion and Inversion bug fixes by @jellybean2004
@@ -40,7 +40,7 @@
       * This would only apply to ruff and ruff configs
       * Need a write-up on activating for developer systems (one line command, but I don't see it anywhere in our dev docs)
     * https://github.com/orgs/SasView/discussions/3170: Type hints
-      * Anything else needed here?
+      * Required versus suggested. 
     * https://github.com/orgs/SasView/discussions/3583: Revised ADR Process
       * Propose finalizing?
   * Ongoing discussion:
