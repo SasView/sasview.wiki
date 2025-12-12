@@ -51,5 +51,8 @@
 **Other discussions (if time permits)**
   * Long-term Mac Intel support
     * Jeff to poll NIST summer students to see how much use we have from Mac Intel - summer 2026
+  * Py3.14 support
+    * numba 0.63 - may be py3.14 compatible - Paul S. to test
+    * PySide6 release 6.10.1(?) in late November supports py3.14
 
 **AOB?**
