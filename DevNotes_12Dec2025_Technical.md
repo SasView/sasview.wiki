@@ -8,7 +8,7 @@
     * run.py removed- keep in? - needs documentation if kept
     * Inversion and Inversion bug fixes by @jellybean2004
     * pyAUSAXS pypi package instead of AUSAXS C library
-  * Other things to include at this point?
+  * Other things to include at this point? NOTHING ELSE
     * Documentation locator fixes - [#3667](https://github.com/SasView/sasview/pull/3667), and [#3689](https://github.com/SasView/sasview/pull/3689)
     * Complex constraint fixes - [#3811](https://github.com/SasView/sasview/pull/3811), [#3809](https://github.com/SasView/sasview/pull/3809), and [#3808](https://github.com/SasView/sasview/pull/3808)
 
