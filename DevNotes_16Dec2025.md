@@ -41,6 +41,7 @@
   * Approvals - Ready to merge?
     * [#3544](https://github.com/SasView/sasview/pull/3544) - shape2sas plugin models
     * [#3754](https://github.com/SasView/sasview/pull/3754) - Show the correlation stats as a table
+    * [#3779](https://github.com/SasView/sasview/pull/3779) - Multishell model dispersity parameter fix
     * [#3814](https://github.com/SasView/sasview/pull/3814) - CLI option to load SasView with file path
     * [#3816](https://github.com/SasView/sasview/pull/3816) - Project loading breaks Send To button
   * Needs review
