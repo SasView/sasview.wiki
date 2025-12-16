@@ -14,12 +14,13 @@ Current Roster
 
 | Month | Primary | Secondary |
 | ----- | ------- | --------- | 
-| March, 2026 | ... | ... |
-| February, 2026 | ... | ... |
-| January, 2026 | Miguel Gonzalez | ... |
+| April, 2026 | Paul Sharp | --- |
+| March, 2026 | Yun Liu | Paul Sharp |
+| February, 2026 | Jeff Krzywon | Yun Liu |
+| January, 2026 | Miguel Gonzalez | Jeff Krzywon |
 | December, 2025 | Steve King | Miguel Gonzalez |
 | November, 2025 | Dirk Honecker | Steve King |
-| October, 2025 | Jeff Kryzwon | Dirk Honecker |
+| October, 2025 | Jeff Krzywon | Dirk Honecker |
 | September, 2025 | Paul Butler | Jeff Krzywon |
 | August, 2025 | James Crake-Merani | Paul Butler |
 | July, 2025 | Greg Smith | Marie Backman |
