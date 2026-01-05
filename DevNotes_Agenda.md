@@ -1,4 +1,10 @@
 ## Fortnightly Meeting Agenda Minutes
+
+* January 13, 2026 - In Planning
+
+<details>
+  <summary>2025</summary>
+
 * [December 30, 2025] - HAPPY HOLIDAYS
 * [December 16, 2025](DevNotes_16Dec2025) - Jeff Krzywon
 * [December 2, 2025](DevNotes_2Dec2025) - Paul Sharp
@@ -24,6 +30,7 @@
 * [February 11, 2025](DevNotes_11Feb2025)
 * [January 28, 2025](DevNotes_28Jan2025)
 * [January 14, 2025](DevNotes_14Jan2025)
+</details>
 
 <details>
   <summary>2024</summary>
