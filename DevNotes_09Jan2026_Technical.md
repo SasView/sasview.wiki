@@ -1,27 +1,30 @@
 **6.1.2 - Status**
-  * Release is available - https://github.com/SasView/sasview/releases/tag/v6.1.2
-  * Release checklist almost complete - https://github.com/SasView/sasview/wiki/v6.1.2
-  * Final work to be merged into main - https://github.com/SasView/sasview/pull/3829 - Needs reviewers
+* Release is available - https://github.com/SasView/sasview/releases/tag/v6.1.2
+* Release checklist almost complete - https://github.com/SasView/sasview/wiki/v6.1.2
+* Final work to be merged into main - https://github.com/SasView/sasview/pull/3829 - Needs reviewer(s)
 
 **6.1.3 - Status**
-  * Release date: Sooner rather than later? Fixes issues with mathematical constraints.
-  * Alpha1 is available - https://github.com/SasView/sasview/releases/tag/v6.1.3a1 - please test
-  * Release checklist started - https://github.com/SasView/sasview/wiki/v6.1.3
+* Release date: Sooner rather than later? Fixes issues with mathematical constraints (recent help message)
+* Alpha1 is available - https://github.com/SasView/sasview/releases/tag/v6.1.3a1
+* Release checklist started - https://github.com/SasView/sasview/wiki/v6.1.3
 
 **Wiki updates - Authors needed**
-  * Release checklist template that can be pasted into new release pages
-  * Environment setup - venv vs. conda
-  * Flatpak publishing procedure
+* Release checklist template that can be pasted into new release pages
+* Environment setup - venv vs. conda
+* Flatpak publishing procedure
+
+**Meetings and Groups**
+* Focused working groups vs. General/Technical meetings
 
 **Status updates of ongoing projects**
 * Shape2SAS and SAXS fitting (Kristian)
 * CodeScene and Ruff (Paul S./Jeff)
   * Linting work complete - Need an ADR write-up
   * CodeScene integration - No rules set - Need a wiki with info first
-* Perspective Refactoring
+* Perspective Refactoring (Sujaya/Piotr)
   * Fitting refactor #3 - https://github.com/SasView/sasview/pull/3776 - Batch fitting issue
   * Invariant refactor - https://github.com/SasView/sasview/pull/3789 - Merged!
-* Refactoring Project (Paul S./Marie/Jeff)
+* Refactoring Project (Paul S./Marie/Jeff/Piotr/Marianne)
   * [Refactor roadmap](https://github.com/SasView/sasdata/blob/refactor_24/sasdata/refactor_roadmap.rst)
   * Hackathon
     * Please respond to doodle poll!
@@ -29,34 +32,36 @@
     * Would offer a planning day on Friday and two working days
 
 **ADRs**
-  * Published:
-    * https://github.com/orgs/SasView/discussions/3831: Dependency Freezing
-  * To be finalized:
-    * https://github.com/orgs/SasView/discussions/3171: Linter
-      * Paul Sharp to write final draft
-      * Approved for sending once draft is available
-    * https://github.com/orgs/SasView/discussions/3170: Type hints
-      * Ready to send out - https://github.com/orgs/SasView/discussions/3170#discussioncomment-15270540
-    * https://github.com/orgs/SasView/discussions/3583: Revised ADR Process
-      * Ready to send out
-  * Ongoing discussion:
-    * https://github.com/orgs/SasView/discussions/3511: Use web browser instead of built-in window
-    * https://github.com/orgs/SasView/discussions/3503: Citing SasView and Parallel Projects
-      * Are we ready for a final proposal?
-  * New to discuss
-    * https://github.com/orgs/SasView/discussions/3475: Release automation
-      * Zenodo generation
-      * Pypi publishing
-      * Upload binaries to releases
-      * Auto-generate PR for release branch
-      * What is required for each?
+* Published:
+  * https://github.com/orgs/SasView/discussions/3831: Dependency Freezing
+* To be finalized:
+  * https://github.com/orgs/SasView/discussions/3171: Linter
+    * Paul Sharp to write final draft
+    * Approved for sending once draft is available
+  * https://github.com/orgs/SasView/discussions/3170: Type hints
+    * Ready to send out - https://github.com/orgs/SasView/discussions/3170#discussioncomment-15270540
+  * https://github.com/orgs/SasView/discussions/3583: Revised ADR Process
+    * Ready to send out
+* Ongoing discussion:
+  * https://github.com/orgs/SasView/discussions/3511: Use web browser instead of built-in window
+  * https://github.com/orgs/SasView/discussions/3503: Citing SasView and Parallel Projects
+    * Are we ready for a final proposal?
+* New to discuss
+  * https://github.com/orgs/SasView/discussions/3475: Release automation
+    * Zenodo generation
+    * Pypi publishing
+    * Upload binaries to releases
+    * Auto-generate PR for release branch
+    * What is required for each?
+  * Process for including marketplace models
+    * Possible working group
 
 **Other discussions (if time permits)**
-  * Long-term Mac Intel support
-    * Jeff to poll NIST summer students to see how much use we have from Mac Intel - summer 2026
-    * No known developers with a working Intel Mac that runs MacOS 15...
-  * Py3.14 support
-    * numba 0.63 - may be py3.14 compatible - Paul S. to test
-    * PySide6 release 6.10.1(?) in late November supports py3.14
+* Long-term Mac Intel support
+  * Jeff to poll NIST summer students to see how much use we have from Mac Intel - summer 2026
+  * No known developers with a working Intel Mac that runs MacOS 15...
+* Py3.14 support
+  * numba 0.63 - may be py3.14 compatible - Paul S. to test
+  * PySide6 release 6.10.1(?) in late November supports py3.14
 
 **AOB?**
