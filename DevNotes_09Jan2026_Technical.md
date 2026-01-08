@@ -1,34 +1,40 @@
+**6.1.2 - Status**
+  * Release is available - https://github.com/SasView/sasview/releases/tag/v6.1.2
+  * Release checklist almost complete - https://github.com/SasView/sasview/wiki/v6.1.2
+  * Final work to be merged into main - https://github.com/SasView/sasview/pull/3829 - Needs reviewers
+
 **6.1.3 - Status**
-  * Release date: February/March?
-  * Alpha1 is on the release page - please test
+  * Release date: Sooner rather than later? Fixes issues with mathematical constraints.
+  * Alpha1 is available - https://github.com/SasView/sasview/releases/tag/v6.1.3a1 - please test
+  * Release checklist started - https://github.com/SasView/sasview/wiki/v6.1.3
+
+**Wiki updates - Authors needed**
+  * Release checklist template that can be pasted into new release pages
+  * Environment setup - venv vs. conda
+  * Flatpak publishing procedure
 
 **Status updates of ongoing projects**
 * Shape2SAS and SAXS fitting (Kristian)
 * CodeScene and Ruff (Paul S./Jeff)
-  * Linting work complete?
-  * CodeScene integration - Enabled on SasData, but with no rules set
+  * Linting work complete - Need an ADR write-up
+  * CodeScene integration - No rules set - Need a wiki with info first
 * Perspective Refactoring
-  * Fitting refactor #3 - https://github.com/SasView/sasview/pull/3776 - Constraints issue
+  * Fitting refactor #3 - https://github.com/SasView/sasview/pull/3776 - Batch fitting issue
   * Invariant refactor - https://github.com/SasView/sasview/pull/3789 - Merged!
 * Refactoring Project (Paul S./Marie/Jeff)
   * [Refactor roadmap](https://github.com/SasView/sasdata/blob/refactor_24/sasdata/refactor_roadmap.rst)
-  * Hackathon - Please respond to doodle poll
-  * Availability to work on the project? Need a timeline
-    * Intern availability or good projects?
-      * NIST deadline for project submission is Monday, Jan. 5, 2026
-    * Schedule a virtual hackathon for early spring?
-      * 2-3 days to work on specific projects and reestablish consistent work
-  * Current status:
-    * SasData pretty far along and some already integrated into master branch
-    * Data Explorer, and Plotting in the works, but nothing in sasview main
-    * Analysis integration not started
+  * Hackathon
+    * Please respond to doodle poll!
+    * Current best dates: Fri Mar 13, Mon Mar 16, and Tues Mar 17
+    * Would offer a planning day on Friday and two working days
 
 **ADRs**
-  * Finalized:
+  * Published:
     * https://github.com/orgs/SasView/discussions/3831: Dependency Freezing
   * To be finalized:
     * https://github.com/orgs/SasView/discussions/3171: Linter
-      * Ready to send out - Paul Sharp to write final draft
+      * Paul Sharp to write final draft
+      * Approved for sending once draft is available
     * https://github.com/orgs/SasView/discussions/3170: Type hints
       * Ready to send out - https://github.com/orgs/SasView/discussions/3170#discussioncomment-15270540
     * https://github.com/orgs/SasView/discussions/3583: Revised ADR Process
@@ -36,11 +42,19 @@
   * Ongoing discussion:
     * https://github.com/orgs/SasView/discussions/3511: Use web browser instead of built-in window
     * https://github.com/orgs/SasView/discussions/3503: Citing SasView and Parallel Projects
-      * Need recommendation for parallel projects
+      * Are we ready for a final proposal?
+  * New to discuss
+    * https://github.com/orgs/SasView/discussions/3475: Release automation
+      * Zenodo generation
+      * Pypi publishing
+      * Upload binaries to releases
+      * Auto-generate PR for release branch
+      * What is required for each?
 
 **Other discussions (if time permits)**
   * Long-term Mac Intel support
     * Jeff to poll NIST summer students to see how much use we have from Mac Intel - summer 2026
+    * No known developers with a working Intel Mac that runs MacOS 15...
   * Py3.14 support
     * numba 0.63 - may be py3.14 compatible - Paul S. to test
     * PySide6 release 6.10.1(?) in late November supports py3.14
