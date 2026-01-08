@@ -1,5 +1,8 @@
 ## Fortnightly Meeting Agenda Minutes
 
+<details>
+  <summary>2026</summary>
+
 * January 27, 2026 - Wojciech Potrzebowski
 * January 13, 2026 - Paul Butler
 
