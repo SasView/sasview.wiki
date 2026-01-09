@@ -10,14 +10,14 @@
 * Release checklist started - https://github.com/SasView/sasview/wiki/v6.1.3
 
 **Wiki updates - Authors needed**
-* Release checklist template that can be pasted into new release pages
+* Release checklist template that can be pasted into new release pages - Jeff to write for next technical meeting
   * Version number and where to find all instances
   * How to select what to include (bug fix vs. feature vs. major release)
   * What is needed pre-tag?
   * What is needed post-tag?
   * Different binaries and external releases (e.g. flatpak, conda, and pypi)
-* Environment setup - venv vs. conda
-* Flatpak publishing procedure
+* Environment setup - venv vs. conda (vs. pixi...) - Marie to update and ask Piotr to check - May need to wait on work related to pixi
+* Flatpak publishing procedure - Jeff (with James' help)
 
 **Meetings and Groups**
 * Focused working groups vs. General/Technical meetings
