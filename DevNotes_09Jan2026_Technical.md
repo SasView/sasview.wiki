@@ -2,6 +2,7 @@
 * Release is available - https://github.com/SasView/sasview/releases/tag/v6.1.2
 * Release checklist almost complete - https://github.com/SasView/sasview/wiki/v6.1.2
 * Final work to be merged into main - https://github.com/SasView/sasview/pull/3829 - Needs reviewer(s)
+* https://github.com/SasView/sasview/releases/tag/v6.1.2.post1 - Flatpak manifest - Will not be merged into main (v6.1.3 work can handle this)
 
 **6.1.3 - Status**
 * Release date: Sooner rather than later? Fixes issues with mathematical constraints (recent help message)
@@ -10,6 +11,11 @@
 
 **Wiki updates - Authors needed**
 * Release checklist template that can be pasted into new release pages
+  * Version number and where to find all instances
+  * How to select what to include (bug fix vs. feature vs. major release)
+  * What is needed pre-tag?
+  * What is needed post-tag?
+  * Different binaries and external releases (e.g. flatpak, conda, and pypi)
 * Environment setup - venv vs. conda
 * Flatpak publishing procedure
 
