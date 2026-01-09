@@ -66,8 +66,11 @@
 * Long-term Mac Intel support
   * Jeff to poll NIST summer students to see how much use we have from Mac Intel - summer 2026
   * No known developers with a working Intel Mac that runs MacOS 15...
+  * Dependency support on Intel Macs will be a huge factor in this decision - Piotr
 * Py3.14 support
-  * numba 0.63 - may be py3.14 compatible - Paul S. to test
+  * Stuart has a PR in to add 3.14 as a testing version
+  * numba 0.63 - may be py3.14 compatible - Paul S. to test - Tested and works!
   * PySide6 release 6.10.1(?) in late November supports py3.14
+  * Looks like we are close (or maybe even ready)
 
 **AOB?**
