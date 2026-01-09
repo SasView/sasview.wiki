@@ -8,6 +8,7 @@
 * Release date: Sooner rather than later? Fixes issues with mathematical constraints (recent help message)
 * Alpha1 is available - https://github.com/SasView/sasview/releases/tag/v6.1.3a1
 * Release checklist started - https://github.com/SasView/sasview/wiki/v6.1.3
+* Review https://github.com/SasView/sasview/issues/3793 and try to get as many of the issues noted into the release
 
 **Wiki updates - Authors needed**
 * Release checklist template that can be pasted into new release pages - Jeff to write for next technical meeting
