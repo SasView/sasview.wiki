@@ -1,88 +1,79 @@
 # Release checklist [WIP]
 
-This is a template checklist that release managers can use to populate release checklist pages and use as a guide for publishing a full SasView release.
+This is a template checklist that release managers can use to populate release checklist pages and use as a guide for publishing a full SasView release, with or without changes to sasdata and sasmodels.
 
 ## Prerequisites
 
 A developer will need the following permissions in order to draft, publish and finalize a release.
 - Push access to all appropriate repos (flatpak, docs, sasview.github.io <ANY OTHERS>)
-- 
+  - Flathub: https://github.com/flathub/org.sasview.sasview
+  - Repo for sasview.org: https://github.com/SasView/sasview.github.io
+  - Repo for sasview web documatation: https://github.com/SasView/docs
 
-## SasData (if applicable)
+## All releases
 
-### Pre-release Tasks
-
-- [ ] Create sasdata release branch (release-x.y.z)
-
-### Post-release Tasks
-
-- [ ] Upload wheel and tarball to pypi
-
-## SasModels (if applicable)
-
-### Pre-release Tasks
-
-- [ ] Create sasmodels release branch (release-x.y.z)
-
-### Post-release Tasks
-
-- [ ] Upload wheel and tarball to pypi
-
-## SasView release
+This checklist is general enough it can be applied to all repos, but has elements specific to sasview. Each item is labelled, in curly brackets, with the repos the task is relevant to. v=sasview, d=sasdata, m=sasmodels
 
 ### Initial planning Tasks
 
-- [ ] Create SasView release branch (release-x.y.z)
-- [ ] Choose fixes and features to include in the release
-- [ ] Cherry-pick commits into the branch that aren't already there
-- [ ] Update version pins in the release requirements files
-  - [ ] Ensure the versions of sasdata and sasmodels match the version being used in the sasview release
-- [ ] Create an Alpha1 for testing as soon after cherry picking is complete
+- [ ] Create release branch (release-x.y.z) {v,d,m}
+- [ ] Choose fixes and features to include in the release {v,d,m}
+- [ ] Cherry-pick commits into the branch that aren't already there {v,d,m}
+- [ ] Update version pins in the release requirements files {v}
+  - [ ] Ensure the versions of sasdata and sasmodels match the version being used in the sasview release {v}
+- [ ] Create an Alpha1 for testing as soon after cherry picking is complete {v}
 
 ### Pre-release Tasks
 
-- [ ] Write the release notes in `docs/sphinx-docs/source/user/RELEASE.rst`
-- [ ] Update release number
-  - [ ] `build_tools/application_metadata/org.sasview.sasview.metainfo.xml` - version and release date
-  - [ ] `build_tools/release_automation.py` - version and title
-  - [ ] `docs/sphinx-docs/source/conf.py` - version number
-  - [ ] 'installers/installer.iss' - version number
-  - [ ] `https://github.com/flathub/org.sasview.sasview/blob/master/org.sasview.sasview.yml` - version number and release date
-- [ ] Check & update lists of developers/contributors (release_automation.py & contributors.tsv)
-- [ ] Mark release manager in `contributors.tsv`
-- [ ] Update first author in 'src/sas/qtgui/MainWindow/Acknowledgements.py'
-- [ ] Run `python ./sasview/build_tools/release_automation.py` with appropriate arguments to generate a draft zenodo record
-- [ ] Commit DOI to release branch
-- [ ] Update the license and copyright years
+- [ ] Write the release notes {v,d,m}
+  - [ ] in `docs/sphinx-docs/source/user/RELEASE.rst` {v}
+  - [ ] in `docs/source/user/RELEASE.rst` {d}
+  - [ ] in `CHANGES.rst` {m}
+- [ ] Update release number {v,d,m}
+  - [ ] `build_tools/application_metadata/org.sasview.sasview.metainfo.xml` - version and release date {v}
+  - [ ] `build_tools/release_automation.py` - version and title {v}
+  - [ ] `docs/sphinx-docs/source/conf.py` - version number {v}
+  - [ ] 'installers/installer.iss' - version number {v}
+  - [ ] `https://github.com/flathub/org.sasview.sasview/blob/master/org.sasview.sasview.yml` - version number and release date {v}
+- [ ] Check & update lists of developers/contributors (release_automation.py & contributors.tsv) {v}
+- [ ] Mark release manager in `contributors.tsv` {v}
+- [ ] Update first author in 'src/sas/qtgui/MainWindow/Acknowledgements.py' {v}
+- [ ] Run `python ./sasview/build_tools/release_automation.py` with appropriate arguments to generate a draft zenodo record {v}
+- [ ] Commit DOI to release branch {v}
+- [ ] Update the license and copyright years {v,d,m}
 
 ### Release process
 
-- [ ] Ensure both sasdata and sasmodels releases are finalized and published to pypi
-- [ ] Draft a new release on Github
-  - [ ] Create a new tag on publish in the format `v1.2.3'
-  - [ ] Select the previous release tag as the target
-  - [ ] Auto-generate the release notes using the GitHub API
-  - [ ] Select as latest release
-  - [ ] Save draft
-- [ ] Update release notes in release branch
-- [ ] Change any pins for sasdata and sasmodels from branches to release versions
-- [ ] Ensure all version numbers and dates noted in the pre-release tasks are correct
-- [ ] Publish the release, once ready
+- [ ] Ensure both sasdata and sasmodels releases are finalized and published to pypi {d,m}
+- [ ] Draft a new release on Github {v,d,m}
+  - [ ] Create a new tag on publish in the format `v1.2.3' {v,d,m}
+  - [ ] Select the previous release tag as the target {v,d,m}
+  - [ ] Auto-generate the release notes using the GitHub API {v,d,m}
+  - [ ] Select as latest release {v,d,m}
+  - [ ] Save draft {v,d,m}
+- [ ] Update release notes in release branch {v,d,m}
+- [ ] Change any pins for sasdata and sasmodels from branches to release versions {v}
+- [ ] Ensure all version numbers and dates noted in the pre-release tasks are correct {v,d,m}
+- [ ] Publish the release, once ready {v,d,m}
 
 ### Post-Release Tasks
 
-- [ ] Attach binaries built on tag generation to release page and zenodo record
-- [ ] Upload sasview wheel and tarball to pypi
-- [ ] Follow the guide available at https://github.com/SasView/sasview/wiki/DevNotes_DevGuide_FlatpakReleaseProcess for the Flatpak release
-- [ ] Update docs on website
+- [ ] Attach binaries built on tag generation to release page and zenodo record {v,d,m}
+- [ ] Upload wheel and tarball to pypi {v,d,m}
+- [ ] Follow the guide available at https://github.com/SasView/sasview/wiki/DevNotes_DevGuide_FlatpakReleaseProcess for the Flatpak release {v}
+- [ ] Update docs on website {v}
   - [ ] Download and install the version appropriate for your system
   - [ ] Find the installed docs
   - [ ] Update https://github.com/SasView/docs repo with latest docs
-- [ ] Update release link on sasview.org
-- [ ] Update latestversion.json 
-- [ ] Update 'Current Release' link in download.md
-- [ ] Create post on website to announce new release
+    - [ ] Create directory in `old_docs` with the previous version as the name
+    - [ ] Copy top-level docs into the new directory
+    - [ ] Copy installed docs into top level of the repo
+    - [ ] Commit and push
+- [ ] Update release link on sasview.org (in download.md) {v}
+- [ ] Update latestversion.json {v}
+- [ ] Update 'Current Release' link in download.md {v}
+- [ ] Create post on website to announce new release (in `_posts` directory) {v}
 - [ ] Announce release to users@sasview.org (with 'newsletter')
 - [ ] Announce release to sa_scat & neutron mailing lists
-- [ ] Publish zenodo record
-- [ ] Create PRs to merge release branches into main/master for all repositories
+- [ ] Publish zenodo record {v,d,m}
+- [ ] Create PRs to merge release branches into main/master for all repositories {v,d,m}
