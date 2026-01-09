@@ -73,5 +73,7 @@
   * numba 0.63 - may be py3.14 compatible - Paul S. to test - Tested and works!
   * PySide6 release 6.10.1(?) in late November supports py3.14
   * Looks like we are close (or maybe even ready)
+* Invariant
+  * Fail early or is slope >= 0.0 valid?
 
 **AOB?**
