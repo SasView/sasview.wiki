@@ -4,7 +4,7 @@
 * Neutron GRC in Bilbao in April - Yun
 * Technical meeting report - Jeff?
 * Major Project updates
-  *Refactoring Project: The roadmap is available [here](https://github.com/SasView/sasdata/blob/refactor_24/sasdata/refactor_roadmap.rst).
+  * Refactoring Project: The roadmap is available [here](https://github.com/SasView/sasdata/blob/refactor_24/sasdata/refactor_roadmap.rst).
 * Any students/interns/seasonal employees in the works?
 
 **Next Contributor Camp** 10 min max discussion then table till next meeting
