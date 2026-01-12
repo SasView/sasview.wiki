@@ -26,9 +26,9 @@ In order to have a camp in 2026, history suggests we need to start planning now.
 * sasview - 3 approved (1 with conflicts), 8 ready for review, 10 in draft
   * Approved - Ready to merge?
     * [#3837](https://github.com/SasView/sasview/pull/3837) - Sets 'Stack Plots' for slicers as a global user preference
-    * [#3810](https://github.com/SasView/sasview/pull/3810) - 3796: Fix name selection issue in Data Operations Panel
+    * [#3810](https://github.com/SasView/sasview/pull/3810) - 3796: Fix name selection issue in Data Operations Panel. Does it need a functionality review?
   * Approved - ⚠️ Has conflicts
-    * [#3534](https://github.com/SasView/sasview/pull/3534) - Fetching of the license file from relative path (1 approval, HAS MERGE CONFLICTS)
+    * [#3534](https://github.com/SasView/sasview/pull/3534) - Fetching of the license file from relative path (1 approval, HAS MERGE CONFLICTS). Can we delete this PR as no longer needed? 
   * Needs review
     * [#3835](https://github.com/SasView/sasview/pull/3835) - Adds uncertainties to Invariant inputs
     * [#3834](https://github.com/SasView/sasview/pull/3834) - Bump dawidd6/action-download-artifact from 11 to 12
