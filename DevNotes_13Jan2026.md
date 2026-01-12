@@ -17,23 +17,8 @@ In order to have a camp in 2026, history suggests we need to start planning now.
 **Releases**
 * 6.1.2 is now out
 * 6.1.3 release envisaged for first quarter:
-  * Proposal - create new release branch off of release-6.1.2 immediately release and cherry-pick as many fixes as possible
-  * Potential bug fixes to include (54 commits across 18 PRs):
-    * Documentation locator fixes - [#3667](https://github.com/SasView/sasview/pull/3667), and [#3689](https://github.com/SasView/sasview/pull/3689)
-    * Complex constraint fixes - [#3811](https://github.com/SasView/sasview/pull/3811), [#3809](https://github.com/SasView/sasview/pull/3809), and [#3808](https://github.com/SasView/sasview/pull/3808)
-    * Project loading breaks 'Send to button' - [#3816](https://github.com/SasView/sasview/pull/3816)
-    * Dispersity parameter name for shell models - [#3779](https://github.com/SasView/sasview/pull/3779)
-    * Name selector bug in data operations panel - [#3810](https://github.com/SasView/sasview/pull/3810)
-    * Axis scale issue logging - [#3778](https://github.com/SasView/sasview/pull/3778)
-    * Use proper PySide6 signal checks on disconnect - [#3771](https://github.com/SasView/sasview/pull/3771)
-    * Reset PD parameters on model change - [#3768](https://github.com/SasView/sasview/pull/3768)
-    * Fix typo in Keissig calculator docs - [#3751](https://github.com/SasView/sasview/pull/3751)
-    * Quick plot fixes - [#3749](https://github.com/SasView/sasview/pull/3749)
-    * Warning for large structures in GSC - [#3737](https://github.com/SasView/sasview/pull/3737)
-    * Fix typo in fitting options docs - [#3736](https://github.com/SasView/sasview/pull/3736)
-    * File cleanup - [#3735](https://github.com/SasView/sasview/pull/3735)
-    * Fix startup issue - [#3732](https://github.com/SasView/sasview/pull/3732)
-    * Plugin model doc fixes - [#3665](https://github.com/SasView/sasview/pull/3665)
+  * 6.1.3 branch created off of 6.1.2 release point.
+  * [Status](https://github.com/SasView/sasview/wiki/v6.1.3)
   * Any urgent things missed?
 
 **Open Pull Requests**
