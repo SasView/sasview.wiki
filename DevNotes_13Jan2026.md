@@ -1,5 +1,7 @@
 **General Updates**
 * Wojtek setting up a working group to redesign the generic scattering calculator - Jan 29 meeting - Wojciech
+  * this now conflicts with the Shapespyre project meeting. Suggested we move it
+  * Wojciech to ask participants about moving
 * Refactoring project quarterly hackathons - Jeff.
 * Neutron GRC in Barcelona in April - Yun
 * Brief technical meeting report - Jeff?
