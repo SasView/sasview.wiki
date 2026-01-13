@@ -49,23 +49,24 @@ In order to have a camp in 2026, history suggests we need to start planning now.
 
   * [#47](https://github.com/SasView/sasdata/pull/47) - manipulations.py rewrite `conflicts need resolving - otherwise ready for review?`
 
-* SasModels - 3 approved, 10 ready for review, 3 drafts - #608 and #658 seem to do similar things
+* SasModels - 3 approved, 10 ready for review, 3 drafts - #608 and #658 seem to do similar things and have a conflict on the models changed
 
   * Approved - Ready to merge?
+    * [#693](https://github.com/SasView/sasmodels/pull/693) - Final 1.0.12 release `can we merge?`
     * [#689](https://github.com/SasView/sasmodels/pull/689) - Model for a mixture of two homopolymers (case 0 in rpa model) `status?`
     * [#677](https://github.com/SasView/sasmodels/pull/677) - Fix RepeatedKernelRetrieval error in OpenCL `ready?`
     * [#667](https://github.com/SasView/sasmodels/pull/667) - Adjust limits for Guinier-Porod model `ready?`
   * Needs review
-    * [#693](https://github.com/SasView/sasmodels/pull/693) - Final 1.0.12 release
-    * [#676](https://github.com/SasView/sasmodels/pull/676) - Update examples and plotters for bumps webview
-    * [#673](https://github.com/SasView/sasmodels/pull/673) - Fix limits on angles and angular dispersity
-    * [#671](https://github.com/SasView/sasmodels/pull/671) - Update orientation viewer
-    * [#665](https://github.com/SasView/sasmodels/pull/665) - Send data mask from theory calculator into plotter
+    * [#676](https://github.com/SasView/sasmodels/pull/676) - Update examples and plotters for bumps webview `needs reviewer`
+    * [#673](https://github.com/SasView/sasmodels/pull/673) - Fix limits on angles and angular dispersity `waiting on @dehoni`
+    * [#671](https://github.com/SasView/sasmodels/pull/671) - Update orientation viewer `needs reviewer`
+    * [#665](https://github.com/SasView/sasmodels/pull/665) - Send data mask from theory calculator into plotter `needs reviewer`
+    * [#651](https://github.com/SasView/sasmodels/pull/651) - Allow sasmodels.compare to use bumps webview instead of wx `needs reviewer`
+    * [#570](https://github.com/SasView/sasmodels/pull/570) - Allow pure python Fq for beta approximation `waiting on @butlerpd`
+    * [#507](https://github.com/SasView/sasmodels/pull/507) - paracrystalline model simulation `needs reviewer`
+  * Conflicting?
     * [#658](https://github.com/SasView/sasmodels/pull/658) - Simple adaptive integration
-    * [#651](https://github.com/SasView/sasmodels/pull/651) - Allow sasmodels. compare to use bumps webview instead of wx
     * [#608](https://github.com/SasView/sasmodels/pull/608) - Better integration
-    * [#570](https://github.com/SasView/sasmodels/pull/570) - Allow pure python Fq for beta approximation
-    * [#507](https://github.com/SasView/sasmodels/pull/507) - paracrystalline model simulation
   * In draft
     * [#536](https://github.com/SasView/sasmodels/pull/536) - Oriented sesans transform
     * [#533](https://github.com/SasView/sasmodels/pull/533) - fixed switched nomenclature for length and width
