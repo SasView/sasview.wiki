@@ -49,15 +49,14 @@ In order to have a camp in 2026, history suggests we need to start planning now.
 
   * [#47](https://github.com/SasView/sasdata/pull/47) - manipulations.py rewrite `conflicts need resolving - otherwise ready for review?`
 
-* SasModels - 11 ready for review, 2 competing (#608 and #658), 3 drafts
+* SasModels - 3 approved, 10 ready for review, 3 drafts - #608 and #658 seem to do similar things
 
   * Approved - Ready to merge?
-    * [#689](https://github.com/SasView/sasmodels/pull/689) - Model for a mixture of two homopolymers (case 0 in rpa model)
-    * [#677](https://github.com/SasView/sasmodels/pull/677) - Fix RepeatedKernelRetrieval error in OpenCL
-    * [#667](https://github.com/SasView/sasmodels/pull/667) - Adjust limits for Guinier-Porod model
+    * [#689](https://github.com/SasView/sasmodels/pull/689) - Model for a mixture of two homopolymers (case 0 in rpa model) `status?`
+    * [#677](https://github.com/SasView/sasmodels/pull/677) - Fix RepeatedKernelRetrieval error in OpenCL `ready?`
+    * [#667](https://github.com/SasView/sasmodels/pull/667) - Adjust limits for Guinier-Porod model `ready?`
   * Needs review
     * [#693](https://github.com/SasView/sasmodels/pull/693) - Final 1.0.12 release
-
     * [#676](https://github.com/SasView/sasmodels/pull/676) - Update examples and plotters for bumps webview
     * [#673](https://github.com/SasView/sasmodels/pull/673) - Fix limits on angles and angular dispersity
     * [#671](https://github.com/SasView/sasmodels/pull/671) - Update orientation viewer
@@ -73,17 +72,14 @@ In order to have a camp in 2026, history suggests we need to start planning now.
     * [#449](https://github.com/SasView/sasmodels/pull/449) - WIP: Spelling fixes in two_power_law model
 
 **ADRs**
-  * Sent to the mailing list
+  * Now finalized:
     * https://github.com/orgs/SasView/discussions/3245: Dependency Freezing
-      * Jeff to write final version and include info on freezing between versions (no changes between bug fixes, small changes for feature revisions, and open for major changes, unless issues found with specific dependency versions), and remove pins when merging release branch into main
-    * https://github.com/orgs/SasView/discussions/3170: Type hints - new suggestion to not require them, but PR reviewers should note they are missing, with a suggestion on implementation - Finalize?
-    * https://github.com/orgs/SasView/discussions/3583: Revised ADR Process - Finalize?
-  * Ongoing discussion:
-    * https://github.com/orgs/SasView/discussions/3171: Linter
-      * Linter would only apply to ruff - send out for review?
-      * Codescene work will be separate
+  * Sent to the mailing list
     * https://github.com/orgs/SasView/discussions/3503: Citing SasView and Parallel Projects
-      * Suggestion from technical meeting on Dec. 12: Generate DOIs for parallel packages (sasmodels and sasdata), have them all under the same Zenodo community ([SasView](https://zenodo.org/communities/sasview-analysis/records?q=&l=list&p=1&s=10&sort=newest)), only have users cite parallel packages if used for scripting (GUI use - cite SasView only)
+      * Updated proposal ready to send?
+    * https://github.com/orgs/SasView/discussions/3170: Type hints
+      * new suggestion to not require them, but PR reviewers should note they are missing, with a suggestion on implementation
+      * Revised proposal done - when does it get sent out (after the new year)?
 
 **Help Desk Staffing**
 * We need volunteers. Anybody willing and able?
