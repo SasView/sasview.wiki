@@ -1,8 +1,8 @@
 **General Updates**
 * Wojtek setting up a working group to redesign the generic scattering calculator - Jan 29 meeting - Wojciech
 * Refactoring project quarterly hackathons - Jeff.
-* Neutron GRC in Bilbao in April - Yun
-* Technical meeting report - Jeff?
+* Neutron GRC in Barcelona in April - Yun
+* Brief technical meeting report - Jeff?
 * Major Project updates
   * Refactoring Project: The roadmap is available [here](https://github.com/SasView/sasdata/blob/refactor_24/sasdata/refactor_roadmap.rst).
 * Any students/interns/seasonal employees in the works?
@@ -68,9 +68,9 @@ In order to have a camp in 2026, history suggests we need to start planning now.
     * [#658](https://github.com/SasView/sasmodels/pull/658) - Simple adaptive integration
     * [#608](https://github.com/SasView/sasmodels/pull/608) - Better integration
   * In draft
-    * [#536](https://github.com/SasView/sasmodels/pull/536) - Oriented sesans transform
-    * [#533](https://github.com/SasView/sasmodels/pull/533) - fixed switched nomenclature for length and width
-    * [#449](https://github.com/SasView/sasmodels/pull/449) - WIP: Spelling fixes in two_power_law model
+    * [#536](https://github.com/SasView/sasmodels/pull/536) - Oriented sesans transform `heavy work till 2023. Still relevant?`
+    * [#533](https://github.com/SasView/sasmodels/pull/533) - fixed switched nomenclature for length and width `check why it stalled`
+    * [#449](https://github.com/SasView/sasmodels/pull/449) - WIP: Spelling fixes in two_power_law model `should we do it? other nomenclature issues?`
 
 **ADRs**
   * Now finalized:
