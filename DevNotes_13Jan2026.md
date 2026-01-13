@@ -23,7 +23,7 @@ In order to have a camp in 2026, history suggests we need to start planning now.
 
 **Open Pull Requests**
 
-* sasview - 3 approved (1 with conflicts), 8 ready for review, 10 in draft
+* sasview - 3 approved (1 with conflicts), 8 ready for review, 9 in draft
   * Approved - Ready to merge?
     * [#3837](https://github.com/SasView/sasview/pull/3837) - Sets 'Stack Plots' for slicers as a global user preference
     * [#3834](https://github.com/SasView/sasview/pull/3834) - Bump dawidd6/action-download-artifact from 11 to 12
@@ -39,20 +39,15 @@ In order to have a camp in 2026, history suggests we need to start planning now.
     * [#3786](https://github.com/SasView/sasview/pull/3786) - Support for SAXS fitting (v2). `have the comments been addressed? do we still need a functionality review?`
     * [#3602](https://github.com/SasView/sasview/pull/3602) - Dependabot:  Include all action updates in one PR `getting long in the tooth - what to do?`
   * In draft
-    * [#3781](https://github.com/SasView/sasview/pull/3781) - Python fq test
-    * [#3777](https://github.com/SasView/sasview/pull/3777) - Implement event mediator
-    * [#3761](https://github.com/SasView/sasview/pull/3761) - Keep the tabbed plot widget inside the main window
+    * [#3777](https://github.com/SasView/sasview/pull/3777) - Implement event mediator `is this still being worked on?`
     * [#3456](https://github.com/SasView/sasview/pull/3456) - Test pdf viewing
-    * [#3148](https://github.com/SasView/sasview/pull/3148) - Set proper plot scales for ancillary plots
-    * [#3111](https://github.com/SasView/sasview/pull/3111) - Plotting refactor integration
-    * [#3006](https://github.com/SasView/sasview/pull/3006) - Refactoring Branch
-    * [#2940](https://github.com/SasView/sasview/pull/2940) - Plotting refactor
-    * [#2782](https://github.com/SasView/sasview/pull/2782) - Interpolation for operations
-    * [#2315](https://github.com/SasView/sasview/pull/2315) - Sending data to fitting automatically plots the data (#2299)
+    * [#3148](https://github.com/SasView/sasview/pull/3148) - Set proper plot scales for ancillary plots `is this still relevant?`
+    * [#2782](https://github.com/SasView/sasview/pull/2782) - Interpolation for operations `is this superseded?`
+    * [#2315](https://github.com/SasView/sasview/pull/2315) - Sending data to fitting automatically plots the data (#2299) `This is a desired feature but the PR seems abandoned?`
 
 * SasData - 5 drafts, 1 in question
 
-  * [#47](https://github.com/SasView/sasdata/pull/47) - manipulations.py rewrite - Keep open?
+  * [#47](https://github.com/SasView/sasdata/pull/47) - manipulations.py rewrite `
 
 * SasModels - 11 ready for review, 2 competing (#608 and #658), 3 drafts
 
