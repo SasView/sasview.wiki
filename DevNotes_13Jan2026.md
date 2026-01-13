@@ -4,6 +4,7 @@
 * Neutron GRC in Barcelona in April - Yun
 * Brief technical meeting report - Jeff?
   * drop mac intel by end of year?
+    * Jeff and Ursula will check with Lionel on how bad this might be
   * move to 3.14 soon for testing
 * Major Project updates
   * Refactoring Project: The roadmap is available [here](https://github.com/SasView/sasdata/blob/refactor_24/sasdata/refactor_roadmap.rst).
@@ -16,6 +17,7 @@ In order to have a camp in 2026, history suggests we need to start planning now.
   * Soleil has guest house and restaurant and plenty of rooms
   * Marianne to check with them about willingness/interest
 * Are there other venues thoughts?
+  * ILL also might be willing to host. Paul G. and Ursula to verify
   * Once potential hosts have been identified, send poll on location
 * Other thoughts
 
