@@ -26,18 +26,18 @@ In order to have a camp in 2026, history suggests we need to start planning now.
 * sasview - 3 approved (1 with conflicts), 8 ready for review, 10 in draft
   * Approved - Ready to merge?
     * [#3837](https://github.com/SasView/sasview/pull/3837) - Sets 'Stack Plots' for slicers as a global user preference
+    * [#3834](https://github.com/SasView/sasview/pull/3834) - Bump dawidd6/action-download-artifact from 11 to 12
+    * [#3829](https://github.com/SasView/sasview/pull/3829) - Final 6.1.2 work to merge into main
     * [#3810](https://github.com/SasView/sasview/pull/3810) - 3796: Fix name selection issue in Data Operations Panel. `Does it need a functionality review?`
   * Approved - ⚠️ Has conflicts
     * [#3534](https://github.com/SasView/sasview/pull/3534) - Fetching of the license file from relative path (1 approval, HAS MERGE CONFLICTS). `Can we delete this PR as no longer needed? `
   * Needs review
-    * [#3835](https://github.com/SasView/sasview/pull/3835) - Adds uncertainties to Invariant inputs
-    * [#3834](https://github.com/SasView/sasview/pull/3834) - Bump dawidd6/action-download-artifact from 11 to 12
+    * [#3835](https://github.com/SasView/sasview/pull/3835) - Adds uncertainties to Invariant inputs. `Needs a reviewer`
     * [#3833](https://github.com/SasView/sasview/pull/3833) - Generalize Corfunc Slider
     * [#3832](https://github.com/SasView/sasview/pull/3832) - Support angularly replicated 'symmetric' slicers
-    * [#3829](https://github.com/SasView/sasview/pull/3829) - Final 6.1.2 work to merge into main
     * [#3790](https://github.com/SasView/sasview/pull/3790) - 2091 slider option for parameters
-    * [#3786](https://github.com/SasView/sasview/pull/3786) - Support for SAXS fitting (v2)
-    * [#3602](https://github.com/SasView/sasview/pull/3602) - Dependabot:  Include all action updates in one PR
+    * [#3786](https://github.com/SasView/sasview/pull/3786) - Support for SAXS fitting (v2). `have the comments been addressed? do we still need a functionality review?`
+    * [#3602](https://github.com/SasView/sasview/pull/3602) - Dependabot:  Include all action updates in one PR `getting long in the tooth - what to do?`
   * In draft
     * [#3781](https://github.com/SasView/sasview/pull/3781) - Python fq test
     * [#3777](https://github.com/SasView/sasview/pull/3777) - Implement event mediator
