@@ -3,6 +3,8 @@
 * Refactoring project quarterly hackathons - Jeff.
 * Neutron GRC in Barcelona in April - Yun
 * Brief technical meeting report - Jeff?
+  * drop mac intel by end of year?
+  * move to 3.14 soon for testing
 * Major Project updates
   * Refactoring Project: The roadmap is available [here](https://github.com/SasView/sasdata/blob/refactor_24/sasdata/refactor_roadmap.rst).
 * Any students/interns/seasonal employees in the works?
@@ -10,8 +12,11 @@
 **Next Contributor Camp** 10 min max discussion then table till next meeting
 
 In order to have a camp in 2026, history suggests we need to start planning now.
-* Prague and Paris (Soleil or LPS in Orsay) have been discussed
+* Prague and Paris (Soleil or LPS in Orsay)and ILL have been discussed
+  * Soleil has guest house and restaurant and plenty of rooms
+  * Marianne to check with them about willingness/interest
 * Are there other venues thoughts?
+  * Once potential hosts have been identified, send poll on location
 * Other thoughts
 
 **Releases**
@@ -20,10 +25,11 @@ In order to have a camp in 2026, history suggests we need to start planning now.
   * 6.1.3 branch created off of 6.1.2 release point.
   * [Status](https://github.com/SasView/sasview/wiki/v6.1.3)
   * Any urgent things missed?
+    * King reported on 6.1.2 issues - these should be checked
 
 **Open Pull Requests**
 
-* sasview - 3 approved (1 with conflicts), 8 ready for review, 9 in draft
+* sasview - 4 approved (1 with conflicts), 7 ready for review, 9 in draft
   * Approved - Ready to merge?
     * [#3837](https://github.com/SasView/sasview/pull/3837) - Sets 'Stack Plots' for slicers as a global user preference
     * [#3834](https://github.com/SasView/sasview/pull/3834) - Bump dawidd6/action-download-artifact from 11 to 12
@@ -49,7 +55,7 @@ In order to have a camp in 2026, history suggests we need to start planning now.
 
   * [#47](https://github.com/SasView/sasdata/pull/47) - manipulations.py rewrite `conflicts need resolving - otherwise ready for review?`
 
-* SasModels - 3 approved, 10 ready for review, 3 drafts - #608 and #658 seem to do similar things and have a conflict on the models changed
+* SasModels - 4 approved, 9 ready for review, 3 drafts - #608 and #658 seem to do similar things and have a conflict on the models changed
 
   * Approved - Ready to merge?
     * [#693](https://github.com/SasView/sasmodels/pull/693) - Final 1.0.12 release `can we merge?`
