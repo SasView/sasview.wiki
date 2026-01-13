@@ -45,9 +45,9 @@ In order to have a camp in 2026, history suggests we need to start planning now.
     * [#2782](https://github.com/SasView/sasview/pull/2782) - Interpolation for operations `is this superseded?`
     * [#2315](https://github.com/SasView/sasview/pull/2315) - Sending data to fitting automatically plots the data (#2299) `This is a desired feature but the PR seems abandoned?`
 
-* SasData - 5 drafts, 1 in question
+* SasData - 5 drafts, 1 needing review
 
-  * [#47](https://github.com/SasView/sasdata/pull/47) - manipulations.py rewrite `
+  * [#47](https://github.com/SasView/sasdata/pull/47) - manipulations.py rewrite `conflicts need resolving - otherwise ready for review?`
 
 * SasModels - 11 ready for review, 2 competing (#608 and #658), 3 drafts
 
