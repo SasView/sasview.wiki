@@ -12,16 +12,17 @@ A developer will need the following permissions in order to draft, publish and f
 
 ## All releases
 
-This checklist is general enough it can be applied to all repos, but has elements specific to sasview. Each item is labelled, in curly brackets, with the repos the task is relevant to. v=sasview, d=sasdata, m=sasmodels
+This checklist is general enough it can be applied to all repos, but has elements specific that may be not apply to every repo.. Each item is labelled, in curly brackets, with the repos the task is relevant to. {v=sasview, d=sasdata, m=sasmodels}
 
 ### Initial planning Tasks
 
-- [ ] Create release branch (release-x.y.z) {v,d,m}
+- [ ] Determine if the repo will have its own release {d,m}
+- [ ] Create release branch (release-x.y.z) as needed {v,d,m}
 - [ ] Choose fixes and features to include in the release {v,d,m}
-- [ ] Cherry-pick commits into the branch that aren't already there {v,d,m}
+- [ ] Cherry-pick commits into the branch that aren't already present in the branch {v,d,m}
 - [ ] Update version pins in the release requirements files {v}
-  - [ ] Ensure the versions of sasdata and sasmodels match the version being used in the sasview release {v}
-- [ ] Create an Alpha1 for testing as soon after cherry picking is complete {v}
+  - [ ] Ensure the versions of sasdata and sasmodels match the version being used in the sasview release (if the release isn't finalized, use the release branch by specifying <package_name> @ <vcs_url>@<branch_name_or_commit_hash>) {v}
+- [ ] Create an Alpha1 release for testing as soon after cherry picking is complete {v}
 
 ### Pre-release Tasks
 
@@ -44,14 +45,14 @@ This checklist is general enough it can be applied to all repos, but has element
 
 ### Release process
 
-- [ ] Ensure both sasdata and sasmodels releases are finalized and published to pypi {d,m}
+- [ ] Ensure both sasdata and sasmodels releases are finalized and published to pypi {v}
 - [ ] Draft a new release on Github {v,d,m}
   - [ ] Create a new tag on publish in the format `v1.2.3' {v,d,m}
   - [ ] Select the previous release tag as the target {v,d,m}
   - [ ] Auto-generate the release notes using the GitHub API {v,d,m}
   - [ ] Select as latest release {v,d,m}
   - [ ] Save draft {v,d,m}
-- [ ] Update release notes in release branch {v,d,m}
+- [ ] Update release notes in release branch using the auto-generated notes from GitHub {v,d,m}
 - [ ] Change any pins for sasdata and sasmodels from branches to release versions {v}
 - [ ] Ensure all version numbers and dates noted in the pre-release tasks are correct {v,d,m}
 - [ ] Publish the release, once ready {v,d,m}
@@ -76,4 +77,4 @@ This checklist is general enough it can be applied to all repos, but has element
 - [ ] Announce release to users@sasview.org (with 'newsletter')
 - [ ] Announce release to sa_scat & neutron mailing lists
 - [ ] Publish zenodo record {v,d,m}
-- [ ] Create PRs to merge release branches into main/master for all repositories {v,d,m}
+- [ ] Create PRs to merge release branches into main/master {v,d,m}
