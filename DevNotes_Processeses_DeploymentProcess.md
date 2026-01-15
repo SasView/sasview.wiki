@@ -35,7 +35,7 @@ Depending on the number and severity of issues found, further release candidates
 
 Release steps performed by the release manager or delegate
 ----------------------------------------------------------
-Many of the steps have been automated and get done by running the automation [script](https://github.com/SasView/sasview/wiki/DevNotes_Processeses_ReleaseAutomationScript). You should probably take a look at the script to makes sure it is still doing what these instructions assume.
+Many of the steps have been automated and get done by running the automation [script](https://github.com/SasView/sasview/wiki/DevNotes_Processeses_ReleaseAutomationScript). You should probably take a look at the script to makes sure it is still doing what these instructions assume. A full checklist of steps a release manager needs to take is available at [[DevNotes_DevGuide_ReleaseChecklistTemplate]].
 
 -   Create the release\_x.y.z branch in both sasview and sasmodels (**NOTE:** the version number will be different for sasview and sasmodels but the `release.yml` will need to be updated to build from the correct release numbers)
 -  Lock both branches to force PR for all commits to the release branches
