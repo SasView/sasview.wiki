@@ -70,11 +70,12 @@ This checklist is general enough it can be applied to all repos, but has element
     - [ ] Copy top-level docs into the new directory
     - [ ] Copy installed docs into top level of the repo
     - [ ] Commit and push
-- [ ] Update release link on sasview.org (in download.md) {v}
-- [ ] Update latestversion.json {v}
-- [ ] Update 'Current Release' link in download.md {v}
-- [ ] Create post on website to announce new release (in `_posts` directory) {v}
-- [ ] Update cite.md for website with latest release citation information {v}
+- [ ] Update sasview.github.io with SasView-related release information
+  - [ ] Update release link in download.md {v}
+  - [ ] Update latestversion.json {v}
+  - [ ] Update 'Current Release' link in download.md {v}
+  - [ ] Create post on website to announce new release (in `_posts` directory) {v}
+  - [ ] Update cite.md with latest release citation information {v}
 - [ ] Announce release to users@sasview.org (with 'newsletter')
 - [ ] Announce release to sa_scat & neutron mailing lists
 - [ ] Publish zenodo record {v,d,m}
