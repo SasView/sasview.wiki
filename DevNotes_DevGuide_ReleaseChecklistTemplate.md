@@ -74,6 +74,7 @@ This checklist is general enough it can be applied to all repos, but has element
 - [ ] Update latestversion.json {v}
 - [ ] Update 'Current Release' link in download.md {v}
 - [ ] Create post on website to announce new release (in `_posts` directory) {v}
+- [ ] Update cite.md for website with latest release citation information {v}
 - [ ] Announce release to users@sasview.org (with 'newsletter')
 - [ ] Announce release to sa_scat & neutron mailing lists
 - [ ] Publish zenodo record {v,d,m}
