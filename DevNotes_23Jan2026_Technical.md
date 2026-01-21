@@ -12,7 +12,7 @@
 
 **Meetings and Groups**
 * Potential upcoming working groups (in order of likelihood)
-  * Generic scattering calculator - meeting on January 29 will be rescheduled due to ShapeSpyre meeting conflict
+  * Generic scattering calculator - meeting on February 12
   * Model submission and marketplace
   * Simultaneous fitting workflows
   * Resolution treatment
@@ -22,12 +22,16 @@
 * CodeScene and Ruff (Paul S./Jeff)
   * Linting work complete - ADR write-up available
   * CodeScene integration - No rules set - Need a wiki with info first - Jeff...
-* Refactoring Project (Paul S./Marie/Jeff/Piotr/Marianne)
+* Refactoring Project (Paul S./Marie/Jeff/Piotr/Lucas/Adam)
   * [Refactor roadmap](https://github.com/SasView/sasdata/blob/refactor_24/sasdata/refactor_roadmap.rst)
   * Hackathon
     * Doodle poll results: https://doodle.com/group-poll/participate/eEQD88We
     * Best dates: Fri Mar 13, Mon Mar 16, and Tues Mar 17
     * Planning day on Friday and two working days on Mon and Tues
+    * Define and assign work packages
+
+**Pull Requests**
+* Discuss any pressing PRs  not touched in on-going projects
 
 **ADRs**
 * Published:
@@ -56,10 +60,9 @@
   * Dependency support on Intel Macs will be a huge factor in this decision - Piotr
   * Numpy support through 2026-ish - conda started removing support in August 2025
 * Py3.14 support
-  * Stuart has a PR in to add 3.14 as a testing version
-  * numba 0.63 - may be py3.14 compatible - Paul S. to test - Tested and works!
-  * PySide6 release 6.10.1(?) in late November supports py3.14
-  * Looks like we are close (or maybe even ready)
+  * Tests already run python 3.14
+  * When to move to for builds?
+  * Any new features we should be aware of?
 * Invariant
   * Fail early or is slope >= 0.0 valid?
   * https://github.com/SasView/sasview/issues/3836
