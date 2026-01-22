@@ -19,6 +19,7 @@
 * Potential upcoming working groups (in order of likelihood)
   * Generic scattering calculator - meeting on February 12
   * Model submission and marketplace
+  * Hard matter (diffraction) perspective)
   * Simultaneous fitting workflows
   * Resolution treatment
 
