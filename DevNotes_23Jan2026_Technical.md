@@ -5,6 +5,11 @@
 * Release checklist - https://github.com/SasView/sasview/wiki/v6.1.3
 * Need to review https://github.com/SasView/sasview/issues/3793 for issues to include (and add them to the checklist!)
 
+**Future releases**
+* Four releases in 2025 - similar number this year?
+* 6.2.0 - June/July - based off current main branch - Work from November contributor camp
+* 7.0.0 - Alpha late 2026/early 2027? - refactoring work - sasdata v1.0
+
 **Wiki updates - Authors needed**
 * Release checklist template that can be pasted into new release pages - [First Draft](https://github.com/SasView/sasview/wiki/DevNotes_DevGuide_ReleaseChecklistTemplate)
 * Environment setup - [#3842](https://github.com/SasView/sasview/pull/3842)
@@ -21,7 +26,7 @@
 * Shape2SAS and SAXS fitting (Kristian)
 * CodeScene and Ruff (Paul S./Jeff)
   * Linting work complete - ADR write-up available
-  * CodeScene integration - No rules set - Need a wiki with info first - Jeff...
+  * CodeScene integration - No rules set - Need a wiki with info first - Still outstanding
 * Refactoring Project (Paul S./Marie/Jeff/Piotr/Lucas/Adam)
   * [Refactor roadmap](https://github.com/SasView/sasdata/blob/refactor_24/sasdata/refactor_roadmap.rst)
   * Hackathon
@@ -31,7 +36,7 @@
     * Define and assign work packages
 
 **Pull Requests**
-* Discuss any pressing PRs  not touched in on-going projects
+* Discuss any pressing PRs not touched in on-going projects
 
 **ADRs**
 * Published:
