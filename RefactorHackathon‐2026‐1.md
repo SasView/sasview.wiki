@@ -1,0 +1,24 @@
+Virtual Refactoring Hackathon I: Mar 13-17, 2026
+
+## General organization:
+During the hackathon we will primarily focus on work related to the data refactoring project. This is the first of, what is hoped to be four, quarterly hackathons dedicated to this project.
+
+Dates were selected based on the results of a [Doodle Poll](https://doodle.com/group-poll/participate/eEQD88We).
+
+## Hackathon rules: 
+
+* An initial planning meeting will be set sometime in late February to discuss the current status of the project, including immediate and long-term needs.
+* The first day, Friday, March 13, will be a meeting a planning day.
+* Monday, March 16 and Tuesday, March 17 will be dedicated to work, with no daily meetins planned.
+* Communication can be done through the SasView slack channel (#code-camp), or through the usual zoom link.
+* All work should be based of the refactoring branches in [sasdata](https://github.com/SasView/sasdata/tree/refactor_24) and [sasview](refactor_24)
+
+## Initial planning meeting
+* A meeting is planned for late February.
+
+## Final planning session
+* Friday, March 13, 9 am EST/2 pm GMT/3 pm CET via zoom
+
+## Notes
+
+## Summary
