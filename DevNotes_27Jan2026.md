@@ -15,10 +15,10 @@
 
 ## Next contributor camp 
 
-* Venue scouting: Prague / Paris (SOLEIL or LPS Orsay) / ILL ([GitHub][1])
+* Venue scouting: Prague / Paris (SOLEIL or LPS Orsay) / ILL 
 
-  * Marianne: check SOLEIL willingness/interest ([GitHub][1])
-  * Paul G. + Ursula: verify ILL hosting option ([GitHub][1])
+  * Marianne: check SOLEIL willingness/interest 
+  * Paul G. + Ursula: verify ILL hosting option 
 * Any other venues to add?
 * Next step: once potential hosts identified, send a location poll
 
@@ -49,7 +49,7 @@
 * [ ] SasView/sasview#2782 — Interpolation for operations (**Draft; long-running**)
 * [ ] SasView/sasview#2315 — Auto-plot data sent to fitting (**Draft; long-running**)
 
-**Needs review (14)** ([GitHub][4])
+**Needs review (14)**
 
 * [ ] SasView/sasview#3849 — Add “Help” context menu item to open online docs
 * [ ] SasView/sasview#3848 — Implemented horizontal resize
