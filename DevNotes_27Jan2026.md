@@ -121,8 +121,7 @@
 
 ## Help desk staffing
 
-* [ ] Volunteers needed — who can cover the next 2 weeks? ([GitHub][1])
-
+* [ ] Volunteers needed — who can cover the next 2 weeks? 
 ---
 
 ## AOB
