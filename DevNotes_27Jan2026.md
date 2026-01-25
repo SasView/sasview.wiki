@@ -1,13 +1,14 @@
 
 ## General updates (roundtable)
 
-* Paul Sharp has joined SasView Leadership team
-* Generic Scattering Calculator redesign working group: Jan 29 meeting moved to Feb 13th
+* Paul Sharp has joined the SasView Leadership team
+* Generic Scattering Calculator redesign working group: Jan 29 meeting moved to Feb 13th (Shapespyer meeting on Jan 29th)
 * Refactoring project quarterly hackathons — update (Jeff) 
-* Neutron GRC (Barcelona, April) — update (Yun) (
+* Strategy for adding new models to core and marketplace (Wojtek) 
+* Neutron GRC (Barcelona, April) — update (Yun)?
 * Brief technical meeting report (Jeff?)
-  * [ ] mac Intel support: still aiming to drop by end of year? Jeff + Ursula to check with Lionel 
-  * [ ] Move to Python 3.14 soon for testing?
+  * mac Intel support: still aiming to drop by end of year? Jeff + Ursula to check with Lionel 
+  * Move to Python 3.14 soon for testing?
 * Major project updates
   * Refactoring Project: roadmap highlights / blockers since last call 
 
@@ -16,17 +17,13 @@
 ## Next contributor camp 
 
 * Venue scouting: Prague / Paris (SOLEIL or LPS Orsay) / ILL 
-
-  * Marianne: check SOLEIL willingness/interest 
-  * Paul G. + Ursula: verify ILL hosting option 
-* Any other venues to add?
+* Any updates?
 * Next step: once potential hosts identified, send a location poll
 
 ---
 
 ## Releases
 
-* Latest stable: **SasView 6.1.2** (released Dec 17, 2025) — any post-release issues to prioritize? 
 * 6.1.3 track: **6.1.3a1 pre-release** exists (Dec 18, 2025); nightly builds ongoing — what’s left for 6.1.3 final + target date? 
 * Dependency versions sanity-check (6.1.2/6.1.3a1 built with sasmodels 1.0.12, sasdata 0.11.0, bumps 1.0.2)
 
@@ -38,7 +35,7 @@
 
 **Merge candidates (approved review: 4)**
 
-* [ ] SasView/sasview#3844 — Better stability of save/load of OMF files
+* [ ] [#3844](https://github.com/SasView/sasview/pull/3844) — Better stability of save/load of OMF files
 * [ ] SasView/sasview#3843 — save download due to poor IO connection?
 * [ ] SasView/sasview#3833 — Generalize Corfunc Slider
 * [ ] SasView/sasview#3761 — Fixes for DOS’s in running view (**Draft**)
@@ -66,10 +63,6 @@
 * [ ] SasView/sasview#3006 — Refactoring Branch (**Draft**)
 * [ ] SasView/sasview#2940 — Plotting refactor (**Draft**)
 
-**Triage prompts**
-
-* [ ] Assign reviewers for the “opened Jan 24” batch (#3845–#3849).
-* [ ] Stale draft sweep: decide **continue / convert to issue / close** for (#2940, #3006, #3111, #3456, #3777, #2315, #2782). ([GitHub][4])
 
 ---
 
@@ -146,7 +139,7 @@
 
 ## AOB
 
-* [ ] <!-- add items --> ([GitHub][1])
+* [ ] <!-- add items --> 
 
 [1]: https://github.com/SasView/sasview/wiki/DevNotes_13Jan2026 "DevNotes_13Jan2026 · SasView/sasview Wiki · GitHub"
 [2]: https://github.com/SasView/sasview/releases "Releases · SasView/sasview · GitHub"
