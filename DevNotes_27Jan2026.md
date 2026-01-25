@@ -29,7 +29,7 @@
 
 ---
 
-## Pull requests triage
+## Pull requests 
 
 ### SasView/sasview (21 open PRs)
 
@@ -44,12 +44,6 @@
 * [ ] [#3842](https://github.com/SasView/sasview/pull/3842) — Add Pixi config file + setup automated versioning
 * [ ] [#2782](https://github.com/SasView/sasview/pull/2782) — Interpolation for operations (**Draft; long-running**)
 * [ ] [#2315](https://github.com/SasView/sasview/pull/#2315) — Auto-plot data sent to fitting (**Draft; long-running**)
-
-Sure — here’s the same content with each PR converted to the `[#NNNN](https://github.com/<org>/<repo>/pull/NNNN)` format.
-
----
-
-## SasView/sasview
 
 **Needs review (14)**
 
@@ -95,11 +89,6 @@ Sure — here’s the same content with each PR converted to the `[#NNNN](https:
 * [ ] [#570](https://github.com/SasView/sasmodels/pull/570) — Pure python Fq for beta approximation
 * [ ] [#507](https://github.com/SasView/sasmodels/pull/507) — Paracrystalline model simulation
 
-**Triage prompts**
-
-* [ ] Possible overlap/conflict: [#658](https://github.com/SasView/sasmodels/pull/658) vs [#608](https://github.com/SasView/sasmodels/pull/608) — decide preferred direction and closure/merge plan.
-* [ ] Old drafts with changes requested ([#449](https://github.com/SasView/sasmodels/pull/449)/[#536](https://github.com/SasView/sasmodels/pull/536)) — close vs quick finish.
-
 ---
 
 ## SasView/sasdata (7 open PRs)
@@ -139,16 +128,3 @@ Sure — here’s the same content with each PR converted to the `[#NNNN](https:
 ## AOB
 
 * [ ] <!-- add items --> 
-
-[1]: https://github.com/SasView/sasview/wiki/DevNotes_13Jan2026 "DevNotes_13Jan2026 · SasView/sasview Wiki · GitHub"
-[2]: https://github.com/SasView/sasview/releases "Releases · SasView/sasview · GitHub"
-[3]: https://github.com/SasView/sasview/pulls "Pull requests · SasView/sasview · GitHub"
-[4]: https://github.com/SasView/sasview/pulls?q=is%3Apr+is%3Aopen+review%3Arequired "Pull requests · SasView/sasview · GitHub"
-[5]: https://github.com/SasView/sasmodels/pulls "Pull requests · SasView/sasmodels · GitHub"
-[6]: https://github.com/SasView/sasmodels/pulls?q=is%3Apr+is%3Aopen+review%3Aapproved "Pull requests · SasView/sasmodels · GitHub"
-[7]: https://github.com/SasView/sasmodels/pulls?q=is%3Apr+is%3Aopen+review%3Achanges-requested "Pull requests · SasView/sasmodels · GitHub"
-[8]: https://github.com/SasView/sasmodels/pulls?q=is%3Apr+is%3Aopen+review%3Arequired "Pull requests · SasView/sasmodels · GitHub"
-[9]: https://github.com/SasView/sasdata/pulls "Pull requests · SasView/sasdata · GitHub"
-[10]: https://github.com/SasView/sasdata/pulls?q=is%3Apr+is%3Aopen+review%3Aapproved "Pull requests · SasView/sasdata · GitHub"
-[11]: https://github.com/SasView/sasdata/pulls?q=is%3Apr+is%3Aopen+review%3Arequired "Pull requests · SasView/sasdata · GitHub"
-[12]: https://github.com/SasView/sasdata/pulls?q=is%3Apr+is%3Aopen+review%3Anone "Pull requests · SasView/sasdata · GitHub"
