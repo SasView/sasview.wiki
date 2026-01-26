@@ -24,8 +24,9 @@
 
 ## Releases
 
-* 6.1.3 track: **6.1.3a1 pre-release** exists (Dec 18, 2025); nightly builds ongoing — what’s left for 6.1.3 final + target date? 
-* Dependency versions sanity-check (6.1.2/6.1.3a1 built with sasmodels 1.0.12, sasdata 0.11.0, bumps 1.0.2)
+* 6.1.3 track: **6.1.3a1 pre-release** exists (Dec 18, 2025); nightly builds ongoing
+* What’s left for 6.1.3 final + target date? 
+
 
 ---
 
