@@ -91,7 +91,7 @@
 
 ## SasView/sasdata (7 open PRs)
 
-**Merge candidates (approved review: 1)**
+**Merge candidates? (approved review: 1)**
 
 * [ ] [#47](https://github.com/SasView/sasdata/pull/47) — Finishing the manipulations.py rewrite (opened Sep 17, 2023)
 
