@@ -71,12 +71,7 @@
 
 * [ ] [#689](https://github.com/SasView/sasmodels/pull/689) — Model for a mixture of two homopolymers (RPA case 0)
 
-**Changes requested (2)**
-
-* [ ] [#536](https://github.com/SasView/sasmodels/pull/536) — Oriented SESANS transform (**Draft; changes requested**)
-* [ ] [#449](https://github.com/SasView/sasmodels/pull/449) — WIP: spelling fixes in two_power_law (**Draft; changes requested**)
-
-**Needs review (11)**
+**Needs review (13)**
 
 * [ ] [#694](https://github.com/SasView/sasmodels/pull/694) — Add wavemodel as build dependency
 * [ ] [#676](https://github.com/SasView/sasmodels/pull/676) — Update examples and plotters for bumps webview
@@ -88,7 +83,9 @@
 * [ ] [#608](https://github.com/SasView/sasmodels/pull/608) — Better integration
 * [ ] [#570](https://github.com/SasView/sasmodels/pull/570) — Pure python Fq for beta approximation
 * [ ] [#533](https://github.com/SasView/sasmodels/pull/533) — Fixed switched nomenclature for length and width
+* [ ] [#536](https://github.com/SasView/sasmodels/pull/536) — Oriented SESANS transform (**Draft; changes requested**)
 * [ ] [#507](https://github.com/SasView/sasmodels/pull/507) — Paracrystalline model simulation
+* [ ] [#449](https://github.com/SasView/sasmodels/pull/449) — WIP: spelling fixes in two_power_law (**Draft; changes requested**)
 
 ---
 
