@@ -16,8 +16,7 @@
 
 ## Next contributor camp 
 
-* Venue scouting: Prague / Paris (SOLEIL or LPS Orsay) / ILL 
-* Any updates?
+* Venue scouting: Prague / Paris (SOLEIL or LPS Orsay) / ILL - Any updates?
 * Next step: once potential hosts identified, send a location poll
 
 ---
