@@ -4,8 +4,12 @@
 * Paul Sharp has joined the SasView Leadership team
 * Generic Scattering Calculator redesign working group: Jan 29 meeting moved to Feb 13th (Shapespyer meeting on Jan 29th)
 * Refactoring project quarterly hackathons — update (Jeff) 
-* Strategy for adding new models to core and marketplace (Wojtek) 
+  * March 13 planning  - March 16 and 17 for work 
+* Strategy for adding new models to core and marketplace (Wojtek)
+  * Paul B and Wojtek to discuss starting a working group and making a call 
 * Neutron GRC (Barcelona, April) — registration deadline Mar 29, update (Yun)
+  * March 29 deadline for application (= required for registration)
+  * Posters are limited to 74
 * Brief technical meeting report (Jeff?)
   * mac Intel support: still aiming to drop by end of year? Jeff + Ursula to check with Lionel 
   * Move to Python 3.14 soon for testing?
