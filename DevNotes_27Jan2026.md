@@ -13,6 +13,10 @@
 * Brief technical meeting report (Jeff?)
   * mac Intel support: still aiming to drop by end of year? Jeff + Ursula to check with Lionel 
   * Move to Python 3.14 soon for testing?
+    * 3.14 has threading support which could be useful, particularly for mac?
+  * release cycle of 4 per year maybe
+  * 6.2 for mid year
+  * early 2027 for alpha of refactoring
 * Major project updates
   * Refactoring Project: roadmap highlights / blockers since last call 
 
@@ -21,7 +25,11 @@
 ## Next contributor camp 
 
 * Venue scouting: Prague / Paris (SOLEIL or LPS Orsay) / ILL - Any updates?
+  * propose soleil with Orelien Turo -- waiting for local verification. Propose for down time during November.
+  * Dominika is very interested to host in Prague
+  * ILL = Paul G. working on it.
 * Next step: once potential hosts identified, send a location poll
+  * Maybe take all for different years? How to chose which is which? does one offer prefer 2027 or 2026?
 
 ---
 
@@ -29,7 +37,7 @@
 
 * 6.1.3 track: **6.1.3a1 pre-release** exists (Dec 18, 2025); nightly builds ongoing
 * What’s left for 6.1.3 final + target date? 
-
+  * mostly ready... looking for mid FEB
 
 ---
 
