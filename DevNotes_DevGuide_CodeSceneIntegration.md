@@ -38,6 +38,48 @@ Definitions:
 * Variable: Any variable within a module or function as defined here.
 * Element: A variable or function as defined here.
 
+Thresholds:
+* constructor_max_arguments
+* file_lines_of_code_for_alert
+* file_lines_of_code_for_critical_alert
+* file_lines_of_code_for_warning
+* file_mean_cyclomatic_complexity_warning
+* function_bumpy_road_bumps_for_warning
+* function_bumpy_road_nesting_level_depth
+* function_complex_conditional_branches_alert
+* function_complex_conditional_branches_warning
+* function_cyclomatic_complexity_alert
+* function_cyclomatic_complexity_warning
+* function_lines_of_code_alert
+* function_lines_of_code_warning
+* function_max_arguments
+* function_nesting_depth_warning
+
+Coding Rules:
+* Brain Method
+* Bumpy Road Ahead
+* Code Duplication
+* Complex Conditional
+* Complex Method
+* Constructor Over-Injection
+* Deep, Global Nested Complexity
+* Deep, Nested Complexity
+* Duplicated Assertion Blocks
+* Excess Number of Function Arguments
+* Global Conditionals
+* Large Assertion Blocks
+* Large Embedded Code Block
+* Large Method
+* Lines of Code in a Single File
+* Lines of Declarations in a Single File
+* Low Cohesion
+* Missing Arguments Abstractions
+* Number of Functions in a Single Module
+* Overall Code Complexity
+* Overall Function Size
+* Primitive Obsession
+* String Heavy Function Arguments
+
 Code Violations:
 * Low Cohesion
   * Indicates: A module has multiple unrelated tasks within a single module.
