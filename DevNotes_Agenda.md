@@ -1,7 +1,7 @@
 ## Fortnightly Meeting Agenda Minutes
 
 * February 24, 2026 - Paul Butler
-* February 10, 2026 - Jeff Krzywon
+* [February 10, 2026](DevNotes_10Feb2026) - Jeff Krzywon
 * [January 27, 2026](DevNotes_27Jan2026) - Wojciech Potrzebowski
 * [January 13, 2026](DevNotes_13Jan2026)- Paul Butler
 
