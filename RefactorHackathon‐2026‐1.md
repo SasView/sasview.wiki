@@ -7,18 +7,27 @@ Dates were selected based on the results of a [Doodle Poll](https://doodle.com/g
 
 ## Hackathon rules: 
 
-* An initial planning meeting will be set sometime in late February to discuss the current status of the project, including immediate and long-term needs.
 * The first day, Friday, March 13, will be a meeting a planning day.
 * Monday, March 16 and Tuesday, March 17 will be dedicated to work, with no daily meetins planned.
 * Communication can be done through the SasView slack channel (#code-camp), or through the usual zoom link.
 * All work should be based of the refactoring branches in [sasdata](https://github.com/SasView/sasdata/tree/refactor_24) and [sasview](refactor_24)
 
 ## Initial planning meeting
-* A meeting is planned for late February.
+* An initial planning meeting is set for February 6, 2026, at 9 am EST/2 pm GMT/3 pm CET via zoom. During the meeting, we will discuss the current status of the project, the most pressing needs for the project, and start to devise work packages people can tackle during the hackathon.
+* Draft Agenda:
+  * Discuss current project status - [Roadmap](https://github.com/SasView/sasdata/blob/refactor_24/sasdata/refactor_roadmap.rst)
+    * SasData
+    * SasView
+      * Data Explorer
+      * Plotting Refactor Integration
+    * SasModels
+      * SasData as a dependent package
+  * Discuss next steps
+  * Potential work packages
 
 ## Final planning session
 * Friday, March 13, 9 am EST/2 pm GMT/3 pm CET via zoom
 
-## Notes
+## Work packages and assignments
 
 ## Summary
