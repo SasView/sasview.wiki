@@ -21,9 +21,9 @@
 ## Next contributor camp 
 
 * Venue scouting: Prague / Paris (SOLEIL or LPS Orsay) / ILL - Any updates?
-  * Soleil unlikely for 2026 - proposed 2027 (start planning now!)
-  * Dominika is very interested to host in Prague
-  * ILL = Paul G. working on it.
+  * Soleil not possible for 2026 due to availability of conference services. 2027 or 2028? Start planning now!
+  * Dominika is very interested to host in Prague - Paul B. in contact.
+  * ILL - Paul G. working on it.
 * Next step: once potential hosts identified, send a location poll
   * Maybe take all for different years? How to chose which is which? does one offer prefer 2027 or 2026?
 
@@ -31,44 +31,54 @@
 
 ## Releases
 
-* 6.1.3 track: **6.1.3a1 pre-release** exists (Dec 18, 2025); nightly builds ongoing
-* What’s left for 6.1.3 final + target date? 
-  * mostly ready... looking for mid FEB
+* 6.1.3: 
+  * **6.1.3a1 pre-release** exists (Dec 18, 2025); nightly builds ongoing
+  * What’s left for 6.1.3 final:
+    * Pull requests: https://github.com/SasView/sasview/pulls?q=is%3Apr+is%3Aopen+label%3A%22SasView+6.1.3%22
+    * Issues: https://github.com/SasView/sasview/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22SasView%206.1.3%22
+  * Target release date:
+    * RC: Feb. 17
+    * Final release: Feb. 23
+  * Sasmodels 1.0.13 release with latest changes?
+    * Correct typo in docs variable description - [#692](https://github.com/SasView/sasmodels/pull/692)
+    * Remove polydispersity from Sq models - [#691](https://github.com/SasView/sasmodels/pull/691)
+    * Adding truncated octahedron model (python and c) - [#687](https://github.com/SasView/sasmodels/pull/687)
+    * Fix RepeatedKernelRetrieval error in OpenCL - [#677](https://github.com/SasView/sasmodels/pull/677)
+    * Adjust limits for Guinier-Porod model - [#667](https://github.com/SasView/sasmodels/pull/667)
+
+* 6.2.0:
+  * Proposed release date: July 2026
+  * Release manager wanted! (Paul S., Wojtek P., or Piotr W.?)
 
 ---
 
 ## Pull requests 
 
-### SasView/sasview (21 open PRs)
+### SasView/sasview (16 open PRs)
 
 **Merge candidates (approved review: 4)**
 
-* [ ] [#3844](https://github.com/SasView/sasview/pull/3844) — Better stability of save/load of OMF files
-* [ ] [#3843](https://github.com/SasView/sasview/pull/3843) — save download due to poor IO connection?
-* [ ] [#3833](https://github.com/SasView/sasview/pull/3833) — Generalize Corfunc Slider
+* [#3859](https://github.com/SasView/sasview/pull/3859) — SliderPerspective implementation
+* [#3857](https://github.com/SasView/sasview/pull/3857) — Constrained fitting model reordering
+* **[#3846](https://github.com/SasView/sasview/pull/3846) — 2D params stuck at 0.0 (due to invalid truthiness check)**
+* **[#3843](https://github.com/SasView/sasview/pull/3843) — Allow PD and magnetic params in batch fitting**
 
-**Changes requested (3)**
+**Changes requested (4)**
 
-* [ ] [#3842](https://github.com/SasView/sasview/pull/3842) — Add Pixi config file + setup automated versioning
-* [ ] [#2782](https://github.com/SasView/sasview/pull/2782) — Interpolation for operations (**Draft; long-running**)
-* [ ] [#2315](https://github.com/SasView/sasview/pull/#2315) — Auto-plot data sent to fitting (**Draft; long-running**)
+* **[#3790](https://github.com/SasView/sasview/pull/3790) — Slider option for parameters**
+* **[#3842](https://github.com/SasView/sasview/pull/3842) — Add Pixi config file + setup automated versioning**
+* [#2782](https://github.com/SasView/sasview/pull/2782) — Interpolation for operations (**Draft; long-running**)
+* [#2315](https://github.com/SasView/sasview/pull/#2315) — Auto-plot data sent to fitting (**Draft; long-running**)
 
-**Needs review (14)**
+**Needs review (8)**
 
-* [ ] [#3849](https://github.com/SasView/sasview/pull/3849) — Add “Help” context menu item to open online docs
-* [ ] [#3848](https://github.com/SasView/sasview/pull/3848) — Implemented horizontal resize
-* [ ] [#3847](https://github.com/SasView/sasview/pull/3847) — Remove QtWebEngine; use system browser (**Draft**)
-* [ ] [#3846](https://github.com/SasView/sasview/pull/3846) — Modify truthiness check
-* [ ] [#3845](https://github.com/SasView/sasview/pull/3845) — #3839: fixed handling of `None` for `logic.kernel_module`
-* [ ] [#3835](https://github.com/SasView/sasview/pull/3835) — Add uncertainties to Invariant inputs
-* [ ] [#3832](https://github.com/SasView/sasview/pull/3832) — Angularly replicated “symmetric” slicers
-* [ ] [#3790](https://github.com/SasView/sasview/pull/3790) — Slider option for parameters
-* [ ] [#3786](https://github.com/SasView/sasview/pull/3786) — Support for SAXS fitting (v2)
-* [ ] [#3777](https://github.com/SasView/sasview/pull/3777) — Implement event mediator (**Draft**)
-* [ ] [#3456](https://github.com/SasView/sasview/pull/3456) — Test PDF viewing (**Draft**)
-* [ ] [#3111](https://github.com/SasView/sasview/pull/3111) — Plotting refactor integration (**Draft**)
-* [ ] [#3006](https://github.com/SasView/sasview/pull/3006) — Refactoring Branch (**Draft**)
-* [ ] [#2940](https://github.com/SasView/sasview/pull/2940) — Plotting refactor (**Draft**)
+* **[#3847](https://github.com/SasView/sasview/pull/3847) — Remove QtWebEngine; use system browser**
+* **[#3832](https://github.com/SasView/sasview/pull/3832) — Angularly replicated “symmetric” slicers**
+* **[#3786](https://github.com/SasView/sasview/pull/3786) — Support for SAXS fitting (v2)**
+* [#3456](https://github.com/SasView/sasview/pull/3456) — Test PDF viewing (**Draft**)
+* [#3111](https://github.com/SasView/sasview/pull/3111) — Plotting refactor integration (**Draft**)
+* [#3006](https://github.com/SasView/sasview/pull/3006) — Refactoring Branch (**Draft**)
+* [#2940](https://github.com/SasView/sasview/pull/2940) — Plotting refactor (**Draft**)
 
 ---
 
@@ -76,59 +86,64 @@
 
 **Merge candidates (approved review: 1)**
 
-* [ ] [#689](https://github.com/SasView/sasmodels/pull/689) — Model for a mixture of two homopolymers (RPA case 0)
+* **[#533](https://github.com/SasView/sasmodels/pull/533) — Fixed switched nomenclature for length and width**
 
 **Needs review (13)**
 
-* [ ] [#694](https://github.com/SasView/sasmodels/pull/694) — Add wavemodel as build dependency
-* [ ] [#676](https://github.com/SasView/sasmodels/pull/676) — Update examples and plotters for bumps webview
-* [ ] [#673](https://github.com/SasView/sasmodels/pull/673) — Fix limits on angles and angular dispersity
-* [ ] [#671](https://github.com/SasView/sasmodels/pull/671) — Update orientation viewer
-* [ ] [#665](https://github.com/SasView/sasmodels/pull/665) — Send data mask from theory calculator into plotter
-* [ ] [#658](https://github.com/SasView/sasmodels/pull/658) — Simple adaptive integration
-* [ ] [#651](https://github.com/SasView/sasmodels/pull/651) — Allow sasmodels.compare to use bumps webview (no wx)
-* [ ] [#608](https://github.com/SasView/sasmodels/pull/608) — Better integration
-* [ ] [#570](https://github.com/SasView/sasmodels/pull/570) — Pure python Fq for beta approximation
-* [ ] [#533](https://github.com/SasView/sasmodels/pull/533) — Fixed switched nomenclature for length and width
-* [ ] [#536](https://github.com/SasView/sasmodels/pull/536) — Oriented SESANS transform (**Draft; changes requested**)
-* [ ] [#507](https://github.com/SasView/sasmodels/pull/507) — Paracrystalline model simulation
-* [ ] [#449](https://github.com/SasView/sasmodels/pull/449) — WIP: spelling fixes in two_power_law (**Draft; changes requested**)
+* [#694](https://github.com/SasView/sasmodels/pull/694) — Pure python truncated octahedron (Adds numba as a dependency)
+* [#689](https://github.com/SasView/sasmodels/pull/689) — Model for a mixture of two homopolymers (RPA case 0) (**Draft; approved**)
+* [#676](https://github.com/SasView/sasmodels/pull/676) — Update examples and plotters for bumps webview
+* [#673](https://github.com/SasView/sasmodels/pull/673) — Fix limits on angles and angular dispersity
+* [#671](https://github.com/SasView/sasmodels/pull/671) — Update orientation viewer
+* [#665](https://github.com/SasView/sasmodels/pull/665) — Send data mask from theory calculator into plotter
+* [#658](https://github.com/SasView/sasmodels/pull/658) — Simple adaptive integration
+* [#651](https://github.com/SasView/sasmodels/pull/651) — Allow sasmodels.compare to use bumps webview (no wx)
+* [#608](https://github.com/SasView/sasmodels/pull/608) — Better integration
+* **[#570](https://github.com/SasView/sasmodels/pull/570) — Pure python Fq for beta approximation**
+* [#536](https://github.com/SasView/sasmodels/pull/536) — Oriented SESANS transform (**Draft; changes requested**)
+* **[#507](https://github.com/SasView/sasmodels/pull/507) — Paracrystalline model simulation**
+* [#449](https://github.com/SasView/sasmodels/pull/449) — WIP: spelling fixes in two_power_law (**Draft; changes requested**)
 
 ---
 
-## SasView/sasdata (7 open PRs)
+## SasView/sasdata (8 open PRs)
 
-**Merge candidates? (approved review: 1)**
+**Changes Required (failing unit tests: 1)**
 
-* [ ] [#47](https://github.com/SasView/sasdata/pull/47) — Finishing the manipulations.py rewrite (opened Sep 17, 2023)
+* [#47](https://github.com/SasView/sasdata/pull/47) — Finishing the manipulations.py rewrite (opened Sep 17, 2023)
 
 **Needs review (4)**
 
-* [ ] [#185](https://github.com/SasView/sasdata/pull/185) — Perf: optimize string concatenation using `.join()` (opened Jan 24, 2026)
-* [ ] [#101](https://github.com/SasView/sasdata/pull/101) — 48 fractional binning (**Draft**)
-* [ ] [#79](https://github.com/SasView/sasdata/pull/79) — Refactoring Branch (**Draft**)
-* [ ] [#62](https://github.com/SasView/sasdata/pull/62) — Interpolations for data operations (**Draft**)
+* [#186](https://github.com/SasView/sasdata/pull/186) — Adds trig and exp operations (opened Feb 2, 2026)
+* [#185](https://github.com/SasView/sasdata/pull/185) — Perf: optimize string concatenation using `.join()` (opened Jan 24, 2026)
+* [#101](https://github.com/SasView/sasdata/pull/101) — 48 fractional binning (**Draft**)
+* [#79](https://github.com/SasView/sasdata/pull/79) — Refactoring Branch (**Draft**)
+* [#62](https://github.com/SasView/sasdata/pull/62) — Interpolations for data operations (**Draft**)
 
 **No reviews / not yet in review-required bucket (2)**
 
-* [ ] [#156](https://github.com/SasView/sasdata/pull/156) — Work on the SasData object definition (**Draft**)
-* [ ] [#106](https://github.com/SasView/sasdata/pull/106) — Sasview database (**Draft**)
+* [#156](https://github.com/SasView/sasdata/pull/156) — Work on the SasData object definition (**Draft**)
+* **[#106](https://github.com/SasView/sasdata/pull/106) — Sasview database (**Draft**)**
 
 ---
 
 ## ADRs
 
-* [ ] Finalized: Dependency Freezing (org discussion #3245)
-* [ ] Sent to mailing list: Citing SasView and Parallel Projects (org discussion #3503) — updated proposal ready to send?
-* [ ] Type hints (org discussion #3170) — revised proposal timeline?
+* Sent to mailing list:
+  * Revision: Creating ADRs -  https://github.com/orgs/SasView/discussions/3583
+  * Citing SasView and Parallel Projects - https://github.com/orgs/SasView/discussions/3503#discussioncomment-15478775
+  * Type hints - https://github.com/orgs/SasView/discussions/3170#discussioncomment-15270540
+  * Ruff and Linting - https://github.com/orgs/SasView/discussions/3171#discussioncomment-15497631
+* Discuss:
+  * Use the browser instead of built-in window - https://github.com/orgs/SasView/discussions/3511 (related PR: [#3847](https://github.com/SasView/sasview/pull/3847) — Remove QtWebEngine; use system browser)
 
 ---
 
 ## Help desk staffing
 
-* [ ] Volunteers needed — who can cover the next 2 weeks? 
+* Covered through May (need summer coverage)
+
 ---
 
 ## AOB
 
-* [ ] <!-- add items --> 
