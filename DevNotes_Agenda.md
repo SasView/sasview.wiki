@@ -1,5 +1,13 @@
 ## Fortnightly Meeting Agenda Minutes
 
+
+* June 2, 2026 - Paul Sharp
+* May 19, 2026 - Wojciech Potrzebowski
+* May 5, 2026 - Jeff Krzywon
+* April 21, 2026 - Paul Butler
+* April 07, 2026 - Paul Sharp
+* March 24, 2026 - Wojciech Potrzebowski
+* March 10, 2026 - Jeff Krzywon
 * February 24, 2026 - Paul Butler
 * [February 10, 2026](DevNotes_10Feb2026) - Jeff Krzywon
 * [January 27, 2026](DevNotes_27Jan2026) - Wojciech Potrzebowski
