@@ -14,16 +14,7 @@ Dates were selected based on the results of a [Doodle Poll](https://doodle.com/g
 
 ## Initial planning meeting
 * An initial planning meeting is set for February 6, 2026, at 9 am EST/2 pm GMT/3 pm CET via zoom. During the meeting, we will discuss the current status of the project, the most pressing needs for the project, and start to devise work packages people can tackle during the hackathon.
-* Draft Agenda:
-  * Discuss current project status - [Roadmap](https://github.com/SasView/sasdata/blob/refactor_24/sasdata/refactor_roadmap.rst)
-    * SasData
-    * SasView
-      * Data Explorer
-      * Plotting Refactor Integration
-    * SasModels
-      * SasData as a dependent package
-  * Discuss next steps
-  * Potential work packages
+* [Agenda](https://github.com/SasView/sasview/wiki/DevNotes_06Feb2026_Technical)
 
 ## Final planning session
 * Friday, March 13, 9 am EST/2 pm GMT/3 pm CET via zoom
