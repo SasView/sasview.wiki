@@ -13,6 +13,8 @@ Scoring System
 --------------
 > Code Health is an aggregated metric based on 25+ factors scanned from the source code. The code health factors correlate with increased maintenance costs and an increased risk for defects. Code Health is a model that correlates measurable aspects of your code with positive or negative outcomes for your project.
 
+The scoring system is from 0.0 to 10.0, with 10.0 being the highest possible score. The coding rules, listed below, are used as criteria for determining the score, but the algorithm is not published. To achieve a 10.0, all code must meet the default code rules and thresholds, as defined by CodeScene. For pull requests in sasview repositories that use the tool, CodeScene will only accept a pull request if all of the rules and thresholds set in our configuration files are met.
+
 https://codescene.com/product/code-health
 
 Pull Request Integration Scheme
