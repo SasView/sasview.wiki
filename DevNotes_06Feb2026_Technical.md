@@ -46,7 +46,7 @@
     * Slicer GUI
     * Perspective data handling (likely last)
   * Near-term projects people could tackle now:
-    * Finish data loader port (red2d_reader, abs_reader, saxs_reader, sesans_reader)
+    * Finish data loader port (red2d_reader, abs_reader, saxs_reader, sesans_reader) - Maybe already finished? - Multi-column ascii data all taken care of in base ASCII reader
     * Finish operations
     * Finish rebinning
     * Finish trends and interpolations
