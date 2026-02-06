@@ -15,6 +15,7 @@
   * Users and downloads
   * Publications - Need updated list https://www.sasview.org/publications/. (https://github.com/SasView/saspubs and zenodo)
   * Need a process to capture these data better
+* ACNS tutorial proposals open...
 
 ---
 
@@ -52,13 +53,24 @@
 
 ---
 
+## ADRs
+
+* Sent to mailing list:
+  * Revision: Creating ADRs -  https://github.com/orgs/SasView/discussions/3583
+  * Citing SasView and Parallel Projects - https://github.com/orgs/SasView/discussions/3503#discussioncomment-15478775
+  * Type hints - https://github.com/orgs/SasView/discussions/3170#discussioncomment-15270540
+  * Ruff and Linting - https://github.com/orgs/SasView/discussions/3171#discussioncomment-15497631
+* Discuss:
+  * Use the browser instead of built-in window - https://github.com/orgs/SasView/discussions/3511 (related PR: [#3847](https://github.com/SasView/sasview/pull/3847) — Remove QtWebEngine; use system browser)
+
+---
+
 ## Pull requests 
 
-### SasView/sasview (16 open PRs)
+### SasView/sasview (17 open PRs)
 
-**Merge candidates (approved review: 4)**
+**Merge candidates (approved review: 3)**
 
-* [#3859](https://github.com/SasView/sasview/pull/3859) — SliderPerspective implementation
 * [#3857](https://github.com/SasView/sasview/pull/3857) — Constrained fitting model reordering
 * **[#3846](https://github.com/SasView/sasview/pull/3846) — 2D params stuck at 0.0 (due to invalid truthiness check)**
 * **[#3843](https://github.com/SasView/sasview/pull/3843) — Allow PD and magnetic params in batch fitting**
@@ -80,9 +92,7 @@
 * [#3006](https://github.com/SasView/sasview/pull/3006) — Refactoring Branch (**Draft**)
 * [#2940](https://github.com/SasView/sasview/pull/2940) — Plotting refactor (**Draft**)
 
----
-
-## SasView/sasmodels (14 open PRs)
+### SasView/sasmodels (14 open PRs)
 
 **Merge candidates (approved review: 1)**
 
@@ -104,9 +114,7 @@
 * **[#507](https://github.com/SasView/sasmodels/pull/507) — Paracrystalline model simulation**
 * [#449](https://github.com/SasView/sasmodels/pull/449) — WIP: spelling fixes in two_power_law (**Draft; changes requested**)
 
----
-
-## SasView/sasdata (8 open PRs)
+### SasView/sasdata (8 open PRs)
 
 **Changes Required (failing unit tests: 1)**
 
@@ -124,18 +132,6 @@
 
 * [#156](https://github.com/SasView/sasdata/pull/156) — Work on the SasData object definition (**Draft**)
 * **[#106](https://github.com/SasView/sasdata/pull/106) — Sasview database (**Draft**)**
-
----
-
-## ADRs
-
-* Sent to mailing list:
-  * Revision: Creating ADRs -  https://github.com/orgs/SasView/discussions/3583
-  * Citing SasView and Parallel Projects - https://github.com/orgs/SasView/discussions/3503#discussioncomment-15478775
-  * Type hints - https://github.com/orgs/SasView/discussions/3170#discussioncomment-15270540
-  * Ruff and Linting - https://github.com/orgs/SasView/discussions/3171#discussioncomment-15497631
-* Discuss:
-  * Use the browser instead of built-in window - https://github.com/orgs/SasView/discussions/3511 (related PR: [#3847](https://github.com/SasView/sasview/pull/3847) — Remove QtWebEngine; use system browser)
 
 ---
 
