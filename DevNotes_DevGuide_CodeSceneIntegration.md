@@ -38,118 +38,148 @@ Definitions:
 * Variable: Any variable within a module or function as defined here.
 * Element: A variable or function as defined here.
 
-Thresholds:
-* constructor_max_arguments
-* file_lines_of_code_for_alert
-* file_lines_of_code_for_critical_alert
-* file_lines_of_code_for_warning
-* file_mean_cyclomatic_complexity_warning
-* function_bumpy_road_bumps_for_warning
-* function_bumpy_road_nesting_level_depth
-* function_complex_conditional_branches_alert
-* function_complex_conditional_branches_warning
-* function_cyclomatic_complexity_alert
-* function_cyclomatic_complexity_warning
-* function_lines_of_code_alert
-* function_lines_of_code_warning
-* function_max_arguments
-* function_nesting_depth_warning
-
 Coding Rules:
-* Brain Method
-* Bumpy Road Ahead
-* Code Duplication
-* Complex Conditional
-* Complex Method
-* Constructor Over-Injection
-* Deep, Global Nested Complexity
-* Deep, Nested Complexity
-* Duplicated Assertion Blocks
-* Excess Number of Function Arguments
-* Global Conditionals
-* Large Assertion Blocks
-* Large Embedded Code Block
-* Large Method
-* Lines of Code in a Single File
-* Lines of Declarations in a Single File
-* Low Cohesion
-* Missing Arguments Abstractions
-* Number of Functions in a Single Module
-* Overall Code Complexity
-* Overall Function Size
-* Primitive Obsession
-* String Heavy Function Arguments
-
-Code Violations:
-* Low Cohesion
-  * Indicates: A module has multiple unrelated tasks within a single module.
-  * Why This Should Be Fixed: If elements in a module are unrelated, finding the logical element and debugging them will be more difficult for developers.
-  * Likely Cause: Every call to a module should be related to all other calls to the module in some tangible way. If this is triggered, CodeScene thinks a module element is unrelated to all other elements.
-  * How to Fix: Move the unrelated element(s) to its/their own module, or to an existing module that makes more sense.
-  * Example Fix: https://github.com/SasView/sasview/pull/3535 - Moved many user-specific file handling methods into the user.py module to better enable developers in finding these methods.
 * Brain Class (God Class)
-  * Indicates: A module has a large set of related logic, but has grown large and some of that logic can likely be separated into multiple modules.
-  * Why This Should Be Fixed: Large modules can be difficult to modify, extend, and debug.
-  * Likely Cause: A module has multiple, related elements that could be easily separated from one another.
-  * How to Fix: Create smaller modules for logical sub-modules and refer to those modules from the original God Class.
-  * Example Fix: https://github.com/SasView/sasview/pull/3776 - The [FittingWidget](https://github.com/SasView/sasview/blob/main/src/sas/qtgui/Perspectives/Fitting/FittingWidget.py) module once housed all fitting-related logic, making it difficult to change due to its enormity. The staged refactoring separated the God Class into a series of logical sub-widgets.
-* Developer Congestion
-  * Indicates: Multiple developers are working on the same code, which can lead to bottlenecks and conflicts.
-  * Why This Should Be Fixed: 
-  * Likely Cause:
-  * How to Fix:
-  * Example: 
-* Cyclomatic Complexity
-  * Indicates: A high number of conditional statements in a function. 
-  * Why This Should Be Fixed: 
-  * Likely Cause:
-  * How to Fix:
-  * Example: 
-* DRY (Don't Repeat Yourself)
-  * Indicates: Similar logic is duplicated in multiple places, and when one area is modified, the other also requires changes.
-  * Why This Should Be Fixed: 
-  * Likely Cause:
-  * How to Fix:
-  * Example: 
-* Primitive Obsession
-  * Indicates: Basic types (e.g. `str`, `float`, `int`, etc.) are used to represent complex concepts (e.g. `EmailAddress`, `Money`, `ZipCode`, etc.)
-  * Why This Should Be Fixed: 
-  * Likely Cause:
-  * How to Fix:
-  * Example: 
-* Large Method
-  * Indicates: Modules with a large number of lines of code.
-  * Why This Should Be Fixed: 
-  * Likely Cause:
-  * How to Fix:
-  * Example: 
-* Nested Complexity
-  * Indicates: Conditional statements within conditional statements, within conditional statements...
-  * Why This Should Be Fixed: 
-  * Likely Cause:
-  * How to Fix:
-  * Example: 
-* Bumpy Road
-  * Indicates: A function has with multiple if/else statements or for loops within it.
-  * Why This Should Be Fixed: 
-  * Likely Cause:
-  * How to Fix:
-  * Example: 
+  * __Indicates:__ A class has a large set of related logic, but has grown large and some of that logic can likely be separated into multiple modules.
+  * __Why This Should Be Fixed:__ Large classes can be difficult to modify, extend, and debug.
+  * __How to Fix:__ Create smaller logical sub-classes and refer to those class from the original God Class.
+  * __Example Fix:__ https://github.com/SasView/sasview/pull/3776 - The [FittingWidget](https://github.com/SasView/sasview/blob/main/src/sas/qtgui/Perspectives/Fitting/FittingWidget.py) class once housed all fitting-related logic, making it difficult to change due to its enormity. The staged refactoring separated the God Class into a series of logical sub-widgets.
+* Brain Method (God Method)
+  * __Indicates:__ A single, large method or function that does a large number of tasks.
+  * __Why This Should Be Fixed:__ Large modules can be difficult to modify and debug.
+  * __How to Fix:__ Separate logical parts of the larger method in many, smaller methods.
+  * __Example Fix:__ 
+* Bumpy Road Ahead
+  * __Indicates:__ A function has deeply nested conditional statements within it.
+  * __Why This Should Be Fixed:__ 
+  * __How to Fix:__ 
+  * __Example Fix:__ 
+* Code Duplication
+  * __Indicates:__ Similar logic is duplicated in multiple places, and when one area is modified, the other also requires changes.
+  * __Why This Should Be Fixed:__ 
+  * __How to Fix:__ 
+  * __Example Fix:__ 
 * Complex Conditional
-  * Indicates: An expression has multiple, branched logical operations within it.
-  * Why This Should Be Fixed: 
-  * Likely Cause:
-  * How to Fix:
-  * Example: 
-* Large Assertion Blocks
-  * Indicates: A function has consecutive assert statements.
-  * Why This Should Be Fixed: 
-  * Likely Cause:
-  * How to Fix:
-  * Example: 
+  * __Indicates:__ An expression has multiple, branched logical operations within it.
+  * __Why This Should Be Fixed:__ 
+  * __How to Fix:__ 
+  * __Example Fix:__ 
+* Complex Method
+  * __Indicates:__ 
+  * __Why This Should Be Fixed:__ 
+  * __How to Fix:__ 
+  * __Example Fix:__ 
+* Constructor Over-Injection
+  * __Indicates:__ 
+  * __Why This Should Be Fixed:__ 
+  * __How to Fix:__ 
+  * __Example Fix:__ 
+* Cyclomatic Complexity
+  * __Indicates:__ A high number of conditional statements in a function. 
+  * __Why This Should Be Fixed:__
+  * __How to Fix:__
+  * __Example:__
+* Deep, Global Nested Complexity
+  * __Indicates:__ 
+  * __Why This Should Be Fixed:__ 
+  * __How to Fix:__ 
+  * __Example Fix:__ 
+* Deep, Nested Complexity
+  * __Indicates:__ Conditional statements within conditional statements, within conditional statements...
+  * __Why This Should Be Fixed:__ 
+  * __How to Fix:__ 
+  * __Example Fix:__ 
 * Duplicated Assertion Blocks
-  * Indicates: Multiple functions have the same assert statements.
-  * Why This Should Be Fixed: 
-  * Likely Cause:
-  * How to Fix:
-  * Example: 
+  * __Indicates:__ Multiple functions have the same assert statements.
+  * __Why This Should Be Fixed:__ 
+  * __How to Fix:__ 
+  * __Example Fix:__ 
+* Excess Number of Function Arguments
+  * __Indicates:__ 
+  * __Why This Should Be Fixed:__ 
+  * __How to Fix:__ 
+  * __Example Fix:__ 
+* Global Conditionals
+  * __Indicates:__ 
+  * __Why This Should Be Fixed:__ 
+  * __How to Fix:__ 
+  * __Example Fix:__ 
+* Large Assertion Blocks
+  * __Indicates:__ A function has consecutive assert statements.
+  * __Why This Should Be Fixed:__ 
+  * __How to Fix:__ 
+  * __Example Fix:__ 
+* Large Embedded Code Block
+  * __Indicates:__ 
+  * __Why This Should Be Fixed:__ 
+  * __How to Fix:__ 
+  * __Example Fix:__ 
+* Large Method
+  * __Indicates:__ Modules with a large number of lines of code.
+  * __Why This Should Be Fixed:__ 
+  * __How to Fix:__ 
+  * __Example Fix:__ 
+* Lines of Code in a Single File
+  * __Indicates:__ 
+  * __Why This Should Be Fixed:__ 
+  * __How to Fix:__ 
+  * __Example Fix:__ 
+* Lines of Declarations in a Single File
+  * __Indicates:__ 
+  * __Why This Should Be Fixed:__ 
+  * __How to Fix:__ 
+  * __Example Fix:__ 
+* Low Cohesion
+  * __Indicates:__ A module has multiple unrelated tasks.
+  * __Why This Should Be Fixed:__ If elements in a module are unrelated, finding the logical element and debugging them will be more difficult for developers.
+  * __How to Fix:__ Move the unrelated element(s) to its/their own module, or to an existing module that makes more sense.
+  * __Example Fix:__ https://github.com/SasView/sasview/pull/3535 - Moved many user-specific file handling methods into the user.py module to better enable developers in finding these methods.
+* Missing Arguments Abstractions
+  * __Indicates:__ 
+  * __Why This Should Be Fixed:__ 
+  * __How to Fix:__ 
+  * __Example Fix:__ 
+* Number of Functions in a Single Module
+  * __Indicates:__ A module has a large number of functions in it.
+  * __Why This Should Be Fixed:__ The larger logic base a module has, the more likely you will be able to separate the module into smaller, more focused modules. Doing this makes the code more human readable and maintainable.
+  * __How to Fix:__ 
+  * __Example Fix:__ 
+* Overall Code Complexity
+  * __Indicates:__ 
+  * __Why This Should Be Fixed:__ 
+  * __How to Fix:__ 
+  * __Example Fix:__ 
+* Overall Function Size
+  * __Indicates:__ A function with more lines of code than is set in the configuration setting `function_lines_of_code_alert`.
+  * __Why This Should Be Fixed:__ Large functions can almost always be separated into smaller, logical bits. By separating, the code becomes more human readable, thus, more maintainable.
+  * __How to Fix:__ 
+  * __Example Fix:__ 
+* Primitive Obsession
+  * __Indicates:__ Basic types (e.g. `str`, `float`, `int`, etc.) are used to represent complex concepts (e.g. `EmailAddress`, `Money`, `ZipCode`, etc.)
+  * __Why This Should Be Fixed:__ 
+  * __How to Fix:__ 
+  * __Example Fix:__ 
+* String Heavy Function Arguments
+  * __Indicates:__ A function is passed a large number of strings as a part of the function call.
+  * __Why This Should Be Fixed:__ Strings are often used in lieu of other objects that should be used instead.
+  * __How to Fix:__ 
+  * __Example Fix:__ 
+
+Thresholds:
+
+The following thresholds are set in the `.codescene/code-health-rules.json` file.
+* constructor_max_arguments - 7
+* file_lines_of_code_for_alert - 5000
+* file_lines_of_code_for_critical_alert - 2500
+* file_lines_of_code_for_warning - 1000
+* file_mean_cyclomatic_complexity_warning - 8
+* function_bumpy_road_bumps_for_warning - 8
+* function_bumpy_road_nesting_level_depth - 25
+* function_complex_conditional_branches_alert - 25
+* function_complex_conditional_branches_warning - 10
+* function_cyclomatic_complexity_alert - 25
+* function_cyclomatic_complexity_warning - 5
+* function_lines_of_code_alert - 2500
+* function_lines_of_code_warning - 100
+* function_max_arguments - 7
+* function_nesting_depth_warning - 10
