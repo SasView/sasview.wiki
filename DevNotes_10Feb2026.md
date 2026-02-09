@@ -1,20 +1,21 @@
 
 ## General updates (roundtable)
 
-* Generic Scattering Calculator redesign working group: Feb 13th
+* Generic Scattering Calculator redesign working group: Feb 12th
 * Refactoring project quarterly hackathons — update (Jeff) 
   * [[RefactorHackathon‐2026‐1]]
-  * Status meeting held on February 6
-  * March 13 final planning  - March 16 and 17 for work 
+  * Project status meeting held on February 6 - Jeff to give overview
+  * March 13 final planning - March 16 and 17 for work
 * Strategy for adding new models to core and marketplace (Wojtek)
   * Paul B and Wojtek to discuss starting a working group and making a call 
 * Neutron GRC (Barcelona, April) — registration deadline Mar 29, update (Yun)
   * March 29 deadline for application (= required for registration)
   * Posters are limited to 74
-* Impact of SasView
-  * Users and downloads
-  * Publications - Need updated list https://www.sasview.org/publications/. (https://github.com/SasView/saspubs and zenodo)
-  * Need a process to capture these data better
+* Tracking the impact of SasView
+  * Metrics: Users, downloads, publications, citations
+  * Download statistics: https://tooomm.github.io/github-release-stats/?username=sasview&repository=sasview
+  * Publications: https://www.sasview.org/publications/. Need to update list on Zenodo and fix the bit rot in https://github.com/SasView/saspubs
+  * Usage analytics: Revisit https://github.com/SasView/sasview/pull/2702?
 * ACNS tutorial proposals open...
 
 ---
@@ -48,14 +49,14 @@
     * Adjust limits for Guinier-Porod model - [#667](https://github.com/SasView/sasmodels/pull/667)
 
 * 6.2.0:
-  * Proposed release date: July 2026
+  * Proposed release date: July 2026(?)
   * Release manager wanted! (Paul S., Wojtek P., or Piotr W.?)
 
 ---
 
 ## ADRs
 
-* Sent to mailing list:
+* Sent to mailing list for final review:
   * Revision: Creating ADRs -  https://github.com/orgs/SasView/discussions/3583
   * Citing SasView and Parallel Projects - https://github.com/orgs/SasView/discussions/3503#discussioncomment-15478775
   * Type hints - https://github.com/orgs/SasView/discussions/3170#discussioncomment-15270540
@@ -67,7 +68,7 @@
 
 ## Pull requests 
 
-### SasView/sasview (17 open PRs)
+### SasView/sasview (18 open PRs)
 
 **Merge candidates (approved review: 3)**
 
@@ -82,11 +83,15 @@
 * [#2782](https://github.com/SasView/sasview/pull/2782) — Interpolation for operations (**Draft; long-running**)
 * [#2315](https://github.com/SasView/sasview/pull/#2315) — Auto-plot data sent to fitting (**Draft; long-running**)
 
-**Needs review (8)**
+**Needs review (11)**
 
+* [#3863](https://github.com/SasView/sasview/pull/3863) — Use GuiUtils.communicate wherever possible
+* [#3862](https://github.com/SasView/sasview/pull/3862) — Standardize colors
+* [#3861](https://github.com/SasView/sasview/pull/3861) — Invariant Perspective Code Cleanup
 * **[#3847](https://github.com/SasView/sasview/pull/3847) — Remove QtWebEngine; use system browser**
 * **[#3832](https://github.com/SasView/sasview/pull/3832) — Angularly replicated “symmetric” slicers**
 * **[#3786](https://github.com/SasView/sasview/pull/3786) — Support for SAXS fitting (v2)**
+* [#3761](https://github.com/SasView/sasview/pull/3761) — Keep tabbed plotter inside main window (**Draft**)
 * [#3456](https://github.com/SasView/sasview/pull/3456) — Test PDF viewing (**Draft**)
 * [#3111](https://github.com/SasView/sasview/pull/3111) — Plotting refactor integration (**Draft**)
 * [#3006](https://github.com/SasView/sasview/pull/3006) — Refactoring Branch (**Draft**)
@@ -118,9 +123,9 @@
 
 **Changes Required (failing unit tests: 1)**
 
-* [#47](https://github.com/SasView/sasdata/pull/47) — Finishing the manipulations.py rewrite (opened Sep 17, 2023)
+* [#47](https://github.com/SasView/sasdata/pull/47) — Finishing the manipulations.py rewrite
 
-**Needs review (4)**
+**Needs review (5)**
 
 * [#186](https://github.com/SasView/sasdata/pull/186) — Adds trig and exp operations (opened Feb 2, 2026)
 * [#185](https://github.com/SasView/sasdata/pull/185) — Perf: optimize string concatenation using `.join()` (opened Jan 24, 2026)
