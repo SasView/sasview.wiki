@@ -7,14 +7,19 @@
   * Project status meeting held on February 6 - Jeff to give overview
   * March 13 final planning - March 16 and 17 for work
 * Strategy for adding new models to core and marketplace (Wojtek)
-  * Paul B and Wojtek to discuss starting a working group and making a call 
+  * Paul B and Wojtek to discuss starting a working group and making a call
+    * nothing new - focusing on GSC work first 
 * Neutron GRC (Barcelona, April) — registration deadline Mar 29, update (Yun)
   * March 29 deadline for application (= required for registration)
   * Posters are limited to 74
+    * actually the limit it turns out to be much larger
+    * Over 145 applications so far and is looking to be an exciting conference
+    * Still would like to sort out a person to present a SasView poseter
 * Tracking the impact of SasView
   * Metrics: Users, downloads, publications, citations
   * Download statistics: https://tooomm.github.io/github-release-stats/?username=sasview&repository=sasview
   * Publications: https://www.sasview.org/publications/. Need to update list on Zenodo and fix the bit rot in https://github.com/SasView/saspubs
+    * Also note that fixing the code will not do much unless we also update the Zenodo database with actual publications
   * Usage analytics: Revisit https://github.com/SasView/sasview/pull/2702?
 * ACNS tutorial proposals open...
 
@@ -48,6 +53,8 @@
     * Adding truncated octahedron model (python and c) - [#687](https://github.com/SasView/sasmodels/pull/687)
     * Fix RepeatedKernelRetrieval error in OpenCL - [#677](https://github.com/SasView/sasmodels/pull/677)
     * Adjust limits for Guinier-Porod model - [#667](https://github.com/SasView/sasmodels/pull/667)
+  * Discussion: Should we separate the releases of each package and make them independent of each other? 
+  * Recommendation from meeting is no sasmodels release this go and instead do it for 6.2 release
 
 * 6.2.0:
   * Proposed release date: July 2026(?)
