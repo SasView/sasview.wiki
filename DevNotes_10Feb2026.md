@@ -22,7 +22,8 @@
 
 ## Next contributor camp 
 
-* Venue scouting: Prague / Paris (SOLEIL or LPS Orsay) / ILL - Any updates?
+* Venue scouting: Prague / Paris (SOLEIL or LPS Orsay) / ILL - Paul to give update
+  * https://github.com/SasView/sasview/wiki/CodeCampPlanning
   * Soleil not possible for 2026 due to availability of conference services. 2027 or 2028? Start planning now!
   * Dominika is very interested to host in Prague - Paul B. in contact.
   * ILL - Paul G. working on it.
@@ -69,6 +70,7 @@
 ## Pull requests 
 
 ### SasView/sasview (18 open PRs)
+https://github.com/SasView/sasview/pulls
 
 **Merge candidates (approved review: 3)**
 
@@ -98,6 +100,7 @@
 * [#2940](https://github.com/SasView/sasview/pull/2940) — Plotting refactor (**Draft**)
 
 ### SasView/sasmodels (14 open PRs)
+https://github.com/SasView/sasmodels/pulls
 
 **Merge candidates (approved review: 1)**
 
@@ -120,6 +123,7 @@
 * [#449](https://github.com/SasView/sasmodels/pull/449) — WIP: spelling fixes in two_power_law (**Draft; changes requested**)
 
 ### SasView/sasdata (8 open PRs)
+https://github.com/SasView/sasdata/pulls
 
 **Changes Required (failing unit tests: 1)**
 
@@ -141,6 +145,7 @@
 ---
 
 ## Help desk staffing
+https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk
 
 * Covered through May (need summer coverage)
 
