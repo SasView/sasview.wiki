@@ -71,6 +71,7 @@
   * Ruff and Linting - https://github.com/orgs/SasView/discussions/3171#discussioncomment-15497631
 * Discuss:
   * Use the browser instead of built-in window - https://github.com/orgs/SasView/discussions/3511 (related PR: [#3847](https://github.com/SasView/sasview/pull/3847) — Remove QtWebEngine; use system browser)
+    * Question was raised as to whether this should just be a usual PR change or an actual ADR. Most seemed to believe an ADR was appropriate but agreed some more discussion should be allowed.
 
 ---
 
