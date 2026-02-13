@@ -21,7 +21,7 @@ Below, some basic requirements as listed. That said, it is sometimes necessary t
          -    The other rooms are mostly for breakouts and should hold at least 6 classroom and preferably larger. Often this can be a conference room with a big table. There should be a white board or flipcharts available for discussions.
     -   Preferably there should be plenty of open gathering spaces nearby and/or more rooms
     -   Space/access to provide coffee, tea, water and snacks is a requirement as is the ability to serve Pizza (or otherwise catered) working lunch (see costs section below).
-    -   Space for posters to be displayed throughout the 7 day workshop, ideally in the large common working room.
+    -   Space for posters to be displayed throughout the 7 day workshop, ideally in the large common working room. NOTE: this is a new feature introduced at the Munich camp and deemed very useful.
 -   FACILITIES NEEDED
     -    Computer Projection Presentation ability should be available in the main room at least. Availability in breakouts is as strong plus. This is for both presentations and possible hybrid discussions. Rooms do not need to be video conferencing ready but would be a plus (VC can be conducted using individual laptops as necessary).
     -   WIFI: Good wifi for group is needed.
