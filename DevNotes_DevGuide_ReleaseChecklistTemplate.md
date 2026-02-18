@@ -4,11 +4,25 @@ This is a template checklist that release managers can use to populate release c
 
 ## Prerequisites
 
-A developer will need the following permissions in order to draft, publish and finalize a release.
+A contributor will need the following permissions in order to draft, publish and finalize a release.
 - Push access to all appropriate repos (flatpak, docs, sasview.github.io <ANY OTHERS>)
   - Flathub: https://github.com/flathub/org.sasview.sasview
   - Repo for sasview.org: https://github.com/SasView/sasview.github.io
   - Repo for sasview web documatation: https://github.com/SasView/docs
+
+A contributor will need to commit the following amount of time during the course of the release.
+- Initial planning phase
+  - The initial planning phase requires 1-2 person days to ensure everything is ready for a release, including the type of release, what is included in the release, and preparing each repository for the release.
+- For each pre, final, and post release
+  - Each pre and post release requires 2-4 person hours to complete
+  - The changes required for the final release require approximately one person day of work to manage, implement and release.
+- Between each release
+  - Typically, the release manager ensures pull requests for an upcoming release are tested and work as expected.
+  - Between each release, the time varies, depending on the number of pull requests and changes required.
+  - The release manager will likely run 1-2 biweekly calls during the course of the release cycle. Each call is 1 hour long, and preparing for the meeting takes an additional 1-4 person hours.
+- Post release
+  - Once the final release is published, the post-release tasks take approximately 1 person day to complete.
+- Overall, 7-14 person days are required, in total, for a complete release.
 
 ## All releases
 
@@ -71,11 +85,10 @@ This checklist is general enough it can be applied to all repos, but has element
     - [ ] Copy installed docs into top level of the repo
     - [ ] Commit and push
 - [ ] Update sasview.github.io with SasView-related release information
-  - [ ] Update release link in download.md {v}
   - [ ] Update latestversion.json {v}
-  - [ ] Update 'Current Release' link in download.md {v}
+  - [ ] Update 'Current Release' link in `download.md` {v}
   - [ ] Create post on website to announce new release (in `_posts` directory) {v}
-  - [ ] Update cite.md with latest release citation information {v}
+  - [ ] Update cite.md with latest release citation information {v,d,m}
 - [ ] Announce release to users@sasview.org (with 'newsletter')
 - [ ] Announce release to sa_scat & neutron mailing lists
 - [ ] Publish zenodo record {v,d,m}
