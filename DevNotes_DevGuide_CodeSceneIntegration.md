@@ -7,7 +7,7 @@ CodeScene has two primary modes of operation; the first is to run weekly scans o
 
 The weekly scan gives each project file a score out of ten based on the existing technical debt in the file. The summary page shows the average code health score, the average score for files with the highest development activity (Hotspots), and the worst performer. The summary also lists files recently improved and those that declined in health.
 
-Pull request integration is an automated tool that analyzes new code submitted through pull requests. If the analysis finds a critical health issue, which are outlined below, the bot will give comments on each failing issue, and submit a review with changes requested.
+Pull request integration is an automated tool that analyzes new code submitted through pull requests. If the analysis finds a critical health issue, all of which are outlined below, the bot will give comments on each failing issue, and submit a review with changes requested.
 
 Scoring System
 --------------
@@ -24,7 +24,7 @@ Pull request integration will be implemented in a staged process. Currently, sas
 Integration plan:
 * Write an ADR on CodeScene usage and code health (In progress - https://github.com/orgs/SasView/discussions/3171#discussioncomment-14214525)
 * Write a wiki outlining the errors associated with CodeScene and how to fix them (in progress - this wiki!)
-* Add a codescene configuration file to every repo, with every check turned off (In progress - done for [sasdata](https://github.com/SasView/sasdata/tree/master/.codescene), todo for sasview and sasmodels)
+* Add a CodeScene configuration file to every repo, with every check turned off (In progress - done for [sasdata](https://github.com/SasView/sasdata/tree/master/.codescene), todo for sasview and sasmodels)
 * Enable the Minimal Safety Net for the sasdata repo
 * Enable the Minimal Safety Net for all repos, and add the Quality Guardians checks to sasdata
 * Enable the Quality Guardians checks to all repos and add the Elevate Code Health checks to sasdata
@@ -42,19 +42,19 @@ Definitions:
 
 Coding Rules:
 * Brain Class (God Class)
-  * __Indicates:__ A class has a large set of related logic, but has grown large and some of that logic can likely be separated into multiple modules.
+  * __Indicates:__ A class has a large set of semi-related logic, but has grown large and some of those logic elements can be separated into their own modules.
   * __Why This Should Be Fixed:__ Large classes can be difficult to modify, extend, and debug.
   * __How to Fix:__ Create smaller logical sub-classes and refer to those class from the original God Class.
   * __Example Fix:__ https://github.com/SasView/sasview/pull/3776 - The [FittingWidget](https://github.com/SasView/sasview/blob/main/src/sas/qtgui/Perspectives/Fitting/FittingWidget.py) class once housed all fitting-related logic, making it difficult to change due to its enormity. The staged refactoring separated the God Class into a series of logical sub-widgets.
 * Brain Method (God Method)
   * __Indicates:__ A single, large method or function that does a large number of tasks.
   * __Why This Should Be Fixed:__ Large modules can be difficult to modify and debug.
-  * __How to Fix:__ Separate logical parts of the larger method in many, smaller methods.
+  * __How to Fix:__ Separate logical parts of the larger method into many, smaller methods.
   * __Example Fix:__ 
 * Bumpy Road Ahead
   * __Indicates:__ A function has deeply nested conditional statements within it.
-  * __Why This Should Be Fixed:__ 
-  * __How to Fix:__ 
+  * __Why This Should Be Fixed:__ The deeper the nesting, the more difficult for a human to read and follow the logic.
+  * __How to Fix:__ Either move some of the nested elements into their own modules, or rethink how the module can be written.
   * __Example Fix:__ 
 * Code Duplication
   * __Indicates:__ Similar logic is duplicated in multiple places, and when one area is modified, the other also requires changes.
