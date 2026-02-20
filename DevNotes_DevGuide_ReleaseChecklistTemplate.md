@@ -56,6 +56,7 @@ This checklist is general enough it can be applied to all repos, but has element
 - [ ] Run `python ./sasview/build_tools/release_automation.py` with appropriate arguments to generate a draft zenodo record {v}
 - [ ] Commit DOI to release branch {v}
 - [ ] Update the license and copyright years {v,d,m}
+- [ ] For each repository, create a master issue to track all issues that will be fixed during the release, and any new issues noted while testing release candidates. {v,d,m}
 
 ### Release process
 
