@@ -2,7 +2,7 @@
 * Release date: Next two weeks
 * RC1 is available - https://github.com/SasView/sasview/releases/tag/v6.1.3rc1
 * Release checklist - https://github.com/SasView/sasview/wiki/v6.1.3
-* Not including: https://github.com/SasView/sasview/pull/3846 (truthiness check) - Changes to `FittingController.py` which isn't in v6.1.0
+* Not including (without changes): https://github.com/SasView/sasview/pull/3846 (truthiness check) - Changes to `FittingController.py` which isn't in v6.1.0
 * Only other thing to maybe include: https://github.com/SasView/sasview/pull/3871 - Fitting optimizer selection broken after project load
 * No sasmodels or sasdata releases
 
