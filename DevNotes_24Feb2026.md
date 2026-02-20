@@ -41,44 +41,36 @@
 ## Releases
 
 * 6.1.3: 
-  * **6.1.3rc1** exists (Dec 18, 2025); nightly builds ongoing
+  * **6.1.3rc1** exists (Feb 18, 2026); nightly builds ongoing
   * What’s left for 6.1.3 final:
     * Pull requests: https://github.com/SasView/sasview/pulls?q=is%3Apr+is%3Aopen+label%3A%22SasView+6.1.3%22
     * Issues: https://github.com/SasView/sasview/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22SasView%206.1.3%22
+    * Master issue tracker: https://github.com/SasView/sasview/issues/3882
   * Target release date:
-    * RC: Feb. 17
-    * Final release: Feb. 23
-  * Sasmodels 1.0.13 release with latest changes?
-    * Correct typo in docs variable description - [#692](https://github.com/SasView/sasmodels/pull/692)
-    * Remove polydispersity from Sq models - [#691](https://github.com/SasView/sasmodels/pull/691)
-    * Adding truncated octahedron model (python and c) - [#687](https://github.com/SasView/sasmodels/pull/687)
-    * Fix RepeatedKernelRetrieval error in OpenCL - [#677](https://github.com/SasView/sasmodels/pull/677)
-    * Adjust limits for Guinier-Porod model - [#667](https://github.com/SasView/sasmodels/pull/667)
-  * Discussion: Should we separate the releases of each package and make them independent of each other? 
-  * Recommendation from meeting is no sasmodels release this go and instead do it for 6.2 release
+    * Final release: Feb. 27
 
 * 6.2.0:
-  * Proposed release date: June 2026(?)
-  * Release manager - Sujaya?
+  * Proposed release date: ~June 2026
+  * Release manager - Sujaya
 
 ---
 
 ## ADRs
 
-* Sent to mailing list for final review:
-  * Revision: Creating ADRs -  https://github.com/orgs/SasView/discussions/3583
-  * Citing SasView and Parallel Projects - https://github.com/orgs/SasView/discussions/3503#discussioncomment-15478775
-  * Type hints - https://github.com/orgs/SasView/discussions/3170#discussioncomment-15270540
+* Finalized:
+  * Revision: Creating ADRs -  https://github.com/orgs/SasView/discussions/3875
+  * Citing SasView and Parallel Projects - https://github.com/orgs/SasView/discussions/3876
+  * Type hints - https://github.com/orgs/SasView/discussions/3877
+* Sent for review (more work desired):
   * Ruff and Linting - https://github.com/orgs/SasView/discussions/3171#discussioncomment-15497631
 * Discuss:
-  * Use the browser instead of built-in window - https://github.com/orgs/SasView/discussions/3511 (related PR: [#3847](https://github.com/SasView/sasview/pull/3847) — Remove QtWebEngine; use system browser)
-    * Question was raised as to whether this should just be a usual PR change or an actual ADR. Most seemed to believe an ADR was appropriate but agreed some more discussion should be allowed.
+  * Define release process and release manager role
 
 ---
 
 ## Pull requests 
 
-### SasView/sasview (18 open PRs)
+### SasView/sasview (24 open PRs)
 https://github.com/SasView/sasview/pulls
 
 **Merge candidates (approved review: 3)**
@@ -117,11 +109,11 @@ https://github.com/SasView/sasmodels/pulls
 
 **Needs review (13)**
 
-* [#694](https://github.com/SasView/sasmodels/pull/694) — Pure python truncated octahedron (Adds numba as a dependency)
+* [#699](https://github.com/SasView/sasmodels/pull/699) — Nanoprisms Model
+* [#694](https://github.com/SasView/sasmodels/pull/694) — Pure python truncated octahedron
 * [#689](https://github.com/SasView/sasmodels/pull/689) — Model for a mixture of two homopolymers (RPA case 0) (**Draft; approved**)
 * [#676](https://github.com/SasView/sasmodels/pull/676) — Update examples and plotters for bumps webview
 * [#673](https://github.com/SasView/sasmodels/pull/673) — Fix limits on angles and angular dispersity
-* [#671](https://github.com/SasView/sasmodels/pull/671) — Update orientation viewer
 * [#665](https://github.com/SasView/sasmodels/pull/665) — Send data mask from theory calculator into plotter
 * [#658](https://github.com/SasView/sasmodels/pull/658) — Simple adaptive integration
 * [#651](https://github.com/SasView/sasmodels/pull/651) — Allow sasmodels.compare to use bumps webview (no wx)
@@ -134,14 +126,13 @@ https://github.com/SasView/sasmodels/pulls
 ### SasView/sasdata (8 open PRs)
 https://github.com/SasView/sasdata/pulls
 
-**Changes Required (failing unit tests: 1)**
+**Merge Candidates**
 
 * [#47](https://github.com/SasView/sasdata/pull/47) — Finishing the manipulations.py rewrite
 
 **Needs review (5)**
 
-* [#186](https://github.com/SasView/sasdata/pull/186) — Adds trig and exp operations (opened Feb 2, 2026)
-* [#185](https://github.com/SasView/sasdata/pull/185) — Perf: optimize string concatenation using `.join()` (opened Jan 24, 2026)
+* [#185](https://github.com/SasView/sasdata/pull/185) — Perf: optimize string concatenation using `.join()`
 * [#101](https://github.com/SasView/sasdata/pull/101) — 48 fractional binning (**Draft**)
 * [#79](https://github.com/SasView/sasdata/pull/79) — Refactoring Branch (**Draft**)
 * [#62](https://github.com/SasView/sasdata/pull/62) — Interpolations for data operations (**Draft**)
