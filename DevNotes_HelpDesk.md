@@ -14,7 +14,8 @@ Current Roster
 
 | Month | Primary | Secondary |
 | ----- | ------- | --------- | 
-| May, 2026 | Paul Grosskopf | --- |
+| May, 2026 | Wojciech Potrzebowski | --- |
+| May, 2026 | Paul Grosskopf | Wojciech Potrzebowski |
 | April, 2026 | Paul Sharp | Paul Grosskopf |
 | March, 2026 | Yun Liu | Paul Sharp |
 | February, 2026 | Jeff Krzywon | Yun Liu |
