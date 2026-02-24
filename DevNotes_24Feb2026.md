@@ -1,7 +1,7 @@
 
 ## General updates (roundtable)
 
-* Generic Scattering Calculator redesign working group: Any updates? (Wojtek
+* Generic Scattering Calculator redesign working group: Any updates? (Wojtek)
 * Refactoring project quarterly hackathons (Jeff)
   * [[RefactorHackathon‐2026‐1]]
   * March 13 final planning - March 16 and 17 for work
@@ -14,14 +14,13 @@
     * actually the limit it turns out to be much larger
     * Over 145 applications so far and is looking to be an exciting conference
     * Still would like to sort out a person to present a SasView poster
-* Tracking the impact of SasView
+* Tracking the impact of SasView - Best methods?
   * Metrics: Users, downloads, publications, citations
   * Download statistics: https://tooomm.github.io/github-release-stats/?username=sasview&repository=sasview
   * Publications: https://www.sasview.org/publications/
     * Need to update list on Zenodo. Braydon started a publication review utility at https://github.com/tsole0/saspub-reviewer
-    * Need to get cross-repo pushes fixed in https://github.com/SasView/saspubs/pull/10
-    * Also note that fixing the code will not do much unless we also update the Zenodo database with actual publications
-  * Usage analytics: Revisit https://github.com/SasView/sasview/pull/2702?
+    * Auto-updater (mostly) working in https://github.com/SasView/sasview.github.io/tree/master/.github/workflows
+  * Usage analytics
 * Brian Pauw fitting discussion
 
 ---
@@ -41,13 +40,13 @@
 ## Releases
 
 * 6.1.3: 
-  * **6.1.3rc1** exists (Feb 18, 2026); nightly builds ongoing
+  * **6.1.3rc1** is out (Feb 18, 2026); PLEASE TEST; nightly builds ongoing
   * What’s left for 6.1.3 final:
     * Pull requests: https://github.com/SasView/sasview/pulls?q=is%3Apr+is%3Aopen+label%3A%22SasView+6.1.3%22
     * Issues: https://github.com/SasView/sasview/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22SasView%206.1.3%22
     * Master issue tracker: https://github.com/SasView/sasview/issues/3882
   * Target release date:
-    * Final release: Feb. 27
+    * Final release: No later than Mar 6 (ideally Feb 25)
 
 * 6.2.0:
   * Proposed release date: ~June 2026
