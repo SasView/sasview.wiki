@@ -69,30 +69,31 @@
 
 ## Pull requests 
 
-### SasView/sasview (24 open PRs)
+### SasView/sasview (23 open PRs)
 https://github.com/SasView/sasview/pulls
 
-**Merge candidates (approved review: 3)**
+**Merge candidates (approved review: 1)**
 
-* [#3857](https://github.com/SasView/sasview/pull/3857) — Constrained fitting model reordering
-* **[#3846](https://github.com/SasView/sasview/pull/3846) — 2D params stuck at 0.0 (due to invalid truthiness check)**
-* **[#3843](https://github.com/SasView/sasview/pull/3843) — Allow PD and magnetic params in batch fitting**
+* [#3872](https://github.com/SasView/sasview/pull/3872) — Remove authors from release_automation.py
 
 **Changes requested (4)**
 
-* **[#3790](https://github.com/SasView/sasview/pull/3790) — Slider option for parameters**
-* **[#3842](https://github.com/SasView/sasview/pull/3842) — Add Pixi config file + setup automated versioning**
+* [#3790](https://github.com/SasView/sasview/pull/3790) — Slider option for parameters
+* [#3842](https://github.com/SasView/sasview/pull/3842) — Add Pixi config file + setup automated versioning
 * [#2782](https://github.com/SasView/sasview/pull/2782) — Interpolation for operations (**Draft; long-running**)
 * [#2315](https://github.com/SasView/sasview/pull/#2315) — Auto-plot data sent to fitting (**Draft; long-running**)
 
 **Needs review (11)**
 
+* [#3880](https://github.com/SasView/sasview/pull/3880) — Dependabot: download-artifact version bump
+* [#3879](https://github.com/SasView/sasview/pull/3879) — Fixes unique ID generation
+* [#3874](https://github.com/SasView/sasview/pull/3874) — Comment on filtering job
 * [#3863](https://github.com/SasView/sasview/pull/3863) — Use GuiUtils.communicate wherever possible
 * [#3862](https://github.com/SasView/sasview/pull/3862) — Standardize colors
 * [#3861](https://github.com/SasView/sasview/pull/3861) — Invariant Perspective Code Cleanup
-* **[#3847](https://github.com/SasView/sasview/pull/3847) — Remove QtWebEngine; use system browser**
-* **[#3832](https://github.com/SasView/sasview/pull/3832) — Angularly replicated “symmetric” slicers**
-* **[#3786](https://github.com/SasView/sasview/pull/3786) — Support for SAXS fitting (v2)**
+* [#3847](https://github.com/SasView/sasview/pull/3847) — Remove QtWebEngine; use system browser
+* [#3832](https://github.com/SasView/sasview/pull/3832) — Angularly replicated “symmetric” slicers
+* [#3786](https://github.com/SasView/sasview/pull/3786) — Support for SAXS fitting (v2)
 * [#3761](https://github.com/SasView/sasview/pull/3761) — Keep tabbed plotter inside main window (**Draft**)
 * [#3456](https://github.com/SasView/sasview/pull/3456) — Test PDF viewing (**Draft**)
 * [#3111](https://github.com/SasView/sasview/pull/3111) — Plotting refactor integration (**Draft**)
@@ -104,7 +105,7 @@ https://github.com/SasView/sasmodels/pulls
 
 **Merge candidates (approved review: 1)**
 
-* **[#533](https://github.com/SasView/sasmodels/pull/533) — Fixed switched nomenclature for length and width**
+* [#533](https://github.com/SasView/sasmodels/pull/533) — Fixed switched nomenclature for length and width
 
 **Needs review (13)**
 
@@ -131,6 +132,7 @@ https://github.com/SasView/sasdata/pulls
 
 **Needs review (5)**
 
+* [#188](https://github.com/SasView/sasdata/pull/188) — Allow unrecognised units (Refactoring)
 * [#185](https://github.com/SasView/sasdata/pull/185) — Perf: optimize string concatenation using `.join()`
 * [#101](https://github.com/SasView/sasdata/pull/101) — 48 fractional binning (**Draft**)
 * [#79](https://github.com/SasView/sasdata/pull/79) — Refactoring Branch (**Draft**)
@@ -139,7 +141,7 @@ https://github.com/SasView/sasdata/pulls
 **No reviews / not yet in review-required bucket (2)**
 
 * [#156](https://github.com/SasView/sasdata/pull/156) — Work on the SasData object definition (**Draft**)
-* **[#106](https://github.com/SasView/sasdata/pull/106) — Sasview database (**Draft**)**
+* [#106](https://github.com/SasView/sasdata/pull/106) — Sasview database (**Draft**) - Jeff to get merged into refactor branch
 
 ---
 
