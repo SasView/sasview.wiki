@@ -35,7 +35,16 @@
   * Need people to find publications
 
 **Pull Requests**
-* Discuss a couple specific ones
+* Symmetric Slicers: https://github.com/SasView/sasview/pull/3832
+* Use browser for help: https://github.com/SasView/sasview/pull/3847
+* Communicator singleton-like object: https://github.com/SasView/sasview/pull/3863
+* GUI Tests: https://github.com/SasView/sasview/pull/3867
+* Fit Report enhancements: https://github.com/SasView/sasview/pull/3870
+* SasModels use bumps webview: https://github.com/SasView/sasmodels/pull/676 and https://github.com/SasView/sasmodels/pull/651
+* SasModels pure python F(Q): https://github.com/SasView/sasmodels/pull/570
+* SasModels qmin: https://github.com/SasView/sasmodels/pull/665
+* SasModels angular dispersity: https://github.com/SasView/sasmodels/pull/673
+* SasData unrecognized units: https://github.com/SasView/sasdata/pull/188
 
 **ADRs**
 * To finalize:
