@@ -20,5 +20,20 @@ Dates were selected based on the results of a [Doodle Poll](https://doodle.com/g
 * Friday, March 13, 9 am EST/2 pm GMT/3 pm CET via zoom
 
 ## Work packages and assignments
+* Potential Work Packages (As of Feb. 27, 2026):
+  * SasView:
+    * Undo stack planning and design (http://github.com/orgs/SasView/discussions/2951)
+    * Data Explorer data/plot/trend/perspective representations
+    * Plotting refactor integration (port into refactor branch - ideally before the hackathon...)
+    * HDF file loader interface (general loader for any HDF file)
+    * MagSANS data handling
+    * Slicer front-end
+  * SasData:
+    * Data loaders (ensure all are working)
+    * Data Trends (finalize)
+    * Linear Algebra operations
+    * Slicing backend
+  * SasModels:
+    * SasData integration (remove built-in data objects)
 
 ## Summary
