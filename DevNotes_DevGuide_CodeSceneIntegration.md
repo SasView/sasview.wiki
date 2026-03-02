@@ -1,5 +1,5 @@
-[WIP] Code Scene Pull Request Integration
-=========================================
+Code Scene Pull Request Integration
+===================================
 
 CodeScene is a code analysis tool that helps to identify technical debt in software projects, gives insights in how to improve the technical debt, and offers planning and integration tools to minimize technical debt in existing and future work.
 
@@ -15,7 +15,7 @@ Scoring System
 
 The scoring system is from 0.0 to 10.0, with 10.0 being the highest possible score. The coding rules, listed below, are used as criteria for determining the score, but the algorithm is not published. To achieve a 10.0, all code must meet the default code rules and thresholds, as defined by CodeScene. For pull requests in sasview repositories that use the tool, CodeScene will only accept a pull request if all of the rules and thresholds set in our configuration files are met.
 
-https://codescene.com/product/code-health
+https://codescene.io/docs/guides/technical/code-health.html
 
 Pull Request Integration Scheme
 -------------------------------
@@ -41,41 +41,36 @@ Definitions:
 * Element: A variable or function as defined here.
 
 Coding Rules:
-* Brain Class (God Class)
+* _Brain Class (God Class)_
   * __Indicates:__ A class has a large set of semi-related logic, but has grown large and some of those logic elements can be separated into their own modules.
   * __Why This Should Be Fixed:__ Large classes can be difficult to modify, extend, and debug.
   * __How to Fix:__ Create smaller logical sub-classes and refer to those class from the original God Class.
   * __Example Fix:__ https://github.com/SasView/sasview/pull/3776 - The [FittingWidget](https://github.com/SasView/sasview/blob/main/src/sas/qtgui/Perspectives/Fitting/FittingWidget.py) class once housed all fitting-related logic, making it difficult to change due to its enormity. The staged refactoring separated the God Class into a series of logical sub-widgets.
-* Brain Method (God Method)
-  * __Indicates:__ A single, large method or function that does a large number of tasks.
+* _Brain Method (God Method)_
+  * __Indicates:__ A single, large method or function that does a large number of, often unrelated, tasks.
   * __Why This Should Be Fixed:__ Large modules can be difficult to modify and debug.
   * __How to Fix:__ Separate logical parts of the larger method into many, smaller methods.
-  * __Example Fix:__ 
-* Bumpy Road Ahead
+* _Bumpy Road Ahead_
   * __Indicates:__ A function has deeply nested conditional statements within it.
   * __Why This Should Be Fixed:__ The deeper the nesting, the more difficult for a human to read and follow the logic.
   * __How to Fix:__ Either move some of the nested elements into their own modules, or rethink how the module can be written.
-  * __Example Fix:__ 
-* Code Duplication
+* _Code Duplication_
   * __Indicates:__ Similar logic is duplicated in multiple places, and when one area is modified, the other also requires changes.
-  * __Why This Should Be Fixed:__ 
-  * __How to Fix:__ 
-  * __Example Fix:__ 
-* Complex Conditional
+  * __Why This Should Be Fixed:__ Duplicated code often requires all places with the duplicated code to change when the logic needs to change.
+  * __How to Fix:__ Create a separate module that has the duplicated code and call that module from the original modules.
+* _Complex Conditional_
   * __Indicates:__ An expression has multiple, branched logical operations within it.
-  * __Why This Should Be Fixed:__ 
-  * __How to Fix:__ 
-  * __Example Fix:__ 
-* Complex Method
+  * __Why This Should Be Fixed:__ This is similar to Bumpy Road, but for conditionals with a large number of options. Each conditional adds process time and requires future developers to know why all conditionals exist.
+  * __How to Fix:__ Add a match/case for speed, add an Enum to replace the if/elses, and/or subclass the base class for specific cases.
+* _Complex Method_
   * __Indicates:__ 
   * __Why This Should Be Fixed:__ 
   * __How to Fix:__ 
   * __Example Fix:__ 
-* Constructor Over-Injection
-  * __Indicates:__ 
-  * __Why This Should Be Fixed:__ 
-  * __How to Fix:__ 
-  * __Example Fix:__ 
+* _Constructor Over-Injection_
+  * __Indicates:__ The class constructor has a large number of parameters, suggesting the class also has a large number of parameters.
+  * __Why This Should Be Fixed:__ Passing a large number of parameters to a class suggests the class might be a God Class. Also, calling and reading the class may be difficult due to the number of arguments.
+  * __How to Fix:__ Either break up the class, similarly to a God Class, or use the `**kwargs` argument to allow arbitrary arguments to be passed to the method, and use `setattr(self, key, value)` to set the class variables through iteration.
 * Cyclomatic Complexity
   * __Indicates:__ A high number of conditional statements in a function. 
   * __Why This Should Be Fixed:__
