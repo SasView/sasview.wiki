@@ -19,4 +19,4 @@
 
 ### Code & Contributor Camps
 * [Latest Camp](Home#Code-Camps)
-* [Code Camp planning page](CodeCampPlanning)
+* [Contributor Camp planning page](CodeCampPlanning)
