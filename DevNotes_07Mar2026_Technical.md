@@ -1,5 +1,5 @@
 **AI And SasView**
-* Piotr
+* Piotr - quick demo of the ongoing effort at ESS to include AI in the SANS analysis framework. https://github.com/ai4se1dk
 
 **Status updates of ongoing projects**
 * SAXS fitting (Kristian): Jeff had questions
