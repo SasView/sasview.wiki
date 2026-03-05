@@ -1,0 +1,40 @@
+## NOTES from Breakout Group discussing needs for sasmodels
+#### In attendance:
+* Paul Butler
+* Stefan Hricov
+* Jan Scov Pedersen
+* Miguel Gonzales
+* Marianne Imperor
+* Paul Grosskopf
+* Sara Mokhtar
+* Kristian Leijte
+* Cristian Pilloni
+Neelima Paul
+
+#### Discussion
+The discussion was fairly wide ranging from the marketplace and how/when/what to move from the marketplace to sasmodels, to sasmodels infrastructure issues. Key actionable items that came out of the discussion are listed below.
+
+#### TASKS
+* SasView/sasmodels/sasdata **must** provide and work with full 3D Q vector.
+* All models should handle 3D Q vector
+* Gaussian deconvolution (rho(r) vs P(r))
+* sasmodels should provide the ability to provide precalculated items that are outside loops or use master curves
+* Upgrades to how model parameters are handled
+  * Provide access to Fitable vs not fitable but setable by the end user - e.g. physical parameters
+  * Provide easy access to derived parameter (i.e. calculated within the model and returned as derived parameters) 
+  * What are control parameters and can they be used for above? Replaced? Added to? Etc?
+  * Regarding ticket requesting integer parameters, it is not clear they are really needed. Certainly should be at the bottom of any priority list.
+* Fitting upgrades (SasView GUI issue)
+  * Allow fitting directly to data operations. For example fit to (data1 - f * data2) where data 2 might be an experimental background data -- can we use dataops?
+  * Plot SLD profile … or a FT of amplitudes? of fits .. for all models...
+* Integration interface improvements
+  * Expose more integration options to end users (number of points and maybe choice of type of integral) 
+  * Provide warnings in cases where integration may have issues? For example for very anisotropic parameters sets?
+* SQ additions
+  * Fractal should be an SQ straight up. NOTE: an issue already exists, as does code for it somewhere. Main question is how to handle backward compatibility.
+  * Need to provide aggregate SQ
+    * Linear
+    * Power law
+    * Random flight
+    * Compact
+  * Need to add Locally Monodisperse Approximation
