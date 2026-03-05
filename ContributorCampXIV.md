@@ -184,7 +184,7 @@ A tentative outline is posted below. The detailed agenda will be fleshed out ove
 <li><a href="ContributorCampXIV_Posters">Posters</a> all day</li>
 <li>Breakout Group Discussions as needed</li>
 <ul>
-<li>TBA</li>
+<li><a href="ContributorCampXIV_sasmodelsBreakout>Models Discussion Breakout</a></li>
 <li>TBA</li>
 </ul>
 </ul></td>
