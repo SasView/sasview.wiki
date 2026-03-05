@@ -27,6 +27,7 @@
       * Data Trends (finalize)
       * Linear Algebra operations
       * Slicing backend
+      * Package structure
     * SasModels:
       * SasData integration (remove built-in data objects)
 * SasPubs
