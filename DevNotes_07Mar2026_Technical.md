@@ -2,18 +2,18 @@
 * Piotr - quick demo of the ongoing effort at ESS to include AI in the SANS analysis framework. https://github.com/ai4se1dk
 
 **Status updates of ongoing projects**
-* SAXS fitting (Kristian): Jeff had questions
+* SAXS fitting (Kristian): Ready to merge? A second review would be helpful.
 * CodeScene and Ruff (Paul S./Jeff)
   * Linting work complete - ADR write-up available
   * CodeScene integration - [Wiki In Progress](https://github.com/SasView/sasview/wiki/DevNotes_DevGuide_CodeSceneIntegration)
     * Jeff to finish off write up for `Minimal Safety Net`
-    * What thresholds should we use for different things?
+    * What thresholds should we use for different things?: https://github.com/SasView/sasdata/blob/master/.codescene/code-health-rules.json
     * Once write up is finished and thresholds are decided, enable on sasdata
     * Add write up on `Quality Guardians`
     * https://codescene.io/docs/guides/pr-integration/integrate-into-ci-cd.html
 * Refactor Hackathon
   * https://github.com/SasView/sasview/wiki/RefactorHackathon%E2%80%902026%E2%80%901
-  * Fri Mar 13, Mon Mar 16, and Tues Mar 17
+  * Fri Mar 13, Mon Mar 16, and Tues Mar 17: USA time change so Fri meeting 10 AM EDT, 2 PM GMT, 3 PM CET unless Europeans want to change
   * Potential Work Packages:
     * SasView:
       * Undo stack planning and design (http://github.com/orgs/SasView/discussions/2951)
@@ -38,7 +38,6 @@
 * Symmetric Slicers: https://github.com/SasView/sasview/pull/3832
 * Use browser for help: https://github.com/SasView/sasview/pull/3847
 * Communicator singleton-like object: https://github.com/SasView/sasview/pull/3863
-* GUI Tests: https://github.com/SasView/sasview/pull/3867
 * Fit Report enhancements: https://github.com/SasView/sasview/pull/3870
 * SasModels use bumps webview: https://github.com/SasView/sasmodels/pull/676 and https://github.com/SasView/sasmodels/pull/651
 * SasModels pure python F(Q): https://github.com/SasView/sasmodels/pull/570
@@ -55,9 +54,9 @@
   * No link: Defining the release process and release manager - Jeff to create discussion
   * No Link: Contributing to SasView: Define the process, i.e. what the requestor needs to provide, level of support from the existing community, and 
   * https://github.com/orgs/SasView/discussions/3475: Release automation (can we assign some tasks...?)
+    * Create suggestion to discuss at Tuesday meeting?
     * Zenodo generation - `build_tools/release_automation.py`, but would need tweaks, the ability to commit changes, and the ability to change release tags
     * Pypi publishing - Work started in sasdata
     * Upload binaries to releases - Already working for nightly build
-
 
 **AOB?**
