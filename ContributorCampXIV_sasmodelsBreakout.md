@@ -6,8 +6,8 @@
 * Miguel Gonzales
 * Marianne Imperor
 * Paul Grosskopf
-* Sara Mokhtar
-* Kristian Leijte
+* Sara Mokhtari
+* Kristian Lytje
 * Cristian Pilloni
 Neelima Paul
 
