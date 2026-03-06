@@ -1,6 +1,11 @@
 **AI And SasView**
 * Piotr - quick demo of the ongoing effort at ESS to include AI in the SANS analysis framework. https://github.com/ai4se1dk
 
+**6.1.3**
+* Please test RC1: https://github.com/SasView/sasview/releases/tag/v6.1.3rc1
+* Issues? Add to https://github.com/SasView/sasview/issues/3882
+* Releasing next week (with or without testers)
+
 **Status updates of ongoing projects**
 * SAXS fitting (Kristian): Ready to merge? A second review would be helpful.
 * CodeScene and Ruff (Paul S./Jeff)
