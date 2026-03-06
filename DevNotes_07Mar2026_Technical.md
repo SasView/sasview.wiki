@@ -19,6 +19,10 @@
 * Refactor Hackathon
   * https://github.com/SasView/sasview/wiki/RefactorHackathon%E2%80%902026%E2%80%901
   * Fri Mar 13, Mon Mar 16, and Tues Mar 17: USA time change so Fri meeting 10 AM EDT, 2 PM GMT, 3 PM CET unless Europeans want to change
+  * Todo before hackathon
+    * Rebase branches
+    * plotting refactor rebased into refactor_24 branch
+    * Bug fixes in existing branches: https://github.com/orgs/SasView/projects/17/views/1
   * Potential Work Packages:
     * SasView:
       * Undo stack planning and design (http://github.com/orgs/SasView/discussions/2951)
