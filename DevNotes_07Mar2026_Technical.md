@@ -7,7 +7,7 @@
 * Releasing next week (with or without testers)
 
 **Status updates of ongoing projects**
-* SAXS fitting (Kristian): Ready to merge? A second review would be helpful.
+* SAXS fitting (Kristian): [Ready to merge?](https://github.com/SasView/sasview/pull/3786) A second review would be helpful.
 * CodeScene and Ruff (Paul S./Jeff)
   * Linting work complete - ADR write-up available
   * CodeScene integration - [Wiki In Progress](https://github.com/SasView/sasview/wiki/DevNotes_DevGuide_CodeSceneIntegration)
