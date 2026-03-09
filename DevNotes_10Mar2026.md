@@ -91,14 +91,18 @@ https://github.com/SasView/sasview/pulls
 ### SasView/sasmodels (8 open PRs)
 https://github.com/SasView/sasmodels/pulls
 
-**Needs review (6)**
+**Needs review - in Discussion (6)**
 
-* [#699](https://github.com/SasView/sasmodels/pull/699) — Nanoprisms Model
 * [#694](https://github.com/SasView/sasmodels/pull/694) — Pure python truncated octahedron
 * [#689](https://github.com/SasView/sasmodels/pull/689) — Model for a mixture of two homopolymers (RPA case 0) (**Draft; approved**)
 * [#665](https://github.com/SasView/sasmodels/pull/665) — Send data mask from theory calculator into plotter (**Draft; approved**)
 * [#658](https://github.com/SasView/sasmodels/pull/658) — Simple adaptive integration
 * [#608](https://github.com/SasView/sasmodels/pull/608) — Better integration
+
+**Needs reviewers (2)**
+
+* [#699](https://github.com/SasView/sasmodels/pull/699) — Nanoprisms Model
+
 
 **DRAFTS (2)**
 
