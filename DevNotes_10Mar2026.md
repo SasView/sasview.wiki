@@ -91,7 +91,7 @@ https://github.com/SasView/sasview/pulls
 ### SasView/sasmodels (8 open PRs)
 https://github.com/SasView/sasmodels/pulls
 
-**Needs review - in Discussion (6)**
+**Needs review - in Discussion (5)**
 
 * [#694](https://github.com/SasView/sasmodels/pull/694) — Pure python truncated octahedron
 * [#689](https://github.com/SasView/sasmodels/pull/689) — Model for a mixture of two homopolymers (RPA case 0) (**Draft; approved**)
@@ -99,7 +99,7 @@ https://github.com/SasView/sasmodels/pulls
 * [#658](https://github.com/SasView/sasmodels/pull/658) — Simple adaptive integration
 * [#608](https://github.com/SasView/sasmodels/pull/608) — Better integration
 
-**Needs reviewers (2)**
+**Needs reviewers (1)**
 
 * [#699](https://github.com/SasView/sasmodels/pull/699) — Nanoprisms Model
 
@@ -109,23 +109,22 @@ https://github.com/SasView/sasmodels/pulls
 * [#536](https://github.com/SasView/sasmodels/pull/536) — Oriented SESANS transform (**Draft; changes requested**)
 * [#449](https://github.com/SasView/sasmodels/pull/449) — WIP: spelling fixes in two_power_law (**Draft; changes requested**)
 
-### SasView/sasdata (8 open PRs)
+### SasView/sasdata (7 open PRs)
 https://github.com/SasView/sasdata/pulls
 
 **Merge Candidates**
 
-* [#47](https://github.com/SasView/sasdata/pull/47) — Finishing the manipulations.py rewrite
+* [#47](https://github.com/SasView/sasdata/pull/47) — Finishing the manipulations.py rewrite (**Still in Discussion? **)
 
-**Needs review (5)**
+**Needs review - in Discussion (1)**
 
-* [#188](https://github.com/SasView/sasdata/pull/188) — Allow unrecognised units (Refactoring)
-* [#185](https://github.com/SasView/sasdata/pull/185) — Perf: optimize string concatenation using `.join()`
+* [190](https://github.com/SasView/sasdata/pull/190) - unrecognized units (Again) (**ready to merge?**)
+
+**DRAFTS (5)**
+
 * [#101](https://github.com/SasView/sasdata/pull/101) — 48 fractional binning (**Draft**)
 * [#79](https://github.com/SasView/sasdata/pull/79) — Refactoring Branch (**Draft**)
 * [#62](https://github.com/SasView/sasdata/pull/62) — Interpolations for data operations (**Draft**)
-
-**No reviews / not yet in review-required bucket (2)**
-
 * [#156](https://github.com/SasView/sasdata/pull/156) — Work on the SasData object definition (**Draft**)
 * [#106](https://github.com/SasView/sasdata/pull/106) — Sasview database (**Draft**) - Jeff to get merged into refactor branch
 
