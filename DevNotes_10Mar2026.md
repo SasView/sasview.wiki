@@ -66,7 +66,7 @@ https://github.com/SasView/sasview/pulls
 * [#2782](https://github.com/SasView/sasview/pull/2782) — Interpolation for operations (**Draft; long-running**)
 * [#2315](https://github.com/SasView/sasview/pull/#2315) — Auto-plot data sent to fitting (**Draft; long-running**)
 
-**Needs review (11)**
+**Needs review - in Discussion (11)**
 
 * [#3880](https://github.com/SasView/sasview/pull/3880) — Dependabot: download-artifact version bump
 * [#3879](https://github.com/SasView/sasview/pull/3879) — Fixes unique ID generation
@@ -82,6 +82,13 @@ https://github.com/SasView/sasview/pulls
 * [#3111](https://github.com/SasView/sasview/pull/3111) — Plotting refactor integration (**Draft**)
 * [#3006](https://github.com/SasView/sasview/pull/3006) — Refactoring Branch (**Draft**)
 * [#2940](https://github.com/SasView/sasview/pull/2940) — Plotting refactor (**Draft**)
+
+**Needs reviewers (11)**
+
+
+**DRAFTS (11)**
+
+
 
 ### SasView/sasmodels (14 open PRs)
 https://github.com/SasView/sasmodels/pulls
