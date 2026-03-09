@@ -8,7 +8,6 @@
 * Paul Grosskopf
 * Sara Mokhtari
 * Kristian Lytje
-* Cristian Pilloni
 * Neelima Paul
 
 #### Discussion
