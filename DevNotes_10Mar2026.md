@@ -52,7 +52,7 @@
 
 ## Pull requests 
 
-### SasView/sasview (23 open PRs)
+### SasView/sasview (17 open PRs)
 https://github.com/SasView/sasview/pulls
 
 **Merge candidates (approved review: 1)**
@@ -65,13 +65,18 @@ https://github.com/SasView/sasview/pulls
 * [#3842](https://github.com/SasView/sasview/pull/3842) — Add Pixi config file + setup automated versioning
 * [#3832](https://github.com/SasView/sasview/pull/3832) — Angularly replicated “symmetric” slicers (**ready to merge?**)
 
-**Needs review - in Discussion (2)**
+**Needs review - in Discussion (5)**
 
+* [#3888](https://github.com/SasView/sasview/pull/3888) - Improves and adds tests for Invariant Perspective UI
+* [#3881] (https://github.com/SasView/sasview/pull/3881) - Inversion code clean up
+* [#3866](https://github.com/SasView/sasview/pull/3866) - Duplicated CI job runs on pull requests
 * [#3863](https://github.com/SasView/sasview/pull/3863) — Use GuiUtils.communicate wherever possible (**ready to merge?**)
 * [#3847](https://github.com/SasView/sasview/pull/3847) — Remove QtWebEngine; use system browser
 
-**Needs reviewers (0)**
+**Needs reviewers (2)**
 
+* **[#3871](https://github.com/SasView/sasview/pull/3871) - https://github.com/SasView/sasview/pull/3871 (VERSION 6.1.3 FLAGGED!)**
+* [#3870](https://github.com/SasView/sasview/pull/3870) - fitting report improvements (fixes several tickets)
 
 **DRAFTS (6)**
 * [#2782](https://github.com/SasView/sasview/pull/2782) — Interpolation for operations (**Draft; long-running**)
