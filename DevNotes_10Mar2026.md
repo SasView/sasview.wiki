@@ -79,6 +79,7 @@ https://github.com/SasView/sasview/pulls
 * [#3870](https://github.com/SasView/sasview/pull/3870) - fitting report improvements (fixes several tickets)
 
 **DRAFTS (6)**
+
 * [#2782](https://github.com/SasView/sasview/pull/2782) — Interpolation for operations (**long-running**)
 * [#2315](https://github.com/SasView/sasview/pull/#2315) — Auto-plot data sent to fitting (**long-running**)
 * [#3761](https://github.com/SasView/sasview/pull/3761) — Keep tabbed plotter inside main window
@@ -87,29 +88,21 @@ https://github.com/SasView/sasview/pulls
 * [#2940](https://github.com/SasView/sasview/pull/2940) — Plotting refactor
 
 
-
-
-### SasView/sasmodels (14 open PRs)
+### SasView/sasmodels (8 open PRs)
 https://github.com/SasView/sasmodels/pulls
 
-**Merge candidates (approved review: 1)**
-
-* [#533](https://github.com/SasView/sasmodels/pull/533) — Fixed switched nomenclature for length and width
-
-**Needs review (13)**
+**Needs review (6)**
 
 * [#699](https://github.com/SasView/sasmodels/pull/699) — Nanoprisms Model
 * [#694](https://github.com/SasView/sasmodels/pull/694) — Pure python truncated octahedron
 * [#689](https://github.com/SasView/sasmodels/pull/689) — Model for a mixture of two homopolymers (RPA case 0) (**Draft; approved**)
-* [#676](https://github.com/SasView/sasmodels/pull/676) — Update examples and plotters for bumps webview
-* [#673](https://github.com/SasView/sasmodels/pull/673) — Fix limits on angles and angular dispersity
-* [#665](https://github.com/SasView/sasmodels/pull/665) — Send data mask from theory calculator into plotter
+* [#665](https://github.com/SasView/sasmodels/pull/665) — Send data mask from theory calculator into plotter (**Draft; approved**)
 * [#658](https://github.com/SasView/sasmodels/pull/658) — Simple adaptive integration
-* [#651](https://github.com/SasView/sasmodels/pull/651) — Allow sasmodels.compare to use bumps webview (no wx)
 * [#608](https://github.com/SasView/sasmodels/pull/608) — Better integration
-* **[#570](https://github.com/SasView/sasmodels/pull/570) — Pure python Fq for beta approximation**
+
+**DRAFTS (2)**
+
 * [#536](https://github.com/SasView/sasmodels/pull/536) — Oriented SESANS transform (**Draft; changes requested**)
-* **[#507](https://github.com/SasView/sasmodels/pull/507) — Paracrystalline model simulation**
 * [#449](https://github.com/SasView/sasmodels/pull/449) — WIP: spelling fixes in two_power_law (**Draft; changes requested**)
 
 ### SasView/sasdata (8 open PRs)
