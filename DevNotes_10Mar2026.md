@@ -5,10 +5,9 @@
   * Refactoring project quarterly hackathons (Jeff)
     * [[RefactorHackathon‐2026‐1]]
     * March 13 final planning - March 16 and 17 for work
-* Sasmodels strategies and possible refactoring project (Paul and Wojciech)
+* Sasmodels working group (refactoring project and marketplace vs core etc) (Paul and Wojciech)
 * Neutron GRC (Barcelona, April) — registration deadline Mar 29, update (Yun)
-  * March 29 deadline for application (= required for registration)
-    * Still looking for a poster?
+  * Still looking for a poster?
 * Tracking the impact of SasView - Best methods?
   * Metrics: Users, downloads, publications, citations
   * Download statistics: https://tooomm.github.io/github-release-stats/?username=sasview&repository=sasview
@@ -18,7 +17,7 @@
   * Usage analytics
 * Model parameter sliders
   * Brian Pauw app
-  * Stefan 
+  * Stefan Hricov PR
 
 ---
 
@@ -27,9 +26,7 @@
 * Possible Venues: Soleil, Prague, ILL
   * Soleil - 2027 or beyond - Not available for 2026
   * ILL and Charles University offer Prague for 2026 (Dominka/Ursula/Stefan)
-
-* Next step: once potential hosts identified, send a location poll
-  * Maybe take all for different years? How to chose which is which? does one offer prefer 2027 or 2026?
+* Discussion
 
 ---
 
@@ -42,7 +39,7 @@
     * Issues: https://github.com/SasView/sasview/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22SasView%206.1.3%22
     * Master issue tracker: https://github.com/SasView/sasview/issues/3882
   * Target release date:
-    * Final release: No later than Mar 6 (ideally Feb 25)
+    * Final release: March 11?
 
 * 6.2.0:
   * Proposed release date: ~June 2026
