@@ -1,22 +1,16 @@
 ## General updates (roundtable)
 
 * Generic Scattering Calculator redesign working group: Any updates? (Wojtek)
+* Sasmodels working group (refactoring project and marketplace vs core etc) (Paul and Wojciech)
+* Neutron GRC (Barcelona, April) — registration deadline Mar 29, update (Yun)
+  * Still looking for a poster?
 * Technical meeting update (Jeff)
   * Refactoring project quarterly hackathons (Jeff)
     * [[RefactorHackathon‐2026‐1]]
     * March 13 final planning - March 16 and 17 for work
-* Sasmodels working group (refactoring project and marketplace vs core etc) (Paul and Wojciech)
-* Neutron GRC (Barcelona, April) — registration deadline Mar 29, update (Yun)
-  * Still looking for a poster?
-* Tracking the impact of SasView - Best methods?
-  * Metrics: Users, downloads, publications, citations
-  * Download statistics: https://tooomm.github.io/github-release-stats/?username=sasview&repository=sasview
-  * Publications: https://www.sasview.org/publications/
-    * Need to update list on Zenodo. Braydon started a publication review utility at https://github.com/tsole0/saspub-reviewer
-    * Auto-updater (mostly) working in https://github.com/SasView/sasview.github.io/tree/master/.github/workflows
-  * Usage analytics
+* SASBDB integration project (Wojtek)
 * Model parameter sliders
-  * Brian Pauw app
+  * Brian Pauw app (Brian)
   * Stefan Hricov PR
 
 ---
