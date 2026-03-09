@@ -68,7 +68,7 @@ https://github.com/SasView/sasview/pulls
 **Needs review - in Discussion (5)**
 
 * [#3888](https://github.com/SasView/sasview/pull/3888) - Improves and adds tests for Invariant Perspective UI
-* [#3881] (https://github.com/SasView/sasview/pull/3881) - Inversion code clean up
+* [#3881](https://github.com/SasView/sasview/pull/3881) - Inversion code clean up
 * [#3866](https://github.com/SasView/sasview/pull/3866) - Duplicated CI job runs on pull requests
 * [#3863](https://github.com/SasView/sasview/pull/3863) — Use GuiUtils.communicate wherever possible (**ready to merge?**)
 * [#3847](https://github.com/SasView/sasview/pull/3847) — Remove QtWebEngine; use system browser
@@ -79,12 +79,12 @@ https://github.com/SasView/sasview/pulls
 * [#3870](https://github.com/SasView/sasview/pull/3870) - fitting report improvements (fixes several tickets)
 
 **DRAFTS (6)**
-* [#2782](https://github.com/SasView/sasview/pull/2782) — Interpolation for operations (**Draft; long-running**)
-* [#2315](https://github.com/SasView/sasview/pull/#2315) — Auto-plot data sent to fitting (**Draft; long-running**)
-* [#3761](https://github.com/SasView/sasview/pull/3761) — Keep tabbed plotter inside main window (**Draft**)
-* [#3111](https://github.com/SasView/sasview/pull/3111) — Plotting refactor integration (**Draft**)
-* [#3006](https://github.com/SasView/sasview/pull/3006) — Refactoring Branch (**Draft**)
-* [#2940](https://github.com/SasView/sasview/pull/2940) — Plotting refactor (**Draft**)
+* [#2782](https://github.com/SasView/sasview/pull/2782) — Interpolation for operations (**long-running**)
+* [#2315](https://github.com/SasView/sasview/pull/#2315) — Auto-plot data sent to fitting (**long-running**)
+* [#3761](https://github.com/SasView/sasview/pull/3761) — Keep tabbed plotter inside main window
+* [#3111](https://github.com/SasView/sasview/pull/3111) — Plotting refactor integration
+* [#3006](https://github.com/SasView/sasview/pull/3006) — Refactoring Branch
+* [#2940](https://github.com/SasView/sasview/pull/2940) — Plotting refactor
 
 
 
