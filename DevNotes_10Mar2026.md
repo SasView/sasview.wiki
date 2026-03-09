@@ -133,7 +133,7 @@ https://github.com/SasView/sasdata/pulls
 ## Help desk staffing
 https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk
 
-* Covered through May (need summer coverage)
+* Covered through June (need summer coverage)
 
 ---
 
