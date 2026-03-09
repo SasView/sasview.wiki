@@ -43,10 +43,6 @@
 
 ## ADRs
 
-* Finalized:
-  * Revision: Creating ADRs -  https://github.com/orgs/SasView/discussions/3875
-  * Citing SasView and Parallel Projects - https://github.com/orgs/SasView/discussions/3876
-  * Type hints - https://github.com/orgs/SasView/discussions/3877
 * Sent for review (more work desired):
   * Ruff and Linting - https://github.com/orgs/SasView/discussions/3171#discussioncomment-15497631
 * Discuss:
