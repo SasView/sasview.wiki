@@ -33,7 +33,7 @@
     * Issues: https://github.com/SasView/sasview/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22SasView%206.1.3%22
     * Master issue tracker: https://github.com/SasView/sasview/issues/3882
   * Target release date:
-    * Final release: March 11?
+    * **Final release: March 11?**
 
 * 6.2.0:
   * Proposed release date: ~June 2026
