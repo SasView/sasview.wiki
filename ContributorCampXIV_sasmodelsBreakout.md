@@ -9,7 +9,7 @@
 * Sara Mokhtari
 * Kristian Lytje
 * Cristian Pilloni
-Neelima Paul
+* Neelima Paul
 
 #### Discussion
 The discussion was fairly wide ranging from the marketplace and how/when/what to move from the marketplace to sasmodels, to sasmodels infrastructure issues. Key actionable items that came out of the discussion are listed below.
