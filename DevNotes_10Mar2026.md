@@ -57,36 +57,30 @@ https://github.com/SasView/sasview/pulls
 
 **Merge candidates (approved review: 1)**
 
-* [#3872](https://github.com/SasView/sasview/pull/3872) — Remove authors from release_automation.py
+* [#3786](https://github.com/SasView/sasview/pull/3786) — Support for SAXS fitting (v2)
 
-**Changes requested (4)**
+**Changes requested (3)**
 
 * [#3790](https://github.com/SasView/sasview/pull/3790) — Slider option for parameters
 * [#3842](https://github.com/SasView/sasview/pull/3842) — Add Pixi config file + setup automated versioning
+* [#3832](https://github.com/SasView/sasview/pull/3832) — Angularly replicated “symmetric” slicers (**ready to merge?**)
+
+**Needs review - in Discussion (2)**
+
+* [#3863](https://github.com/SasView/sasview/pull/3863) — Use GuiUtils.communicate wherever possible (**ready to merge?**)
+* [#3847](https://github.com/SasView/sasview/pull/3847) — Remove QtWebEngine; use system browser
+
+**Needs reviewers (0)**
+
+
+**DRAFTS (6)**
 * [#2782](https://github.com/SasView/sasview/pull/2782) — Interpolation for operations (**Draft; long-running**)
 * [#2315](https://github.com/SasView/sasview/pull/#2315) — Auto-plot data sent to fitting (**Draft; long-running**)
-
-**Needs review - in Discussion (11)**
-
-* [#3880](https://github.com/SasView/sasview/pull/3880) — Dependabot: download-artifact version bump
-* [#3879](https://github.com/SasView/sasview/pull/3879) — Fixes unique ID generation
-* [#3874](https://github.com/SasView/sasview/pull/3874) — Comment on filtering job
-* [#3863](https://github.com/SasView/sasview/pull/3863) — Use GuiUtils.communicate wherever possible
-* [#3862](https://github.com/SasView/sasview/pull/3862) — Standardize colors
-* [#3861](https://github.com/SasView/sasview/pull/3861) — Invariant Perspective Code Cleanup
-* [#3847](https://github.com/SasView/sasview/pull/3847) — Remove QtWebEngine; use system browser
-* [#3832](https://github.com/SasView/sasview/pull/3832) — Angularly replicated “symmetric” slicers
-* [#3786](https://github.com/SasView/sasview/pull/3786) — Support for SAXS fitting (v2)
 * [#3761](https://github.com/SasView/sasview/pull/3761) — Keep tabbed plotter inside main window (**Draft**)
-* [#3456](https://github.com/SasView/sasview/pull/3456) — Test PDF viewing (**Draft**)
 * [#3111](https://github.com/SasView/sasview/pull/3111) — Plotting refactor integration (**Draft**)
 * [#3006](https://github.com/SasView/sasview/pull/3006) — Refactoring Branch (**Draft**)
 * [#2940](https://github.com/SasView/sasview/pull/2940) — Plotting refactor (**Draft**)
 
-**Needs reviewers (11)**
-
-
-**DRAFTS (11)**
 
 
 
