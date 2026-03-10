@@ -17,7 +17,7 @@ Dates were selected based on the results of a [Doodle Poll](https://doodle.com/g
 * [Agenda](https://github.com/SasView/sasview/wiki/DevNotes_06Feb2026_Technical)
 
 ## Final planning session
-* Friday, March 13: 10 am EST, 2 pm GMT, 3 pm CET, 14:00 UTC (via Zoom)
+* Friday, March 13: 14:00 UTC (10:00 EDT, 14:00 GMT, 15:00 CET) (via Zoom)
 
 ## Work packages and assignments
 * Potential Work Packages (As of Feb. 27, 2026):
@@ -33,7 +33,23 @@ Dates were selected based on the results of a [Doodle Poll](https://doodle.com/g
     * Data Trends (finalize)
     * Linear Algebra operations
     * Slicing backend
+    * Should https://github.com/SasView/sasdata/pull/47 be merged?
   * SasModels:
     * SasData integration (remove built-in data objects)
+
+## Active branches
+* SasData
+  * Main refactoring branch: https://github.com/SasView/sasdata/tree/refactor_24
+  * SasData refactor API: https://github.com/SasView/sasdata/tree/sasview-database
+* SasView
+  * Main refactoring branch: https://github.com/SasView/sasview/tree/refactor_24
+  * HDF5 file viewer: https://github.com/SasView/sasview/tree/3011-hd5-file-viewer
+  * Plotting refactor (proof of concept): https://github.com/SasView/sasview/tree/plotting_refactor_tabs
+  * Plotting refactor (initial integration): https://github.com/SasView/sasview/tree/plotting_refactor_integration
+  * Plotting refactor (integration rebased to refactor): https://github.com/SasView/sasview/tree/refactor_24_plotting_refactor_integration_rebase
+  * Plotting refactor (subplots): https://github.com/SasView/sasview/tree/plotting_refactor_integration_add_plotwidget_as_subwindow
+  * Plotting refactor (perspective plots): https://github.com/SasView/sasview/tree/plotting_refactor_integration_add_fixedTabs
+  * Data Explorer: https://github.com/SasView/sasview/tree/refactor24-data-explorer
+  * Fixes to data explorer: https://github.com/SasView/sasview/tree/refactor24-data-explorer-fixes
 
 ## Summary
