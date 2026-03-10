@@ -41,3 +41,5 @@ can we use dataops? It is when the signal is a linear combination of two compone
     * Random flight
     * Compact
   * Need to add Locally Monodisperse Approximation
+![MunichCampNotes1jpg](https://github.com/user-attachments/assets/f97fc90c-769d-4e44-8379-8a21a8ee31b7)
+![MunichCampNotes2](https://github.com/user-attachments/assets/37f97fe3-5c17-45ec-ac75-99d4a1173dc3)
