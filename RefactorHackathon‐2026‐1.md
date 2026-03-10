@@ -17,7 +17,7 @@ Dates were selected based on the results of a [Doodle Poll](https://doodle.com/g
 * [Agenda](https://github.com/SasView/sasview/wiki/DevNotes_06Feb2026_Technical)
 
 ## Final planning session
-* Friday, March 13, 9 am EST/2 pm GMT/3 pm CET via zoom
+* Friday, March 13: 10 am EST, 2 pm GMT, 3 pm CET, 14:00 UTC (via Zoom)
 
 ## Work packages and assignments
 * Potential Work Packages (As of Feb. 27, 2026):
