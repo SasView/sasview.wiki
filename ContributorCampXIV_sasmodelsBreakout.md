@@ -15,6 +15,7 @@ The discussion was fairly wide ranging from the marketplace and how/when/what to
 
 #### TASKS
 * SasView/sasmodels/sasdata **must** provide and work with full 3D Q vector.
+  * see discussion at: issue [#3727](https://github.com/SasView/sasview/issues/3727)
 * All models should handle 3D Q vector
 * Gaussian deconvolution (rho(r) vs P(r))
 * sasmodels should provide the ability to provide precalculated items that are outside loops or use master curves
