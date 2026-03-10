@@ -2,7 +2,7 @@
 
 The DANSE servers have served the community well for over a decade and continue to be relied on for a variety of services. However at Code Camp VIII it was noted that some of the critical drives have been spinning for nearly 10 years straight while the youngest drives have been going for over 3 years. Further it was realized that no regular backups were being made. While all disks passed error tests it was felt that a plan needed to provide for long term reliabilty.
 
-Phase I
+Phase I - **COMPLETE**
 -------
 
 DONE
@@ -18,7 +18,7 @@ DONE
     -   set ssh config file to not allow root login
     -   Installed ufw firewall and enabled only ssh. Not sure we want to keep that?
 
-Phase II
+Phase II - **IN PROGRESS**
 --------
 
 -   Verify contents of 3 ^rd^ disk on danse2 (sdc)
