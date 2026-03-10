@@ -25,7 +25,10 @@ The discussion was fairly wide ranging from the marketplace and how/when/what to
   * What are control parameters and can they be used for above? Replaced? Added to? Etc?
   * Regarding ticket requesting integer parameters, it is not clear they are really needed. Certainly should be at the bottom of any priority list.
 * Fitting upgrades (SasView GUI issue)
-  * Allow fitting directly to data operations. For example fit to (data1 - f * data2) where data 2 might be an experimental background data -- can we use dataops?
+  * Allow fitting directly to data operations. For example fit any curve as a linear combination of two experimental curves. Useful in different contexts like a mixture of A and B particles changing upon time. Or a folding/unfolding process for a protein in solution. Something like (lambda)*Ia_exp+(1-lambda)*Ib_exp, where lambda is the only fiting parameter, between 0 and 1.
+ Or (data1 - f * data2) where data 2 might be an experimental background data.
+can we use dataops? It is when the signal is a linear combination of two components. 
+
   * Plot SLD profile … or a FT of amplitudes? of fits .. for all models...
 * Integration interface improvements
   * Expose more integration options to end users (number of points and maybe choice of type of integral) 
