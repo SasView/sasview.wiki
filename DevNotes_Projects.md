@@ -1,6 +1,7 @@
 Active Projects
 ===============
 -   [Models Working Group](DevNotes_ModelsWG)
+-   [GSC Refactoring Working Group](DevNotes_GSC_WG)
 -   [Magnetic SANS](DevNotes_Projects_magsans)
 -   [SasView Server Upgrade/Long Term Maintenance Project](DevNotes_Projects_ServerUpgrade)
 
