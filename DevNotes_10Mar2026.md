@@ -1,14 +1,23 @@
 ## General updates (roundtable)
 
 * Generic Scattering Calculator redesign working group: Any updates? (Wojtek)
+  * second meeting next Tuesday at 4PM CET
 * Sasmodels working group (refactoring project and marketplace vs core etc) (Paul and Wojciech)
+  * Notes from contributor camp breakout are now on the wiki
+  * Organzing a working group to start addressing
 * Neutron GRC (Barcelona, April) — registration deadline Mar 29, update (Yun)
   * Still looking for a poster?
+  * 150 participants
+  * Yun and Annika will do poster
 * Technical meeting update (Jeff)
   * Refactoring project quarterly hackathons (Jeff)
     * [[RefactorHackathon‐2026‐1]]
-    * March 13 final planning - March 16 and 17 for work
+      * Friday meeting at 10AM planning meeting
+      * March 16 and 17 for work
+    * ESS is exploring AI tools for fitting
+    * New potential ADRS were Discussed but not yet proposed officially
 * SASBDB integration project (Wojtek)
+  * coming to an end will have demo next week
 * Model parameter sliders
   * Brian Pauw app (Brian)
   * Stefan Hricov PR
@@ -19,7 +28,10 @@
 * Requirement at https://github.com/SasView/sasview/wiki/CodeCampPlanning
 * Possible Venues: Soleil, Prague, ILL
   * Soleil - 2027 or beyond - Not available for 2026
-  * ILL and Charles University offer Prague for 2026 (Dominka/Ursula/Stefan)
+    * We will need to start organizing before summer for 2027
+  * ILL and Charles University offer Prague for 2026 (Dominika/Ursula/Stefan)
+    * Target dates are last week of October or First week of November.
+    * Paul B. and Dominika to discuss finalizing.
 * Discussion
 
 ---
@@ -30,19 +42,23 @@
   * **6.1.3rc1** is out (Feb 18, 2026); PLEASE TEST; nightly builds ongoing
   * What’s left for 6.1.3 final:
     * Pull requests: https://github.com/SasView/sasview/pulls?q=is%3Apr+is%3Aopen+label%3A%22SasView+6.1.3%22
+      * We will NOT include the final pull request as it still has no reviews. It is too late
     * Issues: https://github.com/SasView/sasview/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22SasView%206.1.3%22
     * Master issue tracker: https://github.com/SasView/sasview/issues/3882
   * Target release date:
-    * **Final release: March 11?**
+    * **Final release: March 11**
 
 * 6.2.0:
   * Proposed release date: ~June 2026
+    * This release has a lot in it. We therefore need to move soon on preparing for it.
   * Release manager - Sujaya
+    * Paul S. will be backup if timelines slip etc
 
 ---
 
 ## ADRs
 
+NOTHING TO DISCUSS TODAY
 * Sent for review (more work desired):
   * Ruff and Linting - https://github.com/orgs/SasView/discussions/3171#discussioncomment-15497631
 * Discuss:
