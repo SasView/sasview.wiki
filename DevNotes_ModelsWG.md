@@ -6,6 +6,7 @@ Analytical models were at the core of the early SansView which became SasView. A
 * Easy (ish) to write a model - most of the heavy lifting is done by the core architecture (kernels).
 * Anybody can contribute a model to the core since all models are the same
 * New models can be easily distributed
+
 Around the same time as the sasmodels structure was conceived, a full refactor from the early code to completely separate the GUI from the calculations was undertaken as the next step in the evolution of a robust maintainable and extensible project.
 Because the sasmodels package was already being used by other downstream projects and was also developed quite independently of the GUI, it naturally became the first package to be fully separated. The choice to move it into its own separate repo may or may not have been the best choice.
 
