@@ -3,9 +3,9 @@ Analytical models and the fitting of data with said models has long been the hea
 
 ### BACKGROUND
 Analytical models were at the core of the early SansView which became SasView. An early project moved to develop a plugin model architecture that treated all models, internal or “external” as equal citizens. This had several advantages:
-Easy (ish) to write a model - most of the heavy lifting is done by the core architecture (kernels).
-Anybody can contribute a model to the core since all models are the same
-New models can be easily distributed
+* Easy (ish) to write a model - most of the heavy lifting is done by the core architecture (kernels).
+* Anybody can contribute a model to the core since all models are the same
+* New models can be easily distributed
 Around the same time as the sasmodels structure was conceived, a full refactor from the early code to completely separate the GUI from the calculations was undertaken as the next step in the evolution of a robust maintainable and extensible project.
 Because the sasmodels package was already being used by other downstream projects and was also developed quite independently of the GUI, it naturally became the first package to be fully separated. The choice to move it into its own separate repo may or may not have been the best choice.
 
@@ -28,12 +28,12 @@ By creating a working group to focus on sasmodels needs we hope to address this 
   * Vol fraction/scale handling???
   * Refactor parameters (non-fittable but setable, derived parameters, etc)
   * Refactor integrations to be
-  * User-settable number of integration terms
-  * Plugins chosen by the caller (user)
-  * Rewritten to be better parallelizable
+    * User-settable number of integration terms
+    * Plugins chosen by the caller (user)
+    * Rewritten to be better parallelizable
   * Add/refactor S(Q)
-  * Provide a locally monodisperse option
-  * Provide the ability to provide precalculated terms outside of any Q or polydispersity loops, or allow use of master curves?
+    * Provide a locally monodisperse option
+    * Provide the ability to provide precalculated terms outside of any Q or polydispersity loops, or allow use of master curves?
   * GUI - allow fitting on data operations
   * GUI - plot final SLD profile (or FT amplitude?)
   * Other as identified
