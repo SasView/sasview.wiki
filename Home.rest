@@ -30,6 +30,8 @@ In order to be more inclusive and encourage full participation from all contribu
 
 [[Code/Contributor Camp planning page|CodeCampPlanning]]
 
+* [[Contributor Camp-XVI| ContributorCampXVI]] TBA but expected Fall 2027
+* [[Contributor Camp-XV| ContributorCampXV]] TBA but expected Fall 2026
 * [[Contributor Camp-XIV| ContributorCampXIV]] was held in Garching, nr Munich, Germany 11-17 November 2025 with an emphasis on magnetic SANS needs.
 * [[Contributor Camp-XIII| ContributorCampXIII]] was held in Lund, Sweden 7-10 January 2025.
 * [[Contributor Camp-XII| ContributorCampXII]] was held at the University of Delaware, US, 16-22 January 2024.
