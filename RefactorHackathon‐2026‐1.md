@@ -19,25 +19,26 @@ Dates were selected based on the results of a [Doodle Poll](https://doodle.com/g
 ## Final planning session
 * Friday, March 13: 14:00 UTC (10:00 EDT, 14:00 GMT, 15:00 CET) (via Zoom)
 * Agenda
-  * Finalize schedule (regular meetings/check-ins)
+  * Finalize schedule (regular meetings/check-ins) - Tuesday, 13:00 UTC (9:00 EDT, 13:00 GMT, 14:00 CET) (Huddle on Slack)
   * Discuss and finalize work packages
   * Individual plans for the time
 
 ## Work packages and assignments
-* Potential Work Packages (As of Feb. 27, 2026):
+* Potential Work Packages:
   * SasView:
-    * Undo stack planning and design (http://github.com/orgs/SasView/discussions/2951)
+    * Undo stack planning and design (http://github.com/orgs/SasView/discussions/2951) - Piotr Rozycko
     * Data Explorer data/plot/trend/perspective representations
     * Plotting refactor integration (port into refactor branch - ideally before the hackathon...)
-    * HDF file loader interface (general loader for any HDF file)
-    * MagSANS data handling
+    * HDF file loader interface (general loader for any HDF file) - Paul Butler
+    * ASCII file loader interface (fix any issues found in testing) - Paul Butler
+    * MuMag data handling - Jeff to determine where the previous work is
     * Slicer front-end
   * SasData:
-    * Data loaders (ensure all are working)
-    * Data Trends (finalize)
+    * Data loaders (ensure all are working) - Paul Butler
+    * Data Trends (finalize) - Miguel Gonzalez(?)
     * Linear Algebra operations
-    * Slicing backend
-    * Should https://github.com/SasView/sasdata/pull/47 be merged?
+    * Slicing backend - Jeff Krzywon
+    * Should https://github.com/SasView/sasdata/pull/47 be merged? - Jeff Krzywon
   * SasModels:
     * SasData integration (remove built-in data objects)
 
