@@ -24,19 +24,20 @@ Dates were selected based on the results of a [Doodle Poll](https://doodle.com/g
   * Individual plans for the time
 
 ## Work packages and assignments
+* https://github.com/SasView/sasdata/blob/refactor_24/sasdata/sasdata_design_decisions.rst
 * Potential Work Packages:
   * SasView:
     * Undo stack planning and design (http://github.com/orgs/SasView/discussions/2951) - Piotr Rozycko
     * Data Explorer data/plot/trend/perspective representations
-    * Plotting refactor integration (port into refactor branch - ideally before the hackathon...)
+    * Plotting refactor integration - https://github.com/SasView/sasview/tree/refactor_24_plotting_refactor_integration_rebase
     * HDF file loader interface (general loader for any HDF file) - Paul Butler
-    * ASCII file loader interface (fix any issues found in testing) - Paul Butler
+    * ASCII file loader interface (fix and/or document issues found in testing) - Paul Butler - 2D DAT files still in question - https://github.com/SasView/sasview/issues/3533
     * MuMag data handling - Jeff to determine where the previous work is
     * Slicer front-end
   * SasData:
     * Data loaders (ensure all are working) - Paul Butler
-    * Data Trends (finalize) - Miguel Gonzalez(?)
-    * Linear Algebra operations
+    * Data Trends (finalize) - Miguel Gonzalez(?) and Paul Sharp
+    * Linear Algebra operations - Paul Sharp
     * Slicing backend - Jeff Krzywon
     * Should https://github.com/SasView/sasdata/pull/47 be merged? - Jeff Krzywon
   * SasModels:
