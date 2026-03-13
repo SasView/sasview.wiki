@@ -46,7 +46,7 @@ Dates were selected based on the results of a [Doodle Poll](https://doodle.com/g
 ## Active branches
 * SasData
   * Main refactoring branch: https://github.com/SasView/sasdata/tree/refactor_24
-  * SasData refactor API: https://github.com/SasView/sasdata/tree/sasview-database
+  * SasData refactor API: https://github.com/SasView/sasdata/tree/sasview-database - Rebase issues (Jeff to look at and maybe merge it)
 * SasView
   * Main refactoring branch: https://github.com/SasView/sasview/tree/refactor_24
   * HDF5 file viewer: https://github.com/SasView/sasview/tree/3011-hd5-file-viewer
