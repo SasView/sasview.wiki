@@ -1,0 +1,255 @@
+Contributor Camp XIV Planning
+=============================
+
+Where and When
+--------------
+
+**November 3-9 2026 at Charles University in Prague**
+
+The fifteenth SasView Contributor Camp (formerly known as code camp) will be held in Prague, Czechia (The Czech Republic ), starting Nov 3 on [the Technical University of Munich (TUM)](https://tum.de/en) campus and is sponsored by the [Heinz Maier-Leibnitz Zentrum Neutronen für Forschung und Innovation](https://mlz-garching.de/) and the [ESS](https://www.ess.eu). The full camp runs from the morning of Tuesday Nov 3 through Monday afternoon Nov 9.
+
+Overview
+--------
+As usual, the camp will include the customary topics of addressing issues, training new contributors, adding new features, editing/adding documentation and tutorial, updating website and/or other services, and holding discussion round tables around GUI or code designs or more generally.
+
+Anybody with interests in improving SasView, from whatever science areas they wish to contribute to, are **always** welcome!
+
+Registration
+------------
+TBA
+
+Travel and Accommodations
+----------
+Attendees are responsible for their own travel, accommodation and subsistence.
+
+### Location
+Charles University - More soon
+
+### Accommodations
+TBA
+
+### Meals
+TBA
+
+### Getting to the hotel
+**From Prague airport**
+
+TBA
+
+**Arriving by train**
+
+TBA
+
+### Getting to and from the venue
+TBA
+
+Venue
+----- 
+
+Information to be added soon
+
+### WiFi
+Details to come but eduroam access is expected among other things.
+
+Organizing
+---------
+Contact Information:
+<table>
+<tr>
+<td>
+Dominika Zakutna <br>
+phone: xxxx <br>
+email: xxxx <br>
+</td>
+<td>ILL/Charles Uni<br>
+Prague, Czech Republic 
+</td>
+</table>
+
+
+Organizing Committee:
+-   Dominika Zakutna - ILL and Charles University
+-   Ursula Perez-Salas - ILL
+-   Paul Butler - NIST, UTK and UD
+-   Stefan  - Charles University
+
+
+
+Participants (current list)
+---------------------------
+
+TBA
+
+Project board
+-------------
+* will be posted as the time approaches
+
+Tentative Agenda
+------
+A tentative outline is posted below. The detailed agenda will be fleshed out over the course of the next few months. The expectation is that besides working on specific tasks (code, documentation, tutorials, websites, etc), there will be a roadmap discussion, some tutorials and breakout discussions/design planning. There is also expected to be a big push in improving the support for hard condensed matter SAS analysis, particularly magnetic SANS, and possibly also improving bioSAS support.
+
+<table>
+<colgroup>
+<col width="50%" />
+</colgroup>
+<tbody>
+<th> Room TBA - Working groups</th>
+<th>Room TBA - training/tutorials/discussion groups</th>
+<tr class="odd">
+<td colspan="2"><h3 align="center">Monday November 2nd</h3></td>
+</tr>
+<tr class="even">
+<td><ul>
+<li>16:00 Informal gathering at Bar for those arriving early </li>
+</ul></td>
+<td>
+</td>
+</tr>
+<tr class="odd">
+<td colspan="2"><h3 align="center">Tuesday November 3th</h3></td>
+</tr>
+<tr class="even">
+<td colspan="2"><ul>
+<li>09:00 Start with orientation and general organizational stuff</li>
+</ul></td>
+</tr class="odd">
+<td><ul>
+<li>09:30 Set up and start work</li>
+<li>11:45 Group Photo</li>
+<li>12:00 Lunch break</li>
+<li>13:00 Work</li>
+<li>18:30 Dinner</li>
+<li>20:00 Social at the hotel bar/lounge </li>
+</ul></td>
+<td><ul>
+<li>09:30 Introduction to using github and slack with SasView (repos, branches, issues, discussions, pull requests, wikis, etc) - <b>Paul Butler</b></li>
+<li>13:00 Introduction to model and documentation writing (SasView editors, rst and latex) - <b>Paul Butler</b></li>
+<li><a href="ContributorCampXIV_Posters">Posters</a> all day</li>
+<li>Breakout Group Discussions as needed</li>
+</ul></td>
+</tr>
+<tr class="odd">
+<td colspan="2"><h3 align="center">Wednesday November 4th</h3></td>
+</tr>
+<tr class="even">
+<td><ul>
+<li>09:00 Start work</li>
+<li>12:30 Lunch break</li>
+<li>13:30 Work</li>
+<li>18:30 Dinner</li>
+<li>20:00 Social at the hotel bar/lounge </li>
+</ul></td>
+<td><ul>
+<li>09:00 Pull Request reviews: functionality and code reviews - <b>Marie Backman</b></li>
+<li>13:30 Introduction to basic SasView code structure - <b>Piotr Rozyczko</b></li>
+<li><a href="ContributorCampXIV_Posters">Posters</a> all day</li>
+<li>Breakout Group Discussions as needed</li>
+<ul>
+<li>TBA</li>
+<li>TBA</li>
+</ul>
+</ul></td>
+</tr>
+<tr class="odd">
+<td colspan="2"><h3 align="center">Thursday November 5th</h3></td>
+</tr>
+<tr class="even">
+<td><ul>
+<li>09:00 Regular work</li>
+<li>12:30 Lunch break</li>
+<li>13:30 Work</li>
+<li>18:30 Dinner</li>
+<li>20:00 Social at the hotel bar/lounge </li>
+</ul></td>
+<td><ul>
+<li><a href="ContributorCampXIV_Posters">Posters</a> all day</li>
+<li>Breakout Group Discussions as needed</li>
+<ul>
+<li>TBA</li>
+</ul>
+</ul></td>
+</tr>
+<tr class="odd">
+<td colspan="2"><h3 align="center">Friday Friday November 6th</h3></td>
+</tr>
+<tr class="even">
+<td><ul>
+<li>09:00 Functionality and code review of pull requests from previous days</li>
+<li>11:00 Regular work</li>
+<li>12:30 Lunch break</li>
+<li>13:30 Work</li>
+<li>18:30 Steak night </li>
+<li>20:30 Social at the hotel bar/lounge</li>
+</ul></td>
+<td><ul>
+<li><a href="ContributorCampXIV_Posters">Posters</a> all day</li>
+<li>Breakout Group Discussions as needed</li>
+<ul>
+<li>TBA</li>
+<li>TBA</li>
+</ul>
+</ul></td>
+</tr>
+<tr class="odd">
+<td colspan="2"><h3 align="center">Saturday November 7th</h3></td>
+</tr>
+<tr class="even">
+<td><ul>
+<li>9:00 Start Work</li>
+<li>12:30 Lunch break</li>
+<li>13:30 Work</li>
+<li>18:30 Dinner</li>
+<li>20:30 Social at the hotel bar/lounge</li>
+</ul></td>
+<td><ul>
+<li><a href="ContributorCampXIV_Posters">Posters</a> all day</li>
+<li>Breakout Group Discussions as needed</li>
+<ul>
+<li>TBA</li>
+<li>TBA</li>
+</ul></td>
+</tr>
+<tr class="odd">
+<td colspan="2"><h3 align="center">Sunday November 8th</h3></td>
+</tr>
+<tr class="even">
+<td><ul>
+<li>09:00 Functionality and code review of pull requests from previous days</li>
+<li>11:00 Regular work</li>
+<li>12:45 Lunch break</li>
+<li>14:00 Activity (TBA)
+<li>20:00 Dinner</li>
+</ul></td>
+<td><ul>
+<li><a href="ContributorCampXIV_Posters">Posters</a> all day</li>
+<li>Breakout Group Discussions as needed</li>
+<ul>
+<li>TBA</li>
+<li>TBA</li>
+</ul>
+</ul></td>
+</tr>
+<tr class="odd">
+<td colspan="2"><h3 align="center">Monday November 9th</h3></td>
+</tr>
+<tr class="even">
+<td><ul>
+<li>09:00 Pull Request reviews/discussions </li>
+<li>11:30 FINAL SPRINT</li>
+<li>12:15 Working Lunch (catered somehow)</li>
+<li>13:00 FINAL SPRINT</li>
+<li>18:30 Dinner</li>
+<li>19:00 </li>
+</ul></td>
+<td>
+<ul>
+<li><a href="ContributorCampXIV_Posters">Posters</a> all day</li>
+<li>Breakout Group Discussions as needed</li>
+<ul>
+<li>TBA</li>
+<li>TBA</li>
+</ul>
+</ul></td>
+</tr>
+</tbody>
+</table>
