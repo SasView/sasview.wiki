@@ -1,4 +1,4 @@
-Contributor Camp XIV Planning
+Contributor Camp XV Planning
 =============================
 
 Where and When
