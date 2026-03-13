@@ -32,7 +32,7 @@ Dates were selected based on the results of a [Doodle Poll](https://doodle.com/g
     * Plotting refactor integration - https://github.com/SasView/sasview/tree/refactor_24_plotting_refactor_integration_rebase
     * HDF file loader interface (general loader for any HDF file) - Paul Butler
     * ASCII file loader interface (fix and/or document issues found in testing) - Paul Butler - 2D DAT files still in question - https://github.com/SasView/sasview/issues/3533
-    * MuMag data handling - Jeff to determine where the previous work is
+    * MuMag data handling - I think the base work is in https://github.com/SasView/sasview/tree/refactor24-data-explorer
     * Slicer front-end
   * SasData:
     * Data loaders (ensure all are working) - Paul Butler
