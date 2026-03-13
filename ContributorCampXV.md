@@ -6,7 +6,7 @@ Where and When
 
 **November 3-9 2026 at Charles University in Prague**
 
-The fifteenth SasView Contributor Camp (formerly known as code camp) will be held in Prague, Czechia (The Czech Republic ), starting Nov 3 on [the Technical University of Munich (TUM)](https://tum.de/en) campus and is sponsored by the [Heinz Maier-Leibnitz Zentrum Neutronen für Forschung und Innovation](https://mlz-garching.de/) and the [ESS](https://www.ess.eu). The full camp runs from the morning of Tuesday Nov 3 through Monday afternoon Nov 9.
+The fifteenth SasView Contributor Camp (formerly known as code camp) will be held in Prague, Czechia (The Czech Republic ), starting Nov 3 on [the campus of Charles University](https://cuni.cz/UKEN-1.html) and sponsored by the [ILL](https://ill.eu/) and Dominika Zakutna's group. The full camp runs from the morning of Tuesday Nov 3 through Monday afternoon Nov 9.
 
 Overview
 --------
@@ -122,9 +122,9 @@ A tentative outline is posted below. The detailed agenda will be fleshed out ove
 <li>20:00 Social at the hotel bar/lounge </li>
 </ul></td>
 <td><ul>
-<li>09:30 Introduction to using github and slack with SasView (repos, branches, issues, discussions, pull requests, wikis, etc) - <b>Paul Butler</b></li>
-<li>13:00 Introduction to model and documentation writing (SasView editors, rst and latex) - <b>Paul Butler</b></li>
-<li><a href="ContributorCampXIV_Posters">Posters</a> all day</li>
+<li>09:30 Introduction to using github and slack with SasView (repos, branches, issues, discussions, pull requests, wikis, etc) - <b>TBA</b></li>
+<li>13:00 Introduction to model and documentation writing (SasView editors, rst and latex) - <b>TBA</b></li>
+<li><a href="ContributorCampXV_Posters">Posters</a> all day</li>
 <li>Breakout Group Discussions as needed</li>
 </ul></td>
 </tr>
@@ -140,9 +140,9 @@ A tentative outline is posted below. The detailed agenda will be fleshed out ove
 <li>20:00 Social at the hotel bar/lounge </li>
 </ul></td>
 <td><ul>
-<li>09:00 Pull Request reviews: functionality and code reviews - <b>Marie Backman</b></li>
-<li>13:30 Introduction to basic SasView code structure - <b>Piotr Rozyczko</b></li>
-<li><a href="ContributorCampXIV_Posters">Posters</a> all day</li>
+<li>09:00 Pull Request reviews: functionality and code reviews - <b>TBA</b></li>
+<li>13:30 Introduction to basic SasView code structure - <b>TBA</b></li>
+<li><a href="ContributorCampXV_Posters">Posters</a> all day</li>
 <li>Breakout Group Discussions as needed</li>
 <ul>
 <li>TBA</li>
@@ -162,9 +162,10 @@ A tentative outline is posted below. The detailed agenda will be fleshed out ove
 <li>20:00 Social at the hotel bar/lounge </li>
 </ul></td>
 <td><ul>
-<li><a href="ContributorCampXIV_Posters">Posters</a> all day</li>
+<li><a href="ContributorCampXV_Posters">Posters</a> all day</li>
 <li>Breakout Group Discussions as needed</li>
 <ul>
+<li>TBA</li>
 <li>TBA</li>
 </ul>
 </ul></td>
@@ -182,7 +183,7 @@ A tentative outline is posted below. The detailed agenda will be fleshed out ove
 <li>20:30 Social at the hotel bar/lounge</li>
 </ul></td>
 <td><ul>
-<li><a href="ContributorCampXIV_Posters">Posters</a> all day</li>
+<li><a href="ContributorCampXV_Posters">Posters</a> all day</li>
 <li>Breakout Group Discussions as needed</li>
 <ul>
 <li>TBA</li>
@@ -202,7 +203,7 @@ A tentative outline is posted below. The detailed agenda will be fleshed out ove
 <li>20:30 Social at the hotel bar/lounge</li>
 </ul></td>
 <td><ul>
-<li><a href="ContributorCampXIV_Posters">Posters</a> all day</li>
+<li><a href="ContributorCampXV_Posters">Posters</a> all day</li>
 <li>Breakout Group Discussions as needed</li>
 <ul>
 <li>TBA</li>
@@ -221,7 +222,7 @@ A tentative outline is posted below. The detailed agenda will be fleshed out ove
 <li>20:00 Dinner</li>
 </ul></td>
 <td><ul>
-<li><a href="ContributorCampXIV_Posters">Posters</a> all day</li>
+<li><a href="ContributorCampXV_Posters">Posters</a> all day</li>
 <li>Breakout Group Discussions as needed</li>
 <ul>
 <li>TBA</li>
@@ -236,14 +237,14 @@ A tentative outline is posted below. The detailed agenda will be fleshed out ove
 <td><ul>
 <li>09:00 Pull Request reviews/discussions </li>
 <li>11:30 FINAL SPRINT</li>
-<li>12:15 Working Lunch (catered somehow)</li>
+<li>12:15 Pizza Lunch (catered)</li>
 <li>13:00 FINAL SPRINT</li>
 <li>18:30 Dinner</li>
 <li>19:00 </li>
 </ul></td>
 <td>
 <ul>
-<li><a href="ContributorCampXIV_Posters">Posters</a> all day</li>
+<li><a href="ContributorCampXV_Posters">Posters</a> all day</li>
 <li>Breakout Group Discussions as needed</li>
 <ul>
 <li>TBA</li>
