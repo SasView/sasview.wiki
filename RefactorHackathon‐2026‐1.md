@@ -40,6 +40,8 @@ Dates were selected based on the results of a [Doodle Poll](https://doodle.com/g
     * Linear Algebra operations - Paul Sharp
     * Slicing backend - Jeff Krzywon
     * Should https://github.com/SasView/sasdata/pull/47 be merged? - Jeff Krzywon
+    * Add plotting methods to sasdata objects
+    * Move smearing widgets from sasmodels
   * SasModels:
     * SasData integration (remove built-in data objects)
 
