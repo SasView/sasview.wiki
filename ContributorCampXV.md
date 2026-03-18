@@ -103,7 +103,8 @@ TBA
 
 Venue
 ----- 
-<img width="1030" height="589" alt="map-1" src="https://github.com/user-attachments/assets/301b6f2f-eca5-4e03-a5bc-b8a893a564ba" />
+<img width="1030" height="589" alt="map-1" src="https://github.com/user-attachments/assets/8424ff0a-53f6-46a8-864f-4a390324c9eb" />
+
 
 
 ### WiFi
