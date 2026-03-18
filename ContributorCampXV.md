@@ -69,7 +69,7 @@ Public transport tickets can be obtained either in a physical form or puchased v
 
 #### Physical tickets
 More information avialable [here](https://pid.cz/en/tickets-and-fare/how-to-buy-ticket/)
-Note that you only need to validate your ticket once — after that, you can freely transfer between bus, tram, and metro until your ticket expires
+Note that you only need to validate your ticket once - after that, you can freely transfer between bus, tram, and metro until your ticket expires
 
 #### E-tickets
 Payment is available via Apple Pay or Google Wallet. The ‘PID Litacka’ app features a route planner that automatically suggests the appropriate fare. After purchase, you may choose automatic validation at the selected time or validate your ticket manually. Please note that e-tickets become valid after a 1-minute countdown.
