@@ -24,6 +24,7 @@ Public transport tickets can be obtained either in a physical form or puchased v
 #### Physical tickets
 
 #### E-tickets
+Posibility to pay using ApplePay/Google Wallet
 * iOS: https://apps.apple.com/cz/app/pid-l%C3%ADta%C4%8Dka/id983071129
 * Android: https://play.google.com/store/apps/details?id=cz.dpp.praguepublictransport&hl=en
 
