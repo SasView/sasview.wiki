@@ -20,7 +20,7 @@ TBA
 
 Travel and Accommodations
 ----------
-### Commuting to/from Vaclav Havel Airport
+_Approximative currency change rates: 1 EUR ≈ 25 CZK and ~1 USD ≈ 23 CZK_
 
 ### Public Transport
 Public transport tickets can be obtained either in a physical form or puchased via app called 'PID Litacka'
@@ -72,6 +72,8 @@ Possibility to pay using ApplePay/Google Wallet
 * [Android](https://play.google.com/store/apps/details?id=cz.dpp.praguepublictransport&hl=en)
 
 Attendees are responsible for their own travel, accommodation and subsistence.
+
+### Commuting to/from Vaclav Havel Airport
 
 ### Location
 Charles University - Faculty of Science, Albertov campus, Hlavova 8
