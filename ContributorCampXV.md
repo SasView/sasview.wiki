@@ -6,7 +6,7 @@ Where and When
 
 **November 3-9 2026 at Charles University in Prague**
 
-The fifteenth SasView Contributor Camp (formerly known as code camp) will be held in Prague, Czechia (The Czech Republic ), starting Nov 3 on [at Albertov campus of the Faculty of Science of Charles University](https://cuni.cz/UKEN-1.html) and sponsored by the [ILL](https://ill.eu/) and Dominika Zakutna's group. The full camp runs from the morning of Tuesday Nov 3 through Monday afternoon Nov 9.
+The fifteenth SasView Contributor Camp (formerly known as code camp) will be held in Prague, Czechia (The Czech Republic ), starting Nov 3 on at Albertov campus of the [Faculty of Science of Charles University](https://cuni.cz/UKEN-1.html) and sponsored by the [ILL](https://ill.eu/) and Dominika Zakutna's group. The full camp runs from the morning of Tuesday Nov 3 through Monday afternoon Nov 9.
 
 Overview
 --------
