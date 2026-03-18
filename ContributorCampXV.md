@@ -23,7 +23,7 @@ Travel and Accommodations
 Attendees are responsible for their own travel, accommodation and subsistence.
 
 ### Location
-Charles University - More soon
+Charles University - Faculty of Science, Albertov campus, Hlavova 8
 
 ### Accommodations
 TBA
