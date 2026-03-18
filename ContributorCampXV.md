@@ -72,7 +72,7 @@ More information avialable [here](https://pid.cz/en/tickets-and-fare/how-to-buy-
 Note that you only need to validate your ticket once — after that, you can freely transfer between bus, tram, and metro until your ticket expires
 
 #### E-tickets
-Payment is available via Apple Pay or Google Wallet. The ‘PID Lítačka’ app features a route planner that automatically suggests the appropriate fare. After purchase, you may choose automatic validation at the selected time or validate your ticket manually. Please note that e-tickets become valid after a 1-minute countdown.
+Payment is available via Apple Pay or Google Wallet. The ‘PID Litacka’ app features a route planner that automatically suggests the appropriate fare. After purchase, you may choose automatic validation at the selected time or validate your ticket manually. Please note that e-tickets become valid after a 1-minute countdown.
 * [iOS](https://apps.apple.com/cz/app/pid-l%C3%ADta%C4%8Dka/id983071129)
 * [Android](https://play.google.com/store/apps/details?id=cz.dpp.praguepublictransport&hl=en)
 
