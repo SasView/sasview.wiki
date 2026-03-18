@@ -20,7 +20,7 @@ TBA
 
 Travel and Accommodations
 ----------
-_Approximative currency change rates: 1 EUR ≈ 25 CZK and ~1 USD ≈ 22 CZK_
+_Approximative currency change rates: 1 EUR ≈ 25 CZK and 1 USD ≈ 22 CZK_
 
 ### Public Transport
 Public transport tickets can be obtained either in a physical form or puchased via app called 'PID Litacka'
@@ -37,26 +37,26 @@ Public transport tickets can be obtained either in a physical form or puchased v
   <tbody>
     <tr>
       <td>30 minutes</td>
-      <td>39 CZK/1.56 EUR/1.77 USD</td>
-      <td>36 CZK</td>
+      <td>39 CZK / 1.56 EUR / 1.77 USD</td>
+      <td>36 CZK / 1.44 EUR / 1.63 USD</td>
       <td>Not valid on the Funicular</td>
     </tr>
     <tr>
       <td>90 minutes</td>
-      <td>50 CZK</td>
-      <td>46 CZK</td>
+      <td>50 CZK / 2.00 EUR / 2.27 USD</td>
+      <td>46 CZK / 1.84 EUR / 2.09 USD</td>
       <td>Not valid on the Funicular</td>
     </tr>
     <tr>
       <td>24 hours</td>
-      <td>150 CZK</td>
-      <td>140 CZK</td>
+      <td>150 CZK / 6.00 EUR / 6.82 USD</td>
+      <td>140 CZK / 5.60 EUR / 6.36 USD</td>
       <td>It is valid on the Funicular</td>
     </tr>
     <tr>
       <td>72 hours</td>
-      <td>350 CZK</td>
-      <td>340 CZK</td>
+      <td>350 CZK / 14.00 EUR / 15.91 USD</td>
+      <td>340 CZK / 13.60 EUR / 15.45 USD </td>
       <td>It is valid on the Funicular</td>
     </tr>
   </tbody>
