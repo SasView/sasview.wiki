@@ -18,6 +18,11 @@ Registration
 ------------
 TBA
 
+Currency Exchange 
+------------
+Please feel free to explore following [list](https://bit.ly/ChangePrague) - Places are verified by the [Honest Guide](https://youtube.com/@honestguide?si=PUI6rT4yDweDT_sf)
+
+
 Travel and Accommodations
 ----------
 _Approximative currency change rates: 1 EUR ≈ 25 CZK and 1 USD ≈ 22 CZK_
