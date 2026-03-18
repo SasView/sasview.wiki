@@ -29,8 +29,12 @@ Public transport tickets can be obtained either in a physical form or puchased v
   <thead>
     <tr>
       <th>Validity Period</th>
-      <th>Regular Ticket</th>
-      <th>Ticket in the App</th>
+      <th>Regular Ticket (CZK)</th>
+      <th>Regular (EUR)</th>
+      <th>Regular (USD)</th>
+      <th>Ticket in the App (CZK)</th>
+      <th>App (EUR)</th>
+      <th>App (USD)</th>
       <th>Funicular</th>
     </tr>
   </thead>
@@ -38,25 +42,41 @@ Public transport tickets can be obtained either in a physical form or puchased v
     <tr>
       <td>30 minutes</td>
       <td>39 CZK</td>
+      <td>1.56 €</td>
+      <td>$1.70</td>
       <td>36 CZK</td>
+      <td>1.44 €</td>
+      <td>$1.57</td>
       <td>Not valid on the Funicular</td>
     </tr>
     <tr>
       <td>90 minutes</td>
       <td>50 CZK</td>
+      <td>2.00 €</td>
+      <td>$2.17</td>
       <td>46 CZK</td>
+      <td>1.84 €</td>
+      <td>$2.00</td>
       <td>Not valid on the Funicular</td>
     </tr>
     <tr>
       <td>24 hours</td>
       <td>150 CZK</td>
+      <td>6.00 €</td>
+      <td>$6.52</td>
       <td>140 CZK</td>
+      <td>5.60 €</td>
+      <td>$6.09</td>
       <td>It is valid on the Funicular</td>
     </tr>
     <tr>
       <td>72 hours</td>
       <td>350 CZK</td>
+      <td>14.00 €</td>
+      <td>$15.22</td>
       <td>340 CZK</td>
+      <td>13.60 €</td>
+      <td>$14.78</td>
       <td>It is valid on the Funicular</td>
     </tr>
   </tbody>
