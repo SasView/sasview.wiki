@@ -49,7 +49,8 @@ Venue
 Information to be added soon
 
 ### WiFi
-Details to come but eduroam access is expected among other things.
+* Eduroam is available throughout the venue and will be the main wifi access point
+* For those who do not have an eduroam account, alternative wifi access will be provided however it would be very helpful to know ahead of time if you will need such access.
 
 Organizing
 ---------
