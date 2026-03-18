@@ -76,6 +76,7 @@ Prague, Czech Republic
 
 
 Organizing Committee:
+-   Dominika Zakutna - ILL and Charles University
 -   Stefan Hricov  - Charles University
 -   Cristian Pilloni  - Charles University
 -   Romain Conan  - Charles University
