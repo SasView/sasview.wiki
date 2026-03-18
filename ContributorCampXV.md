@@ -103,7 +103,7 @@ TBA
 
 Venue
 ----- 
-<img width="4118" height="2355" alt="map_hlavova8_compressed" src="https://github.com/user-attachments/assets/f3ea027b-ce2e-4399-b85f-d387eb36d245" />
+<img width="1030" height="589" alt="map_hlavova8_compressed" src="https://github.com/user-attachments/assets/f3ea027b-ce2e-4399-b85f-d387eb36d245" />
 
 ### WiFi
 * Eduroam is available throughout the venue and will be the main wifi access point
