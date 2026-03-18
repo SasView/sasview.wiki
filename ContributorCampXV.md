@@ -70,8 +70,10 @@ Dominika Zakutna <br>
 phone: xxxx <br>
 email: zakutnad@ill.fr <br>
 </td>
-<td>ILL/Charles Uni<br>
-Prague, Czech Republic 
+<td>Charles Uni<br>
+Ovocný trh 560/5<br>
+Prague 1 <br>
+116 36 Czech Republic  
 </td>
 </table>
 
