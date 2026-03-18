@@ -68,11 +68,10 @@ Prague, Czech Republic
 
 
 Organizing Committee:
--   Dominika Zakutna - ILL and Charles University
--   Ursula Perez-Salas - ILL
+-   Stefan Hricov  - Charles University
+-   Cristian Pilloni  - Charles University
+-   Romain Conan  - Charles University
 -   Paul Butler - NIST, UTK and UD
--   Stefan  - Charles University
-
 
 
 Participants (current list)
