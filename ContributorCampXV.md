@@ -22,7 +22,7 @@ Travel and Accommodations
 ----------
 ### Commuting to/from Vaclav Havel Airport
 
-###Public Transport
+### Public Transport
 Public transport tickets can be obtained either in a physical form or puchased via app called 'PID Litacka'
 #### Physical tickets
 More information avialable [here](https://pid.cz/en/tickets-and-fare/how-to-buy-ticket/)
