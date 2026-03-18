@@ -20,13 +20,18 @@ TBA
 
 Travel and Accommodations
 ----------
+### Commuting to/from Vaclav Havel Airport
+
+###Public Transport
 Public transport tickets can be obtained either in a physical form or puchased via app called 'PID Litacka'
 #### Physical tickets
+More information avialable [here](https://pid.cz/en/tickets-and-fare/how-to-buy-ticket/)
+Note that you only need to validate your ticket once — after that, you can freely transfer between bus, tram, and metro until your ticket expires
 
 #### E-tickets
-Posibility to pay using ApplePay/Google Wallet
-* iOS: https://apps.apple.com/cz/app/pid-l%C3%ADta%C4%8Dka/id983071129
-* Android: https://play.google.com/store/apps/details?id=cz.dpp.praguepublictransport&hl=en
+Possibility to pay using ApplePay/Google Wallet
+* [iOS](https://apps.apple.com/cz/app/pid-l%C3%ADta%C4%8Dka/id983071129)
+* [Android](https://play.google.com/store/apps/details?id=cz.dpp.praguepublictransport&hl=en)
 
 Attendees are responsible for their own travel, accommodation and subsistence.
 
