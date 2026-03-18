@@ -24,6 +24,44 @@ Travel and Accommodations
 
 ### Public Transport
 Public transport tickets can be obtained either in a physical form or puchased via app called 'PID Litacka'
+
+<table border="1" cellpadding="8" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Validity Period</th>
+      <th>Regular Ticket</th>
+      <th>Ticket in the App</th>
+      <th>Funicular</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>30 minutes</td>
+      <td>39 CZK</td>
+      <td>36 CZK</td>
+      <td>Not valid on the Funicular</td>
+    </tr>
+    <tr>
+      <td>90 minutes</td>
+      <td>50 CZK</td>
+      <td>46 CZK</td>
+      <td>Not valid on the Funicular</td>
+    </tr>
+    <tr>
+      <td>24 hours</td>
+      <td>150 CZK</td>
+      <td>140 CZK</td>
+      <td>It is valid on the Funicular</td>
+    </tr>
+    <tr>
+      <td>72 hours</td>
+      <td>350 CZK</td>
+      <td>340 CZK</td>
+      <td>It is valid on the Funicular</td>
+    </tr>
+  </tbody>
+</table>
+
 #### Physical tickets
 More information avialable [here](https://pid.cz/en/tickets-and-fare/how-to-buy-ticket/)
 Note that you only need to validate your ticket once — after that, you can freely transfer between bus, tram, and metro until your ticket expires
