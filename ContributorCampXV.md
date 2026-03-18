@@ -20,6 +20,11 @@ TBA
 
 Travel and Accommodations
 ----------
+Public transport tickets can be obtained either in a physical form or puchased via app called 'PID Litacka'
+#### Physical tickets
+
+#### E-tickets
+
 Attendees are responsible for their own travel, accommodation and subsistence.
 
 ### Location
