@@ -10,13 +10,30 @@
       * Slicing backend - Jeff
 
 **Contributor Camp**
-* Nov 3-9, 2026, in Prague
+* Nov 3-9, 2026, in Prague - Confirmed
 * https://github.com/SasView/sasview/wiki/ContributorCampXV
+
+**Pull Requests**
+* [SasView](https://github.com/SasView/sasview/pulls) (20 open, 6 in draft, 3 approved)
+  * Merge?
+    * Dependabot actions update: https://github.com/SasView/sasview/pull/3901
+    * SAXS Fitting: https://github.com/SasView/sasview/pull/3786
+    * Fit Report enhancements: https://github.com/SasView/sasview/pull/3870
+    * Fit Optimizer Broken: https://github.com/SasView/sasview/pull/3871
+  * Discuss:
+    * Duplicated CI: https://github.com/SasView/sasview/pull/3866
+    * Use browser for help: https://github.com/SasView/sasview/pull/3847
+    * Invariant UI Tests: https://github.com/SasView/sasview/pull/3888
+    * Invariant calculation tests: https://github.com/SasView/sasview/pull/3897
+* [SasModels](https://github.com/SasView/sasmodels/pulls) (9 open, 4 in draft)
+* [SasData](https://github.com/SasView/sasdata/pulls) (6 open, 1 in draft)
+  * Unrecognized units: https://github.com/SasView/sasdata/pull/190
+  * SasData API: https://github.com/SasView/sasdata/pull/106
 
 **6.2.0**
 * Time to start planning and creating a timeline
 * Currently June/July planned release date (following most recent cadence - feature release once per year, with 1-3 bug fix releases in between)
-* Using 6.1.0 as an example - https://github.com/SasView/sasview/wiki/DevNotes_25Feb2025:
+* Using 6.1.0 as an example - https://github.com/SasView/sasview/wiki/DevNotes_25Feb2025
   * Schedule:
     * Feature freeze - End of April with alpha release immediately following
     * Bug Fixes on New Features - until End of May (a couple after) - RC1 immediately followed
@@ -31,28 +48,14 @@
   * What features should be highlighted in the what's new panel?
 
 **Status updates of ongoing projects**
-* SAXS fitting (Kristian): [Ready to merge?](https://github.com/SasView/sasview/pull/3786) A second review would be helpful.
 * CodeScene and Ruff (Paul S./Jeff)
-  * Linting work complete - ADR write-up available
   * CodeScene integration - [Wiki In Progress](https://github.com/SasView/sasview/wiki/DevNotes_DevGuide_CodeSceneIntegration)
     * Jeff to finish off write up for `Minimal Safety Net`
-    * What thresholds should we use for different things?: https://github.com/SasView/sasdata/blob/master/.codescene/code-health-rules.json
+    * __What thresholds should we use for different things?: https://github.com/SasView/sasdata/blob/master/.codescene/code-health-rules.json__
     * Once write up is finished and thresholds are decided, enable on sasdata
-    * Add write up on `Quality Guardians`
-    * https://codescene.io/docs/guides/pr-integration/integrate-into-ci-cd.html
 * SasPubs
-  * CI running again!: Moved to https://github.com/SasView/sasview.github.io to allow GitHub Actions bot to push to repo.
   * Pub list available on Zenodo: https://www.zotero.org/groups/2309096/sasview
-  * Need people to find publications
-
-**Pull Requests**
-* [SasView](https://github.com/SasView/sasview/pulls)
-  * Use browser for help: https://github.com/SasView/sasview/pull/3847
-  * Fit Report enhancements: https://github.com/SasView/sasview/pull/3870
-  * Duplicated CI: https://github.com/SasView/sasview/pull/3866
-* [SasModels](https://github.com/SasView/sasmodels/pulls)
-* [SasData](https://github.com/SasView/sasdata/pulls)
-  * Unrecognized units: https://github.com/SasView/sasdata/pull/190
+  * Need people to find publications. Someone had found some - please remind me!
 
 **ADRs**
 * To finalize:
