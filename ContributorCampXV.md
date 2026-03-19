@@ -24,7 +24,7 @@ Travel, Accommodations and Local Information
 ### Currency Exchange 
 Please feel free to explore following [list](https://bit.ly/ChangePrague) - Places are verified by the [Honest Guide](https://youtube.com/@honestguide?si=PUI6rT4yDweDT_sf)
 
-_Approximative currency change rates: 1 EUR ≈ 25 CZK and 1 USD ≈ 22 CZK_
+_Approximative currency change rates (as of March 2026): 1 EUR ≈ 25 CZK and 1 USD ≈ 22 CZK_
 
 ### Public Transport
 Public transport tickets can be obtained either in a physical form or purchased via app called 'PID Litacka'
