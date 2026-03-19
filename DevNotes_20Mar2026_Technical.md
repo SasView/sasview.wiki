@@ -7,7 +7,7 @@
       * Data loaders verification and testing - Paul B
       * Data Trends - Miguel
       * Linear Algebra operations - Paul S. - https://github.com/SasView/sasdata/pull/196
-      * Slicing backend - Jeff
+      * Slicing backend - Jeff - https://github.com/SasView/sasdata/pull/197 (draft)
 
 **Contributor Camp**
 * Nov 3-9, 2026, in Prague - Confirmed
