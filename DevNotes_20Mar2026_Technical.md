@@ -46,6 +46,9 @@
   * What is already in main?
   * What other features are desired?
   * What features should be highlighted in the what's new panel?
+  * SasModels and SasData releases
+    * Need Zenodo for each: What contributors list should be used for those? Main SasView one, or smaller lists for each, with the sasview list always including everyone?
+  * Need to ensure Sujaya and Paul S. have permissions for the appropriate repos and distributions (pypi, flatpak, documentation, sasview.org, zenodo)
 
 **Status updates of ongoing projects**
 * CodeScene and Ruff (Paul S./Jeff)
