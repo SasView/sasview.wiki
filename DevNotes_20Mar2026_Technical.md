@@ -9,6 +9,10 @@
       * Linear Algebra operations - Paul S.
       * Slicing backend - Jeff
 
+**Contributor Camp**
+* Nov 3-9, 2026, in Prague
+* https://github.com/SasView/sasview/wiki/ContributorCampXV
+
 **6.2.0**
 * Time to start planning and creating a timeline
 * Currently June/July planned release date (following most recent cadence - feature release once per year, with 1-3 bug fix releases in between)
