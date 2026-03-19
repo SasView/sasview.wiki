@@ -6,7 +6,7 @@
     * SasData:
       * Data loaders verification and testing - Paul B
       * Data Trends - Miguel
-      * Linear Algebra operations - Paul S.
+      * Linear Algebra operations - Paul S. - https://github.com/SasView/sasdata/pull/196
       * Slicing backend - Jeff
 
 **Contributor Camp**
@@ -26,7 +26,7 @@
     * Invariant UI Tests: https://github.com/SasView/sasview/pull/3888
     * Invariant calculation tests: https://github.com/SasView/sasview/pull/3897
 * [SasModels](https://github.com/SasView/sasmodels/pulls) (9 open, 4 in draft)
-* [SasData](https://github.com/SasView/sasdata/pulls) (6 open, 1 in draft)
+* [SasData](https://github.com/SasView/sasdata/pulls) (7 open, 5 in draft)
   * Unrecognized units: https://github.com/SasView/sasdata/pull/190
   * SasData API: https://github.com/SasView/sasdata/pull/106
 
