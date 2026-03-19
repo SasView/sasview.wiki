@@ -18,17 +18,16 @@ Registration
 ------------
 TBA
 
-Currency Exchange 
-------------
+
+Travel, Accommodations and Local Information
+----------
+### Currency Exchange 
 Please feel free to explore following [list](https://bit.ly/ChangePrague) - Places are verified by the [Honest Guide](https://youtube.com/@honestguide?si=PUI6rT4yDweDT_sf)
 
-
-Travel and Accommodations
-----------
 _Approximative currency change rates: 1 EUR ≈ 25 CZK and 1 USD ≈ 22 CZK_
 
 ### Public Transport
-Public transport tickets can be obtained either in a physical form or puchased via app called 'PID Litacka'
+Public transport tickets can be obtained either in a physical form or purchased via app called 'PID Litacka'
 
 <table border="1" cellpadding="8" cellspacing="0">
   <thead>
@@ -68,7 +67,7 @@ Public transport tickets can be obtained either in a physical form or puchased v
 </table>
 
 #### Physical tickets
-More information avialable [here](https://pid.cz/en/tickets-and-fare/how-to-buy-ticket/)
+More information available [here](https://pid.cz/en/tickets-and-fare/how-to-buy-ticket/)
 Note that you only need to validate your ticket once - after that, you can freely transfer between bus, tram, and metro until your ticket expires
 
 #### E-tickets
@@ -78,19 +77,8 @@ Payment is available via Apple Pay or Google Wallet. The ‘PID Litacka’ app f
 
 Attendees are responsible for their own travel, accommodation and subsistence.
 
-### Commuting to/from Vaclav Havel Airport
-
-### Location
-Charles University - Faculty of Science, Albertov campus, Hlavova 8
-
-### Accommodations
-TBA
-
-### Meals
-TBA
-
-### Getting to the hotel
-**From Prague airport**
+### Getting to and from the hotel/Venue
+**Arriving by plane (Commuting to/from Vaclav Havel Airport)**
 
 TBA
 
@@ -98,11 +86,26 @@ TBA
 
 TBA
 
-### Getting to and from the venue
+**Arriving by car**
+
+Driving is not recommended. In particular, parking may be a problem. If necessary you can use google maps to plan your trip.
+
+### Accommodations
 TBA
+
+### Meals
+Breakfasts are available in the hotel as well as local cafes. For lunch there are many options near the venue. for Monday, November 9, a Pizza lunch will be provided on site during the final sprint. For dinner,, there are many restaurants in the area. Normally attendees join together and pick a restaurant, but depending on the group size, booking ahead is probably advised.
+
+Suggestions and links to local eateries will be added soon
+
+_Note that all meals except the Pizza lunch will be the responsibility of the attendees._ 
 
 Venue
 ----- 
+
+### Location
+All camp activities will take place in the Charles University - Faculty of Science, Albertov campus, [Chemistry building](https://natur.cuni.cz/en/contacts/maps/campus-map/building-hlavova-8) at [Hlavova 2030/8](https://www.google.com/maps/place/Department+of+Chemistry,+Charles+University+in+Prague/@50.06829,14.4248494,17z/data=!3m1!4b1!4m6!3m5!1s0x470b9461b0bac047:0x78aba3fd03f0d7d1!8m2!3d50.06829!4d14.4248494!16s%2Fg%2F11c5bpl0ff?entry=ttu&g_ep=EgoyMDI2MDMxNS4wIKXMDSoASAFQAw%3D%3D). Besides the general spaces, four rooms have been reserved for the camp, including 2 breakout/discussion rooms.
+
 <img width="1030" height="589" alt="map-1" src="https://github.com/user-attachments/assets/8424ff0a-53f6-46a8-864f-4a390324c9eb" />
 
 
