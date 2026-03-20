@@ -2,10 +2,10 @@
 * Refactor Hackathon
   * Packages Worked On:
     * SasView:
-      * Undo stack - Piotr
+      * Undo stack - Piotr - https://github.com/SasView/sasview/pull/3902 (draft)
     * SasData:
       * Data loaders verification and testing - Paul B
-      * Data Trends - Miguel
+      * Data Trends - Miguel - https://github.com/SasView/sasdata/pull/198
       * Linear Algebra operations - Paul S. - https://github.com/SasView/sasdata/pull/196
       * Slicing backend - Jeff - https://github.com/SasView/sasdata/pull/197 (draft)
 
