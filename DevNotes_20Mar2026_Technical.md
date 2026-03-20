@@ -14,20 +14,21 @@
 * https://github.com/SasView/sasview/wiki/ContributorCampXV
 
 **Pull Requests**
-* [SasView](https://github.com/SasView/sasview/pulls) (20 open, 6 in draft, 3 approved)
-  * Merge?
+* [SasView](https://github.com/SasView/sasview/pulls) (21 open, 7 in draft, 3 approved)
+  * Ready to merge?
     * Dependabot actions update: https://github.com/SasView/sasview/pull/3901
     * SAXS Fitting: https://github.com/SasView/sasview/pull/3786
     * Fit Report enhancements: https://github.com/SasView/sasview/pull/3870
-    * Fit Optimizer Broken: https://github.com/SasView/sasview/pull/3871
+    * Fit Optimizer Selection Fix: https://github.com/SasView/sasview/pull/3871
   * Discuss:
     * Duplicated CI: https://github.com/SasView/sasview/pull/3866
     * Use browser for help: https://github.com/SasView/sasview/pull/3847
     * Invariant UI Tests: https://github.com/SasView/sasview/pull/3888
     * Invariant calculation tests: https://github.com/SasView/sasview/pull/3897
 * [SasModels](https://github.com/SasView/sasmodels/pulls) (9 open, 4 in draft)
-* [SasData](https://github.com/SasView/sasdata/pulls) (7 open, 5 in draft)
+* [SasData](https://github.com/SasView/sasdata/pulls) (9 open, 6 in draft)
   * Unrecognized units: https://github.com/SasView/sasdata/pull/190
+  * Linear Algebra Operations: https://github.com/SasView/sasdata/pull/196
   * SasData API: https://github.com/SasView/sasdata/pull/106
 
 **6.2.0**
