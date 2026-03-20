@@ -38,18 +38,17 @@
   * Schedule:
     * Feature freeze - End of April with alpha release immediately following
     * Bug Fixes on New Features - until End of May (a couple after) - RC1 immediately followed
-    * Full Release planned - End of June
-    * Actual release date - July 3
+    * Full Release planned for end of June, with an actual release date of July 3
   * What branch to originate from?
-    * main
-    * Create release branch at the time of code freeze
-    * Pull requests for fixes should be based off the release branch
-  * What is already in main?
-  * What other features are desired?
-  * What features should be highlighted in the what's new panel?
-  * SasModels and SasData releases
-    * Need Zenodo for each: What contributors list should be used for those? Main SasView one, or smaller lists for each, with the sasview list always including everyone?
-  * Need to ensure Sujaya and Paul S. have permissions for the appropriate repos and distributions (pypi, flatpak, documentation, sasview.org, zenodo)
+    * main until feature freeze
+    * Create release branch for the alpha release
+    * Pull requests for fixes based off the release branch
+* What is already in main?
+* What other features are desired?
+* What features should be highlighted in the what's new panel?
+* SasModels and SasData releases
+  * Need Zenodo for each: What contributors list should be used for those? Main SasView one, or smaller lists for each, with the sasview list always including everyone?
+* Need to ensure Sujaya and Paul S. have permissions for the appropriate repos and distributions (pypi, flatpak, documentation, sasview.org, zenodo)
 
 **Status updates of ongoing projects**
 * CodeScene and Ruff (Paul S./Jeff)
