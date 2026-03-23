@@ -8,6 +8,11 @@
   * Refactoring project quarterly hackathons (Jeff)
     * [[RefactorHackathon‐2026‐1]]
     * New potential ADRS were Discussed but not yet proposed officially
+* Publications (Jeff and Miguel)
+  * Miguel wrote a script that has found over 1400 publications from 2020 through now
+  * Jeff to add them to the list
+  * Auto-updating scripts working again and running once every 24 hours
+
 ---
 
 ## Next contributor camp 
