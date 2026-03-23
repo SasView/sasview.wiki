@@ -1,7 +1,7 @@
 ## General updates (roundtable)
 
-* SASBDB integration project (Wojtek)
-* Generic Scattering Calculator redesign working group
+* SASBDB integration project (Wojtek) - presentation/demo - time capped to 15min.
+* [DevNotes_GSC_WG](Generic Scattering Calculator) redesign working group
 * Sasmodels working group (refactoring project and marketplace vs core etc) (Paul and Wojciech)
   * Notes from contributor camp breakout are now on the wiki
   * Organzing a working group to start addressing
@@ -21,7 +21,7 @@
 ## Releases
 
 * 6.1.3: 
-  * 6.1.3 is out
+  * [6.1.3 is out](https://github.com/SasView/sasview/releases/tag/v6.1.3)
 
 * 6.2.0:
   * Proposed release date: ~June 2026
