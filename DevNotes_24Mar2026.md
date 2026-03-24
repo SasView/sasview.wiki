@@ -18,8 +18,8 @@
 ---
 
 ## Next contributor camp 
-* Requirement at https://github.com/SasView/sasview/wiki/CodeCampPlanning
 * Prague venue confirmed: https://github.com/SasView/sasview/wiki/ContributorCampXV
+* Requirement at https://github.com/SasView/sasview/wiki/CodeCampPlanning
 * Discussion
 
 ---
