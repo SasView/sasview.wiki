@@ -96,8 +96,8 @@ Many of the steps have been automated and get done by running the automation [sc
 -   Add the new documentation to the github docs repo and update github.io webpages accordingly (see steps below)
 -   Update the webpages with the new release announcement
 -   Upload sasmodels release to pypi (see steps below)
--   Send out the announcement to the community (check with the Management Team if this should be as part of a lengthier newsletter to Users)
--   merge the release branches back into main/master
+-   Send out the announcement to the community (check with the Management Team if this should be as part of a lengthier newsletter to Users); more significant releases can also be posted to the SasView LinkedIn channel
+-   Merge the release branches back into main/master
 
 Update posted documentation
 ---------------------------
