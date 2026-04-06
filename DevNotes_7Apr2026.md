@@ -68,7 +68,7 @@ https://github.com/SasView/sasview/pulls
 * [#3895](https://github.com/SasView/sasview/pull/3895) - v6.1.3 Changes
 
 * [#3910](https://github.com/SasView/sasview/pull/3910) - Safe flag - Paul K. has reviewed
-* [#3911](https://github.com/SasView/sasview/pull/3910) - Adds offscreen mode to top level conftest.py - **blocker** - review from Jeff requested
+* [#3911](https://github.com/SasView/sasview/pull/3911) - Adds offscreen mode to top level conftest.py - **blocker** - review from Jeff requested
 
 **Needs reviewers (0)**
 
