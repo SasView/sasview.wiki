@@ -1,6 +1,6 @@
 ## General updates (roundtable)
 
-* SASBDB integration project (Wojtek) - presentation/demo/discussion.
+* SASBDB integration project (Wojtek)
 * [Generic Scattering Calculator](https://github.com/SasView/sasview/wiki/DevNotes_GSC_WG) redesign working group
 * Sasmodels working group (refactoring project and marketplace vs core etc) (Paul and Wojciech)
   * Organising a working group to start addressing
