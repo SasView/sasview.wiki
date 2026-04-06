@@ -66,7 +66,6 @@ https://github.com/SasView/sasview/pulls
 * [#3847](https://github.com/SasView/sasview/pull/3847) - Remove QtWebEngine; use system browser
 * [#3881](https://github.com/SasView/sasview/pull/3881) - Inversion code clean up - Paul S. to review
 * [#3895](https://github.com/SasView/sasview/pull/3895) - v6.1.3 Changes
-
 * [#3910](https://github.com/SasView/sasview/pull/3910) - Safe flag - Paul K. has reviewed
 * [#3911](https://github.com/SasView/sasview/pull/3911) - Adds offscreen mode to top level conftest.py - **blocker** - review from Jeff requested
 
