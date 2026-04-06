@@ -54,7 +54,7 @@ https://github.com/SasView/sasview/pulls
 * [#3866](https://github.com/SasView/sasview/pull/3866) - Duplicated CI job runs on pull requests
 * [#3888](https://github.com/SasView/sasview/pull/3888) - Improves and adds tests for Invariant Perspective UI - waiting for [#3911](https://github.com/SasView/sasview/pull/3911) to be merged first
 * [#3897](https://github.com/SasView/sasview/pull/3897) - Improves invariant calculator tests - waiting for [#3888](https://github.com/SasView/sasview/pull/3888) to be merged first
-* [#3907](https://github.com/SasView/sasview/pull/3907) - Adds corrected intensities to Corfunc output - Paul S. to to code review
+* [#3907](https://github.com/SasView/sasview/pull/3907) - Adds corrected intensities to Corfunc output - Paul S. to do code review
 
 **Changes requested (1)**
 
