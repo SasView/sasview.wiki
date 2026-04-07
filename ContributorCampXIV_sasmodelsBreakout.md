@@ -16,8 +16,13 @@ The discussion was fairly wide ranging from the marketplace and how/when/what to
 #### TASKS
 * SasView/sasmodels/sasdata **must** provide and work with full 3D Q vector.
   * see discussion at: issue [#3727](https://github.com/SasView/sasview/issues/3727)
-* All models should handle 3D Q vector
-* Gaussian deconvolution (rho(r) vs P(r))
+* 1D models are 3D rotationally averaged (USANS may be an exception to consider). "2D" models however are all really 3D models as Qz becomes finite as soon as Qx and/or Qz become finite. Thus 2D models should all handle 3D Q vectors.
+* Implementing a "form free" Gaussian deconvolution (rho(r) vs P(r)) algorithm for centro symmetric structures would be nice
+  * QUESTION: is this a sasmodels algorithm or a sascalc one?
+  * USEFUL REFERENCES:
+    * : Oliveira, C. L., Gerbelli, B. B., Silva, E. R., Nallet, F., Navailles, L., Oliveira, E. A., & Pedersen, J. S. (2012). Gaussian deconvolution: a useful method for a form-free modeling of scattering data from mono-and multilayered planar systems. Applied Crystallography, 45(6), 1278-1286
+    * Keidel, R., Ghavami, A., Lugo, D. M., Lotze, G., Virtanen, O., Beumers, P., ... & Richtering, W. (2018). Time-resolved structural evolution during the collapse of responsive hydrogels: The microgel-to-particle transition. Science advances, 4(4), eaao7086
+    * Pedersen, J. S., & Hamley, I. W. (1994). Analysis of neutron and X-ray reflectivity data. II. Constrained least-squares methods. Applied Crystallography, 27(1), 36-49
 * sasmodels should provide the ability to provide precalculated items that are outside loops or use master curves
 * Upgrades to how model parameters are handled
   * Provide access to Fitable vs not fitable but setable by the end user - e.g. physical parameters
