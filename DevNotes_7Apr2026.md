@@ -1,12 +1,19 @@
 ## General updates (roundtable)
 
 * SASBDB integration project (Wojtek)
+  * some PR but still WIP. expect to write a project report soon
 * [Generic Scattering Calculator](https://github.com/SasView/sasview/wiki/DevNotes_GSC_WG) redesign working group
+  * the above link posts outcome from previous meeting and waiting for feedback
 * Sasmodels working group (refactoring project and marketplace vs core etc) (Paul and Wojciech)
   * Organising a working group to start addressing
+  * More discussions ongoing on contributor camp notes
+  * Also some discussion about including some important models sooner than later if possible 
 * Publications (Jeff and Miguel)
+  * back to 2020 but did not use DMR and sine202 numbers in search - probably should see if that brings more
+  * Working to automate the process
 * Merge rights for SasView currently restricted (Jeff)
   * Proposal to remove this restriction to allow merges, whilst we continue to investigate the merging of [#3832](https://github.com/SasView/sasview/pull/3832)
+    * Restriction removed
 
 ---
 
@@ -16,6 +23,7 @@
 * Reminder to bring along any posters that may be of interest
 * Discussion
 * Any updates on plans for 2027?
+  * May to June is when Soleil starts planning - we have to finalize by September
 
 ---
 
