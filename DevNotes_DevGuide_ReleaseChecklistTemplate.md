@@ -10,6 +10,7 @@ A contributor will need the following permissions in order to draft, publish and
   - Repo for sasview.org: https://github.com/SasView/sasview.github.io
   - Repo for sasview web documatation: https://github.com/SasView/docs
   - PyPi for all three repos [sasview](https://pypi.org/project/sasview/), [sasmodels](https://pypi.org/project/sasmodels/), and [sasdata](https://pypi.org/project/sasdata/)
+  - Zenodo account access
 
 A contributor will need to commit the following amount of time during the course of the release.
 - Initial planning phase
