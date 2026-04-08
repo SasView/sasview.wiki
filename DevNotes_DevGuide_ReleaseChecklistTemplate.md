@@ -46,6 +46,10 @@ This checklist is general enough it can be applied to all repos, but has element
   - [ ] in `docs/sphinx-docs/source/user/RELEASE.rst` {v}
   - [ ] in `docs/source/user/RELEASE.rst` {d}
   - [ ] in `CHANGES.rst` {m}
+- [ ] Select highlights for What's New Window {v}
+  - [ ] Create new directory `/sas/qtgui/Utilities/WhatsNew/messages/x.y.z`
+  - [ ] Write notes highlights into html titled `#.html` where `#` is an integer and the order the item will be shown
+  - [ ] Add the release notes as the last page
 - [ ] Update release number {v,d,m}
   - [ ] `build_tools/application_metadata/org.sasview.sasview.metainfo.xml` - version and release date {v}
   - [ ] `build_tools/release_automation.py` - version and title {v}
