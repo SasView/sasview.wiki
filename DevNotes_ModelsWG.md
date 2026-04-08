@@ -22,6 +22,8 @@ By creating a working group to focus on sasmodels needs we hope to address this 
 * Managing the model marketplace (and/or other dissemination tools)
 * Identify and deploy resources to achieve the above aims.
 
+[**Immediate refactoring projects**](M_WG_ProjectsWishList)
+
 **Immediate refactoring projects would include:**
 * Remove Sasmodels shim from SasView
 * Refactor sasmodels (Perhaps using pytorch?)
@@ -46,3 +48,6 @@ By creating a working group to focus on sasmodels needs we hope to address this 
   * Etc 
 * Other as identified
   * The existing issues should be mined for immediate actions (or for removal as obsolete, done, or won’t do)
+
+### Meeting Agendas:
+* [Initial Meeting](DevNotes_M_WG_Initial)
