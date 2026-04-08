@@ -60,8 +60,9 @@ https://github.com/SasView/sasview/pulls
 
 * [#3870](https://github.com/SasView/sasview/pull/3870) - fitting report improvements (fixes several tickets) - CI fails, this needs to be addressed
 * [#3866](https://github.com/SasView/sasview/pull/3866) - Duplicated CI job runs on pull requests
-* [#3888](https://github.com/SasView/sasview/pull/3888) - Improves and adds tests for Invariant Perspective UI - waiting for [#3911](https://github.com/SasView/sasview/pull/3911) to be merged first
-* [#3897](https://github.com/SasView/sasview/pull/3897) - Improves invariant calculator tests - waiting for [#3888](https://github.com/SasView/sasview/pull/3888) to be merged first
+   * Merged, but [#3917](https://github.com/SasView/sasview/pull/3917) was required to fix an unforeseen problem with nightly builds
+* [#3888](https://github.com/SasView/sasview/pull/3888) - Improves and adds tests for Invariant Perspective UI - waiting for [#3911](https://github.com/SasView/sasview/pull/3911) to be merged first - MERGED
+* [#3897](https://github.com/SasView/sasview/pull/3897) - Improves invariant calculator tests - waiting for [#3888](https://github.com/SasView/sasview/pull/3888) to be merged first - MERGED
 * [#3907](https://github.com/SasView/sasview/pull/3907) - Adds corrected intensities to Corfunc output - Paul S. to do code review
 
 **Changes requested (1)**
@@ -75,7 +76,7 @@ https://github.com/SasView/sasview/pulls
 * [#3881](https://github.com/SasView/sasview/pull/3881) - Inversion code clean up - Paul S. to review
 * [#3895](https://github.com/SasView/sasview/pull/3895) - v6.1.3 Changes
 * [#3910](https://github.com/SasView/sasview/pull/3910) - Safe flag - Paul K. has reviewed
-* [#3911](https://github.com/SasView/sasview/pull/3911) - Adds offscreen mode to top level conftest.py - **blocker** - review from Jeff requested
+* [#3911](https://github.com/SasView/sasview/pull/3911) - Adds offscreen mode to top level conftest.py - **blocker** - review from Jeff requested - MERGED
 
 **Needs reviewers (0)**
 
@@ -124,7 +125,7 @@ https://github.com/SasView/sasdata/pulls
 **Needs review - in Discussion (2)**
 
 * [#198](https://github.com/SasView/sasdata/pull/198) - Refactor 24 trend
-* [#196](https://github.com/SasView/sasdata/pull/196) - Adds linear algebra operations - Review status?
+* [#196](https://github.com/SasView/sasdata/pull/196) - Adds linear algebra operations - Review status? - MERGED
 
 **DRAFTS (6)**
 
