@@ -1,4 +1,4 @@
-# Release checklist [WIP]
+# Release checklist
 
 This is a template checklist that release managers can use to populate release checklist pages and use as a guide for publishing a full SasView release, with or without changes to sasdata and sasmodels.
 
