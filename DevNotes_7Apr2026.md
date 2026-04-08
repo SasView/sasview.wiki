@@ -147,3 +147,6 @@ https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk
 ---
 
 ## AOB
+
+* We had a request for a SasView conda package, which we currently cannot provide to due our QtWebEngine dependency.
+   * This led to a wider discussion about bearing in mind the needs of downstream users, and the importance of carefully documenting significant/breaking changes.
