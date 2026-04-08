@@ -5,10 +5,11 @@ This is a template checklist that release managers can use to populate release c
 ## Prerequisites
 
 A contributor will need the following permissions in order to draft, publish and finalize a release.
-- Push access to all appropriate repos (flatpak, docs, sasview.github.io <ANY OTHERS>)
+- Push access to all appropriate repos (flatpak, docs, sasview.github.io, pypi)
   - Flathub: https://github.com/flathub/org.sasview.sasview
   - Repo for sasview.org: https://github.com/SasView/sasview.github.io
   - Repo for sasview web documatation: https://github.com/SasView/docs
+  - PyPi for all three repos [sasview](https://pypi.org/project/sasview/), [sasmodels](https://pypi.org/project/sasmodels/), and [sasdata](https://pypi.org/project/sasdata/)
 
 A contributor will need to commit the following amount of time during the course of the release.
 - Initial planning phase
@@ -31,8 +32,9 @@ This checklist is general enough it can be applied to all repos, but has element
 ### Initial planning Tasks
 
 - [ ] Determine if the repo will have its own release {d,m}
-- [ ] Create release branch (release-x.y.z) as needed {v,d,m}
 - [ ] Choose fixes and features to include in the release {v,d,m}
+- [ ] Set a code feature freeze date {v,d,m}
+- [ ] Once the code freeze is set, create a release branch (release-x.y.z) as needed {v,d,m}
 - [ ] Cherry-pick commits into the branch that aren't already present in the branch {v,d,m}
 - [ ] Update version pins in the release requirements files {v}
   - [ ] Ensure the versions of sasdata and sasmodels match the version being used in the sasview release (if the release isn't finalized, use the release branch by specifying <package_name> @ <vcs_url>@<branch_name_or_commit_hash>) {v}
@@ -50,8 +52,8 @@ This checklist is general enough it can be applied to all repos, but has element
   - [ ] `docs/sphinx-docs/source/conf.py` - version number {v}
   - [ ] 'installers/installer.iss' - version number {v}
   - [ ] `https://github.com/flathub/org.sasview.sasview/blob/master/org.sasview.sasview.yml` - version number and release date {v}
-- [ ] Check & update lists of developers/contributors (release_automation.py & contributors.tsv) {v}
-- [ ] Mark release manager in `contributors.tsv` {v}
+- [ ] Check & update lists of developers/contributors (release_automation.py & contributors.tsv) {v,d,m}
+- [ ] Mark release manager in `contributors.tsv` {v,d,m}
 - [ ] Update first author in 'src/sas/qtgui/MainWindow/Acknowledgements.py' {v}
 - [ ] Run `python ./sasview/build_tools/release_automation.py` with appropriate arguments to generate a draft zenodo record {v}
 - [ ] Commit DOI to release branch {v}
