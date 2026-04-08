@@ -52,6 +52,7 @@ This checklist is general enough it can be applied to all repos, but has element
   - [ ] `docs/sphinx-docs/source/conf.py` - version number {v}
   - [ ] 'installers/installer.iss' - version number {v}
   - [ ] `https://github.com/flathub/org.sasview.sasview/blob/master/org.sasview.sasview.yml` - version number and release date {v}
+  - [ ] Update version number in `/sas/system/config/config.py` > `LAST_WHATS_NEW_HIDDEN_VERSION` to previous version number
 - [ ] Check & update lists of developers/contributors (release_automation.py & contributors.tsv) {v,d,m}
 - [ ] Mark release manager in `contributors.tsv` {v,d,m}
 - [ ] Update first author in 'src/sas/qtgui/MainWindow/Acknowledgements.py' {v}
