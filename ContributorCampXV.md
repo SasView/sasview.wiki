@@ -121,7 +121,7 @@ Contact Information:
 <tr>
 <td>
 Dominika Zakutna <br>
-phone: xxxx <br>
+phone: + 33 (0)4 76 20 73 94 <br>
 email: zakutnad@ill.fr <br>
 </td>
 <td>Charles Uni<br>
