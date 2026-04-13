@@ -19,13 +19,10 @@
 * [SasData](https://github.com/SasView/sasdata/pulls) (8 open, 6 in draft)
   * SasData API: https://github.com/SasView/sasdata/pull/106 - Jeff to get into a mergeable state...
 
-**6.2.0**
-* Sujaya and Jeff met last week to discuss
-* What is already in main?
-* What other features are desired?
-* What features should be highlighted in the what's new panel? Will depend on what has been merged.
-* SasModels and SasData releases: 
-* Need to ensure Sujaya and Paul S. have permissions for the appropriate repos and distributions (pypi, flatpak, documentation, sasview.org, zenodo)
+**[6.2.0](https://github.com/SasView/sasview/wiki/v6.2.0)**
+* What features should be highlighted in the what's new panel?
+* SasModels and SasData releases planned
+* Repo rights should be up-to-date for Sujaya
 
 **Status updates of ongoing projects**
 * CodeScene and Ruff (Paul S./Jeff)
