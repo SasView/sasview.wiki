@@ -80,11 +80,11 @@ Attendees are responsible for their own travel, accommodation and subsistence.
 ### Getting to and from the hotel/Venue
 **Arriving by plane (Commuting to/from Vaclav Havel Airport)**
 
-The quickest way (~ 1 h) to reach the city center from the airport is to take the line 59 (bus) right outside the airport until the stop Nádraží Veleslavín (end of the line). Here change with the metro A (green line) direction Skalka until the stop Mustek. If you would like to continue to the university, you can take the line 14 or 24 (tram) until the stop Albertov. From the Albertov tram stop, you can reach the faculty of science building by walk (5 min) (https://shorturl.at/h2JQN).
+The quickest way (1 h) to reach the city center from the airport is to take the line 59 (bus) right outside the airport until the stop Nádraží Veleslavín (end of the line). Here change with the metro A (green line) direction Skalka until the stop Mustek. If you would like to continue to the university, you can take the line 14 or 24 (tram) until the stop Albertov. From the Albertov tram stop, you can reach the faculty of science building by walk (5 min) (https://shorturl.at/h2JQN).
 
 **Arriving by train**
 
-The Prgaue Main Station (Hlavní nádraží) is well connected with the city center and with the university building (~ 20 min). To reach them you can simply take line 14 or 24 (tram) until the stop Albertov.
+The Prgaue Main Station (Hlavní nádraží) is well connected with the city center and with the university building (20 min). To reach them, you can reach Jindřišská tram stop and take line 14 or 24 until the stop Albertov.
 
 **Arriving by car**
 
