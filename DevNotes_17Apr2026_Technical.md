@@ -37,9 +37,10 @@
 **Status updates of ongoing projects**
 * CodeScene and Ruff (Paul S./Jeff)
   * CodeScene integration - [Wiki In Progress](https://github.com/SasView/sasview/wiki/DevNotes_DevGuide_CodeSceneIntegration)
-    * Jeff to finish off write up for `Minimal Safety Net`
+    * Jeff has finished the write up for `Minimal Safety Net` and integration
     * __What thresholds should we use for different things?: https://github.com/SasView/sasdata/blob/master/.codescene/code-health-rules.json__
-    * Once write up is finished and thresholds are decided, enable on sasdata
+      * TODO: Need to fix a couple thresholds (critical_error vs error)
+    * Can we enable this on sasdata?
 * Citing sasview
   * Sasview.org: https://github.com/SasView/sasview.github.io/pull/32 - merged
   * SasView: https://github.com/SasView/sasview/pull/3918
