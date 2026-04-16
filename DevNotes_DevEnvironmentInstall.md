@@ -24,6 +24,8 @@ NB: (Nov 2025). The GUI version will only run under Python 3.12.
     git clone https://github.com/SasView/sasmodels.git
     git clone https://github.com/SasView/sasdata.git
 
+NB: The git clone command will take a second argument specifying a destination folder.
+
 ### Install dependencies and run the application:
 Follow instructions in the [install.md](https://github.com/SasView/sasview/blob/main/INSTALL.md) as listed at the top
 
