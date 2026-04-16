@@ -5,6 +5,7 @@
 * Refactor Hackathon IV: ~December
 * Bad Dates:
   * ACNS: July 12-16
+  * NCNR Summer School: July 27-31
   * NOBUGS: Sept. 21-25
   * Contributor Camp: Nov. 3-9
   * ESS-ILL User Meeting: Nov. 18-20
