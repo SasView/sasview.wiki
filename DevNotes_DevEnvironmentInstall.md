@@ -5,7 +5,7 @@ The most up to date quick instructions for setting a developer environment, once
 ## CONDA INSTRUCTIONS
 Note 1: These assume that you have a free conda installer e.g. [miniforge](https://github.com/conda-forge/miniforge)  available
 
-Note 2: All commands should be executed from terminal (`Terminal` on OSX and Linux and `Anaconda Prompt` on Windows)
+Note 2: All commands should be executed from a terminal window (`Terminal` on OSX and Linux or `Miniforge Prompt` or `Anaconda Prompt` on Windows)
 
 Note 3: The conda environment itself can be updated with the command
 
