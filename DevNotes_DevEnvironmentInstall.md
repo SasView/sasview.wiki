@@ -14,7 +14,9 @@ Note 3: The conda environment itself can be updated with the command
 ### Setup conda environment:
     conda create -n sasview_dev python=3.12
 
-NB: (Nov 2025). The GUI version will only run under Python 3.12. 
+NB: As of Apr 2026 the default Python version for Miniforge is 3.13. This is fine if you only intend to write/revise/compile documentation.
+
+NB: As of Nov 2025 the GUI version of SasView will only run under Python 3.12. Email [help@sasview.org](mailto:help@sasview.org) for the latest information.
 
 ### Activate the environment
     conda activate sasview_dev
@@ -25,6 +27,8 @@ NB: (Nov 2025). The GUI version will only run under Python 3.12.
     git clone https://github.com/SasView/sasdata.git
 
 NB: The git clone command will take a second argument specifying a destination folder.
+
+NB: If you are only intending to write/revise/compile model documentation it is only necessary to clone the sasmodels repository.
 
 ### Install dependencies and run the application:
 Follow instructions in the [install.md](https://github.com/SasView/sasview/blob/main/INSTALL.md) as listed at the top
