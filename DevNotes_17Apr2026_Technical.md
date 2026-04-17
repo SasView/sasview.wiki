@@ -12,12 +12,12 @@
 * Jeff to send Doodle Poll for Hackathon II working around bad dates list
 
 **Pull Requests**
-* [SasView](https://github.com/SasView/sasview/pulls) (16 open, 10 in draft, 0 approved)
+* [SasView](https://github.com/SasView/sasview/pulls) (17 open, 10 in draft, 1 approved)
   * Discuss:
-    * Use browser for help: https://github.com/SasView/sasview/pull/3847 - broken unit test
+    * Use browser for help: https://github.com/SasView/sasview/pull/3923
     * Release automation: https://github.com/SasView/sasview/pull/3918 - one release automation script that only lives in sasview, or separate scripts for each repo?
-* [SasModels](https://github.com/SasView/sasmodels/pulls) (11 open, 5 in draft)
-* [SasData](https://github.com/SasView/sasdata/pulls) (9 open, 6 in draft)
+* [SasModels](https://github.com/SasView/sasmodels/pulls) (13 open, 5 in draft, 1 approved)
+* [SasData](https://github.com/SasView/sasdata/pulls) (10 open, 6 in draft)
   * SasData API: https://github.com/SasView/sasdata/pull/106 - Jeff to get into a mergeable state...
 
 **[6.2.0](https://github.com/SasView/sasview/wiki/v6.2.0)**
