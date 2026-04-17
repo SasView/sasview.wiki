@@ -3,7 +3,7 @@ Before proceeding, make sure that you have [git](https://git-scm.com/book/en/v2/
 The most up to date quick instructions for setting a developer environment, once git is installed, now reside in the [SasView install.md](https://github.com/SasView/sasview/blob/main/INSTALL.md) file. Those instructions are for the current preferred python virtual environment or venv. However using Conda or uv are also viable options as noted there. Below are some instructions for using a Conda environment instead.
 
 ## CONDA INSTRUCTIONS
-Note 1: This assumes that you have a free conda installer e.g. [miniforge](https://github.com/conda-forge/miniforge)  available
+Note 1: These assume that you have a free conda installer e.g. [miniforge](https://github.com/conda-forge/miniforge)  available
 
 Note 2: All commands should be executed from terminal (`Terminal` on OSX and Linux and `Anaconda Prompt` on Windows)
 
