@@ -4,6 +4,7 @@
 * Refactor Hackathon III: ~September
 * Refactor Hackathon IV: ~December
 * Bad Dates:
+  * Vacation Week: June 22-26
   * ACNS: July 12-16
   * NCNR Summer School: July 27-31
   * NOBUGS: Sept. 21-25
@@ -26,6 +27,9 @@
   * Remove QtWebEngine
   * Parameter sliders
   * New models
+  * Windows binary signing action has changed
+  * Code sign actions to be deprecated
+  * Matplotlib backends not bundled
 * What features should be highlighted in the what's new panel? Candidates include:
   * Multiple slicers on one plot
   * Symmetric slicers
@@ -40,8 +44,7 @@
   * CodeScene integration - [Wiki In Progress](https://github.com/SasView/sasview/wiki/DevNotes_DevGuide_CodeSceneIntegration)
     * Jeff has finished the write up for `Minimal Safety Net` and integration
     * __What thresholds should we use for different things?: https://github.com/SasView/sasdata/blob/master/.codescene/code-health-rules.json__
-      * TODO: Need to fix a couple thresholds (critical_error vs error)
-    * Can we enable this on sasdata?
+    * [Enabling on sasdata](https://github.com/SasView/sasdata/pull/202)
 * Citing sasview
   * Sasview.org: https://github.com/SasView/sasview.github.io/pull/32 - merged
   * SasView: https://github.com/SasView/sasview/pull/3918
@@ -59,11 +62,13 @@
   * No link: Defining the release process and release manager - Jeff to create discussion
     * Some of the process is outlined in https://github.com/SasView/sasview/wiki/DevNotes_DevGuide_ReleaseChecklistTemplate
     * Release notes for Dev releases? Cumulative from previous stable release or from last dev release? Final release should have cumulative.
-    * Delete/pare-down/hide dev releases after stable release?
+    * Delete/pare-down/hide dev releases after stable release? As long as we keep the tags and the binaries, the release notes can be pared down. More work for release manager if pared down. Likely keep as is to not create more work for ourselves.
   * No Link: Contributing to SasView: Define the process, i.e. what the requestor needs to provide, level of support from the existing community, and 
-  * https://github.com/orgs/SasView/discussions/3475: Release automation - Assign tasks, including final write-up
-    * Zenodo generation: `build_tools/release_automation.py` - Jeff already working on it, likely will never be part of the CI
-    * Pypi publishing: Work started in sasdata. Finalize and port to sasview and sasmodels
-    * Upload binaries to releases: Already working for nightly build, need to port
+  * https://github.com/orgs/SasView/discussions/3475: Release automation - Assign tasks, including final write-up - Jeff
+    * Zenodo generation: `build_tools/release_automation.py` - Jeff already working on it, likely will never be part of the CI - Piotr to look into Zenodo DOI generation that he knows of in other repos
+    * Pypi publishing: Work started in sasdata. Finalize and port to sasview and sasmodels - Piotr to work on
+    * Upload binaries to releases: Already working for nightly build, need to port - Jeff (with Wojtek...?)
 
 **AOB?**
+* Wojtek to co-supervise student this summer (MCR-ALS time-resolved analysis): Candidates being selected - how to integrate with trends a major question, considering the other tools already in the works that will need it
+* SASBDB Project: Pre-final meeting and discussion led to Guinier analysis integration. Already exists in linear fit window, but not in a way that works for the BioSAS community.
