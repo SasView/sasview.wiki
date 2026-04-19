@@ -4,7 +4,7 @@
 * Refactoring project updates?
 * SASBDB integration project? (Wojtek)
 * [Generic Scattering Calculator](https://github.com/SasView/sasview/wiki/DevNotes_GSC_WG) redesign working group
-* Sasmodels working group (refactoring project and marketplace vs core etc) (Paul and Wojciech)
+* [Sasmodels working group](https://github.com/SasView/sasview/wiki/DevNotes_ModelsWG) (refactoring project and marketplace vs core etc) (Paul and Wojciech)
   * Nothing new
 
 ---
