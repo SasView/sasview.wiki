@@ -28,10 +28,10 @@
     * Paul S. will be backup if timelines slip etc
   * Are we releasing a new version of sasmodels and sasdata to support this?
   * Semantic versioning as part of documentation for downstream users? -- bug, feature, or breaking?  
-* Proposed release date: ~June 2026
+  * Proposed release date: ~June 2026
     * This release has a lot in it. We therefore need to move soon on preparing for it.
-  * We need to announce a code freeze date ASAP to the developer group. Needs to provide reasonable time for those without dedicated time to make arrangements.
-  * Are there sections which can have a later code freeze (e.g. plugin portion of a model). If so what is it? Also needs announcing.
+    * We need to announce a code freeze date ASAP to the developer group. Needs to provide reasonable time for those without dedicated time to make arrangements.
+    * Are there sections which can have a later code freeze (e.g. plugin portion of a model). If so what is it? Also needs announcing.
 
 ---
 
