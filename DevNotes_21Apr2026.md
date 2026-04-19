@@ -13,7 +13,7 @@
 * https://github.com/SasView/sasview/wiki/ContributorCampXV
 * Working on registration page - nearly done
 * Hotel and possible activities being worked on
-* Need to start working with Soleil for 2027 - target early May to start discussion?ff
+* Need to start working with Soleil for 2027 - target early May to start discussion?
 
 ---
 
