@@ -50,7 +50,6 @@ https://github.com/SasView/sasview/pulls
 
 **Merge candidates (approved review: 2)**
 
-addressed
 * [#3923](https://github.com/SasView/sasview/pull/3923) - Use native browser for help - rebased against current main
 * [#3918](https://github.com/SasView/sasview/pull/3918) - Release automation script rework
 
@@ -83,23 +82,27 @@ addressed
 * [#2782](https://github.com/SasView/sasview/pull/2782) - Interpolation for operations (**long-running**)
 * [#2315](https://github.com/SasView/sasview/pull/2315) - Auto-plot data sent to fitting (**long-running**)
 
-### SasView/sasmodels (10 open PRs)
+### SasView/sasmodels (14 open PRs)
 
 https://github.com/SasView/sasmodels/pulls
 
-**Needs review - in Discussion (5)**
+**Needs review - in Discussion (4)**
 
 * [#704](https://github.com/SasView/sasmodels/pull/704) - Adding torus elliptical shell model
 * [#694](https://github.com/SasView/sasmodels/pull/694) - Adding a pure python truncated octahedron model with Fibonacci orientation averaging
 * [#658](https://github.com/SasView/sasmodels/pull/658) - Simple adaptive integration
 * [#608](https://github.com/SasView/sasmodels/pull/608) - Better integration
 
-**Needs reviewers (0)**
+**Needs reviewers (4)**
 
-* None currently
+* [#718](https://github.com/SasView/sasmodels/pull/718) - Adding truncated tetrahedron model pure python
+* [#714](https://github.com/SasView/sasmodels/pull/714) - Fuzzy sphere doc update
+* [#710](https://github.com/SasView/sasmodels/pull/710) - Adaptive integration for truncated octahedron
+* [#709](https://github.com/SasView/sasmodels/pull/709) - Citation and contributors
 
-**DRAFTS (5)**
+**DRAFTS (6)**
 
+* [#719](https://github.com/SasView/sasmodels/pull/719) - Aggregate and chain structure-factor models
 * [#708](https://github.com/SasView/sasmodels/pull/708) - Sasmodels shape visualization (**Draft**)
 * [#705](https://github.com/SasView/sasmodels/pull/705) - Add tetrapod model implementation (**Draft**)
 * [#689](https://github.com/SasView/sasmodels/pull/689) - Model for a mixture of two homopolymers (RPA case 0) (**Draft; approved**)
