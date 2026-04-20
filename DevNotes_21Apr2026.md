@@ -44,18 +44,15 @@
 
 ## Pull requests
 
-### SasView/sasview (21 open PRs)
+### SasView/sasview (18 open PRs)
 
 https://github.com/SasView/sasview/pulls
 
-**Merge candidates (approved review: 5)**
+**Merge candidates (approved review: 2)**
 
-* [#3870](https://github.com/SasView/sasview/pull/3870) - fitting report improvements (fixes several tickets) - CI fails, this needs to be addressed
-* [#3866](https://github.com/SasView/sasview/pull/3866) - Duplicated CI job runs on pull requests
-   * Merged, but [#3917](https://github.com/SasView/sasview/pull/3917) was required to fix an unforeseen problem with nightly builds
-* [#3888](https://github.com/SasView/sasview/pull/3888) - Improves and adds tests for Invariant Perspective UI - waiting for [#3911](https://github.com/SasView/sasview/pull/3911) to be merged first - MERGED
-* [#3897](https://github.com/SasView/sasview/pull/3897) - Improves invariant calculator tests - waiting for [#3888](https://github.com/SasView/sasview/pull/3888) to be merged first - MERGED
-* [#3907](https://github.com/SasView/sasview/pull/3907) - Adds corrected intensities to Corfunc output - Paul S. to do code review
+addressed
+* [#3923](https://github.com/SasView/sasview/pull/3923) - Use native browser for help - rebased against current main
+* [#3918](https://github.com/SasView/sasview/pull/3918) - Release automation script rework
 
 **Changes requested (1)**
 
