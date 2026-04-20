@@ -26,6 +26,7 @@
 * 6.2.0:
   * Release manager - Sujaya
     * Paul S. will be backup if timelines slip etc
+  * [The release checklist](https://github.com/SasView/sasview/wiki/v6.2.0) can be found here 
   * Are we releasing a new version of sasmodels and sasdata to support this?
   * Semantic versioning as part of documentation for downstream users? -- bug, feature, or breaking?  
   * Proposed release date: ~June 2026
