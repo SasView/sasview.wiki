@@ -109,14 +109,22 @@ https://github.com/SasView/sasmodels/pulls
 * [#665](https://github.com/SasView/sasmodels/pull/665) - Send data mask from theory calculator into plotter (**Draft; approved**)
 * [#449](https://github.com/SasView/sasmodels/pull/449) - WIP: spelling fixes in two_power_law (**Draft; changes requested**)
 
-### SasView/sasdata (8 open PRs)
+### SasView/sasdata (10 open PRs)
 
 https://github.com/SasView/sasdata/pulls
 
-**Needs review - in Discussion (2)**
+**Merge candidates (approved review: 1)**
+
+* [201](https://github.com/SasView/sasdata/pull/201) - remove autogen code
+
+**Needs review - in Discussion (1)**
 
 * [#198](https://github.com/SasView/sasdata/pull/198) - Refactor 24 trend
-* [#196](https://github.com/SasView/sasdata/pull/196) - Adds linear algebra operations - Review status? - MERGED
+
+**Needs reviewers (2)**
+
+* [#202](https://github.com/SasView/sasdata/pull/202) - Enable Minimal Safety Net for CodeScene
+* [#200](https://github.com/SasView/sasdata/pull/200) - Citation and contributors
 
 **DRAFTS (6)**
 
