@@ -58,24 +58,24 @@ addressed
 
 * [#3842](https://github.com/SasView/sasview/pull/3842) - Add Pixi config file + setup automated versioning
 
-**Needs review - in Discussion (6)**
+**Needs review - in Discussion (3)**
 
-* [#3790](https://github.com/SasView/sasview/pull/3790) - Slider option for parameters
-* [#3847](https://github.com/SasView/sasview/pull/3847) - Remove QtWebEngine; use system browser
 * [#3881](https://github.com/SasView/sasview/pull/3881) - Inversion code clean up - Paul S. to review
 * [#3895](https://github.com/SasView/sasview/pull/3895) - v6.1.3 Changes
 * [#3910](https://github.com/SasView/sasview/pull/3910) - Safe flag - Paul K. has reviewed
-* [#3911](https://github.com/SasView/sasview/pull/3911) - Adds offscreen mode to top level conftest.py - **blocker** - review from Jeff requested - MERGED
 
-**Needs reviewers (0)**
+**Needs reviewers (1)**
 
-* None currently
+* [#3922](https://github.com/SasView/sasview/pull/3922) - Remove print statements from sascalc tests
 
-**DRAFTS (9)**
 
+**DRAFTS (11)**
+
+* [#3926](https://github.com/SasView/sasview/pull/3926) - check if the doc location is correct. Needs installer.
 * [#3913](https://github.com/SasView/sasview/pull/3913) - Sasbdb load
 * [#3912](https://github.com/SasView/sasview/pull/3912) - SASBDB export
 * [#3902](https://github.com/SasView/sasview/pull/3902) - undo_redo branch rebased to refactor_24
+* [#3790](https://github.com/SasView/sasview/pull/3790) - Slider option for parameters
 * [#3761](https://github.com/SasView/sasview/pull/3761) - Keep tabbed plotter inside main window
 * [#3111](https://github.com/SasView/sasview/pull/3111) - Plotting refactor integration
 * [#3006](https://github.com/SasView/sasview/pull/3006) - Refactoring Branch
