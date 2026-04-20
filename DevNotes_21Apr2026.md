@@ -5,7 +5,7 @@
 * SASBDB integration project? (Wojtek)
 * [Generic Scattering Calculator](https://github.com/SasView/sasview/wiki/DevNotes_GSC_WG) redesign working group
 * [Sasmodels working group](https://github.com/SasView/sasview/wiki/DevNotes_ModelsWG) (refactoring project and marketplace vs core etc) (Paul and Wojciech)
-  * Nothing new
+  * Nothing new but quite a bit of work going on in sasmodels (new models, new structure factors)
 
 ---
 
