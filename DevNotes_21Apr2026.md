@@ -39,8 +39,8 @@
 
 ## ADRs?
 
-* Anything ready for discussion here?
 * New draft of linting and formatting ADR: [Code Linting and Formatting using Ruff](https://github.com/orgs/SasView/discussions/3171#discussioncomment-16654568)
+* Anything else ready for discussion here?
 
 ---
 
