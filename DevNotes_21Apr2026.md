@@ -1,8 +1,11 @@
 ## General updates (roundtable)
 
-* Technical meeting issues? 
+* Technical meeting update? 
+  * early June for next hackathon
+  * Deep disucssion about automating release process which 
 * Refactoring project updates?
 * SASBDB integration project? (Wojtek)
+  * look at linear plots
 * [Generic Scattering Calculator](https://github.com/SasView/sasview/wiki/DevNotes_GSC_WG) redesign working group
 * [Sasmodels working group](https://github.com/SasView/sasview/wiki/DevNotes_ModelsWG) (refactoring project and marketplace vs core etc) (Paul and Wojciech)
   * Nothing new but quite a bit of work going on in sasmodels (new models, new structure factors)
@@ -23,23 +26,30 @@
 * 6.1.3: 
   * [6.1.3 is out](https://github.com/SasView/sasview/releases/tag/v6.1.3)
   * Any issues reported so far?
+    * pip install wheel from fresh 3.14 python environment because old setup tools is needed.
 
 * 6.2.0:
   * Release manager - Sujaya
     * Paul S. will be backup if timelines slip etc
   * [The release checklist](https://github.com/SasView/sasview/wiki/v6.2.0) can be found here 
   * Are we releasing a new version of sasmodels and sasdata to support this?
-  * Semantic versioning as part of documentation for downstream users? -- bug, feature, or breaking?  
+  * YES
+  * Semantic versioning as part of documentation for downstream users? -- bug, feature, or breaking?
+    * sasview pacakge is but we should check what version number needs to be given to sasdata and sasmodels
   * Proposed release date: ~June 2026
     * This release has a lot in it. We therefore need to move soon on preparing for it.
     * We need to announce a code freeze date ASAP to the developer group. Needs to provide reasonable time for those without dedicated time to make arrangements.
+      * May 15 code freeze feature
     * Are there sections which can have a later code freeze (e.g. plugin portion of a model). If so what is it? Also needs announcing.
+      * Maybe but let's not decide that now. If on the 15th there are models for which this is a question we can revisit.
+      * Note that we had an issue when we did that for the 2 Yukawa though that one did not follow the normal plugin structure so even for models we should be careful.
 
 ---
 
 ## ADRs?
 
 * New draft of linting and formatting ADR: [Code Linting and Formatting using Ruff](https://github.com/orgs/SasView/discussions/3171#discussioncomment-16654568)
+  * Will give folks a couple of weeks (next call) to comment before sending to developer list
 * Anything else ready for discussion here?
 
 ---
