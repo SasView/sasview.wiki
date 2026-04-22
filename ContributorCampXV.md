@@ -80,11 +80,11 @@ Attendees are responsible for their own travel, accommodation and subsistence.
 ### Getting to and from the hotel/Venue
 **Arriving by plane (Commuting to/from Vaclav Havel Airport)**
 
-The quickest way (1 h) to reach the city center from the airport is to take the line 59 (bus) right outside the airport until the stop Nádraží Veleslavín (end of the line). Here change with the metro A (green line) direction Skalka until the stop Mustek. If you would like to continue to the university, you can take the line 14 or 24 (tram) until the stop Albertov. From the Albertov tram stop, you can reach the faculty of science building by walk (5 min) (https://shorturl.at/h2JQN).
+The quickest way (1 h) to reach the city center from the airport is to take the bus line 59 right outside the airport until the stop Nádraží Veleslavín (end of the line). Here change with the metro A (green line) direction Skalka until the stop Mustek. If you would like to continue to the university, you can take the line 14 or 24 (tram) until the stop Albertov. From the Albertov tram stop, you can reach the faculty of science building by walk (5 min) (https://shorturl.at/h2JQN).
 
 **Arriving by train**
 
-The Prgaue Main Station (Hlavní nádraží) is well connected with the city center and with the university building (20 min). To reach them, you can reach Jindřišská tram stop and take line 14 or 24 until the stop Albertov.
+The Prague Main Station (Hlavní nádraží) is well connected with the city center and with the university building (20 min). To reach them, you can reach Jindřišská tram stop and take line 14 or 24 until the stop Albertov.
 
 **Arriving by car**
 
@@ -94,7 +94,7 @@ Driving is not recommended. In particular, parking may be a problem. If necessar
 TBA
 
 ### Meals
-Breakfasts are available in the hotel as well as local cafes. For lunch there are many options near the venue. for Monday, November 9, a Pizza lunch will be provided on site during the final sprint. For dinner,, there are many restaurants in the area. Normally attendees join together and pick a restaurant, but depending on the group size, booking ahead is probably advised.
+Breakfasts are available in the hotel as well as local cafes. For lunch there are many options near the venue. for Monday, November 9, a Pizza lunch will be provided on site during the final sprint. For dinner, there are many restaurants in the area. Normally attendees join together and pick a restaurant, but depending on the group size, booking ahead is probably advised.
 
 Suggestions and links to local eateries will be added soon
 
