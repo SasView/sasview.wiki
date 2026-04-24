@@ -28,7 +28,7 @@ We should **avoid “skins” based on field/community** (Bio/Soft/HARD/etc.) as
 
 ---
 
-## A. Core UX: reduce cognitive load
+## A. Core UX:
 
 1) **Filter irrelevant options (physics/workflow-first)**
 - **As a PhD student / postdoc / experimentalist**, I want an easy/intuitive way to get the UI to only show me options relevant to me, without confusing me with lots of inputs/outputs/comments I don’t understand.
