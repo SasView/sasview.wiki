@@ -12,7 +12,7 @@ Overview
 --------
 As usual, the camp will include the customary topics of addressing issues, training new contributors, adding new features, editing/adding documentation and tutorial, updating website and/or other services, and holding discussion round tables around GUI or code designs or more generally.
 
-Anybody with interests in improving SasView, from whatever science areas they wish to contribute to, are **always** welcome!
+Anybody with interests in improving SasView, from whatever science areas they wish to contribute to, and with whatever skill sets they have, are **always** welcome! In particular it is important to note that writing, fixing and maintaining the increasingly large amount of user documentation and tutorials is a huge effort that could really benefit from more contributors. Some current areas of development are the data and plotting refactoring projects, sasmodels and its interface to SasView, The general scattering calculator, and improving support for magnetic materials and diffraction. That said, any area you are interested in contributing on is absolutely welcomed.
 
 Registration
 ------------
@@ -151,7 +151,7 @@ Project board
 
 Tentative Agenda
 ------
-The tentative Agenda is posted below with details adjusted over the course of the next few months as appropriate. The focus is on providing a hackathon style, maximum unstructured time for work to get accomplished in whatever teams (of one or more) form. Besides working on specific tasks (code, documentation, tutorials, websites, etc), However, there will be there will be some tutorials for new contributors, breakout discussions/design planning, plenty of opportunity for learning, and hopefully a roadmap discussion.
+The tentative Agenda is posted below with details adjusted over the course of the next few months as appropriate. The focus is on providing a hackathon style, maximum unstructured time for work to get accomplished in whatever teams (of one or more) form. Besides working on specific tasks (code, documentation, tutorials, websites, etc), However, there will also be some tutorials for new contributors, breakout discussions/design planning, plenty of opportunity for learning and getting help for new and experienced contributors alike, and hopefully a roadmap discussion.
 
 <table>
 <colgroup>
