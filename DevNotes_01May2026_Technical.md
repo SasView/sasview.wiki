@@ -7,7 +7,7 @@
   * NOBUGS: Sept. 21-25
   * Contributor Camp: Nov. 3-9
   * ESS-ILL User Meeting: Nov. 18-20
-* Doodle Poll: <ENTER IT HERE>
+* [Doodle Poll](https://doodle.com/group-poll/participate/e7yxvQBb)
 
 **Pull Requests**
 * [SasView](https://github.com/SasView/sasview/pulls) (17 open, 10 in draft, 1 approved)
