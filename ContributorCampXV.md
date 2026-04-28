@@ -151,7 +151,7 @@ Project board
 
 Tentative Agenda
 ------
-A tentative outline is posted below. The detailed agenda will be fleshed out over the course of the next few months. The expectation is that besides working on specific tasks (code, documentation, tutorials, websites, etc), there will be a roadmap discussion, some tutorials and breakout discussions/design planning. There is also expected to be a big push in improving the support for hard condensed matter SAS analysis, particularly magnetic SANS, and possibly also improving bioSAS support.
+The tentative Agenda is posted below with details adjusted over the course of the next few months as appropriate. The focus is on providing a hackathon style, maximum unstructured time for work to get accomplished in whatever teams (of one or more) form. Besides working on specific tasks (code, documentation, tutorials, websites, etc), However, there will be there will be some tutorials for new contributors, breakout discussions/design planning, plenty of opportunity for learning, and hopefully a roadmap discussion.
 
 <table>
 <colgroup>
