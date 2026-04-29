@@ -1,5 +1,6 @@
 **Next Refactor Hackathon**
 * Refactor Hackathon II: June
+* [Wiki Page](https://github.com/SasView/sasview/wiki/RefactorHackathon%E2%80%902026%E2%80%90II)
 * Lessons Learned from Previous:
   * Too short (3 days ideal)
   * Too few check-ins (1-2/day)
