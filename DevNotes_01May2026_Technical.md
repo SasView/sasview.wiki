@@ -21,10 +21,11 @@
 
 **[6.2.0](https://github.com/SasView/sasview/wiki/v6.2.0)**
 * Code freeze: May 15, with Alpha1 release on May 18
-* What outstanding PRs should be included? Discuss:
+* What outstanding work should be included? Discuss:
   * ~~Remove QtWebEngine~~
+    * Withe this merged, will this allow a conda-forge release?
   * Parameter sliders
-  * ~~New models~~
+  * New models
   * Windows binary signing action has changed
   * Code sign actions to be deprecated
   * Matplotlib backends not bundled
@@ -34,8 +35,7 @@
   * Close project
   * SAXS fitting using PDB
   * Data Operation panel rework
-* SasModels and SasData releases planned
-  * Feature or bug releases?
+* SasModels and SasData feature releases planned
 
 **Status updates of ongoing projects**
 * CodeScene and Ruff (Paul S./Jeff)
