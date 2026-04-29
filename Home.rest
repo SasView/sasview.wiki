@@ -50,7 +50,8 @@ In order to be more inclusive and encourage full participation from all contribu
 
 Virtual Code Camps and other events
 ==========
-* [[Data Refactor Hackathon I | RefactorHackathon‐2026‐1]] is set for March 13, 16, and 17, 2026
+* [[Data Refactor Hackathon II | RefactorHackathon‐2026‐II]] is in planning for June, 2026
+* [[Data Refactor Hackathon I | RefactorHackathon‐2026‐1]] was held March 13, 16, and 17, 2026
 * [[PR Hackathon | HackathonV]] was held October 28-29, 2024
 * [[Training Hackathon | TrainingHackathon]] was held at ESS in Lund, 15-18 June 2022
 * [[Hackathon-IV| HackathonIV]] 27-29 Oct 2021.
