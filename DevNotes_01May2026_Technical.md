@@ -43,8 +43,8 @@
 * Citing sasview
   * SasView: https://github.com/SasView/sasview/pull/3918
     * Merge for now and eventually move or create new repo which will take time to integrate to other packages?
-  * SasModels: https://github.com/SasView/sasmodels/pull/709
-  * SasData: https://github.com/SasView/sasdata/pull/200
+  * SasModels: https://github.com/SasView/sasmodels/pull/709 - Need reviewer
+  * SasData: https://github.com/SasView/sasdata/pull/200 - Need reviewer
 
 **ADRs**
 * In review:
@@ -52,17 +52,19 @@
 * Won't be its own ADR:
   * https://github.com/orgs/SasView/discussions/3511: Use web browser instead of built-in window - Ready to close?
 * Ongoing discussions:
-  * No link: Defining the release process and release manager - Jeff to create discussion
+  * https://github.com/orgs/SasView/discussions/3934: Defining the release process and release manager
     * Some of the process is outlined in https://github.com/SasView/sasview/wiki/DevNotes_DevGuide_ReleaseChecklistTemplate
     * Release notes for Dev releases? Cumulative from previous stable release or from last dev release? Final release should have cumulative.
     * Delete/pare-down/hide dev releases after stable release? As long as we keep the tags and the binaries, the release notes can be pared down. More work for release manager if pared down. Likely keep as is to not create more work for ourselves.
   * No Link: Contributing to SasView: Define the process, i.e. what the requestor needs to provide, level of support from the existing community, and what that gets the contributor
-  * https://github.com/orgs/SasView/discussions/3475: Release automation - Assign tasks, including final write-up - Jeff
-    * Zenodo generation: `build_tools/release_automation.py` - Jeff already working on it, likely will never be part of the CI - Piotr to look into Zenodo DOI generation that he knows of in other repos
-    * Pypi publishing: Work started in sasdata. Finalize and port to sasview and sasmodels - Piotr to work on
-    * Upload binaries to releases: Already working for nightly build, need to port - Jeff (with Wojtek...?)
+    * Convert https://github.com/SasView/sasview/wiki/contribution_acknowledgments to an ADR
+  * https://github.com/orgs/SasView/discussions/3475: Release automation
+    * Final write-up: https://github.com/orgs/SasView/discussions/3475#discussioncomment-16757778
+    * Zenodo generation: `build_tools/release_automation.py` - Piotr to look into Zenodo DOI generation that he knows of in other repos
+    * Pypi publishing: Work started in sasdata. Finalize and port to sasview and sasmodels - Piotr to work on - https://github.com/SasView/sasdata/blob/master/.github/workflows/test.yml#L84
+    * Upload binaries to releases: Already working for nightly build, need to port - [Draft PR](https://github.com/SasView/sasview/pull/3932)
 
 **AOB?**
 * Wojtek to co-supervise student this summer (MCR-ALS time-resolved analysis): Candidate interviews this week
 * SASBDB Project: Pre-final meeting and discussion led to Guinier analysis integration. Already exists in linear fit window, but not in a way that works for the BioSAS community
-* GSC group: Chris taking over...
+* GSC group: Chris taking over?
