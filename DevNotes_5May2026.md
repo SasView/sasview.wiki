@@ -1,0 +1,135 @@
+## General updates (roundtable)
+
+- Technical meeting updates?
+  - Attendees: Jeff, Paul S, Sujaya
+  - Discussion about next refactoring hackathon
+  - Quick PR run-down — assigned urgent ones to present devs
+  - Discussed release-related ADRs:
+    - Drafting is very large → split into smaller ADRs?
+    - Needs further discussion at the fortnightly meeting
+  - Need feedback for ADR: defining release process
+  - What can be added after code freeze?
+  - What to do with dev releases after a stable release?
+  - What to include in release notes for dev releases: since the last stable or the last dev?
+
+- Refactoring project updates?
+  - Jeff to send doodle poll
+
+- SASBDB integration project (Wojciech)
+- [Generic Scattering Calculator](https://github.com/SasView/sasview/wiki/DevNotes_GSC_WG) redesign working group
+- Sasmodels working group (refactoring project and marketplace vs core etc) (Paul and Wojciech)
+
+## Contributor Camp XV - Prague
+- [planning/info page](https://github.com/SasView/sasview/wiki/ContributorCampXV)
+- Any updates?
+
+## 6.2.0 Release
+
+- [Release checklist](https://github.com/SasView/sasview/wiki/v6.2.0)
+- New versions for SasModels (1.0.13) and SasData (0.12.0)
+
+- Timeline:
+  - 15 May: feature freeze
+  - Shortly after (~18 May): alpha release
+  - Mid June: end of alpha testing and full code freeze
+  - End of June: full release
+
+- This is a feature release, so the main focus is on new features and major changes:
+
+  - **MultiSlicers** by [@jellybean2004](https://github.com/jellybean2004) in  
+    [#3758](https://github.com/SasView/sasview/pull/3758), [#3806](https://github.com/SasView/sasview/pull/3806), [#3832](https://github.com/SasView/sasview/pull/3832)
+
+  - **Invariant refactor and improvements** by [@jellybean2004](https://github.com/jellybean2004) in  
+    [#3789](https://github.com/SasView/sasview/pull/3789), [#3835](https://github.com/SasView/sasview/pull/3835), [#3861](https://github.com/SasView/sasview/pull/3861), [#3888](https://github.com/SasView/sasview/pull/3888), [#3897](https://github.com/SasView/sasview/pull/3897)
+
+  - **NavigationTool** (Send to Data Explorer button on plots) by [@ChristianWoegerbauer](https://github.com/ChristianWoegerbauer) in  
+    [#3763](https://github.com/SasView/sasview/pull/3763)
+
+  - **UI/UX improvements and Corfunc refactor** by [@jellybean2004](https://github.com/jellybean2004) in  
+    [#3587](https://github.com/SasView/sasview/pull/3587), [#3833](https://github.com/SasView/sasview/pull/3833), [#3850](https://github.com/SasView/sasview/pull/3850)
+
+- PRs related to these (dependencies, patches) will be included in the alpha
+- Major bug fixes will be included in the alpha
+- Additional bug fixes and infrastructure changes to include: to be discussed
+
+- For data and models: include all merged PRs?
+
+## ADRs
+- [Defining the Release Process and the Release Manager Role](https://github.com/orgs/SasView/discussions/3934)
+- [Automating Release Processes](https://github.com/orgs/SasView/discussions/3475)
+
+## PRs
+
+### SasView/sasview
+https://github.com/SasView/sasview/pulls
+
+**Approved (1)**
+- [#3936](https://github.com/SasView/sasview/pull/3936) - SAXS fitter uses new communication pattern
+- [#3918](https://github.com/SasView/sasview/pull/3918) - Release automation script rework
+
+**Need review (5)**
+- [#3931](https://github.com/SasView/sasview/pull/3931) - Adds dummy err_data to residual data for slicers to work
+- [#3930](https://github.com/SasView/sasview/pull/3930) - Close slicer parameter window with 2D plot
+- [#3928](https://github.com/SasView/sasview/pull/3928) - Normalise wedge slicer phi to (-180,180]
+- [#3910](https://github.com/SasView/sasview/pull/3910) - Safe flag
+- [#3895](https://github.com/SasView/sasview/pull/3895) - v6.1.3 Changes
+
+**Need reviewers (1)**
+- [#3935](https://github.com/SasView/sasview/pull/3935) - Bump dawidd6/action-download-artifact from 20 to 21 in the all-dependencies group
+
+**Drafts (12)**
+- [#2315](https://github.com/SasView/sasview/pull/2315) - Sending data to fitting automatically plots the data (#2299)
+- [#2782](https://github.com/SasView/sasview/pull/2782) - Interpolation for operations
+- [#2940](https://github.com/SasView/sasview/pull/2940) - Plotting refactor
+- [#3006](https://github.com/SasView/sasview/pull/3006) - Refactoring Branch
+- [#3111](https://github.com/SasView/sasview/pull/3111) - Plotting refactor integration
+- [#3761](https://github.com/SasView/sasview/pull/3761) - Keep the tabbed plot widget inside the main window
+- [#3790](https://github.com/SasView/sasview/pull/3790) - 2091 slider option for parameters
+- [#3902](https://github.com/SasView/sasview/pull/3902) - undo_redo branch rebased to refactor_24
+- [#3912](https://github.com/SasView/sasview/pull/3912) - SASBDB export
+- [#3913](https://github.com/SasView/sasview/pull/3913) - Sasbdb load
+- [#3926](https://github.com/SasView/sasview/pull/3926) - check if the doc location is correct. Needs installer.
+- [#3932](https://github.com/SasView/sasview/pull/3932) - Upload Binaries On Tag
+
+### SasView/sasmodels
+https://github.com/SasView/sasmodels/pulls
+
+**Approved (1)**
+- [#718](https://github.com/SasView/sasmodels/pull/718) - Adding truncated tetrahedron model pure python
+
+**Need review (6)**
+- [#608](https://github.com/SasView/sasmodels/pull/608) - Better integration
+- [#658](https://github.com/SasView/sasmodels/pull/658) - Simple adaptive integration
+- [#694](https://github.com/SasView/sasmodels/pull/694) - Adding a pure python truncated octahedron model with Fibonacci orientation averaging
+- [#704](https://github.com/SasView/sasmodels/pull/704) - Adding torus elliptical shell model
+- [#709](https://github.com/SasView/sasmodels/pull/709) - Citation and contributors
+- [#714](https://github.com/SasView/sasmodels/pull/714) - Fuzzy sphere doc update
+
+**Need reviewers (1)**
+- [#710](https://github.com/SasView/sasmodels/pull/710) - Adaptive integration for truncated octahedron
+
+**Drafts (6)**
+- [#449](https://github.com/SasView/sasmodels/pull/449) - WIP: Spelling fixes in two_power_law model
+- [#665](https://github.com/SasView/sasmodels/pull/665) - Send data mask from theory calculator into plotter
+- [#689](https://github.com/SasView/sasmodels/pull/689) - Model for a mixture of two homopolymers (case 0 in rpa model)
+- [#705](https://github.com/SasView/sasmodels/pull/705) - Add tetrapod model implementation
+- [#708](https://github.com/SasView/sasmodels/pull/708) - Sasmodels shape visualization
+- [#719](https://github.com/SasView/sasmodels/pull/719) - Aggregate and chain structure-factor models
+
+### SasView/sasdata
+https://github.com/SasView/sasdata/pulls
+
+**Approved (1)**
+- [#201](https://github.com/SasView/sasdata/pull/201) - remove autogen code
+
+**Need reviewers (1)**
+- [#202](https://github.com/SasView/sasdata/pull/202) - Enable Minimal Safety Net for CodeScene
+
+**Drafts (3)**
+- [#62](https://github.com/SasView/sasdata/pull/62) - Interpolations for data operations
+- [#156](https://github.com/SasView/sasdata/pull/156) - Work on the SasData object definition
+- [#197](https://github.com/SasView/sasdata/pull/197) - Additional slicers for the refactor branch
+
+## Help desk staffing
+[https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk](https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk)
+- Covered through June (need summer coverage)
