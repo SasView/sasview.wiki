@@ -3,14 +3,14 @@
 ## General organization:
 During the hackathon we will primarily focus on work related to the data refactoring project. This is the second of, what is hoped to be four, quarterly hackathons dedicated to this project.
 
-Dates were selected based on the results of a [Doodle Poll](https://doodle.com/group-poll/participate/e7yxvQBb).
+Dates will be selected based on the results of a [Doodle Poll](https://doodle.com/group-poll/participate/e7yxvQBb).
 
 ## Hackathon rules: 
 
-* Three days will be dedicated to working on the refactor project.
+* Two or three days will be dedicated to working on the refactor project.
 * Two daily check-ins are planned, the first at 13:00 UTC (9 am EDT, 2 pm GMT, 3 pm CEST) and the second at 17:00 UTC (noon EDT, 5 pm GMT, 6 pm CEST) via the usual Zoom link.
 * Communication can be done through the SasView slack channel (#code-camp), or through the usual zoom link.
-* All work should be based of the refactoring branches in [sasdata](https://github.com/SasView/sasdata/tree/refactor_24) and [sasview](refactor_24)
+* All work should be based off the refactoring branches in [sasdata](https://github.com/SasView/sasdata/tree/refactor_24) and [sasview](refactor_24)
 
 ## Initial planning session
 * An initial planning session will be scheduled leading up to the hackathon to plan and assign work packages.
