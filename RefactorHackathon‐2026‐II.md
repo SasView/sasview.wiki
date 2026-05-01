@@ -30,6 +30,7 @@ Dates will be selected based on the results of a [Doodle Poll](https://doodle.co
     * Data loaders (ensure all are working) - Paul Butler
     * Data Trends (finalize) - Miguel Gonzalez
     * Slicing backend - Jeff Krzywon
+    * SasData refactor API: https://github.com/SasView/sasdata/tree/sasview-database - Jeff to fix rebase issues
   * SasModels:
     * SasData integration (remove built-in data objects)
 
