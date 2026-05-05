@@ -65,23 +65,21 @@
 ### SasView/sasview
 https://github.com/SasView/sasview/pulls
 
-**Approved (1)**
+**Approved (3)**
 - [#3940](https://github.com/SasView/sasview/pull/3940) - Fix copy/paste structure factor errors
 - [#3937](https://github.com/SasView/sasview/pull/3937) - Use the new, official digicert action
-- [#3936](https://github.com/SasView/sasview/pull/3936) - SAXS fitter uses new communication pattern
 - [#3918](https://github.com/SasView/sasview/pull/3918) - Release automation script rework
 
-**Need review (5)**
+**Need review (4)**
 - [#3931](https://github.com/SasView/sasview/pull/3931) - Adds dummy err_data to residual data for slicers to work
 - [#3928](https://github.com/SasView/sasview/pull/3928) - Normalise wedge slicer phi to (-180,180]
 - [#3910](https://github.com/SasView/sasview/pull/3910) - Safe flag
 - [#3895](https://github.com/SasView/sasview/pull/3895) - v6.1.3 Changes
 
-**Need reviewers (2)**
+**Need reviewers (1)**
 - [#3938](https://github.com/SasView/sasview/pull/3938) - Fix invocation of compile_licenses.py
-- [#3935](https://github.com/SasView/sasview/pull/3935) - Bump dawidd6/action-download-artifact from 20 to 21 in the all-dependencies group
 
-**Drafts (12)**
+**Drafts (13)**
 - [#2315](https://github.com/SasView/sasview/pull/2315) - Sending data to fitting automatically plots the data (#2299)
 - [#2782](https://github.com/SasView/sasview/pull/2782) - Interpolation for operations
 - [#2940](https://github.com/SasView/sasview/pull/2940) - Plotting refactor
@@ -99,20 +97,20 @@ https://github.com/SasView/sasview/pulls
 ### SasView/sasmodels
 https://github.com/SasView/sasmodels/pulls
 
-**Approved (1)**
+**Approved (2)**
 - [#718](https://github.com/SasView/sasmodels/pull/718) - Adding truncated tetrahedron model pure python
+- [#709](https://github.com/SasView/sasmodels/pull/709) - Citation and contributors
 
-**Need review (6)**
+**Need review (5)**
 - [#608](https://github.com/SasView/sasmodels/pull/608) - Better integration
 - [#658](https://github.com/SasView/sasmodels/pull/658) - Simple adaptive integration
 - [#694](https://github.com/SasView/sasmodels/pull/694) - Adding a pure Python truncated octahedron model with Fibonacci orientation averaging
 - [#704](https://github.com/SasView/sasmodels/pull/704) - Adding torus elliptical shell model
-
 - [#714](https://github.com/SasView/sasmodels/pull/714) - Fuzzy sphere doc update
-- [#722](https://github.com/SasView/sasmodels/pull/722) - Verify accuracy of fractal S(q) for small q
 
-**Need reviewers (1)**
+**Need reviewers (2)**
 - [#710](https://github.com/SasView/sasmodels/pull/710) - Adaptive integration for truncated octahedron
+- [#722](https://github.com/SasView/sasmodels/pull/722) - Verify accuracy of fractal S(q) for small q
 
 **Drafts (6)**
 - [#449](https://github.com/SasView/sasmodels/pull/449) - WIP: Spelling fixes in two_power_law model
@@ -125,8 +123,9 @@ https://github.com/SasView/sasmodels/pulls
 ### SasView/sasdata
 https://github.com/SasView/sasdata/pulls
 
-**Approved (1)**
+**Approved (2)**
 - [#201](https://github.com/SasView/sasdata/pull/201) - remove autogen code
+- [#200](https://github.com/SasView/sasdata/pull/200) - Citation and contributors
 
 **Need reviewers (1)**
 - [#202](https://github.com/SasView/sasdata/pull/202) - Enable Minimal Safety Net for CodeScene
