@@ -57,6 +57,8 @@
 ## ADRs
 - [Defining the Release Process and the Release Manager Role](https://github.com/orgs/SasView/discussions/3934)
 - [Automating Release Processes](https://github.com/orgs/SasView/discussions/3475)
+- [New code should be formatted using a linter](https://github.com/orgs/SasView/discussions/3171)
+
 
 ## PRs
 
@@ -64,17 +66,19 @@
 https://github.com/SasView/sasview/pulls
 
 **Approved (1)**
+- [#3940](https://github.com/SasView/sasview/pull/3940) - Fix copy/paste structure factor errors
+- [#3937](https://github.com/SasView/sasview/pull/3937) - Use the new, official digicert action
 - [#3936](https://github.com/SasView/sasview/pull/3936) - SAXS fitter uses new communication pattern
 - [#3918](https://github.com/SasView/sasview/pull/3918) - Release automation script rework
 
 **Need review (5)**
 - [#3931](https://github.com/SasView/sasview/pull/3931) - Adds dummy err_data to residual data for slicers to work
-- [#3930](https://github.com/SasView/sasview/pull/3930) - Close slicer parameter window with 2D plot
 - [#3928](https://github.com/SasView/sasview/pull/3928) - Normalise wedge slicer phi to (-180,180]
 - [#3910](https://github.com/SasView/sasview/pull/3910) - Safe flag
 - [#3895](https://github.com/SasView/sasview/pull/3895) - v6.1.3 Changes
 
-**Need reviewers (1)**
+**Need reviewers (2)**
+- [#3938](https://github.com/SasView/sasview/pull/3938) - Fix invocation of compile_licenses.py
 - [#3935](https://github.com/SasView/sasview/pull/3935) - Bump dawidd6/action-download-artifact from 20 to 21 in the all-dependencies group
 
 **Drafts (12)**
@@ -90,6 +94,7 @@ https://github.com/SasView/sasview/pulls
 - [#3913](https://github.com/SasView/sasview/pull/3913) - Sasbdb load
 - [#3926](https://github.com/SasView/sasview/pull/3926) - check if the doc location is correct. Needs installer.
 - [#3932](https://github.com/SasView/sasview/pull/3932) - Upload Binaries On Tag
+- [#3821](https://github.com/SasView/sasview/pull/3941) - Use Node 24 for all actions to be sure no issues
 
 ### SasView/sasmodels
 https://github.com/SasView/sasmodels/pulls
@@ -100,10 +105,11 @@ https://github.com/SasView/sasmodels/pulls
 **Need review (6)**
 - [#608](https://github.com/SasView/sasmodels/pull/608) - Better integration
 - [#658](https://github.com/SasView/sasmodels/pull/658) - Simple adaptive integration
-- [#694](https://github.com/SasView/sasmodels/pull/694) - Adding a pure python truncated octahedron model with Fibonacci orientation averaging
+- [#694](https://github.com/SasView/sasmodels/pull/694) - Adding a pure Python truncated octahedron model with Fibonacci orientation averaging
 - [#704](https://github.com/SasView/sasmodels/pull/704) - Adding torus elliptical shell model
-- [#709](https://github.com/SasView/sasmodels/pull/709) - Citation and contributors
+
 - [#714](https://github.com/SasView/sasmodels/pull/714) - Fuzzy sphere doc update
+- [#722](https://github.com/SasView/sasmodels/pull/722) - Verify accuracy of fractal S(q) for small q
 
 **Need reviewers (1)**
 - [#710](https://github.com/SasView/sasmodels/pull/710) - Adaptive integration for truncated octahedron
