@@ -13,15 +13,26 @@
   - What to include in release notes for dev releases: since the last stable or the last dev?
 
 - Refactoring project updates?
-  - Jeff to send doodle poll
+  - 2/3 days in June
+  - Jeff sent out doodle poll
 
 - SASBDB integration project (Wojciech)
+  - discussed Guinier approximation
+  - need feedback on this prototype
+
 - [Generic Scattering Calculator](https://github.com/SasView/sasview/wiki/DevNotes_GSC_WG) redesign working group
+  - the webpage has been updated
+
 - Sasmodels working group (refactoring project and marketplace vs core etc) (Paul and Wojciech)
+  - issues with models taking a long time
 
 ## Contributor Camp XV - Prague
 - [planning/info page](https://github.com/SasView/sasview/wiki/ContributorCampXV)
-- Any updates?
+- considering another hotel option: Grand Hotel
+  - cheaper
+  - good amenities
+  - decent place
+  - bit further away (20 min walk)
 
 ## 6.2.0 Release
 
@@ -52,10 +63,16 @@
 - Major bug fixes will be included in the alpha
 - Additional bug fixes and infrastructure changes to include: to be discussed
 
-- For data and models: include all merged PRs?
+**Discussions:**
+  - to create release branch from main, so include all PRs that have been merged\
+  - QtWebEngine to native browser switch to be added as a feature
+  - python 3.13 with support for 3.14 for next release
+  - there may be some slightly problematic PRs, like SAXS PR, but should be okay
+  - for the three new models, which are taking a lot of time, add for now -- mention that they will be improved in later releases
+  - for sasdata, merging 3 refactoring PRs 
 
 ## ADRs
-- [Defining the Release Process and the Release Manager Role](https://github.com/orgs/SasView/discussions/3934)
+- [Defining the Release Process and the Release Manager Role](https://github.com/orgs/SasView/discussions/3934): needs discussion
 - [Automating Release Processes](https://github.com/orgs/SasView/discussions/3475)
 - [New code should be formatted using a linter](https://github.com/orgs/SasView/discussions/3171)
 
