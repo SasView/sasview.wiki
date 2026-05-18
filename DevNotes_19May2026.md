@@ -15,20 +15,6 @@
 
 - Sasmodels working group (refactoring project and marketplace vs core etc) (Paul and Wojciech)
 
-## Contributor Camp XV - Prague
-- [planning/info page](https://github.com/SasView/sasview/wiki/ContributorCampXV)
-
-- first hotel option: [Hermitage](https://www.hermitageprague.com/)
-  - 
-  - nearby (10 min walk)
-  - closer to restaurants
-- considering another hotel option: [Grand Hotel](https://hoteltowers.cz/)
-  - cheaper
-  - good amenities
-  - decent place
-  - bit further away (20 min walk)
-  - metro station nearby
-
 ## 6.2.0 Release
 
 - Code freeze started on 15th May.
@@ -59,6 +45,35 @@
 - PRs related to these (dependencies, patches) will be included in the alpha
 - Major bug fixes will be included in the alpha
 - Additional bug fixes and infrastructure changes to include: to be discussed
+
+## Acknowledgements
+
+- How should we acknowledge contributing institutions? Do we continue to use logos? If so how do we decide?
+- The suggestion we currently have is:
+  - We will remove the logos from the SasView application and rephrase the wording to avoid listing institutions.
+  - We will add lists of affiliations to the [people](https://www.sasview.org/people/) page on sasview.org, alongside a separate list of contributor camp hosts.
+  - We will also update the grants section of the people page, and the [contributors.tsv](https://github.com/SasView/sasview/blob/main/build_tools/contributors.tsv) file in the SasView repo.
+
+
+SUGGESTION
+will be to remove logos from app and rephrase wording
+Add affiliations to people page
+Add contributor camp hosts to people page
+Updated grants section
+Update TSV file (jan Scov … others?)
+
+## Contributor Camp XV - Prague
+- [planning/info page](https://github.com/SasView/sasview/wiki/ContributorCampXV)
+
+- First hotel option: [Hermitage](https://www.hermitageprague.com/)
+  - nearby (10 min walk)
+  - closer to restaurants
+- considering another hotel option: [Grand Hotel](https://hoteltowers.cz/)
+  - cheaper
+  - good amenities
+  - decent place
+  - bit further away (20 min walk)
+  - metro station nearby
 
 ## ADRs
 - [Defining the Release Process and the Release Manager Role](https://github.com/orgs/SasView/discussions/3934): needs discussion
