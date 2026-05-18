@@ -17,6 +17,7 @@
 
 ## Contributor Camp XV - Prague
 - [planning/info page](https://github.com/SasView/sasview/wiki/ContributorCampXV)
+
 - First hotel option: [Hermitage](https://www.hermitageprague.com/)
   - 
   - nearby (10 min walk)
