@@ -18,11 +18,11 @@
 ## 6.2.0 Release
 
 - Code freeze started on 15th May.
-- [Alpha]() is available now
-- Please download and test
+  - [Release checklist](https://github.com/SasView/sasview/wiki/v6.2.0)
+  - New versions for SasModels (1.0.13) and SasData (0.12.0)
 
-- [Release checklist](https://github.com/SasView/sasview/wiki/v6.2.0)
-- New versions for SasModels (1.0.13) and SasData (0.12.0)
+- [Alpha]() is available now
+  - Please download and test
 
 - Timeline:
   - Mid June: end of alpha testing and full code freeze
@@ -42,9 +42,6 @@
   - **UI/UX improvements and Corfunc refactor** by [@jellybean2004](https://github.com/jellybean2004) in  
     [#3587](https://github.com/SasView/sasview/pull/3587), [#3833](https://github.com/SasView/sasview/pull/3833), [#3850](https://github.com/SasView/sasview/pull/3850)
 
-- PRs related to these (dependencies, patches) will be included in the alpha
-- Major bug fixes will be included in the alpha
-- Additional bug fixes and infrastructure changes to include: to be discussed
 
 ## Acknowledgements
 
