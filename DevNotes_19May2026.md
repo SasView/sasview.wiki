@@ -11,7 +11,7 @@
 
 - [Generic Scattering Calculator](https://github.com/SasView/sasview/wiki/DevNotes_GSC_WG) redesign working group
   - the webpage has been updated
-  - [when2meet](https://www.when2meet.com/?36738837-Mak5R) page for early June.
+  - [when2meet](https://www.when2meet.com/?36738837-Mak5R) page for early June - please fill it in.
 
 - Sasmodels working group (refactoring project and marketplace vs core etc) (Paul and Wojciech)
 
