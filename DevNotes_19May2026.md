@@ -54,14 +54,6 @@
   - We will add lists of affiliations to the [people](https://www.sasview.org/people/) page on sasview.org, alongside a separate list of contributor camp hosts.
   - We will also update the grants section of the people page, and the [contributors.tsv](https://github.com/SasView/sasview/blob/main/build_tools/contributors.tsv) file in the SasView repo.
 
-
-SUGGESTION
-will be to remove logos from app and rephrase wording
-Add affiliations to people page
-Add contributor camp hosts to people page
-Updated grants section
-Update TSV file (jan Scov … others?)
-
 ## Contributor Camp XV - Prague
 - [planning/info page](https://github.com/SasView/sasview/wiki/ContributorCampXV)
 
