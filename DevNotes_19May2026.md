@@ -25,7 +25,7 @@
   - Please download and test
 
 - Timeline:
-  - Mid June: end of alpha testing and full code freeze
+  - Mid June: end of alpha testing and full code freeze - a release candidate will follow this.
   - End of June: full release
 
 - This is a feature release, so the main focus is on new features and major changes:
