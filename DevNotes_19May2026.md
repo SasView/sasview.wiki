@@ -21,7 +21,7 @@
   - [Release checklist](https://github.com/SasView/sasview/wiki/v6.2.0)
   - New versions for SasModels (1.0.13) and SasData (0.12.0)
 
-- Alpha will be available shortly
+- The [Alpha](https://github.com/SasView/sasview/releases/tag/v6.2.0a1) is now available.
   - Please download and test
 
 - Timeline:
