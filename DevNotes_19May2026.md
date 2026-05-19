@@ -74,4 +74,4 @@
 - Covered through June (need summer coverage)
 
 ## AOB
-- Concluded interviews for the Summer Student at MAXIV. Selected candidates accepted the offer.  Start on July 6th, end August 28th.
+- Concluded interviews for the Summer Student at MAXIV. The selected candidate accepted the offer.  Start on July 6th, end August 28th.
