@@ -11,7 +11,7 @@
 
 - [Generic Scattering Calculator](https://github.com/SasView/sasview/wiki/DevNotes_GSC_WG) redesign working group
   - the webpage has been updated
-  - [when2meet](https://www.when2meet.com/?36738837-Mak5R) page for early June - please fill it in.
+  - Next meeting scheduled on June 2nd - email Wojtek if you would like to attend
 
 - Sasmodels working group (refactoring project and marketplace vs core etc) (Paul and Wojciech)
 
@@ -72,3 +72,6 @@
 ## Help desk staffing
 [https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk](https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk)
 - Covered through June (need summer coverage)
+
+## AOB
+- Concluded interviews for the Summer Student at MAXIV. Selected candidates accepted the offer.  Start on July 6th, end August 28th.
