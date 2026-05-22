@@ -1,9 +1,9 @@
-# Virtual Refactoring Hackathon II: June, 2026
+# Virtual Refactoring Hackathon II: June 3-5, 2026
 
 ## General organization:
 During the hackathon we will primarily focus on work related to the data refactoring project. This is the second of, what is hoped to be four, quarterly hackathons dedicated to this project.
 
-Dates will be selected based on the results of a [Doodle Poll](https://doodle.com/group-poll/participate/e7yxvQBb).
+Dates have been selected based on the results of a [Doodle Poll](https://doodle.com/group-poll/participate/e7yxvQBb).
 
 ## Hackathon rules: 
 
@@ -13,7 +13,7 @@ Dates will be selected based on the results of a [Doodle Poll](https://doodle.co
 * All work should be based off the refactoring branches in [sasdata](https://github.com/SasView/sasdata/tree/refactor_24) and [sasview](refactor_24)
 
 ## Initial planning session
-* An initial planning session will be scheduled leading up to the hackathon to plan and assign work packages.
+* An initial planning session will be during the technical meeting to be held on May 29, 2026.
 
 ## Work packages and assignments
 * https://github.com/SasView/sasdata/blob/refactor_24/sasdata/sasdata_design_decisions.rst
