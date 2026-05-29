@@ -31,12 +31,13 @@
 * Code freeze: Alpha 2 is out. Alpha 3 pending
 * Outstanding PRs and Issues:
 * Related to an ADR discussion, but what can come after the code freeze?
-  * Gray area
+  * No
     * Bug fixes for features not introduced in v6.2.0
     * Models in sasmodels
-    * Documentation. Just for new features or for all documentation?
+    * Documentation not for new features
   * Within reason
     * Bug fixes for features added between v6.1.3 and v6.2.0
+    * Documentation on new features
   * Always a yes
     * Release notes
     * Build/CI issues
@@ -45,6 +46,7 @@
 * CodeScene and Ruff (Paul S./Jeff)
   * CodeScene integration - [`Minimal Safety Net` complete](https://github.com/SasView/sasview/wiki/DevNotes_DevGuide_CodeSceneIntegration)
     * [Enabling on sasdata](https://github.com/SasView/sasdata/pull/202) - **Wait until after 6.2.0 release**
+    * Merge the PR before Sept. Hackathon to allow developers to test prior to Nov. Contributor Camp
 
 **ADRs**
 * To finalize:
@@ -60,7 +62,7 @@
     * Release notes for Dev releases? Cumulative from previous stable release or from last dev release? Final release should have cumulative.
     * Delete/pare-down/hide dev releases after stable release? As long as we keep the tags and the binaries, the release notes can be pared down. More work for release manager if pared down. Likely keep as is to not create more work for ourselves.
   * No Link: Contributing to SasView: Define the process, i.e. what the requestor needs to provide, level of support from the existing community, and what that gets the contributor
-    * Convert https://github.com/SasView/sasview/wiki/contribution_acknowledgments to an ADR
+    * Convert https://github.com/SasView/sasview/wiki/contribution_acknowledgments to an ADR - Paul B. to convert prior to the Nov. Contributor Camp
 
 
 **AOB?**
