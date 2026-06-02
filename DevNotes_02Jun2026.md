@@ -40,7 +40,6 @@
     - [SasView A3](https://github.com/SasView/sasview/releases/tag/v6.2.0a3)
     - [SasModels A3](https://github.com/SasView/sasmodels/releases/tag/v1.1.0a3)
     - [SasData A1](https://github.com/SasView/sasdata/releases/tag/v0.12.0a1).
-  - sasmodels just got bumped to alpha3. the bundle artifacts for SasView alpha 2 are using sasmodels alpha2. Do we need an alpha3 release of Sasview?
   - Please download and test. The hope is to be able to release a beta 1 very soon!
 
 - Timeline:
