@@ -8,14 +8,18 @@
   - Last Minute updates?
 
 - SASBDB integration project (Wojciech)
+  - on hold till July. has two separable pieces: graphical representation of models and the database deposition
 
 - [Generic Scattering Calculator](https://github.com/SasView/sasview/wiki/DevNotes_GSC_WG) redesign working group
   - Meeting held just prior to this one
   - the webpage has been updated
+  - A 3rd meeting will be scheduled to try to finalize a concept.
+  - Would be nice to be in a position to start working on implementation at contributor camp
 
 - Sasmodels working group (refactoring project and marketplace vs core etc) (Paul and Wojciech)
   - Wiki pages generated https://github.com/SasView/sasview/wiki/DevNotes_ModelsWG
   - Kickoff meeting delayed
+  - Would be nice to be in a position to start working on implementation at contributor camp
 
 - Contributor Camp XV - Prague -- NO UPDATES
 - [planning/info page](https://github.com/SasView/sasview/wiki/ContributorCampXV)
@@ -56,7 +60,7 @@
   - **MultiSlicers** by [@jellybean2004](https://github.com/jellybean2004) in  
     [#3970](https://github.com/SasView/sasview/pull/3970)
 
-  - **SideDistribution** by [@jellybean2004](https://github.com/jellybean2004) in
+  - **SideDistribution** by [@jellybean2004](https://github.com/jellybean2004) in         **NOT FOR 6.2.0!!**
     - [#3962](https://github.com/SasView/sasview/pull/3962) — Size Distribution calculator clean up (cleanup/type hints for new SD perspective shipping in 6.2.0)
     - [#3963](https://github.com/SasView/sasview/pull/3963) — Single kernel call for volume and intensity (fixes #3418, SD bug fix; depends on #3962)
     - [#3965](https://github.com/SasView/sasview/pull/3965) — Adds PDF report for Size Distribution (new feature for SD perspective in 6.2.0)
@@ -64,7 +68,7 @@
   - auto upload binaries during CI if a tagged branch (needed for releases?) by [@krzywon](https://github.com/krzywon) in
     - [#3932](https://github.com/SasView/sasview/pull/3932) — Upload Binaries On Tag (CI release workflow — could be needed for release process itself)
 
-  - Is this for 6.2?
+  - Is this for 6.2?  - COULD BE - see notes in pull request
     - **Docs Cleanup** by [@llimeht](https://github.com/llimeht) in
       - [#3954](https://github.com/SasView/sasview/pull/3954) — Fix sphinx docs private members (cleans up the unreadable docs the user sees)
 
@@ -72,10 +76,17 @@
 ### sasdata
 
 - [#202](https://github.com/SasView/sasdata/pull/202)
+  - merge after hackathon
 
 ### sasmodels
   - **Add support for latest BUMPS version** - IS IT NEEDED for 6.2? by [@pkienzle](https://github.com/pkienzle) in
     - [#704](https://github.com/SasView/sasmodels/pull/704)
+      - Merged to master. no need to cherry pick this as sasmodels 1.0.13 uses earlier bumps version. But should work either way
+
+  - NOT READY BUT DISCUSSED:
+    - [#704](https://github.com/SasView/sasmodels/pull/704) torus elliptical shell model. Needs some work but we should encourage the author. This is a nice model!
+    - [#694](https://github.com/SasView/sasmodels/pull/694) another truncated octahedron model untouched since January
+      - PK to move it to explore and then merge so it can be kept for comparison but does not end up in the releases.
 
 
 ## Acknowledgements
@@ -99,5 +110,6 @@ Will turn these ideas into an ADR for further discussion and eventual adoption
 ## Help desk staffing
 [https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk](https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk)
 - Covered through June (need summer coverage)
+  - Now we are covered through September (thanks Jeff, Dirk and Marianne)
 
 ## AOB
