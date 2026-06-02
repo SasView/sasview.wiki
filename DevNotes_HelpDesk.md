@@ -14,6 +14,10 @@ Current Roster
 
 | Month | Primary | Secondary |
 | ----- | ------- | --------- | 
+| January, 2027 |  |  |
+| December, 2026 |  |  |
+| November, 2026 |  |  |
+| October, 2026 | Marianne Imperor-Clerc |  |
 | September, 2026 | Jeff Krzywon | Marianne Imperor-Clerc |
 | August, 2026 | Dirk Honecker | Jeff Krzywon |
 | July, 2026 | Paul Butler | Dirk Honecker |
