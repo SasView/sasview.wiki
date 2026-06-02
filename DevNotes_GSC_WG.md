@@ -155,3 +155,6 @@ Feedback:
 - It would be useful to integrate Data Manager and start thinking about it as a perspective 
 - The fusion of A and B mockups will be appreciated 
 - Not entirely clear if the consistency check is useful 
+- Consistency check at any time  
+- Help for GSC is long. If possible, it would be good if some potential issues can be flagged out early (e.g. incoherent background). The same applies to the bounding box.
+- For PDB load, it would be good to use the PDB ID for download.  
