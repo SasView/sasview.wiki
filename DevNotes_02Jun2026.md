@@ -17,6 +17,20 @@
   - Wiki pages generated https://github.com/SasView/sasview/wiki/DevNotes_ModelsWG
   - Kickoff meeting delayed
 
+- Contributor Camp XV - Prague -- NO UPDATES
+- [planning/info page](https://github.com/SasView/sasview/wiki/ContributorCampXV)
+
+> > - First hotel option: [Hermitage](https://www.hermitageprague.com/)
+> >   - nearby (10 min walk)
+> >   - closer to restaurants
+> > - considering another hotel option: [Grand Hotel](https://hoteltowers.cz/)
+> >   - cheaper
+> >   - arguably better amenities
+> >   - decent place
+> >   - bit further away (20 min walk)
+> >   - metro station nearby
+
+
 ## 6.2.0 Release
 
 - Code freeze started on 15th May.
@@ -65,33 +79,20 @@
 
 
 ## Acknowledgements
+Will turn these ideas into an ADR for further discussion and eventual adoption
 
-- How should we acknowledge contributing institutions? Do we continue to use logos? If so how do we decide?
-- The suggestion we currently have is:
-  - We will remove the logos from the SasView application and rephrase the wording to avoid listing institutions.
-  - We will add lists of affiliations to the [people](https://www.sasview.org/people/) page on sasview.org, alongside a separate list of contributor camp hosts.
-  - We will also update the grants section of the people page, and the [contributors.tsv](https://github.com/SasView/sasview/blob/main/build_tools/contributors.tsv) file in the SasView repo.
-- We currently have around 30 contributing institutions, over 20 of which are universities.
-- General consensus is that having full lists of institutions and/or logos on sasview.org is easier than in the application itself.
-- Please let us know of any grants that we may be missing.
-
-## Contributor Camp XV - Prague
-- [planning/info page](https://github.com/SasView/sasview/wiki/ContributorCampXV)
-
-- First hotel option: [Hermitage](https://www.hermitageprague.com/)
-  - nearby (10 min walk)
-  - closer to restaurants
-- considering another hotel option: [Grand Hotel](https://hoteltowers.cz/)
-  - cheaper
-  - arguably better amenities
-  - decent place
-  - bit further away (20 min walk)
-  - metro station nearby
+> > - How should we acknowledge contributing institutions? Do we continue to use logos? If so how do we decide?
+> > - The suggestion we currently have is:
+> >   - We will remove the logos from the SasView application and rephrase the wording to avoid listing institutions.
+> >   - We will add lists of affiliations to the [people](https://www.sasview.org/people/) page on sasview.org, alongside a separate list of contributor camp hosts.
+> >   - We will also update the grants section of the people page, and the [contributors.tsv](https://github.com/SasView/sasview/blob/main/build_tools/contributors.tsv) file in the SasView repo.
+> > - We currently have around 30 contributing institutions, over 20 of which are universities.
+> > - General consensus is that having full lists of institutions and/or logos on sasview.org is easier than in the application itself.
+> > - Please let us know of any grants that we may be missing.
 
 ## ADRs
-- [Defining the Release Process and the Release Manager Role](https://github.com/orgs/SasView/discussions/3934): needs discussion
-- [Automating Release Processes](https://github.com/orgs/SasView/discussions/3475)
 - [New code should be formatted using a linter](https://github.com/orgs/SasView/discussions/3171)
+- [Automating Release Processes](https://github.com/orgs/SasView/discussions/3475)
 
 - The [Defining the Release Process and the Release Manager Role](https://github.com/orgs/SasView/discussions/3934) ADR is an "overarching" ADR, that contains several points within it that are ADRs themselves.
 
