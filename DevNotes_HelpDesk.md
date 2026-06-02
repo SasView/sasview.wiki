@@ -14,7 +14,7 @@ Current Roster
 
 | Month | Primary | Secondary |
 | ----- | ------- | --------- | 
-| September, 2026 | Jeff Krzywon |  |
+| September, 2026 | Jeff Krzywon | Marianne Imperor-Clerc |
 | August, 2026 | Dirk Honecker | Jeff Krzywon |
 | July, 2026 | Paul Butler | Dirk Honecker |
 | June, 2026 | Wojciech Potrzebowski | Paul Butler |
