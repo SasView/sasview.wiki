@@ -147,6 +147,11 @@ We should **avoid “skins” based on field/community** (Bio/Soft/HARD/etc.) as
 
 --- 
 
-## Claude Design Mockups
+## Claude Design Mockups (June 2nd, 2026)
  
 [GSC Refactor Directions (standalone)-2.html](https://github.com/user-attachments/files/28509105/GSC.Refactor.Directions.standalone.-2.html)
+
+Feedback:
+- It would be useful to integrate Data Manager and start thinking about it as a perspective 
+- The fusion of A and B mockups will be appreciated 
+- Not entirely clear if the consistency check is useful 
