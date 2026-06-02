@@ -41,6 +41,7 @@
     - [SasModels A3](https://github.com/SasView/sasmodels/releases/tag/v1.1.0a3)
     - [SasData A1](https://github.com/SasView/sasdata/releases/tag/v0.12.0a1).
   - Please download and test. The hope is to be able to release a beta 1 very soon!
+    - Enter issues as sub-issues of [#3955](https://github.com/SasView/sasview/issues/3955) 
 
 - Timeline:
   - Mid June: end of alpha testing and full code freeze - a release candidate will follow this.
