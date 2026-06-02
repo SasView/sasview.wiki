@@ -22,11 +22,12 @@
 - Code freeze started on 15th May.
   - [Release checklist](https://github.com/SasView/sasview/wiki/v6.2.0)
   - New versions for SasModels (1.0.13) and SasData (0.12.0)
-
-- The Alphas for [SasView](https://github.com/SasView/sasview/releases/tag/v6.2.0a1), [SasModels](https://github.com/SasView/sasmodels/releases/tag/v1.1.0a1) and [SasData](https://github.com/SasView/sasdata/releases/tag/v0.12.0a1) are now available.
-  - Please download and test
-  - An [issue](https://github.com/SasView/sasmodels/issues/729) was found in the SasModels alpha, which has been addressed in this [PR](https://github.com/SasView/sasmodels/pull/731).
-  - A second alpha for SasView and SasModels will be released this week.
+  - The latest alphas available for testing:
+    - [SasView A2](https://github.com/SasView/sasview/releases/tag/v6.2.0a2)
+    - [SasModels](https://github.com/SasView/sasmodels/releases/tag/v1.1.0a3)
+    - [SasData](https://github.com/SasView/sasdata/releases/tag/v0.12.0a1).
+  - sasmodels just got bumped to alpha3. the bundle artifacts for SasView alpha 2 are using sasmodels alpha2. Do we need an alpha3 release of Sasview?
+  - Please download and test. The hope is to be able to release a beta 1 very soon!
 
 - Timeline:
   - Mid June: end of alpha testing and full code freeze - a release candidate will follow this.
@@ -35,10 +36,10 @@
 - This is a feature release, so the main focus is on new features and major changes:
 
   - **MultiSlicers** by [@jellybean2004](https://github.com/jellybean2004) in  
-    [#3758](https://github.com/SasView/sasview/pull/3758), [#3806](https://github.com/SasView/sasview/pull/3806), [#3832](https://github.com/SasView/sasview/pull/3832)
+    [#3970](https://github.com/SasView/sasview/pull/3970)
 
   - **Invariant refactor and improvements** by [@jellybean2004](https://github.com/jellybean2004) in  
-    [#3789](https://github.com/SasView/sasview/pull/3789), [#3835](https://github.com/SasView/sasview/pull/3835), [#3861](https://github.com/SasView/sasview/pull/3861), [#3888](https://github.com/SasView/sasview/pull/3888), [#3897](https://github.com/SasView/sasview/pull/3897)
+    .
 
   - **NavigationTool** (Send to Data Explorer button on plots) by [@ChristianWoegerbauer](https://github.com/ChristianWoegerbauer) in  
     [#3763](https://github.com/SasView/sasview/pull/3763)
@@ -66,7 +67,7 @@
   - closer to restaurants
 - considering another hotel option: [Grand Hotel](https://hoteltowers.cz/)
   - cheaper
-  - good amenities
+  - arguably better amenities
   - decent place
   - bit further away (20 min walk)
   - metro station nearby
