@@ -24,8 +24,8 @@
   - New versions for SasModels (1.0.13) and SasData (0.12.0)
   - The latest alphas available for testing:
     - [SasView A2](https://github.com/SasView/sasview/releases/tag/v6.2.0a2)
-    - [SasModels](https://github.com/SasView/sasmodels/releases/tag/v1.1.0a3)
-    - [SasData](https://github.com/SasView/sasdata/releases/tag/v0.12.0a1).
+    - [SasModels A3](https://github.com/SasView/sasmodels/releases/tag/v1.1.0a3)
+    - [SasData A1](https://github.com/SasView/sasdata/releases/tag/v0.12.0a1).
   - sasmodels just got bumped to alpha3. the bundle artifacts for SasView alpha 2 are using sasmodels alpha2. Do we need an alpha3 release of Sasview?
   - Please download and test. The hope is to be able to release a beta 1 very soon!
 
@@ -33,19 +33,35 @@
   - Mid June: end of alpha testing and full code freeze - a release candidate will follow this.
   - End of June: full release
 
-- This is a feature release, so the main focus is on new features and major changes:
+- Rules:
+  - only bug fixes relevant to new features added
+  - no new models
 
+## PRs - This is a feature release, so the main focus is on new features and major changes:
+### sasview
   - **MultiSlicers** by [@jellybean2004](https://github.com/jellybean2004) in  
     [#3970](https://github.com/SasView/sasview/pull/3970)
 
-  - **Invariant refactor and improvements** by [@jellybean2004](https://github.com/jellybean2004) in  
-    .
+  - **SideDistribution** by [@jellybean2004](https://github.com/jellybean2004) in
+    - [#3962](https://github.com/SasView/sasview/pull/3962) — Size Distribution calculator clean up (cleanup/type hints for new SD perspective shipping in 6.2.0)
+    - [#3963](https://github.com/SasView/sasview/pull/3963) — Single kernel call for volume and intensity (fixes #3418, SD bug fix; depends on #3962)
+    - [#3965](https://github.com/SasView/sasview/pull/3965) — Adds PDF report for Size Distribution (new feature for SD perspective in 6.2.0)
+    - [#3967](https://github.com/SasView/sasview/pull/3967) — Fix report preview background (fixes #3964, dark mode regression — recent issue) APPROVED
+  - auto upload binaries during CI if a tagged branch (needed for releases?) by [@krzywon](https://github.com/krzywon) in
+    - [#3932](https://github.com/SasView/sasview/pull/3932) — Upload Binaries On Tag (CI release workflow — could be needed for release process itself)
 
-  - **NavigationTool** (Send to Data Explorer button on plots) by [@ChristianWoegerbauer](https://github.com/ChristianWoegerbauer) in  
-    [#3763](https://github.com/SasView/sasview/pull/3763)
+  - Is this for 6.2?
+    - **Docs Cleanup** by [@llimeht](https://github.com/llimeht) in
+      - [#3954](https://github.com/SasView/sasview/pull/3954) — Fix sphinx docs private members (cleans up the unreadable docs the user sees)
 
-  - **UI/UX improvements and Corfunc refactor** by [@jellybean2004](https://github.com/jellybean2004) in  
-    [#3587](https://github.com/SasView/sasview/pull/3587), [#3833](https://github.com/SasView/sasview/pull/3833), [#3850](https://github.com/SasView/sasview/pull/3850)
+
+### sasdata
+
+- [#202](https://github.com/SasView/sasdata/pull/202)
+
+### sasmodels
+  - **Add support for latest BUMPS version** - IS IT NEEDED for 6.2? by [@pkienzle](https://github.com/pkienzle) in
+    - [#704](https://github.com/SasView/sasmodels/pull/704)
 
 
 ## Acknowledgements
@@ -84,4 +100,3 @@
 - Covered through June (need summer coverage)
 
 ## AOB
-- Concluded interviews for the Summer Student at MAXIV. The selected candidate accepted the offer.  Start on July 6th, end August 28th.
