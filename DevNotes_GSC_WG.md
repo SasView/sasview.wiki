@@ -143,3 +143,10 @@ We should **avoid “skins” based on field/community** (Bio/Soft/HARD/etc.) as
 - Provide a proper, full, documented and scalable API.
 - All functionality should have appropriate test cases.
 - Allow creation of plugin models for fitting, with clear separation between parameters that do/don’t require Debye recomputation.
+
+
+--- 
+
+## Claude Design Mockups
+ 
+[GSC Refactor Directions (standalone)-2.html](https://github.com/user-attachments/files/28509105/GSC.Refactor.Directions.standalone.-2.html)
