@@ -1,6 +1,7 @@
 **New Topics to Discuss**
 * Rebase vs. Merge
-* Rulesets vs. Branch Protections -> I changed sasview and sasdata
+* Rulesets vs. Branch Protections
+  * Ruleset for sasview and sasdata: `release[-_][0-9.vV]*` restricted, `release[-_][0-9.vV]*[-_]*` not restricted
 
 **Refactor Hackathon Recap**
 * Refactor Hackathon II: June 3-5
@@ -10,7 +11,7 @@
     * Data loaders (ensure all are working and add as-needed)
     * Data Trends (finalize) - Miguel Gonzalez
     * Slicing backend - Jeff Krzywon
-    * SasData refactor API: 
+    * SasData refactor API: https://github.com/SasView/sasdata/pull/213 - Ready for review!
   * SasModels:
     * SasData integration (remove built-in data objects)
 
@@ -21,7 +22,8 @@
 
 **[6.2.0](https://github.com/SasView/sasview/wiki/v6.2.0)**
 * Code freeze: Alpha 3 is out
-* Outstanding PRs and Issues:
+* Outstanding Issues:
+  * https://github.com/SasView/sasview/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22SasView%206.2.0%22
 * Related to an ADR discussion, but what can come after the code freeze?
   * No
     * Bug fixes for features not introduced in v6.2.0
