@@ -1,5 +1,8 @@
 ## Fortnightly Meeting Agenda Minutes
-
+* Sep 22, 2026 - 
+* Sep 8, 2026 - 
+* Aug 25, 2026 - 
+* Aug 11, 2026 - 
 * July 28, 2026 - Paul Sharp
 * July 14, 2026 - Wojciech Potrzebowski
 * June 30, 2026 - Jeff Krzywon
