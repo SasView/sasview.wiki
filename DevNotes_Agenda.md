@@ -1,12 +1,19 @@
 ## Fortnightly Meeting Agenda Minutes
+* Dec 29, 2026 - SKIP - END OF YEAR break
+* Dec 15, 2026 - 
+* Dec 1, 2026 -
+* Nov 17, 2026 -
+* Nov 3, 2026 - SKIP = start of Contributor Camp
+* Oct 20, 2026 -
+* Oct 6, 2026 -
 * Sep 22, 2026 - 
 * Sep 8, 2026 - 
 * Aug 25, 2026 - 
 * Aug 11, 2026 - 
 * July 28, 2026 - Paul Sharp
 * July 14, 2026 - Wojciech Potrzebowski
-* June 30, 2026 - Jeff Krzywon
-* June 16, 2026 -  Wojciech Potrzebowski
+* June 30, 2026 - Paul Butler
+* June 16, 2026 -  Jeff Krzywon
 * [June 2, 2026](DevNotes_02Jun2026) - Paul Butler
 * [May 19, 2026](DevNotes_19May2026) - Paul Sharp
 * [May 5, 2026](DevNotes_5May2026) - Sujaya Shrestha
