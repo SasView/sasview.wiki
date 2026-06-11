@@ -1,5 +1,14 @@
 **New Topics to Discuss**
 * Rebase vs. Merge
+  * We need to define a process for this.
+  * Allow force-pushes? We can turn them off for any/all branches
+  * Discuss pros/cons of each method
+    * Merge:
+      * Pro: More easily integrate one branch into another; All commits retain original hash
+      * Con: Added merge commit extends commit history; more difficult to rebase
+    * Rebase:
+      * Pro: Much cleaner commit history; All commits moved to the end of the rebased branch
+      * Con: Changes made to the commit history; often requires a force-push
 * Rulesets vs. Branch Protections
   * Ruleset for sasview and sasdata: `release[-_][0-9.vV]*` restricted, `release[-_][0-9.vV]*[-_]*` not restricted
 
@@ -14,11 +23,6 @@
     * SasData refactor API: https://github.com/SasView/sasdata/pull/213 - Ready for review!
   * SasModels:
     * SasData integration (remove built-in data objects)
-
-**Pull Requests to Discuss**
-* [SasView](https://github.com/SasView/sasview/pulls)
-* [SasModels](https://github.com/SasView/sasmodels/pulls)
-* [SasData](https://github.com/SasView/sasdata/pulls)
 
 **[6.2.0](https://github.com/SasView/sasview/wiki/v6.2.0)**
 * Code freeze: Alpha 3 is out
@@ -35,6 +39,11 @@
   * Always a yes
     * Release notes
     * Build/CI issues
+
+**Pull Requests to Discuss**
+* [SasView](https://github.com/SasView/sasview/pulls)
+* [SasModels](https://github.com/SasView/sasmodels/pulls)
+* [SasData](https://github.com/SasView/sasdata/pulls)
 
 **Status updates of ongoing projects**
 * CodeScene and Ruff (Paul S./Jeff)
