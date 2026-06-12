@@ -2,7 +2,16 @@
 * Branch maintenance
 * Rebase vs. Merge
   * We need to define a process for this.
+  * Different use-cases for each, so we shouldn't pigeon-hole ourselves
+     * Can we define the use-cases where each is most appropriate?
   * Allow force-pushes? We can turn them off for any/all branches
+    * Main/master and release branches seem an obvious place to disallow, but what about other branches?
+    * There are times when this would be useful, so we shouldn't globally turn off
+  * Does the affect every branch, are PRs treated differently, the number of commits may matter
+  * Big commits are dangerous, so we need to ensure developers are making atomic commits
+  * Rethink development?
+    * Don't merge main until the feature branch is done.
+    * Merge release branch into main more often? Automated process? Bot to pick changes from a release branch into main
   * Discuss pros/cons of each method (below are my initial thoughts)
     * Merge:
       * Pro: More easily integrate one branch into another; All commits retain original hash; Able to undo revert commits
@@ -35,6 +44,7 @@
 * Outstanding Issues:
   * https://github.com/SasView/sasview/issues/3955 - Includes SasView, SasData, and SasModels issues
     * SasData: v0.12.0 tag already exists - What to do?
+      * Current suggestion - Release as 0.12.1
     * SasModels: Any outstanding issues?
 * Related to an ADR discussion, but what can come after the code freeze?
   * Within reason
@@ -50,7 +60,7 @@
     * [Enabling on sasdata](https://github.com/SasView/sasdata/pull/202) - Merge into master now?
 
 **ADRs**
-* To finalize:
+* To finalize - Paul Sharp to send both out to the developers list for review:
   * https://github.com/orgs/SasView/discussions/3171#discussioncomment-15497631: Linter - to be proposed at next biweekly meeting
   * https://github.com/orgs/SasView/discussions/3475: Release automation - To be proposed at next biweekly meeting
     * Final write-up: https://github.com/orgs/SasView/discussions/3475#discussioncomment-16757778
