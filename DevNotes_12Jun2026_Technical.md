@@ -1,4 +1,5 @@
 **New Topics to Discuss**
+* Branch maintenance
 * Rebase vs. Merge
   * We need to define a process for this.
   * Allow force-pushes? We can turn them off for any/all branches
