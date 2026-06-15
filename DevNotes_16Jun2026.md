@@ -2,7 +2,8 @@
 
 - Technical meeting updates - (Krzywon)
   - Technical meetings occur fortnightly on Fridays in alternate weeks from this meeting
-  - Last Friday overview:
+    - June 26 - Skip? Many people out of town/on holiday
+  - [Last Friday overview](https://github.com/SasView/sasview/wiki/DevNotes_12Jun2026_Technical):
     - Branch maintenance in the context of Rebase vs. Merge
     - Changed rulesets for branches named `release*` to allow modification to `release_6.2.0_fix_for_bug_x`
 
@@ -20,21 +21,22 @@
 
 - Sasmodels working group (refactoring project and marketplace vs core etc) (Paul and Wojciech)
   - Wiki pages generated https://github.com/SasView/sasview/wiki/DevNotes_ModelsWG
-  - Kickoff meeting delayed
+  - Kickoff meeting delayed until...
   - Would be nice to be in a position to start working on implementation at contributor camp
 
 - Contributor Camp XV - Prague -- UPDATES?
-- [planning/info page](https://github.com/SasView/sasview/wiki/ContributorCampXV)
-
-> > - First hotel option: [Hermitage](https://www.hermitageprague.com/)
-> >   - nearby (10 min walk)
-> >   - closer to restaurants
-> > - considering another hotel option: [Grand Hotel](https://hoteltowers.cz/)
-> >   - cheaper
-> >   - arguably better amenities
-> >   - decent place
-> >   - bit further away (20 min walk)
-> >   - metro station nearby
+  - [planning/info page](https://github.com/SasView/sasview/wiki/ContributorCampXV)
+  - Registration page?
+  - Hotel options - Finalized?
+     - First hotel option: [Hermitage](https://www.hermitageprague.com/)
+       - nearby (10 min walk)
+       - closer to restaurants
+     - considering another hotel option: [Grand Hotel](https://hoteltowers.cz/)
+       - cheaper
+       - arguably better amenities
+       - decent place
+       - bit further away (20 min walk)
+       - metro station nearby
 
 
 ## 6.2.0 Release - Sujaya
@@ -43,16 +45,17 @@
   - [Release checklist](https://github.com/SasView/sasview/wiki/v6.2.0)
   - New versions for SasModels (1.0.13) and SasData (0.12.1)
     - Tag v0.12.0 accidentally generated. Version associated with SasView v6.2.0 will be a point release.
-  - The latest alphas and betas available for testing:
-    - [SasView A3](https://github.com/SasView/sasview/releases/tag/v6.2.0a3)
-    - [SasModels A3](https://github.com/SasView/sasmodels/releases/tag/v1.1.0a3)
-    - [SasData A1](https://github.com/SasView/sasdata/releases/tag/v0.12.0a1).
+  - The latest betas available for testing:
+    - [SasView B1](https://github.com/SasView/sasview/releases/tag/v6.2.0b1)
+    - [SasModels B1](https://github.com/SasView/sasmodels/releases/tag/v1.1.0b1)
+    - [SasData B1](https://github.com/SasView/sasdata/releases/tag/v0.12.0b1)
   - Enter issues as sub-issues of [#3955](https://github.com/SasView/sasview/issues/3955)
     - Bumps DREAM plots issue to be fixed in bumps v1.0.5 (forthcoming)
     - Release dependency lists not used to generate release (pins in requirements.txt?)
 
 - Timeline:
-  - Mid June: end of alpha testing and full code freeze - a release candidate will follow this.
+  - Mid June: end of alpha testing, Beta1 release
+  - ~June 24-26: Final release candidate
   - End of June: full release
 
 - Rules:
