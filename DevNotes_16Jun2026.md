@@ -44,7 +44,7 @@
 - Code freeze started on 15th May.
   - [Release checklist](https://github.com/SasView/sasview/wiki/v6.2.0)
   - New versions for SasModels (1.0.13) and SasData (0.12.1)
-    - Tag v0.12.0 accidentally generated. Version associated with SasView v6.2.0 will be a point release.
+    - Tag v0.12.0 inadvertently generated. Version associated with SasView v6.2.0 will be a point release.
   - The latest betas available for testing:
     - [SasView B1](https://github.com/SasView/sasview/releases/tag/v6.2.0b1)
     - [SasModels B1](https://github.com/SasView/sasmodels/releases/tag/v1.1.0b1)
@@ -62,38 +62,45 @@
   - only bug fixes and documentation relevant to new features
   - no new models
 
-## PRs - This is a feature release, so the main focus is on new features and major changes:
-### sasview
-  - **MultiSlicers** by [@jellybean2004](https://github.com/jellybean2004) in  
-    [#3970](https://github.com/SasView/sasview/pull/3970)
+## PRs - Goal today: Assign Reviewers
+### [sasview](https://github.com/SasView/sasview/pulls): 27 open, 14 in draft
+  - Potentially for v6.2.0
+    - [#3967](https://github.com/SasView/sasview/pull/3967) Report backgrounds
+    - [#3975](https://github.com/SasView/sasview/pull/3975) Multiline log messages
+    - [#3977](https://github.com/SasView/sasview/pull/3977) Bumps pin
+    - [#3999](https://github.com/SasView/sasview/pull/3999) Send to Data Explorer Documentation
+  - CI related
+    - [#3842](https://github.com/SasView/sasview/pull/3842) Add pixi configuration
+    - [#3932](https://github.com/SasView/sasview/pull/3932) Attach binaries to release page on tag
+    - [#3947](https://github.com/SasView/sasview/pull/3947) Cancel concurrent nightly builds
+    - [#3974](https://github.com/SasView/sasview/pull/3974) Allow pytest from base project directory
+  - New features
+    - [#3962](https://github.com/SasView/sasview/pull/3962) Size Distribution calculator clean up
+    - [#3963](https://github.com/SasView/sasview/pull/3963) Single kernel call for volume and intensity
+    - [#3965](https://github.com/SasView/sasview/pull/3965) Adds PDF report for Size Distribution
+    - [#3995](https://github.com/SasView/sasview/pull/3995) Undo/redo stack for perspectives
+    - [#3996](https://github.com/SasView/sasview/pull/3996) Fix invariant plot sliders
+    - [#3997](https://github.com/SasView/sasview/pull/3997) AUSAXS rigid body refinement
 
-  - **SizeDistribution** by [@jellybean2004](https://github.com/jellybean2004) in         **NOT FOR 6.2.0!!**
-    - [#3962](https://github.com/SasView/sasview/pull/3962) — Size Distribution calculator clean up (cleanup/type hints for new SD perspective shipping in 6.2.0)
-    - [#3963](https://github.com/SasView/sasview/pull/3963) — Single kernel call for volume and intensity (fixes #3418, SD bug fix; depends on #3962)
-    - [#3965](https://github.com/SasView/sasview/pull/3965) — Adds PDF report for Size Distribution (new feature for SD perspective in 6.2.0)
-    - [#3967](https://github.com/SasView/sasview/pull/3967) — Fix report preview background (fixes #3964, dark mode regression — recent issue) APPROVED
-  - auto upload binaries during CI if a tagged branch (needed for releases?) by [@krzywon](https://github.com/krzywon) in
-    - [#3932](https://github.com/SasView/sasview/pull/3932) — Upload Binaries On Tag (CI release workflow — could be needed for release process itself)
+### [sasdata](https://github.com/SasView/sasdata/pulls): 10 open, 7 in draft
 
-  - Is this for 6.2?  - COULD BE - see notes in pull request
-    - **Docs Cleanup** by [@llimeht](https://github.com/llimeht) in
-      - [#3954](https://github.com/SasView/sasview/pull/3954) — Fix sphinx docs private members (cleans up the unreadable docs the user sees)
+- [#207](https://github.com/SasView/sasdata/pull/207) Refactor averging.py and manipulations.py to use refactor Quantities
+- [#213](https://github.com/SasView/sasdata/pull/213) SasData Database
+- [#216](https://github.com/SasView/sasdata/pull/216) Trend Object Extended Work
+Potentially close the following:
+- [#62](https://github.com/SasView/sasdata/pull/62) Data Operation Interpolations: Superseded by refactor work
+- [#106](https://github.com/SasView/sasdata/pull/106) SasData Database: Superseded by #213
+- [#197](https://github.com/SasView/sasdata/pull/197) Refactor slicers: Potentially superseded by #207
 
+### [sasmodels](https://github.com/SasView/sasmodels/pulls): 11 open, 6 in draft
+  - [#722](https://github.com/SasView/sasmodels/pull/722) Fractal S(Q) accuracy at small Q
+  - [#730](https://github.com/SasView/sasmodels/pull/730) Check adaptive example documentation - Possibly for sasmodels 1.1.0 final
+  - [#737](https://github.com/SasView/sasmodels/pull/737) Remove warnings from non-pd kernels
+  - Four models in the works - any updates?
 
-### sasdata
-
-- [#202](https://github.com/SasView/sasdata/pull/202)
-  - merge after hackathon
-
-### sasmodels
-  - **Add support for latest BUMPS version** - IS IT NEEDED for 6.2? by [@pkienzle](https://github.com/pkienzle) in
-    - [#704](https://github.com/SasView/sasmodels/pull/704)
-      - Merged to master. no need to cherry pick this as sasmodels 1.0.13 uses earlier bumps version. But should work either way
-
-  - NOT READY BUT DISCUSSED:
-    - [#704](https://github.com/SasView/sasmodels/pull/704) torus elliptical shell model. Needs some work but we should encourage the author. This is a nice model!
-    - [#694](https://github.com/SasView/sasmodels/pull/694) another truncated octahedron model untouched since January
-      - PK to move it to explore and then merge so it can be kept for comparison but does not end up in the releases.
+### [sasview.github.io](https://github.com/SasView/sasview.github.io/pulls): 3 open
+  - [#36](https://github.com/SasView/sasview.github.io/pull/36) Auto-update contributors list on website
+  - [#37](https://github.com/SasView/sasview.github.io/pull/37) Consistent Acknowledgement on Website (Part 2)
 
 
 ## Acknowledgements
@@ -114,6 +121,6 @@ Will turn these ideas into an ADR for further discussion and eventual adoption -
 
 ## Help desk staffing
 [https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk](https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk)
-- Covered through September
+- Covered into October (thanks Marianne!)
 
 ## AOB
