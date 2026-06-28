@@ -82,17 +82,19 @@ Discussion on status
     - [#3996](https://github.com/SasView/sasview/pull/3996) Fix invariant plot sliders
     - [#3997](https://github.com/SasView/sasview/pull/3997) AUSAXS rigid body refinement
 
+### [sasmodels](https://github.com/SasView/sasmodels/pulls): 11 open, 6 in draft
+  - [#704](https://github.com/SasView/sasmodels/pull/704) Torus with elliptical shell model - APPROVED
+  - [#705](https://github.com/SasView/sasmodels/pull/705) Tetrapod model - APPROVED
+  - [#722](https://github.com/SasView/sasmodels/pull/722) Fractal S(Q) accuracy at small Q
+  - [#730](https://github.com/SasView/sasmodels/pull/730) Check adaptive example documentation - Possibly for sasmodels 1.1.0 final - READY??
+  - [#737](https://github.com/SasView/sasmodels/pull/737) Remove warnings from non-pd kernels
+
 ### [sasdata](https://github.com/SasView/sasdata/pulls): 8 open, 3 in draft
 
-- [#207](https://github.com/SasView/sasdata/pull/207) Refactor averging.py and manipulations.py to use refactor Quantities
-- [#213](https://github.com/SasView/sasdata/pull/213) SasData Database
+- [#207](https://github.com/SasView/sasdata/pull/217) Averaging and manipulations refactor - APPROVED?
+- [#213](https://github.com/SasView/sasdata/pull/213) SasData Database - needs conflict resolution and reviewers
 - [#216](https://github.com/SasView/sasdata/pull/216) Trend Object Extended Work
-
-### [sasmodels](https://github.com/SasView/sasmodels/pulls): 11 open, 6 in draft
-  - [#722](https://github.com/SasView/sasmodels/pull/722) Fractal S(Q) accuracy at small Q
-  - [#730](https://github.com/SasView/sasmodels/pull/730) Check adaptive example documentation - Possibly for sasmodels 1.1.0 final
-  - [#737](https://github.com/SasView/sasmodels/pull/737) Remove warnings from non-pd kernels
-  - Four models in the works - any updates?
+- [#219](https://github.com/SasView/sasdata/pull/219) Remove Absolute Temperature
 
 
 ## Help desk staffing
