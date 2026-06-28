@@ -25,31 +25,34 @@
 
 ## 6.2.0 Release - Sujaya
 
-Discussion on status of testing. Any issues? Are we ready for the final release?
+Discussion on status
+- status of testing?
+- status of reported 6.2 bugs
+- Any issues
+- Are we ready for the final release? If not, what is needed?
 
-----------------
-- Code freeze started on 15th May.
-  - [Release checklist](https://github.com/SasView/sasview/wiki/v6.2.0)
-  - New versions for SasModels (1.0.13) and SasData (0.12.1)
-    - Tag v0.12.0 inadvertently generated. Version associated with SasView v6.2.0 will be a point release.
-  - The latest betas available for testing:
-    - [SasView B1](https://github.com/SasView/sasview/releases/tag/v6.2.0b1)
-    - [SasModels B1](https://github.com/SasView/sasmodels/releases/tag/v1.1.0b1)
-    - [SasData B1](https://github.com/SasView/sasdata/releases/tag/v0.12.0b1)
-  - Enter issues as sub-issues of [#3955](https://github.com/SasView/sasview/issues/3955)
-    - Bumps DREAM plots issue to be fixed in bumps v1.0.5 (forthcoming)
-    - Release dependency lists not used to generate release (pins in requirements.txt?)
 
-- Timeline:
-  - Mid June: end of alpha testing, Beta1 release
-  - ~June 24-26: Final release candidate
-  - End of June/early July: full release
+> - Code freeze started on 15th May.
+>   - [Release checklist](https://github.com/SasView/sasview/wiki/v6.2.0)
+>   - New versions for SasModels (1.0.13) and SasData (0.12.1)
+>     - Tag v0.12.0 inadvertently generated. Version associated with SasView v6.2.0 will be a point release.
+>   - The latest betas available for testing:
+>     - [SasView B1](https://github.com/SasView/sasview/releases/tag/v6.2.0b1)
+>     - [SasModels B1](https://github.com/SasView/sasmodels/releases/tag/v1.1.0b1)
+>     - [SasData B1](https://github.com/SasView/sasdata/releases/tag/v0.12.0b1)
+>   - Enter issues as sub-issues of [#3955](https://github.com/SasView/sasview/issues/3955)
+>     - Bumps DREAM plots issue to be fixed in bumps v1.0.5 (forthcoming)
+>     - Release dependency lists not used to generate release (pins in requirements.txt?)
 
-- Rules:
-  - only bug fixes and documentation relevant to new features
-  - no new models
+> - Timeline:
+>   - Mid June: end of alpha testing, Beta1 release
+>   - ~June 24-26: Final release candidate
+>   - End of June/early July: full release
 
-----------------------
+> - Rules:
+>   - only bug fixes and documentation relevant to new features
+>   - no new models
+
 
 ## Discussions
 - Contributor Camp XVI - Paris
