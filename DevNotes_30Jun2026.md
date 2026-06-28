@@ -1,6 +1,7 @@
 ## General updates (roundtable)
 
 - Any technical meeting updates?
+  - no technical meeting?
 - Refactoring project updates?
 - SASBDB integration project (Wojciech)
   - on hold till July
@@ -14,9 +15,6 @@
   - Would be nice to be in a position to start working on implementation at contributor camp
 - Contributor Camp XV - Prague -- UPDATES?
   - [planning/info page](https://github.com/SasView/sasview/wiki/ContributorCampXV)
-- Contributor Camp XVI - Paris
-  - [planning/info page](https://github.com/SasView/sasview/wiki/ContributorCampXVI)
-  - Need to submit the proposal by mid September
 - Mailing lists.
   - Migrating to a new server in the next few weeks 
   - AND, in the process, upgrading from MM2 to MM3  
@@ -24,9 +22,6 @@
     - IF you manage your list account - you will need to create a new one using the email address you receive email on. 
     - Archives will be more easily searchable (and indexable?)
     - mail should handle modern security much better.
-- sAS2027
-  - Should we schedule a community meeting (as in Traverse City - SAS2018)?
-  - Should we think about training sessions of some kind?
 
 ## 6.2.0 Release - Sujaya
 
@@ -55,6 +50,16 @@ Discussion on status of testing. Any issues? Are we ready for the final release?
   - no new models
 
 ----------------------
+
+## Discussions
+- Contributor Camp XVI - Paris
+  - [planning/info page](https://github.com/SasView/sasview/wiki/ContributorCampXVI)
+  - Need to submit the proposal by mid September
+- SAS2027
+  - Should we schedule a community meeting (as in Traverse City - SAS2018)?
+  - Should we think about training sessions of some kind?
+- ADRs sent out for review
+  - [New code should be formatted using a linter](https://github.com/orgs/SasView/discussions/3171) -- sent out on June 12
 
 ## PRs 
 ### [sasview](https://github.com/SasView/sasview/pulls): 33 open, 14 in draft
@@ -85,10 +90,6 @@ Discussion on status of testing. Any issues? Are we ready for the final release?
   - [#730](https://github.com/SasView/sasmodels/pull/730) Check adaptive example documentation - Possibly for sasmodels 1.1.0 final
   - [#737](https://github.com/SasView/sasmodels/pull/737) Remove warnings from non-pd kernels
   - Four models in the works - any updates?
-
-
-## ADRs sent out for review
-- [New code should be formatted using a linter](https://github.com/orgs/SasView/discussions/3171) -- sent out on June 12
 
 
 ## Help desk staffing
