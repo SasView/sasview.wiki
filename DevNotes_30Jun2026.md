@@ -56,8 +56,8 @@ Discussion on status
 
 ## Discussions
 - Contributor Camp XVI - Paris
-  - [planning/info page](https://github.com/SasView/sasview/wiki/ContributorCampXVI)
   - Need to submit the proposal by mid September
+  - Biggest decision now = dates. Preferences and when do avoid (SAS2027 for example but how far separated?)
 - SAS2027
   - Should we schedule a community meeting (as in Traverse City - SAS2018)?
   - Should we think about training sessions of some kind?
