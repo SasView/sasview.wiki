@@ -26,10 +26,15 @@
 ## 6.2.0 Release - Sujaya
 
 Discussion on status
-- status of testing?
+- status of testing
 - status of reported 6.2 bugs
+   - BLOCKER: waiting for Mac reviewers to check [#3976](https://github.com/SasView/sasview/issues/3976)
 - Any issues
+   - need to discuss [#4011](https://github.com/SasView/sasview/issues/4011)
 - Are we ready for the final release? If not, what is needed?
+   - [#4015](https://github.com/SasView/sasview/pull/4015) - needs reviewer
+   - [#4008](https://github.com/SasView/sasview/pull/4008) - needs review
+   - Bumps v1.0.5 released
 
 
 > - Code freeze started on 15th May.
