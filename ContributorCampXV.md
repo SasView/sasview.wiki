@@ -91,7 +91,7 @@ The Prague Main Station (Hlavní nádraží) is well connected with the city cen
 Driving is not recommended. In particular, parking may be a problem. If necessary you can use google maps to plan your trip.
 
 ### Accommodations
-TBA
+The Contributor Camp hotel will be the [Hermitage](https://www.hermitageprague.com/). While there is no special block rate, in the spirit of the Contributor Camp workshop, attendees are encouraged to use this hotel to facilitate interactions among the participants. The Hermitage is situated a short 8 min walk from the venue and a few blocks from the Vitava river and across the street from a train station. As always, attendees are responsible for reserving and paying for their rooms.
 
 ### Meals
 Breakfasts are available in the hotel as well as local cafes. For lunch there are many options near the venue. for Monday, November 9, a Pizza lunch will be provided on site during the final sprint. For dinner, there are many restaurants in the area. Normally attendees join together and pick a restaurant, but depending on the group size, booking ahead is probably advised.
