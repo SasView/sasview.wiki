@@ -28,9 +28,9 @@
 Discussion on status
 - status of testing
 - status of reported 6.2 bugs
-   - BLOCKERS: [#3976](https://github.com/SasView/sasview/issues/3976) and
+   - BLOCKERS: [#3976](https://github.com/SasView/sasview/issues/3976) and [#4018](https://github.com/SasView/sasview/issues/4018)
 - Any issues
-   - need to discuss [#4011](https://github.com/SasView/sasview/issues/4011) [#4018](https://github.com/SasView/sasview/issues/4018)
+   - need to discuss [#4011](https://github.com/SasView/sasview/issues/4011)
 - Are we ready for the final release? If not, what is needed?
    - [#4015](https://github.com/SasView/sasview/pull/4015) - needs reviewer
    - [#4008](https://github.com/SasView/sasview/pull/4008) - needs review
