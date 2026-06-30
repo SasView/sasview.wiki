@@ -140,11 +140,6 @@ Organizing Committee:
 -   Paul Butler - NIST, UTK and UD
 
 
-Participants (current list)
----------------------------
-
-TBA
-
 Project board
 -------------
 * will be posted as the time approaches
