@@ -1,6 +1,6 @@
 **New Topics to Discuss**
 
-** General
+**General**
 * Introduce Erik Hedin, new MAXIV student.
 
 **Version [6.2.0](https://github.com/SasView/sasview/wiki/v6.2.0)**
