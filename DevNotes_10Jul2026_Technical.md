@@ -1,7 +1,9 @@
 **New Topics to Discuss**
 
-**[6.2.0](https://github.com/SasView/sasview/wiki/v6.2.0)**
+**Version [6.2.0](https://github.com/SasView/sasview/wiki/v6.2.0)**
 * [Beta 2](https://github.com/SasView/sasview/releases/tag/v6.2.0b2) is out
+* This beta addresses the critical issues with the "Freeze Datasets" button on plots (and freezing datasets more widely), and the Mac documentation issue.
+  * Further feedback from Mac users will be appreciated.
 * Outstanding Issues:
   * See the [top-level issue](https://github.com/SasView/sasview/issues/3955)
   * Do any of these need to be addressed before release?
@@ -13,13 +15,14 @@
     * Now [merged](https://github.com/SasView/sasdata/pull/202) into SasData - feedback welcome.
 
 **ADRs**
-* To finalize - Paul Sharp to send both out to the developers list for review:
+* To finalize - Paul Sharp sent both out to the developers list for review:
   * https://github.com/orgs/SasView/discussions/3171#discussioncomment-17148772: Linter - to be proposed at next biweekly meeting
   * https://github.com/orgs/SasView/discussions/3475: Release automation - To be proposed at next biweekly meeting
     * Final write-up: https://github.com/orgs/SasView/discussions/3475#discussioncomment-16757778
     * Zenodo generation: `build_tools/release_automation.py` - Piotr to look into Zenodo DOI generation that he knows of in other repos
     * Pypi publishing: Work started in sasdata. Finalize and port to sasview and sasmodels - Piotr to work on - https://github.com/SasView/sasdata/blob/master/.github/workflows/test.yml#L84
     * Upload binaries to releases: Already working for nightly build. Port in progress - [Draft PR](https://github.com/SasView/sasview/pull/3932)
+   * Minor comments to address for linter ADR, nothing received for release automation.
 * Ongoing discussions:
   * https://github.com/orgs/SasView/discussions/3934: Defining the release process and release manager
     * Some of the process is outlined in https://github.com/SasView/sasview/wiki/DevNotes_DevGuide_ReleaseChecklistTemplate
