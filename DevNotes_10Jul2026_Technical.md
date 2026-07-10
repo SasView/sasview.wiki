@@ -14,7 +14,7 @@
 
 **ADRs**
 * To finalize - Paul Sharp to send both out to the developers list for review:
-  * https://github.com/orgs/SasView/discussions/3171#discussioncomment-15497631: Linter - to be proposed at next biweekly meeting
+  * https://github.com/orgs/SasView/discussions/3171#discussioncomment-17148772: Linter - to be proposed at next biweekly meeting
   * https://github.com/orgs/SasView/discussions/3475: Release automation - To be proposed at next biweekly meeting
     * Final write-up: https://github.com/orgs/SasView/discussions/3475#discussioncomment-16757778
     * Zenodo generation: `build_tools/release_automation.py` - Piotr to look into Zenodo DOI generation that he knows of in other repos
