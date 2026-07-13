@@ -55,8 +55,6 @@ Discussion on status
 ### [sasview](https://github.com/SasView/sasview/pulls): 
 * v6.2.0 and recent release work
   * [#4046](https://github.com/SasView/sasview/pull/4046) Remove old cards in What's New
-  * [#4047](https://github.com/SasView/sasview/pull/4047) Merge 6.2.0b2 into main
-  * [#4048](https://github.com/SasView/sasview/pull/4048) Update What's New text and screenshot for Freeze Dataset
 * New dependency PRs - merge after 6.2.0?
   * [#4049](https://github.com/SasView/sasview/pull/4049) Bump soupsieve
   * [#4050](https://github.com/SasView/sasview/pull/4050) Bump python-engineio
