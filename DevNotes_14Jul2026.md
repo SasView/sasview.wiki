@@ -1,29 +1,18 @@
 ## General updates (roundtable)
-
+* Welcome Erik!
 * Any technical meeting updates?
 
   * [[Technical meeting notes - July 10](https://github.com/SasView/sasview/wiki/DevNotes_10Jul2026_Technical)](https://github.com/SasView/sasview/wiki/DevNotes_10Jul2026_Technical)
   * SasView 6.2.0b2 released
   * Main focus was resolving the remaining release blockers and preparing for final testing
-  * New macOS drag-and-drop installer added to mitigate installation and Help issues
-  * Need feedback from testing on Windows, macOS and Linux
+  * License file update 
+  * Two ADRs to be finalized
 * Refactoring project updates?
 * SASBDB integration project (Wojciech)
-
-  * work restarted in July
-  * [[#3912](https://github.com/SasView/sasview/pull/3912)](https://github.com/SasView/sasview/pull/3912) Export to SASBDB - DRAFT
-  * [[#3913](https://github.com/SasView/sasview/pull/3913)](https://github.com/SasView/sasview/pull/3913) Load from SASBDB - DRAFT
-  * Need to define priorities before Contributor Camp XV
 * [[Generic Scattering Calculator](https://github.com/SasView/sasview/wiki/DevNotes_GSC_WG)](https://github.com/SasView/sasview/wiki/DevNotes_GSC_WG) redesign working group
 
-  * the webpage has been updated
-  * A 3rd meeting will be scheduled to try to finalize a concept.
-  * Would be nice to be in a position to start working on implementation at contributor camp
+  * Updated latest mock-up 
 * Sasmodels working group (refactoring project and marketplace vs core etc) (Paul)
-
-  * Wiki pages generated https://github.com/SasView/sasview/wiki/DevNotes_ModelsWG
-  * Kickoff meeting delayed until...
-  * Would be nice to be in a position to start working on implementation at contributor camp
 * Contributor Camp XV - Prague -- UPDATES?
 
   * [[planning/info page](https://github.com/SasView/sasview/wiki/ContributorCampXV)](https://github.com/SasView/sasview/wiki/ContributorCampXV)
@@ -43,6 +32,7 @@
 Discussion on status
 
 * [[SasView 6.2.0b2](https://github.com/SasView/sasview/releases/tag/v6.2.0b2)](https://github.com/SasView/sasview/releases/tag/v6.2.0b2) released on July 9
+* New timeline
 * status of Beta2 testing
 
   * Windows
