@@ -66,13 +66,10 @@ Discussion on status
 
 ## PRs
 
-### [sasview](https://github.com/SasView/sasview/pulls): 29 open
+### [sasview](https://github.com/SasView/sasview/pulls): 
 
 * v6.2.0 and recent release work
 
-  * [#4015](https://github.com/SasView/sasview/pull/4015) FIXES 6.2 reported error #4013 "Credits throw error" - MERGED
-  * [#4008](https://github.com/SasView/sasview/pull/4008) FIXES #4000 matplotlib error - MERGED
-  * [#4033](https://github.com/SasView/sasview/pull/4033) Adds example data from SasData repository - included in Beta2
   * [#4046](https://github.com/SasView/sasview/pull/4046) Remove old cards in What's New
   * [#4047](https://github.com/SasView/sasview/pull/4047) Merge 6.2.0b2 into main
   * [#4048](https://github.com/SasView/sasview/pull/4048) Update What's New text and screenshot for Freeze Dataset
