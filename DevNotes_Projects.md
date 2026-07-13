@@ -4,7 +4,7 @@ Active Projects
 -   [GSC Refactoring Working Group](DevNotes_GSC_WG)
 -   [Magnetic SANS](DevNotes_Projects_magsans)
 -   [SasView Server Upgrade/Long Term Maintenance Project](DevNotes_Projects_ServerUpgrade)
-
+-   [COSMiCS/MCR-ALS integration](DevNotes_MCR-ALS)
 
 Projects Pending
 ================
