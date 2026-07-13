@@ -2,20 +2,20 @@
 * Welcome Erik!
 * Any technical meeting updates?
 
-  * [[Technical meeting notes - July 10](https://github.com/SasView/sasview/wiki/DevNotes_10Jul2026_Technical)](https://github.com/SasView/sasview/wiki/DevNotes_10Jul2026_Technical)
+  * [Technical meeting notes - July 10](https://github.com/SasView/sasview/wiki/DevNotes_10Jul2026_Technical)
   * SasView 6.2.0b2 released
   * Main focus was resolving the remaining release blockers and preparing for final testing
   * License file update 
   * Two ADRs to be finalized
 * Refactoring project updates?
 * SASBDB integration project (Wojciech)
-* [[Generic Scattering Calculator](https://github.com/SasView/sasview/wiki/DevNotes_GSC_WG)](https://github.com/SasView/sasview/wiki/DevNotes_GSC_WG) redesign working group
+* [Generic Scattering Calculator](https://github.com/SasView/sasview/wiki/DevNotes_GSC_WG)
 
   * Updated latest mock-up 
 * Sasmodels working group (refactoring project and marketplace vs core etc) (Paul)
 * Contributor Camp XV - Prague -- UPDATES?
 
-  * [[planning/info page](https://github.com/SasView/sasview/wiki/ContributorCampXV)](https://github.com/SasView/sasview/wiki/ContributorCampXV)
+  * [planning/info page](https://github.com/SasView/sasview/wiki/ContributorCampXV)
   * Need to turn working group discussions into concrete Contributor Camp tasks
 * Mailing lists.
 
@@ -31,59 +31,21 @@
 
 Discussion on status
 
-* [[SasView 6.2.0b2](https://github.com/SasView/sasview/releases/tag/v6.2.0b2)](https://github.com/SasView/sasview/releases/tag/v6.2.0b2) released on July 9
-* New timeline
+* [SasView 6.2.0b2](https://github.com/SasView/sasview/releases/tag/v6.2.0b2)
 * status of Beta2 testing
-
   * Windows
   * macOS
   * Linux
 * status of reported 6.2 bugs
-
-  * [[#3976](https://github.com/SasView/sasview/issues/3976)](https://github.com/SasView/sasview/issues/3976) - mitigated by the new macOS drag-and-drop installer [[#4030](https://github.com/SasView/sasview/pull/4030)](https://github.com/SasView/sasview/pull/4030)
-  * [[#4018](https://github.com/SasView/sasview/issues/4018)](https://github.com/SasView/sasview/issues/4018) - fixes included in Beta2
+  * [#3976](https://github.com/SasView/sasview/issues/3976)](https://github.com/SasView/sasview/issues/3976) - mitigated by the new macOS drag-and-drop installer [#4030](https://github.com/SasView/sasview/pull/4030)
+  * [#4018](https://github.com/SasView/sasview/issues/4018) - fixes included in Beta2
 * Any new blockers?
-* Any issues
 
-  * need to discuss [[#4011](https://github.com/SasView/sasview/issues/4011)](https://github.com/SasView/sasview/issues/4011)
-* Are we ready for the final release? If not, what is needed?
-
-  * Decide whether another beta or release candidate is needed
-  * Confirm that the macOS installer has been tested
-  * Confirm that Freeze Datasets and slicer workflows have been tested
-  * Agree on final release date
-* Recently merged release fixes
-
-  * [[#4015](https://github.com/SasView/sasview/pull/4015)](https://github.com/SasView/sasview/pull/4015) FIXES 6.2 reported error #4013 "Credits throw error" - MERGED
-  * [[#4008](https://github.com/SasView/sasview/pull/4008)](https://github.com/SasView/sasview/pull/4008) FIXES #4000 matplotlib error - MERGED
-  * [[#4006](https://github.com/SasView/sasview/pull/4006)](https://github.com/SasView/sasview/pull/4006) Remove unnecessary slicer plot updates - MERGED
-  * [[#4014](https://github.com/SasView/sasview/pull/4014)](https://github.com/SasView/sasview/pull/4014) Replace plot data for modified slicers - MERGED
-  * [[#4021](https://github.com/SasView/sasview/pull/4021)](https://github.com/SasView/sasview/pull/4021) Fix cloned slicer plots - MERGED
-  * [[#4024](https://github.com/SasView/sasview/pull/4024)](https://github.com/SasView/sasview/pull/4024) Fix mask editor bug - MERGED
-  * [[#4025](https://github.com/SasView/sasview/pull/4025)](https://github.com/SasView/sasview/pull/4025) Check slicer children during removal - MERGED
-  * [[#4029](https://github.com/SasView/sasview/pull/4029)](https://github.com/SasView/sasview/pull/4029) Fix symmetric wedge phi plots - MERGED
-  * [[#4033](https://github.com/SasView/sasview/pull/4033)](https://github.com/SasView/sasview/pull/4033) Add example data from SasData - MERGED
-  * Bumps v1.0.5 released
-
-> - Code freeze started on 15th May.
->
->   * [[Release checklist](https://github.com/SasView/sasview/wiki/v6.2.0)](https://github.com/SasView/sasview/wiki/v6.2.0)
->   * The latest betas available for testing:
->
->     * [[SasView B2](https://github.com/SasView/sasview/releases/tag/v6.2.0b2)](https://github.com/SasView/sasview/releases/tag/v6.2.0b2)
->     * [[SasModels B1](https://github.com/SasView/sasmodels/releases/tag/v1.1.0b1)](https://github.com/SasView/sasmodels/releases/tag/v1.1.0b1)
->     * [[SasData B1](https://github.com/SasView/sasdata/releases/tag/v0.12.0b1)](https://github.com/SasView/sasdata/releases/tag/v0.12.0b1)
->     * Bumps v1.0.5
->   * Enter issues as sub-issues of [[#3955](https://github.com/SasView/sasview/issues/3955)](https://github.com/SasView/sasview/issues/3955)
->   * Beta2 includes fixes for the two previously identified blockers
->   * Beta2 uses Python 3.13
-
-> * Updated timeline:
->
->   * July 9: Beta2 release
->   * July 9-14: focused testing
->   * July 14: assess remaining blockers and decide whether a release candidate is required
->   * Final release: date to be agreed based on Beta2 testing
+* Updated timeline:
+  * July 9: Beta2 release
+  * July 9-14: focused testing
+  * July 14: assess remaining blockers and decide whether a release candidate is required
+  * Final release: date to be agreed based on Beta2 testing
 
 > * Rules:
 >
