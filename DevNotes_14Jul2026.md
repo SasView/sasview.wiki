@@ -37,7 +37,7 @@ Discussion on status
   * macOS
   * Linux
 * status of reported 6.2 bugs
-  * [#3976](https://github.com/SasView/sasview/issues/3976)](https://github.com/SasView/sasview/issues/3976) - mitigated by the new macOS drag-and-drop installer [#4030](https://github.com/SasView/sasview/pull/4030)
+  * [#3976](https://github.com/SasView/sasview/issues/3976) - mitigated by the new macOS drag-and-drop installer [#4030](https://github.com/SasView/sasview/pull/4030)
   * [#4018](https://github.com/SasView/sasview/issues/4018) - fixes included in Beta2
 * Any new blockers?
 
@@ -65,12 +65,13 @@ Discussion on status
   * Are there proposal or session submission deadlines?
 * ADRs sent out for review
 
-  * [[New code should be formatted using a linter](https://github.com/orgs/SasView/discussions/3171)](https://github.com/orgs/SasView/discussions/3171) -- sent out on June 12
-  * Review status and next steps?
+  * [New code should be formatted using a linter](https://github.com/orgs/SasView/discussions/3171) - final approval 
+  * [Release automation](https://github.com/orgs/SasView/discussions/3475)
+ 
 
 ## PRs
 
-### [[sasview](https://github.com/SasView/sasview/pulls)](https://github.com/SasView/sasview/pulls): 29 open
+### [sasview](https://github.com/SasView/sasview/pulls): 29 open
 
 * v6.2.0 and recent release work
 
