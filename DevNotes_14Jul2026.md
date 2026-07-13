@@ -5,8 +5,8 @@
   * [Technical meeting notes - July 10](https://github.com/SasView/sasview/wiki/DevNotes_10Jul2026_Technical)
   * SasView 6.2.0b2 released
   * Main focus was resolving the remaining release blockers and preparing for final testing
-  * License file update 
-  * Two ADRs to be finalized
+  * License file update - input needed
+  * Two ADRs to be finalized (below)
 * Refactoring project updates?
 * SASBDB integration project (Wojciech)
 * [Generic Scattering Calculator](https://github.com/SasView/sasview/wiki/DevNotes_GSC_WG)
