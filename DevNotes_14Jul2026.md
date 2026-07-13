@@ -107,27 +107,26 @@ Discussion on status
   * [#4035](https://github.com/SasView/sasview/pull/4035) Update navigation icons for the What's New window
 * SASBDB integration
 
-  * [[#3912](https://github.com/SasView/sasview/pull/3912)](https://github.com/SasView/sasview/pull/3912) Export to SASBDB - DRAFT
-  * [[#3913](https://github.com/SasView/sasview/pull/3913)](https://github.com/SasView/sasview/pull/3913) Load from SASBDB - DRAFT
+  * [#3912](https://github.com/SasView/sasview/pull/3912) Export to SASBDB - DRAFT
+  * [#3913](https://github.com/SasView/sasview/pull/3913) Load from SASBDB - DRAFT
 
-### [[sasmodels](https://github.com/SasView/sasmodels/pulls)](https://github.com/SasView/sasmodels/pulls): 11 open
+### [sasmodels](https://github.com/SasView/sasmodels/pulls): 11 open
 
-* [[#704](https://github.com/SasView/sasmodels/pull/704)](https://github.com/SasView/sasmodels/pull/704) Torus with elliptical shell model - APPROVED?
-* [[#705](https://github.com/SasView/sasmodels/pull/705)](https://github.com/SasView/sasmodels/pull/705) Tetrapod model - APPROVED?
-* [[#719](https://github.com/SasView/sasmodels/pull/719)](https://github.com/SasView/sasmodels/pull/719) Aggregate and chain structure-factor models - active review
-* [[#722](https://github.com/SasView/sasmodels/pull/722)](https://github.com/SasView/sasmodels/pull/722) Fractal S(Q) accuracy at small Q
-* [[#730](https://github.com/SasView/sasmodels/pull/730)](https://github.com/SasView/sasmodels/pull/730) Check adaptive example documentation - Possibly for sasmodels 1.1.0 final - READY??
-* [[#737](https://github.com/SasView/sasmodels/pull/737)](https://github.com/SasView/sasmodels/pull/737) Remove warnings from non-pd kernels
-* [[#743](https://github.com/SasView/sasmodels/pull/743)](https://github.com/SasView/sasmodels/pull/743) Add peak_voigt model - NEW
-* [[#744](https://github.com/SasView/sasmodels/pull/744)](https://github.com/SasView/sasmodels/pull/744) Update header comment in truncated_octahedron.py
+* [#704](https://github.com/SasView/sasmodels/pull/704) Torus with elliptical shell model - APPROVED?
+* [#705](https://github.com/SasView/sasmodels/pull/705) Tetrapod model - APPROVED?
+* [#719](https://github.com/SasView/sasmodels/pull/719) Aggregate and chain structure-factor models - active review
+* [#722](https://github.com/SasView/sasmodels/pull/722) Fractal S(Q) accuracy at small Q
+* [#730](https://github.com/SasView/sasmodels/pull/730) Check adaptive example documentation - Possibly for sasmodels 1.1.0 final - READY??
+* [#737](https://github.com/SasView/sasmodels/pull/737) Remove warnings from non-pd kernels
+* [#743](https://github.com/SasView/sasmodels/pull/743) Add peak_voigt model - NEW
+* [#744](https://github.com/SasView/sasmodels/pull/744) Update header comment in truncated_octahedron.py
 
-### [[sasdata](https://github.com/SasView/sasdata/pulls)](https://github.com/SasView/sasdata/pulls): 9 open
+### [sasdata](https://github.com/SasView/sasdata/pulls): 9 open
 
-* [[#217](https://github.com/SasView/sasdata/pull/217)](https://github.com/SasView/sasdata/pull/217) Averaging and manipulations refactor - APPROVED?
-* [[#213](https://github.com/SasView/sasdata/pull/213)](https://github.com/SasView/sasdata/pull/213) SasData Database - needs conflict resolution and reviewers
-* [[#216](https://github.com/SasView/sasdata/pull/216)](https://github.com/SasView/sasdata/pull/216) Trend Object Extended Work
-* [[#219](https://github.com/SasView/sasdata/pull/219)](https://github.com/SasView/sasdata/pull/219) Remove Absolute Temperature
-* Which refactoring PRs should be prioritized before Contributor Camp XV?
+* [#217](https://github.com/SasView/sasdata/pull/217) Averaging and manipulations refactor - APPROVED?
+* [#213](https://github.com/SasView/sasdata/pull/213) SasData Database - needs conflict resolution and reviewers
+* [#216](https://github.com/SasView/sasdata/pull/216) Trend Object Extended Work
+* [#219](https://github.com/SasView/sasdata/pull/219) Remove Absolute Temperature
 
 ## Help desk staffing
 
