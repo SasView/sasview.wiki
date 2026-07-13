@@ -78,13 +78,11 @@ Discussion on status
 
 ### [sasmodels](https://github.com/SasView/sasmodels/pulls):
 * [#704](https://github.com/SasView/sasmodels/pull/704) Torus with elliptical shell model - APPROVED?
-* [#705](https://github.com/SasView/sasmodels/pull/705) Tetrapod model - APPROVED?
 * [#719](https://github.com/SasView/sasmodels/pull/719) Aggregate and chain structure-factor models - active review
 * [#722](https://github.com/SasView/sasmodels/pull/722) Fractal S(Q) accuracy at small Q
 * [#730](https://github.com/SasView/sasmodels/pull/730) Check adaptive example documentation - Possibly for sasmodels 1.1.0 final - READY??
 * [#737](https://github.com/SasView/sasmodels/pull/737) Remove warnings from non-pd kernels
 * [#743](https://github.com/SasView/sasmodels/pull/743) Add peak_voigt model - NEW
-* [#744](https://github.com/SasView/sasmodels/pull/744) Update header comment in truncated_octahedron.py
 
 ### [sasdata](https://github.com/SasView/sasdata/pulls):
 * [#217](https://github.com/SasView/sasdata/pull/217) Averaging and manipulations refactor - APPROVED?
