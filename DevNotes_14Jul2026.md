@@ -1,7 +1,6 @@
 ## General updates (roundtable)
 * Welcome Erik!
 * Any technical meeting updates?
-
   * [Technical meeting notes - July 10](https://github.com/SasView/sasview/wiki/DevNotes_10Jul2026_Technical)
   * SasView 6.2.0b2 released
   * Main focus was resolving the remaining release blockers and preparing for final testing
@@ -10,27 +9,21 @@
 * Refactoring project updates?
 * SASBDB integration project (Wojciech)
 * [Generic Scattering Calculator](https://github.com/SasView/sasview/wiki/DevNotes_GSC_WG)
-
   * Updated latest mock-up 
 * Sasmodels working group (refactoring project and marketplace vs core etc) (Paul)
 * Contributor Camp XV - Prague -- UPDATES?
-
   * [planning/info page](https://github.com/SasView/sasview/wiki/ContributorCampXV)
   * Need to turn working group discussions into concrete Contributor Camp tasks
 * Mailing lists.
-
   * Migrating to a new server in the next few weeks
   * AND, in the process, upgrading from MM2 to MM3
-
     * SHOULD be no change for mail recipients (except for few minutes glitch in receipts)
     * IF you manage your list account - you will need to create a new one using the email address you receive email on.
     * Archives will be more easily searchable (and indexable?)
     * mail should handle modern security much better.
 
 ## 6.2.0 Release - Sujaya
-
 Discussion on status
-
 * [SasView 6.2.0b2](https://github.com/SasView/sasview/releases/tag/v6.2.0b2)
 * status of Beta2 testing
   * Windows
@@ -40,7 +33,6 @@ Discussion on status
   * [#3976](https://github.com/SasView/sasview/issues/3976) - mitigated by the new macOS drag-and-drop installer [#4030](https://github.com/SasView/sasview/pull/4030)
   * [#4018](https://github.com/SasView/sasview/issues/4018) - fixes included in Beta2
 * Any new blockers?
-
 * Updated timeline:
   * July 9: Beta2 release
   * July 9-14: focused testing
@@ -48,46 +40,35 @@ Discussion on status
   * Final release: date to be agreed based on Beta2 testing
 
 ## Discussions
-
 * Contributor Camp XVI - Paris
-
   * Need to submit the proposal by mid September
   * Biggest decision now = dates. Preferences and when do avoid (SAS2027 for example but how far separated?)
 * SAS2027
-
   * Should we schedule a community meeting (as in Traverse City - SAS2018)?
   * Should we think about training sessions of some kind?
   * Are there proposal or session submission deadlines?
 * ADRs sent out for review
-
   * [New code should be formatted using a linter](https://github.com/orgs/SasView/discussions/3171) - final approval 
   * [Release automation](https://github.com/orgs/SasView/discussions/3475)
  
-
 ## PRs
-
 ### [sasview](https://github.com/SasView/sasview/pulls): 
-
 * v6.2.0 and recent release work
-
   * [#4046](https://github.com/SasView/sasview/pull/4046) Remove old cards in What's New
   * [#4047](https://github.com/SasView/sasview/pull/4047) Merge 6.2.0b2 into main
   * [#4048](https://github.com/SasView/sasview/pull/4048) Update What's New text and screenshot for Freeze Dataset
 * New dependency PRs - merge after 6.2.0?
-
   * [#4049](https://github.com/SasView/sasview/pull/4049) Bump soupsieve
   * [#4050](https://github.com/SasView/sasview/pull/4050) Bump python-engineio
   * [#4051](https://github.com/SasView/sasview/pull/4051) Bump python-socketio
   * [#4052](https://github.com/SasView/sasview/pull/4052) Bump pypdf
   * [#4053](https://github.com/SasView/sasview/pull/4053) Bump msgpack
 * CI related
-
   * [#3842](https://github.com/SasView/sasview/pull/3842) Add pixi configuration
   * [#3932](https://github.com/SasView/sasview/pull/3932) Attach binaries to release page on tag
   * [#3947](https://github.com/SasView/sasview/pull/3947) Cancel concurrent nightly builds
   * [#3974](https://github.com/SasView/sasview/pull/3974) Allow pytest from base project directory - NEEDS FINAL FUNCTIONALITY REVIEW - butler
 * Old bug fixes and feature upgrades
-
   * [#3910](https://github.com/SasView/sasview/pull/3910) Safe flag - APPROVED
   * [#3962](https://github.com/SasView/sasview/pull/3962) Size Distribution calculator clean up - APPROVED
   * [#3963](https://github.com/SasView/sasview/pull/3963) Single kernel call for volume and intensity - approved but failing
@@ -98,12 +79,10 @@ Discussion on status
   * [#4017](https://github.com/SasView/sasview/pull/4017) Update Size Distribution UI to fit in screen
   * [#4035](https://github.com/SasView/sasview/pull/4035) Update navigation icons for the What's New window
 * SASBDB integration
-
   * [#3912](https://github.com/SasView/sasview/pull/3912) Export to SASBDB - DRAFT
   * [#3913](https://github.com/SasView/sasview/pull/3913) Load from SASBDB - DRAFT
 
-### [sasmodels](https://github.com/SasView/sasmodels/pulls): 11 open
-
+### [sasmodels](https://github.com/SasView/sasmodels/pulls):
 * [#704](https://github.com/SasView/sasmodels/pull/704) Torus with elliptical shell model - APPROVED?
 * [#705](https://github.com/SasView/sasmodels/pull/705) Tetrapod model - APPROVED?
 * [#719](https://github.com/SasView/sasmodels/pull/719) Aggregate and chain structure-factor models - active review
@@ -113,15 +92,13 @@ Discussion on status
 * [#743](https://github.com/SasView/sasmodels/pull/743) Add peak_voigt model - NEW
 * [#744](https://github.com/SasView/sasmodels/pull/744) Update header comment in truncated_octahedron.py
 
-### [sasdata](https://github.com/SasView/sasdata/pulls): 9 open
-
+### [sasdata](https://github.com/SasView/sasdata/pulls):
 * [#217](https://github.com/SasView/sasdata/pull/217) Averaging and manipulations refactor - APPROVED?
 * [#213](https://github.com/SasView/sasdata/pull/213) SasData Database - needs conflict resolution and reviewers
 * [#216](https://github.com/SasView/sasdata/pull/216) Trend Object Extended Work
 * [#219](https://github.com/SasView/sasdata/pull/219) Remove Absolute Temperature
 
 ## Help desk staffing
-
 https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk
 
 * Check summer coverage
