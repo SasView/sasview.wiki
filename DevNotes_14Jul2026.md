@@ -88,7 +88,6 @@ Discussion on status
 * [#217](https://github.com/SasView/sasdata/pull/217) Averaging and manipulations refactor - APPROVED?
 * [#213](https://github.com/SasView/sasdata/pull/213) SasData Database - needs conflict resolution and reviewers
 * [#216](https://github.com/SasView/sasdata/pull/216) Trend Object Extended Work
-* [#219](https://github.com/SasView/sasdata/pull/219) Remove Absolute Temperature
 
 ## Help desk staffing
 https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk
