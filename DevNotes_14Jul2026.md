@@ -67,8 +67,6 @@ Discussion on status
   * [#3947](https://github.com/SasView/sasview/pull/3947) Cancel concurrent nightly builds
   * [#3974](https://github.com/SasView/sasview/pull/3974) Allow pytest from base project directory - NEEDS FINAL FUNCTIONALITY REVIEW - butler
 * Old bug fixes and feature upgrades
-  * [#3962](https://github.com/SasView/sasview/pull/3962) Size Distribution calculator clean up - APPROVED
-  * [#3963](https://github.com/SasView/sasview/pull/3963) Single kernel call for volume and intensity - approved but failing
   * [#3965](https://github.com/SasView/sasview/pull/3965) Adds PDF report for Size Distribution
   * [#3995](https://github.com/SasView/sasview/pull/3995) Undo/redo stack for perspectives
   * [#3996](https://github.com/SasView/sasview/pull/3996) Fix invariant plot sliders
