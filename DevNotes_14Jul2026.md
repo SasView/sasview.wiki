@@ -47,11 +47,6 @@ Discussion on status
   * July 14: assess remaining blockers and decide whether a release candidate is required
   * Final release: date to be agreed based on Beta2 testing
 
-> * Rules:
->
->   * only bug fixes and documentation relevant to new features
->   * no new models
-
 ## Discussions
 
 * Contributor Camp XVI - Paris
