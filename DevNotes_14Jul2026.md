@@ -75,37 +75,36 @@ Discussion on status
 
 * v6.2.0 and recent release work
 
-  * [[#4015](https://github.com/SasView/sasview/pull/4015)](https://github.com/SasView/sasview/pull/4015) FIXES 6.2 reported error #4013 "Credits throw error" - MERGED
-  * [[#4008](https://github.com/SasView/sasview/pull/4008)](https://github.com/SasView/sasview/pull/4008) FIXES #4000 matplotlib error - MERGED
-  * [[#4030](https://github.com/SasView/sasview/pull/4030)](https://github.com/SasView/sasview/pull/4030) MacOS drag-and-drop installer - included in Beta2
-  * [[#4033](https://github.com/SasView/sasview/pull/4033)](https://github.com/SasView/sasview/pull/4033) Adds example data from SasData repository - included in Beta2
-  * [[#4046](https://github.com/SasView/sasview/pull/4046)](https://github.com/SasView/sasview/pull/4046) Remove old cards in What's New
-  * [[#4047](https://github.com/SasView/sasview/pull/4047)](https://github.com/SasView/sasview/pull/4047) Merge 6.2.0b2 into main
-  * [[#4048](https://github.com/SasView/sasview/pull/4048)](https://github.com/SasView/sasview/pull/4048) Update What's New text and screenshot for Freeze Dataset
+  * [#4015](https://github.com/SasView/sasview/pull/4015) FIXES 6.2 reported error #4013 "Credits throw error" - MERGED
+  * [#4008](https://github.com/SasView/sasview/pull/4008) FIXES #4000 matplotlib error - MERGED
+  * [#4033](https://github.com/SasView/sasview/pull/4033) Adds example data from SasData repository - included in Beta2
+  * [#4046](https://github.com/SasView/sasview/pull/4046) Remove old cards in What's New
+  * [#4047](https://github.com/SasView/sasview/pull/4047) Merge 6.2.0b2 into main
+  * [#4048](https://github.com/SasView/sasview/pull/4048) Update What's New text and screenshot for Freeze Dataset
 * New dependency PRs - merge after 6.2.0?
 
-  * [[#4049](https://github.com/SasView/sasview/pull/4049)](https://github.com/SasView/sasview/pull/4049) Bump soupsieve
-  * [[#4050](https://github.com/SasView/sasview/pull/4050)](https://github.com/SasView/sasview/pull/4050) Bump python-engineio
-  * [[#4051](https://github.com/SasView/sasview/pull/4051)](https://github.com/SasView/sasview/pull/4051) Bump python-socketio
-  * [[#4052](https://github.com/SasView/sasview/pull/4052)](https://github.com/SasView/sasview/pull/4052) Bump pypdf
-  * [[#4053](https://github.com/SasView/sasview/pull/4053)](https://github.com/SasView/sasview/pull/4053) Bump msgpack
+  * [#4049](https://github.com/SasView/sasview/pull/4049) Bump soupsieve
+  * [#4050](https://github.com/SasView/sasview/pull/4050) Bump python-engineio
+  * [#4051](https://github.com/SasView/sasview/pull/4051) Bump python-socketio
+  * [#4052](https://github.com/SasView/sasview/pull/4052) Bump pypdf
+  * [#4053](https://github.com/SasView/sasview/pull/4053) Bump msgpack
 * CI related
 
-  * [[#3842](https://github.com/SasView/sasview/pull/3842)](https://github.com/SasView/sasview/pull/3842) Add pixi configuration
-  * [[#3932](https://github.com/SasView/sasview/pull/3932)](https://github.com/SasView/sasview/pull/3932) Attach binaries to release page on tag
-  * [[#3947](https://github.com/SasView/sasview/pull/3947)](https://github.com/SasView/sasview/pull/3947) Cancel concurrent nightly builds
-  * [[#3974](https://github.com/SasView/sasview/pull/3974)](https://github.com/SasView/sasview/pull/3974) Allow pytest from base project directory - NEEDS FINAL FUNCTIONALITY REVIEW - butler
+  * [#3842](https://github.com/SasView/sasview/pull/3842) Add pixi configuration
+  * [#3932](https://github.com/SasView/sasview/pull/3932) Attach binaries to release page on tag
+  * [#3947](https://github.com/SasView/sasview/pull/3947) Cancel concurrent nightly builds
+  * [#3974](https://github.com/SasView/sasview/pull/3974) Allow pytest from base project directory - NEEDS FINAL FUNCTIONALITY REVIEW - butler
 * Old bug fixes and feature upgrades
 
-  * [[#3910](https://github.com/SasView/sasview/pull/3910)](https://github.com/SasView/sasview/pull/3910) Safe flag - APPROVED
-  * [[#3962](https://github.com/SasView/sasview/pull/3962)](https://github.com/SasView/sasview/pull/3962) Size Distribution calculator clean up - APPROVED
-  * [[#3963](https://github.com/SasView/sasview/pull/3963)](https://github.com/SasView/sasview/pull/3963) Single kernel call for volume and intensity - approved but failing
-  * [[#3965](https://github.com/SasView/sasview/pull/3965)](https://github.com/SasView/sasview/pull/3965) Adds PDF report for Size Distribution
-  * [[#3995](https://github.com/SasView/sasview/pull/3995)](https://github.com/SasView/sasview/pull/3995) Undo/redo stack for perspectives
-  * [[#3996](https://github.com/SasView/sasview/pull/3996)](https://github.com/SasView/sasview/pull/3996) Fix invariant plot sliders
-  * [[#4009](https://github.com/SasView/sasview/pull/4009)](https://github.com/SasView/sasview/pull/4009) Size Distribution trust bar
-  * [[#4017](https://github.com/SasView/sasview/pull/4017)](https://github.com/SasView/sasview/pull/4017) Update Size Distribution UI to fit in screen
-  * [[#4035](https://github.com/SasView/sasview/pull/4035)](https://github.com/SasView/sasview/pull/4035) Update navigation icons for the What's New window
+  * [#3910](https://github.com/SasView/sasview/pull/3910) Safe flag - APPROVED
+  * [#3962](https://github.com/SasView/sasview/pull/3962) Size Distribution calculator clean up - APPROVED
+  * [#3963](https://github.com/SasView/sasview/pull/3963) Single kernel call for volume and intensity - approved but failing
+  * [#3965](https://github.com/SasView/sasview/pull/3965) Adds PDF report for Size Distribution
+  * [#3995](https://github.com/SasView/sasview/pull/3995) Undo/redo stack for perspectives
+  * [#3996](https://github.com/SasView/sasview/pull/3996) Fix invariant plot sliders
+  * [#4009](https://github.com/SasView/sasview/pull/4009) Size Distribution trust bar
+  * [#4017](https://github.com/SasView/sasview/pull/4017) Update Size Distribution UI to fit in screen
+  * [#4035](https://github.com/SasView/sasview/pull/4035) Update navigation icons for the What's New window
 * SASBDB integration
 
   * [[#3912](https://github.com/SasView/sasview/pull/3912)](https://github.com/SasView/sasview/pull/3912) Export to SASBDB - DRAFT
