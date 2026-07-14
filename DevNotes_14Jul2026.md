@@ -73,6 +73,7 @@ Discussion on status
   * [#3996](https://github.com/SasView/sasview/pull/3996) Fix invariant plot sliders
   * [#4009](https://github.com/SasView/sasview/pull/4009) Size Distribution trust bar
   * [#4017](https://github.com/SasView/sasview/pull/4017) Update Size Distribution UI to fit in screen
+  * [#4054](https://github.com/SasView/sasview/pull/4054) Reorganises Shape2SAS UI for plots
 * SASBDB integration
   * [#3912](https://github.com/SasView/sasview/pull/3912) Export to SASBDB - DRAFT
   * [#3913](https://github.com/SasView/sasview/pull/3913) Load from SASBDB - DRAFT
