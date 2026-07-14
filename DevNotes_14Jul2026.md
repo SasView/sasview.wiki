@@ -87,7 +87,7 @@ Discussion on status
 * [#743](https://github.com/SasView/sasmodels/pull/743) Add peak_voigt model - NEW
 
 ### [sasdata](https://github.com/SasView/sasdata/pulls):
-* [#217](https://github.com/SasView/sasdata/pull/217) Averaging and manipulations refactor - APPROVED?
+* [#217](https://github.com/SasView/sasdata/pull/217) Start testing for documentation building - APPROVED?
 * [#213](https://github.com/SasView/sasdata/pull/213) SasData Database - needs conflict resolution and reviewers
 * [#216](https://github.com/SasView/sasdata/pull/216) Trend Object Extended Work
 
