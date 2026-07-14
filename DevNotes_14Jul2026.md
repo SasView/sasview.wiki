@@ -14,6 +14,7 @@
 * Contributor Camp XV - Prague -- UPDATES?
   * [planning/info page](https://github.com/SasView/sasview/wiki/ContributorCampXV)
   * Need to turn working group discussions into concrete Contributor Camp tasks
+* Update/Questions on Contributor Camp XVI at Soleil
 * Mailing lists.
   * Migrating to a new server in the next few weeks
   * AND, in the process, upgrading from MM2 to MM3
