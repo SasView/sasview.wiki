@@ -14,9 +14,9 @@ As usual, the camp will include the customary topics of addressing issues, train
 
 Anybody with interests in improving SasView, from whatever science areas they wish to contribute to, and with whatever skill sets they have, are **always** welcome! In particular it is important to note that writing, fixing and maintaining the increasingly large amount of user documentation and tutorials is a huge effort that could really benefit from more contributors. Some current areas of development are the data and plotting refactoring projects, sasmodels and its interface to SasView, The general scattering calculator, and improving support for magnetic materials and diffraction. That said, any area you are interested in contributing on is absolutely welcomed.
 
-Registration
+Registration (Required)
 ------------
-TBA
+While there is no fee, the participants are donating their time and travel already, registration is needed to ensure adequate preparations are made both regarding the venue and the agenda. Registration is being managed courtesy of the ILL with the link provided shortly.
 
 
 Travel, Accommodations and Local Information
