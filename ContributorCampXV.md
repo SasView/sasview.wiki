@@ -26,6 +26,9 @@ Please feel free to explore following [list](https://bit.ly/ChangePrague) - Plac
 
 _Approximative currency change rates (as of March 2026): 1 EUR ≈ 25 CZK and 1 USD ≈ 22 CZK_
 
+### Accommodations
+The Contributor Camp hotel will be the [Hermitage](https://www.hermitageprague.com/). While there is no special block rate, in the spirit of the Contributor Camp workshop, attendees are encouraged to use this hotel to facilitate interactions among the participants. The Hermitage is situated a short 8 min walk from the venue and a few blocks from the Vltava river and across the street from a former train station. As always, attendees are responsible for reserving and paying for their rooms.
+
 ### Public Transport
 Public transport tickets can be obtained either in a physical form or purchased via app called 'PID Litacka'
 
@@ -80,7 +83,9 @@ Attendees are responsible for their own travel, accommodation and subsistence.
 ### Getting to and from the hotel/Venue
 **Arriving by plane (Commuting to/from Vaclav Havel Airport)**
 
-The quickest way (1 h) to reach the city center from the airport is to take the bus line 59 right outside the airport until the stop Nádraží Veleslavín (end of the line). Here change with the metro A (green line) direction Skalka until the stop Mustek. If you would like to continue to the university, you can take the line 14 or 24 (tram) until the stop Albertov. From the Albertov tram stop, you can reach the faculty of science building by walk (5 min) (https://shorturl.at/h2JQN).
+The quickest way (1 h) to reach the city center from the airport is to take the bus line 59 right outside the airport until the stop Nádraží Veleslavín (end of the line). Here change with the metro A (green line) direction Skalka until the stop Mustek. If you would like to continue to the university or the hotel, you can take the tram line 14 or 24 until the stop Albertov. From the Albertov tram stop, The Hermitage hotel and the faculty of science building are each about a 4 to 5 min walk (in opposite directions) (https://shorturl.at/h2JQN).
+
+For less walking and only one transfer but takes a bit longer bus 191 from Terminal 2 at the airport to Petriny station where you change to the tram #2 which takes you to the Albertov stop mentioned above.
 
 **Arriving by train**
 
@@ -89,9 +94,6 @@ The Prague Main Station (Hlavní nádraží) is well connected with the city cen
 **Arriving by car**
 
 Driving is not recommended. In particular, parking may be a problem. If necessary you can use google maps to plan your trip.
-
-### Accommodations
-The Contributor Camp hotel will be the [Hermitage](https://www.hermitageprague.com/). While there is no special block rate, in the spirit of the Contributor Camp workshop, attendees are encouraged to use this hotel to facilitate interactions among the participants. The Hermitage is situated a short 8 min walk from the venue and a few blocks from the Vltava river and across the street from a former train station. As always, attendees are responsible for reserving and paying for their rooms.
 
 ### Meals
 Breakfasts are available in the hotel as well as local cafes. For lunch there are many options near the venue. for Monday, November 9, a Pizza lunch will be provided on site during the final sprint. For dinner, there are many restaurants in the area. Normally attendees join together and pick a restaurant, but depending on the group size, booking ahead is probably advised.
