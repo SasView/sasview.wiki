@@ -83,13 +83,15 @@ Attendees are responsible for their own travel, accommodation and subsistence.
 ### Getting to and from the hotel/Venue
 **Arriving by plane (Commuting to/from Vaclav Havel Airport)**
 
-The quickest way (1 h) to reach the city center from the airport is to take the bus line 59 right outside the airport until the stop Nádraží Veleslavín (end of the line). Here change with the metro A (green line) direction Skalka until the stop Mustek. If you would like to continue to the university or the hotel, you can take the tram line 14 or 24 until the stop Albertov. From the Albertov tram stop, The Hermitage hotel and the faculty of science building are each about a 4 to 5 min walk (in opposite directions) (https://shorturl.at/h2JQN).
+The quickest way (1 h) to reach the city center from the airport is to take the bus line 59 right outside the airport until the stop Nádraží Veleslavín (end of the line). Here change with the metro A (green line) direction Skalka until the stop Mustek. If you would like to continue to the university or the hotel, you can take the tram line 24 until the stop Albertov. From the Albertov tram stop, The Hermitage hotel and the faculty of science building are each about a 4 to 5 min walk (in opposite directions) .
 
-For less walking and only one transfer but takes a bit longer bus 191 from Terminal 2 at the airport to Petriny station where you change to the tram #2 which takes you to the Albertov stop mentioned above.
+For less walking and only one transfer you can take bus 191 from Terminal 2 at the airport to Klamovka station where you change to the tram #7 towards Lehovec which takes you to the Albertov stop mentioned above. The down side is that that route runs less frequently and takes a little longer intrinsically.
+
+The shortest time route can probably best be ascertained on the spot using this google map link: https://shorturl.at/h2JQN
 
 **Arriving by train**
 
-The Prague Main Station (Hlavní nádraží) is well connected with the city center and with the university building (20 min). To reach them, you can reach Jindřišská tram stop and take line 14 or 24 until the stop Albertov.
+The Prague Main Station (Hlavní nádraží) is well connected with the city center and with the university building (20 min). To reach them, you can take the train, direction Spořilov, to Jindřišská stop and then take tram line 24 until the stop Albertov.
 
 **Arriving by car**
 
