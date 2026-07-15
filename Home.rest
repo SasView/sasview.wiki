@@ -30,7 +30,7 @@ In order to be more inclusive and encourage full participation from all contribu
 
 [[Code/Contributor Camp planning page|CodeCampPlanning]]
 
-* [[Contributor Camp-XVI| ContributorCampXVI]] TBA but expected Fall 2027 at Soleil in Paris
+* [[Contributor Camp-XVI| ContributorCampXVI]] Is currently being planned for Fall 2027 at Soleil in Paris
 * [[Contributor Camp-XV| ContributorCampXV]] will be held at Charles University in Prague 3-9 November 2026
 * [[Contributor Camp-XIV| ContributorCampXIV]] was held in Garching, nr Munich, Germany 11-17 November 2025 with an emphasis on magnetic SANS needs.
 * [[Contributor Camp-XIII| ContributorCampXIII]] was held in Lund, Sweden 7-10 January 2025.
@@ -50,7 +50,7 @@ In order to be more inclusive and encourage full participation from all contribu
 
 Virtual Code Camps and other events
 ==========
-* [[Data Refactor Hackathon II | RefactorHackathon‐2026‐II]] is in planning for June, 2026
+* [[Data Refactor Hackathon II | RefactorHackathon‐2026‐II]] Was held June 3, 4, and 5, 2026
 * [[Data Refactor Hackathon I | RefactorHackathon‐2026‐1]] was held March 13, 16, and 17, 2026
 * [[PR Hackathon | HackathonV]] was held October 28-29, 2024
 * [[Training Hackathon | TrainingHackathon]] was held at ESS in Lund, 15-18 June 2022
