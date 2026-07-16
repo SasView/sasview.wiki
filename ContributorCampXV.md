@@ -16,7 +16,9 @@ Anybody with interests in improving SasView, from whatever science areas they wi
 
 Registration (Required)
 ------------
-While there is no fee, the participants are donating their time and travel already, registration is needed to ensure adequate preparations are made both regarding the venue and the agenda. Registration is being managed courtesy of the ILL with the link provided shortly.
+Please Register at: https://workshops.ill.fr/event/586/registrations/395/.
+
+While there is no fee, the participants are donating their time and travel already, registration is needed to ensure adequate preparations are made both regarding the venue and the agenda. Registration is being managed courtesy of the ILL.  We are looking forward to a productive workshop
 
 
 Travel, Accommodations and Local Information
