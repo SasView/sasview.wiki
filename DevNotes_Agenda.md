@@ -9,7 +9,7 @@
 * Sep 22, 2026 - Paul Sharp
 * Sep 8, 2026 - Wojciech Potrzebowski
 * Aug 25, 2026 - Jeff Krzywon
-* Aug 11, 2026 - Paul Butler
+* [Aug 11, 2026](DevNotes_11Aug2026) - Paul Butler
 * July 28, 2026 - Paul Sharp
 * [July 14, 2026](DevNotes_14Jul2026) - Wojciech Potrzebowski
 * [June 30, 2026](DevNotes_30Jun2026) - Paul Butler
