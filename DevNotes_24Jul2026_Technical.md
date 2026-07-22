@@ -15,8 +15,10 @@
   * See the [top-level issue](https://github.com/SasView/sasview/issues/3955)
     * Truncated octahedron model problem [#3993](https://github.com/SasView/sasview/issues/3993) - What was the discussion last time?
   * PRs:
-    * [#4056](https://github.com/SasView/sasview/pull/4056): Numbers in license, instead of specific institutions
-    * [#4058](https://github.com/SasView/sasview/pull/4058): What's New Card for 'SAXS Fitting'
+    * [SasView #4056](https://github.com/SasView/sasview/pull/4056): Numbers in license, instead of specific institutions
+    * [SasView #4058](https://github.com/SasView/sasview/pull/4058): What's New Card for 'SAXS Fitting'
+    * [SasModels #730](https://github.com/SasView/sasmodels/pull/730): Documentation for adaptive integration example file
+* Release manager for 6.2.x bug fix releases?
 * Any further issues/additions to the list?
 
 **Status updates of ongoing projects**
@@ -27,6 +29,7 @@
 * SasView
 * SasModels
 * SasData
+* SasView.github.io
 
 **ADRs**
 * Finalized
