@@ -1,4 +1,6 @@
 **New Topics to Discuss**
+* Sujaya's last technical meeting
+  * Help to review his PRs
 * Next Hackathon
   * Prior to Contributor Camp (September?)
   * Any dates we should avoid?
