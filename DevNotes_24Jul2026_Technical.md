@@ -1,25 +1,23 @@
 **New Topics to Discuss**
 * Sujaya's last technical meeting
   * Help to review his PRs
+* James is returning
 * Next Hackathon
   * Prior to Contributor Camp (September?)
   * Any dates we should avoid?
     * NOBUGS: Sept. 21-25
     * Delaware Neutron Day: Sept. 24-25
 * Planning for Contributor Camp
-  * Who is planning to attend?
+  * Who is planning to attend? Register!
   * Discussion on presentations, projects, and collaborations
 
 **Version [6.2.0](https://github.com/SasView/sasview/wiki/v6.2.0)**
-* [Beta 3](https://github.com/SasView/sasview/releases/tag/v6.2.0b3) is out
-  * This beta ensures the proper bumps version is used
+* [Release Candidate 1](https://github.com/SasView/sasview/releases/tag/v6.2.0rc1) is out
 * Outstanding Issues:
   * See the [top-level issue](https://github.com/SasView/sasview/issues/3955)
     * Truncated octahedron model problem [#3993](https://github.com/SasView/sasview/issues/3993) - What was the discussion last time?
   * PRs:
-    * [SasView #4056](https://github.com/SasView/sasview/pull/4056): Numbers in license, instead of specific institutions
-    * [SasView #4058](https://github.com/SasView/sasview/pull/4058): What's New Card for 'SAXS Fitting'
-    * [SasModels #730](https://github.com/SasView/sasmodels/pull/730): Documentation for adaptive integration example file
+    * [SasModels #730](https://github.com/SasView/sasmodels/pull/730): Documentation for adaptive integration example file - Include in final release?
 * Release manager for 6.2.x bug fix releases?
 * Any further issues/additions to the list?
 
@@ -29,9 +27,22 @@
 
 **Outstanding PRs**
 * SasView
+  * Ready to merge?
+    * PDF Reports for Size Distribution: [#3965](https://github.com/SasView/sasview/pull/3965)
+    * Pytest from the base directory: [#3974](https://github.com/SasView/sasview/pull/3974)
+    * Multiline logging: [#3975](https://github.com/SasView/sasview/pull/3975)
+  * Needs reviewers
+    * Shape2SAS reorg: [#4054](https://github.com/SasView/sasview/pull/4054)
+    * Old cards in What's New: [#4046](https://github.com/SasView/sasview/pull/4046)
 * SasModels
+  * Ready to merge?
+    * Torus elliptical shell model: [#704](https://github.com/SasView/sasmodels/pull/704)
+    * Unused step warning: [#737](https://github.com/SasView/sasmodels/pull/737)
 * SasData
+  * Refactor Trend: [#216](https://github.com/SasView/sasdata/pull/216)
+  * Database: [#213](https://github.com/SasView/sasdata/pull/213)
 * SasView.github.io
+  * Update Acknowledgement Section on Website: [#37](https://github.com/SasView/sasview.github.io/pull/37)
 
 **ADRs**
 * Finalized
