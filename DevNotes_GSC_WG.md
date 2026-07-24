@@ -158,3 +158,7 @@ Feedback:
 - Consistency check at any time  
 - Help for GSC is long. If possible, it would be good if some potential issues can be flagged out early (e.g. incoherent background). The same applies to the bounding box.
 - For PDB load, it would be good to use the PDB ID for download.  
+
+## Refactored design (Jul 24th, 2026)
+
+[Refactored_GSC.html](https://github.com/user-attachments/files/30339957/E._.Perspective._.Data.Manager._A_B_.html)
