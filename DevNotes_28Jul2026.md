@@ -22,6 +22,7 @@
 * Update/Questions on Contributor Camp XVI at Soleil (Tentative late October/beginning of November, April is another option).
 * Mailing list migration
   * Seems to have gone smoothly, please raise any issues you encounter
+  * Addresses show up as "Paul Butler via [address]"
 
 ## 6.2.0 Release - Sujaya
 Discussion on status
