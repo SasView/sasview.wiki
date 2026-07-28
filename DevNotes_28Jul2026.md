@@ -10,6 +10,7 @@
 * Refactoring project updates
   * Looking at September for next refactoring project hackathon - likely 2nd or 3rd week of the month
 * SASBDB integration project (Wojciech)
+   * The context file for AI assisted coding moved out from the PR https://github.com/orgs/SasView/discussions/4069 
 * [Generic Scattering Calculator](https://github.com/SasView/sasview/wiki/DevNotes_GSC_WG)
   * Updated latest mock-up 
 * SasModels working group (refactoring project and marketplace vs core etc) (Paul)
