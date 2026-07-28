@@ -29,7 +29,10 @@
 Discussion on status
 * [SasView 6.2.0rc1](https://github.com/SasView/sasview/releases/tag/v6.2.0rc1)
 * Status of Release Candidate testing
+  * Looks good so far
 * Any new issues?
+  * Minor issues with the What's New window and batch slicing have been addressed and will be included in the release
+  * Issues with polydispersity will be addressed later.
 * Updated timeline:
   * July 24th: release candidate is published
   * Final release: July 30th
@@ -38,6 +41,7 @@ Discussion on status
 ### [sasview](https://github.com/SasView/sasview/pulls): 
 * v6.2.0 and recent release work
   * [#4046](https://github.com/SasView/sasview/pull/4046) Remove old cards in What's New
+    * Consider parent widget here
 * CI related
   * [#3842](https://github.com/SasView/sasview/pull/3842) Add pixi configuration
   * [#3932](https://github.com/SasView/sasview/pull/3932) Attach binaries to release page on tag
@@ -45,8 +49,8 @@ Discussion on status
   * [#3974](https://github.com/SasView/sasview/pull/3974) Allow pytest from base project directory - NEEDS FINAL FUNCTIONALITY REVIEW - butler
 * Old bug fixes and feature upgrades
   * [#3995](https://github.com/SasView/sasview/pull/3995) Undo/redo stack for perspectives
-  * [#3996](https://github.com/SasView/sasview/pull/3996) Fix invariant plot sliders
-  * [#4054](https://github.com/SasView/sasview/pull/4054) Reorganises Shape2SAS UI for plots
+  * [#3996](https://github.com/SasView/sasview/pull/3996) Fix invariant plot sliders -- Paul S. to approve
+  * [#4054](https://github.com/SasView/sasview/pull/4054) Reorganises Shape2SAS UI for plots -- review in progress
   * [#4064](https://github.com/SasView/sasview/pull/4064) Fix call to setSlicer post API change
   * [#4067](https://github.com/SasView/sasview/pull/4067) fix the fit_started flag enablement
 * SASBDB integration
@@ -54,19 +58,19 @@ Discussion on status
   * [#3913](https://github.com/SasView/sasview/pull/3913) Load from SASBDB
 
 ### [sasmodels](https://github.com/SasView/sasmodels/pulls):
-* [#608](https://github.com/SasView/sasmodels/pull/608) Better integration -- this seems rather long standing
+* [#608](https://github.com/SasView/sasmodels/pull/608) Better integration -- this seems rather long standing, consider with reference to adaptive integration
 * [#719](https://github.com/SasView/sasmodels/pull/719) Aggregate and chain structure-factor models - active review
 * [#722](https://github.com/SasView/sasmodels/pull/722) Fractal S(Q) accuracy at small Q
 * [#737](https://github.com/SasView/sasmodels/pull/737) Remove warnings from non-pd kernels
 * [#743](https://github.com/SasView/sasmodels/pull/743) Add peak_voigt model - NEW
 
 ### [sasdata](https://github.com/SasView/sasdata/pulls):
-* [#213](https://github.com/SasView/sasdata/pull/213) SasData Database - needs conflict resolution
+* [#213](https://github.com/SasView/sasdata/pull/213) SasData Database - needs conflict resolution - approved
 * [#216](https://github.com/SasView/sasdata/pull/216) Trend Object Extended Work
 
 ## Help desk staffing
 https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk
 
-* Check summer coverage
+* Check summer coverage - coverage falls in autumn
 
 ## AOB
