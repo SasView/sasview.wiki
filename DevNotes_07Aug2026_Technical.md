@@ -15,6 +15,8 @@
        * Magnetic SANS(?)
        * MCR-ALS project
        * Automating Releases
+* Agentic AI Usage
+  * Who is using it and what tools?
 
 **Next bug fix release**
 * [6.2.0](https://github.com/SasView/sasview/releases/tag/v6.2.0) is officially released!
