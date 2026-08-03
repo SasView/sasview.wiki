@@ -6,7 +6,6 @@ Integrating COSMiCS (https://lnkd.in/d4jRffRd) into SasView - Erik Lars Ivar H. 
 - Any technical meeting updates?
 - Refactoring project updates?
 - SASBDB integration project (Wojciech)
-  - on hold till July
 - [Generic Scattering Calculator](https://github.com/SasView/sasview/wiki/DevNotes_GSC_WG) redesign working group
   - the webpage has been updated
   - A 3rd meeting will be scheduled to try to finalize a concept.
@@ -15,51 +14,13 @@ Integrating COSMiCS (https://lnkd.in/d4jRffRd) into SasView - Erik Lars Ivar H. 
   - Wiki pages generated https://github.com/SasView/sasview/wiki/DevNotes_ModelsWG
   - Kickoff meeting delayed until...
   - Would be nice to be in a position to start working on implementation at contributor camp
-- Contributor Camp XV - Prague -- UPDATES?
+- Contributor Camp XV - Prague
   - [planning/info page](https://github.com/SasView/sasview/wiki/ContributorCampXV)
-- Mailing lists.
-  - Migrating to a new server in the next few weeks 
-  - AND, in the process, upgrading from MM2 to MM3  
-    - SHOULD be no change for mail recipients (except for few minutes glitch in receipts)
-    - IF you manage your list account - you will need to create a new one using the email address you receive email on. 
-    - Archives will be more easily searchable (and indexable?)
-    - mail should handle modern security much better.
-
-## 6.2.0 Release - Sujaya
-
-Discussion on status
-- status of testing
-- status of reported 6.2 bugs
-   - BLOCKERS: [#3976](https://github.com/SasView/sasview/issues/3976) and [#4018](https://github.com/SasView/sasview/issues/4018)
-- Any issues
-   - need to discuss [#4011](https://github.com/SasView/sasview/issues/4011)
-- Are we ready for the final release? If not, what is needed?
-   - [#4015](https://github.com/SasView/sasview/pull/4015) - needs reviewer
-   - [#4008](https://github.com/SasView/sasview/pull/4008) - needs review
-   - Bumps v1.0.5 released
 
 
-> - Code freeze started on 15th May.
->   - [Release checklist](https://github.com/SasView/sasview/wiki/v6.2.0)
->   - New versions for SasModels (1.0.13) and SasData (0.12.1)
->     - Tag v0.12.0 inadvertently generated. Version associated with SasView v6.2.0 will be a point release.
->   - The latest betas available for testing:
->     - [SasView B1](https://github.com/SasView/sasview/releases/tag/v6.2.0b1)
->     - [SasModels B1](https://github.com/SasView/sasmodels/releases/tag/v1.1.0b1)
->     - [SasData B1](https://github.com/SasView/sasdata/releases/tag/v0.12.0b1)
->   - Enter issues as sub-issues of [#3955](https://github.com/SasView/sasview/issues/3955)
->     - Bumps DREAM plots issue to be fixed in bumps v1.0.5 (forthcoming)
->     - Release dependency lists not used to generate release (pins in requirements.txt?)
-
-> - Timeline:
->   - Mid June: end of alpha testing, Beta1 release
->   - ~June 24-26: Final release candidate
->   - End of June/early July: full release
-
-> - Rules:
->   - only bug fixes and documentation relevant to new features
->   - no new models
-
+## Releases 
+- 6.2.0 Release is out
+- 6.2.1 needs and urgency?
 
 ## Discussions
 - Contributor Camp XVI - Paris
