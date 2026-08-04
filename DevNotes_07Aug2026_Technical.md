@@ -1,8 +1,8 @@
 **New Topics to Discuss**
-* Next Hackathon
+* Next Refactor Hackathon
   * https://github.com/SasView/sasview/wiki/RefactorHackathon%E2%80%902026%E2%80%90III
   * Planning for September
-  * Answer the poll: JEFF TO MAKE NEW POLL
+  * Answer the poll: [Poll](https://www.when2meet.com/?37745819-Snltm)
 * Planning for Contributor Camp
   * Register!
   * Discussion on presentations, projects, and collaborations
@@ -16,22 +16,24 @@
        * MCR-ALS project
        * Automating Releases
 * Agentic AI Usage
-  * Who is using it and what tools?
+  * Who is using it, what tools, and how?
+  * How are users using AI, and how would they like to use it in the context of SasView?
+  * [Context files in repo discussion](https://github.com/orgs/SasView/discussions/4069)
 
 **Next bug fix release**
 * [6.2.0](https://github.com/SasView/sasview/releases/tag/v6.2.0) is officially released!
   * Flatpak release status?
   * Conda forge build issue: https://github.com/conda-forge/sasview-feedstock/pull/56
-* Release manager for 6.2.x bug fix: Paul S.
+* Release manager for 6.2 bug fix releases: Paul S.
 * 6.2.1 timeline discussion
-  * Release date: Before or after contributor camp?
+  * Release date: Before contributor camp - mid to late October
   * Potential issues to include:
     * Composite model loading: [#4074](https://github.com/SasView/sasview/issues/4074)
   * Potential PRs to include:
     * Old What's New cards: [#4046](https://github.com/SasView/sasview/pull/4046)
     * Fix fit_started flag: [#4067](https://github.com/SasView/sasview/pull/4067)
     * Magnetic model calculations always run: [#4072](https://github.com/SasView/sasview/pull/4072)
-  * Include new models?
+  * Include new torus elliptical shell model?
 
 **Status updates of ongoing projects**
 * CodeScene (Jeff)
@@ -41,51 +43,52 @@
 * SasModels Refactor
 * SASBDB Project:
   * One PR ready for review: [SasView #3913](https://github.com/SasView/sasview/pull/3913)
-  * AI agent context file included: Discussion created: [Discussion #4069](https://github.com/orgs/SasView/discussions/4069)
+  * AI agent context file included, where AI context file discussion originated
 * James' project(s)
 
 **Outstanding PRs**
 
-* SasView (23 open, 11 ready for review)
+* SasView (26 open, 11 ready for review)
   * Ready to merge?
-    * 6.2.0 work into main: [#4073](https://github.com/SasView/sasview/pull/4073)
     * Dependabot: [#4062](https://github.com/SasView/sasview/pull/4062)
     * Pytest from base directory: [#3974](https://github.com/SasView/sasview/pull/3974)
+    * PD plot fix: [#4076](https://github.com/SasView/sasview/pull/4076)
   * Needs reviewers
     * Old cards in What's New: [#4046](https://github.com/SasView/sasview/pull/4046)
-    * Old cards in What's New: [#4046](https://github.com/SasView/sasview/pull/4046)
+    * Fix fit_started flag: [#4067](https://github.com/SasView/sasview/pull/4067)
+    * Magnetic model calculations always run: [#4072](https://github.com/SasView/sasview/pull/4072)
+    * On tag auto-upload to release: [#3932](https://github.com/SasView/sasview/pull/3932)
   * Under review:
     * Undo project: [#3995](https://github.com/SasView/sasview/pull/3995) - Jeff to revisit
   * More work to do:
     * Cancel concurrent nightly builds: [#3947](https://github.com/SasView/sasview/pull/3947)
     * Pixi configuration: [#3842](https://github.com/SasView/sasview/pull/3842)
-
-FINISH BELOW
-
-* SasModels
+  * In draft PRs - who needs help?
+* SasModels (9 open, 5 ready for review)
   * Ready to merge?
-    * Torus elliptical shell model: [#704](https://github.com/SasView/sasmodels/pull/704) - to merge
     * Unused step warning: [#737](https://github.com/SasView/sasmodels/pull/737) - to merge
-* SasData
+  * Needs review:
+    * Peak Voigt Model: [#743](https://github.com/SasView/sasmodels/pull/743)
+    * Fractal S(Q) accuracy: [#722](https://github.com/SasView/sasmodels/pull/722)
+    * Structure Factor Models: [#719](https://github.com/SasView/sasmodels/pull/719)
+  * What to do with Better Integration in [#608](https://github.com/SasView/sasmodels/pull/608)?
+* SasData (4 open, 1 ready for review)
   * Refactor Trend: [#216](https://github.com/SasView/sasdata/pull/216) - Jeff K. to review
-* SasView.github.io
+* SasView.github.io (2 open, 1 ready for review)
   * Update Acknowledgement Section on Website: [#37](https://github.com/SasView/sasview.github.io/pull/37)
-* Saspubs
-
+* Saspubs (1 open, ready for review)
+  * Acknowledgement template: [#11](https://github.com/SasView/saspubs/pull/11)
 
 **ADRs and other Discussion**
 * To Finalize
-  * https://github.com/orgs/SasView/discussions/3475: Release automation - Remove from ADRs and create issues for each step - Assignee is Jeff
-    * Final write-up: https://github.com/orgs/SasView/discussions/3475#discussioncomment-16757778
+  * https://github.com/orgs/SasView/discussions/3475: Release automation - create issues for each step - Assignee is Jeff - NOT AN ADR
     * Zenodo generation: `build_tools/release_automation.py` - Piotr to look into Zenodo DOI generation that he knows of in other repos
     * Pypi publishing: Work started in sasdata. Finalize and port to sasview and sasmodels - Piotr to work on https://github.com/SasView/sasdata/blob/master/.github/workflows/test.yml#L84
-    * Upload binaries to releases: Already working for nightly build. Port in progress - [Draft PR](https://github.com/SasView/sasview/pull/3932)
+    * Upload binaries to releases: Already working for nightly build. Port in progress for sasview [PR](https://github.com/SasView/sasview/pull/3932)
 * Ongoing discussions:
   * https://github.com/orgs/SasView/discussions/3934: Defining the release process and release manager
-    * Some of the process is outlined in https://github.com/SasView/sasview/wiki/DevNotes_DevGuide_ReleaseChecklistTemplate
-    * Release notes for Dev releases? Cumulative from previous stable release or from last dev release? Final release should have cumulative.
-    * Delete/pare-down/hide dev releases after stable release? As long as we keep the tags and the binaries, the release notes can be pared down. More work for release manager if pared down. Likely keep as is to not create more work for ourselves.
+    * Much of the process is outlined in https://github.com/SasView/sasview/wiki/DevNotes_DevGuide_ReleaseChecklistTemplate
   * No Link: Contributing to SasView: Define the process, i.e. what the requestor needs to provide, level of support from the existing community, and what that gets the contributor
-    * https://github.com/SasView/sasview/wiki/contribution_acknowledgments to an ADR - Paul B. to convert prior to the Nov. Contributor Camp
+    * https://github.com/SasView/sasview/wiki/contribution_acknowledgments to an ADR - **Paul B. to convert prior to the Nov. Contributor Camp**
 
 **AOB?**
