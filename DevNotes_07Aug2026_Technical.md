@@ -31,6 +31,7 @@
     * Old What's New cards: [#4046](https://github.com/SasView/sasview/pull/4046)
     * Fix fit_started flag: [#4067](https://github.com/SasView/sasview/pull/4067)
     * Magnetic model calculations always run: [#4072](https://github.com/SasView/sasview/pull/4072)
+  * Include new models?
 
 **Status updates of ongoing projects**
 * CodeScene (Jeff)
