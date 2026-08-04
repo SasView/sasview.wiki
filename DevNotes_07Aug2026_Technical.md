@@ -21,6 +21,7 @@
 **Next bug fix release**
 * [6.2.0](https://github.com/SasView/sasview/releases/tag/v6.2.0) is officially released!
   * Flatpak release status?
+  * Conda forge build issue: https://github.com/conda-forge/sasview-feedstock/pull/56
 * Release manager for 6.2.x bug fix: Paul S.
 * 6.2.1 timeline discussion
   * Release date: Before or after contributor camp?
