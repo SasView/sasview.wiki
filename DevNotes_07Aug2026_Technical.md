@@ -3,6 +3,7 @@
   * https://github.com/SasView/sasview/wiki/RefactorHackathon%E2%80%902026%E2%80%90III
   * Planning for September
   * Answer the poll: [Poll](https://www.when2meet.com/?37745819-Snltm)
+  * James proposal for a Project Board with smaller issues
 * Planning for Contributor Camp
   * Register!
   * Discussion on presentations, projects, and collaborations
@@ -52,7 +53,6 @@
   * Ready to merge?
     * Dependabot: [#4062](https://github.com/SasView/sasview/pull/4062)
     * Pytest from base directory: [#3974](https://github.com/SasView/sasview/pull/3974)
-    * PD plot fix: [#4076](https://github.com/SasView/sasview/pull/4076)
   * Needs reviewers
     * Old cards in What's New: [#4046](https://github.com/SasView/sasview/pull/4046)
     * Fix fit_started flag: [#4067](https://github.com/SasView/sasview/pull/4067)
