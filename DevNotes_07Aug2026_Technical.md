@@ -20,6 +20,14 @@
   * Who is using it, what tools, and how?
   * How are users using AI, and how would they like to use it in the context of SasView?
   * [Context files in repo discussion](https://github.com/orgs/SasView/discussions/4069)
+* Release branch rulesets conflicts
+  * Branches named `release[-_][0-9.]*` cannot be modified, except by repo owners and admins
+  * Branches are deleted when PRs are merged
+  * If an admin or owner merges a PR for a protected branch, the exception takes precedence, so the branch is deleted
+    * Others have the same issue: https://github.com/orgs/community/discussions/152926
+  * Potential solution(s):
+    * GitHub workflow that restores the branch whenever deleted: https://github.com/orgs/community/discussions/152926#discussioncomment-12636248
+    * Don't create PRs using release branches. Instead branch off the release branch for merge purposes.
 
 **Next bug fix release**
 * [6.2.0](https://github.com/SasView/sasview/releases/tag/v6.2.0) is officially released!
