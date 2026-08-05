@@ -102,3 +102,5 @@ This checklist is general enough it can be applied to all repos, but has element
 - [ ] Announce release to sa_scat & neutron mailing lists
 - [ ] Publish zenodo record {v,d,m}
 - [ ] Create PRs to merge release branches into main/master {v,d,m}
+  - [ ] To prevent branch deletion when the changes are merged, create new branches from the release branches {v,d,m}
+  - [ ] Remove all pinned dependencies from the OS-specific requirements files {v,d,m}
