@@ -1,4 +1,5 @@
 **New Topics to Discuss**
+* Reporting to Fortnightly meeting: Jeff unable to attend
 * Next Refactor Hackathon
   * https://github.com/SasView/sasview/wiki/RefactorHackathon%E2%80%902026%E2%80%90III
   * Planning for September
@@ -46,8 +47,7 @@
 
 **Status updates of ongoing projects**
 * CodeScene (Jeff)
-  * CodeScene integration: Post-6.2.0 release
-    * JEFF TO MAKE PRs FOR SASVIEW AND SASMODELS
+  * CodeScene integration: [SasView](https://github.com/SasView/sasview/pull/4080), [SasModels](https://github.com/SasView/sasmodels/pull/748)
 * MCR-ALS Project
 * SasModels Refactor
 * SASBDB Project:
@@ -81,7 +81,7 @@
     * Structure Factor Models: [#719](https://github.com/SasView/sasmodels/pull/719)
   * What to do with Better Integration in [#608](https://github.com/SasView/sasmodels/pull/608)?
 * SasData (4 open, 1 ready for review)
-  * Refactor Trend: [#216](https://github.com/SasView/sasdata/pull/216) - Jeff K. to review
+  * Refactor Trend: [#216](https://github.com/SasView/sasdata/pull/216) - Jeff K. reviewing
 * SasView.github.io (2 open, 1 ready for review)
   * Update Acknowledgement Section on Website: [#37](https://github.com/SasView/sasview.github.io/pull/37)
 * Saspubs (1 open, ready for review)
