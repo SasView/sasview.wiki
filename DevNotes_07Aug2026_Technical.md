@@ -33,6 +33,8 @@
   * Potential solution(s):
     * GitHub workflow that restores the branch whenever deleted: https://github.com/orgs/community/discussions/152926#discussioncomment-12636248
     * Don't create PRs using release branches. Instead branch off the release branch for merge purposes.
+  * Proposed Solution:
+    * Create new branch off the release branch for merge purposes. Maintains clean release branch HEAD and alleviates the issue with deletion.
 
 **Next bug fix release**
 * [6.2.0](https://github.com/SasView/sasview/releases/tag/v6.2.0) is officially released!
@@ -47,9 +49,9 @@
     * Old What's New cards: [#4046](https://github.com/SasView/sasview/pull/4046)
     * Fix fit_started flag: [#4067](https://github.com/SasView/sasview/pull/4067)
     * Magnetic model calculations always run: [#4072](https://github.com/SasView/sasview/pull/4072)
-  * Other known issues?
+  * Other known issues:
     * Invariant Issues [#3986](https://github.com/SasView/sasview/issues/3986)
-    * Mutli-slicers and batch
+    * Mutli-slicers and batch [#4081](https://github.com/SasView/sasview/issues/4081)
   * Include new torus elliptical shell model?
 
 **Status updates of ongoing projects**
