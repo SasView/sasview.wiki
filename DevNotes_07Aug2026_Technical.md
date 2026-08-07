@@ -3,13 +3,17 @@
 * Next Refactor Hackathon
   * https://github.com/SasView/sasview/wiki/RefactorHackathon%E2%80%902026%E2%80%90III
   * Planning for September
-  * Answer the poll: [Poll](https://www.when2meet.com/?37745819-Snltm)
-  * James proposal for a Project Board with smaller issues
+  * Answer the poll: [Poll](https://www.when2meet.com/?37745819-Snltm) - Sept. 16-18 looking pretty good right now
+  * James proposal for a Project Board with more specific work packages
+    * Finish data explorer -> Plotting -> Perspectives (MuMag, then Invariant, with Fitting last (most difficult))
+    * Project boards for each section and each perspective
+    * Hope to be in a state to work on Perspectives during contributor camp* (depends on James' availability)
 * Planning for Contributor Camp
-  * Register!
+  * Register and get travel approval!
   * Discussion on presentations, projects, and collaborations
     * What will be taught and what will be worked on depends on who attends!
-    * Introductory presentations at the start (to orient new contributors)
+    * Introductory presentations at the start (to orient new contributors) - many people need presentations for travel purposes
+      * James: The refactor status to-date
     * Expected projects to be worked on
        * GSC based on discussions
        * Refactoring Project
@@ -32,8 +36,9 @@
 
 **Next bug fix release**
 * [6.2.0](https://github.com/SasView/sasview/releases/tag/v6.2.0) is officially released!
-  * Flatpak release status?
+  * Flatpak release status? Next week
   * Conda forge build issue: https://github.com/conda-forge/sasview-feedstock/pull/56
+    * pyausaxs: No conda build and pip wheel has issues on Intel Macs - James and Marie to work with Christian
 * Release manager for 6.2 bug fix releases: Paul S.
 * 6.2.1 timeline discussion
   * Release date: Before contributor camp - mid to late October
@@ -43,6 +48,8 @@
     * Fix fit_started flag: [#4067](https://github.com/SasView/sasview/pull/4067)
     * Magnetic model calculations always run: [#4072](https://github.com/SasView/sasview/pull/4072)
   * Other known issues?
+    * Invariant Issues [#3986](https://github.com/SasView/sasview/issues/3986)
+    * Mutli-slicers and batch
   * Include new torus elliptical shell model?
 
 **Status updates of ongoing projects**
