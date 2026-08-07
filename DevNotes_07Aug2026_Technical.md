@@ -37,40 +37,40 @@
 * Release manager for 6.2 bug fix releases: Paul S.
 * 6.2.1 timeline discussion
   * Release date: Before contributor camp - mid to late October
-  * Potential issues to include:
-    * Composite model loading: [#4074](https://github.com/SasView/sasview/issues/4074)
   * Potential PRs to include:
+    * Composite model failures: [SasView #4082](https://github.com/SasView/sasview/pull/4082) and [SasModels #749](https://github.com/SasView/sasmodels/pull/749)
     * Old What's New cards: [#4046](https://github.com/SasView/sasview/pull/4046)
     * Fix fit_started flag: [#4067](https://github.com/SasView/sasview/pull/4067)
     * Magnetic model calculations always run: [#4072](https://github.com/SasView/sasview/pull/4072)
+  * Other known issues?
   * Include new torus elliptical shell model?
 
 **Status updates of ongoing projects**
 * CodeScene (Jeff)
-  * CodeScene integration: [SasView](https://github.com/SasView/sasview/pull/4080), [SasModels](https://github.com/SasView/sasmodels/pull/748)
+  * CodeScene integration: Two PRs open - [SasView](https://github.com/SasView/sasview/pull/4080), [SasModels](https://github.com/SasView/sasmodels/pull/748)
 * MCR-ALS Project
 * SasModels Refactor
 * SASBDB Project:
   * One PR ready for review: [SasView #3913](https://github.com/SasView/sasview/pull/3913)
-  * AI agent context file included, where AI context file discussion originated
+  * AI agent context file included (reason for the discussion)
 * James' project(s)
 
 **Outstanding PRs**
 
 * SasView (26 open, 11 ready for review)
   * Ready to merge?
-    * Dependabot: [#4062](https://github.com/SasView/sasview/pull/4062)
     * Pytest from base directory: [#3974](https://github.com/SasView/sasview/pull/3974)
+    * Magnetic model calculations always run: [#4072](https://github.com/SasView/sasview/pull/4072)
   * Needs reviewers
     * Old cards in What's New: [#4046](https://github.com/SasView/sasview/pull/4046)
     * Fix fit_started flag: [#4067](https://github.com/SasView/sasview/pull/4067)
-    * Magnetic model calculations always run: [#4072](https://github.com/SasView/sasview/pull/4072)
     * On tag auto-upload to release: [#3932](https://github.com/SasView/sasview/pull/3932)
   * Under review:
     * Undo project: [#3995](https://github.com/SasView/sasview/pull/3995) - Jeff to revisit
   * More work to do:
     * Cancel concurrent nightly builds: [#3947](https://github.com/SasView/sasview/pull/3947)
     * Pixi configuration: [#3842](https://github.com/SasView/sasview/pull/3842)
+    * Online doc location: [#3926](https://github.com/SasView/sasview/pull/3926) vs. [#3943](https://github.com/SasView/sasview/pull/3943)
   * In draft PRs - who needs help?
 * SasModels (9 open, 5 ready for review)
   * Ready to merge?
@@ -96,6 +96,7 @@
 * Ongoing discussions:
   * https://github.com/orgs/SasView/discussions/3934: Defining the release process and release manager
     * Much of the process is outlined in https://github.com/SasView/sasview/wiki/DevNotes_DevGuide_ReleaseChecklistTemplate
+    * Deleted release branch makes this a higher priority
   * No Link: Contributing to SasView: Define the process, i.e. what the requestor needs to provide, level of support from the existing community, and what that gets the contributor
     * https://github.com/SasView/sasview/wiki/contribution_acknowledgments to an ADR - **Paul B. to convert prior to the Nov. Contributor Camp**
 
