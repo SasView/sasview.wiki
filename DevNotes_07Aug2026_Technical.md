@@ -99,5 +99,8 @@
     * Deleted release branch makes this a higher priority
   * No Link: Contributing to SasView: Define the process, i.e. what the requestor needs to provide, level of support from the existing community, and what that gets the contributor
     * https://github.com/SasView/sasview/wiki/contribution_acknowledgments to an ADR - **Paul B. to convert prior to the Nov. Contributor Camp**
+  * Discussions to bring up:
+    * SasModels scripting question: https://github.com/orgs/SasView/discussions/3540 - Close?
+    * Sourceforge: https://github.com/orgs/SasView/discussions/2344 - Close Sourceforge and the discussion?
 
 **AOB?**
