@@ -3,7 +3,7 @@
 ## General organization:
 During the hackathon we will primarily focus on work related to the data refactoring project. This is the third quarterly hackathon dedicated to this project.
 
-Dates will be selected based on the results of a [Doodle Poll](https://doodle.com/meeting/participate/id/bm0K4jra).
+Dates will be selected based on the results of a [When2Meet Poll](https://www.when2meet.com/?37745819-Snltm).
 
 ## Hackathon rules: 
 
