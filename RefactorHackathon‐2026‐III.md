@@ -13,7 +13,7 @@ Dates will be selected based on the results of a [When2Meet Poll](https://www.wh
 * All work should be based off the refactoring branches in [sasdata](https://github.com/SasView/sasdata/tree/refactor_24) and [sasview](https://github.com/SasView/sasview/tree/refactor_24)
 
 ## Initial planning session
-* An initial planning session will be during the technical meeting to be held on May 29, 2026.
+* An initial planning session will be during the technical meeting prior to the hackathon.
 
 ## Work packages and assignments
 * https://github.com/SasView/sasdata/blob/refactor_24/sasdata/sasdata_design_decisions.rst
