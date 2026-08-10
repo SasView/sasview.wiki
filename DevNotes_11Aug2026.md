@@ -1,31 +1,31 @@
-## New Project Presentation
-Integrating COSMiCS (https://lnkd.in/d4jRffRd) into SasView - Erik Lars Ivar H. MAX IV
-
 ## General updates (roundtable)
-
-- Any technical meeting updates?
-- Refactoring project updates?
+- Any technical meeting updates?(Krzywon/Sharp)
+- Refactoring project updates? (Sharp)
 - SASBDB integration project (Wojciech)
-- [Generic Scattering Calculator](https://github.com/SasView/sasview/wiki/DevNotes_GSC_WG) redesign working group
+- [Generic Scattering Calculator](https://github.com/SasView/sasview/wiki/DevNotes_GSC_WG) redesign working group (Wojciech)
   - the webpage has been updated
   - A 3rd meeting will be scheduled to try to finalize a concept.
   - Would be nice to be in a position to start working on implementation at contributor camp
-- Sasmodels working group (refactoring project and marketplace vs core etc) (Paul)
+- Sasmodels working group (refactoring project and marketplace vs core etc) (Butler)
   - Wiki pages generated https://github.com/SasView/sasview/wiki/DevNotes_ModelsWG
   - Kickoff meeting delayed until...
   - Would be nice to be in a position to start working on implementation at contributor camp
-- Contributor Camp XV - Prague
-  - [planning/info page](https://github.com/SasView/sasview/wiki/ContributorCampXV)
+- Contributor Camps (Butler)
+  - camp XV - Prague [planning/info page](https://github.com/SasView/sasview/wiki/ContributorCampXV)
+  - camp XVI - Soleil submitted
 
+## New Project Presentation
+Integrating COSMiCS (https://lnkd.in/d4jRffRd) into SasView - Erik Lars Ivar H. MAX IV
 
 ## Releases 
 - 6.2.0 Release is out
-- 6.2.1 needs and urgency?
+- 6.2.1 Discussion
+  - Urgency/timeline?
+    - release prior to contributor camp?
+    - Urgency depends on severity of bugs being fixed?
+  - Content?
 
 ## Discussions
-- Contributor Camp XVI - Paris
-  - Need to submit the proposal by mid September
-  - Biggest decision now = dates. Preferences and when do avoid (SAS2027 for example but how far separated?)
 - SAS2027
   - Should we schedule a community meeting (as in Traverse City - SAS2018)?
   - Should we think about training sessions of some kind?
