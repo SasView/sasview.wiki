@@ -31,13 +31,10 @@ Integrating COSMiCS (https://lnkd.in/d4jRffRd) into SasView - Erik Lars Ivar H. 
   - [New code should be formatted using a linter](https://github.com/orgs/SasView/discussions/3171) -- sent out on June 12
 
 ## PRs 
+- Bolded are PRs dealing with serious bugs found in testing 6.2.0.
+- Any high priority PRs to look at?
+
 ### [sasview](https://github.com/SasView/sasview/pulls): 26 open, 15 in draft
-  - Potentially for v6.2.0
-  - CI related
-    - [#3842](https://github.com/SasView/sasview/pull/3842) Add pixi configuration
-    - [#3932](https://github.com/SasView/sasview/pull/3932) Attach binaries to release page on tag
-    - [#3947](https://github.com/SasView/sasview/pull/3947) Cancel concurrent nightly builds
-    - [#3974](https://github.com/SasView/sasview/pull/3974) Allow pytest from base project directory - NEEDS FIAL FUNCTIONALITY REVIEW - butler
   - Bug fixes and feature upgrades
     - [#3913](https://github.com/SasView/sasview/pull/3913) Sasbdb load
     - [#3995](https://github.com/SasView/sasview/pull/3995) Undo/redo stack for perspectives
@@ -46,6 +43,11 @@ Integrating COSMiCS (https://lnkd.in/d4jRffRd) into SasView - Erik Lars Ivar H. 
     - **[#4072](https://github.com/SasView/sasview/pull/4072) Don't calculate magnetic models if magnetism is not toggled**
     - [#4080](https://github.com/SasView/sasview/pull/4080) Enable CodeScene PR checks (minimally)
     - **[#4082](https://github.com/SasView/sasview/pull/4082) attempting to fix #4047 (composite model failures)**
+  - CI related
+    - [#3842](https://github.com/SasView/sasview/pull/3842) Add pixi configuration
+    - [#3932](https://github.com/SasView/sasview/pull/3932) Attach binaries to release page on tag
+    - [#3947](https://github.com/SasView/sasview/pull/3947) Cancel concurrent nightly builds
+    - [#3974](https://github.com/SasView/sasview/pull/3974) Allow pytest from base project directory - NEEDS FINAL FUNCTIONALITY REVIEW - butler
 
 ### [sasmodels](https://github.com/SasView/sasmodels/pulls): 11 open, 4 in draft
 
@@ -60,7 +62,7 @@ Integrating COSMiCS (https://lnkd.in/d4jRffRd) into SasView - Erik Lars Ivar H. 
 
 ### [sasdata](https://github.com/SasView/sasdata/pulls): 4 open, 3 in draft
 
-- [#216](https://github.com/SasView/sasdata/pull/216) Trend Object Extended Work
+  - [#216](https://github.com/SasView/sasdata/pull/216) Trend Object Extended Work
 
 ## Help desk staffing
 [https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk](https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk)
