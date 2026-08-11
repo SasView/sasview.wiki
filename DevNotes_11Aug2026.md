@@ -36,33 +36,32 @@ Integrating COSMiCS (https://lnkd.in/d4jRffRd) into SasView - Erik Lars Ivar H. 
 
 ### [sasview](https://github.com/SasView/sasview/pulls): 26 open, 15 in draft
   - Bug fixes and feature upgrades
-    - [#3913](https://github.com/SasView/sasview/pull/3913) Sasbdb load
-    - [#3995](https://github.com/SasView/sasview/pull/3995) Undo/redo stack for perspectives
-    - [#4046](https://github.com/SasView/sasview/pull/4046) Remove old cards in What's New
-    - **[#4067](https://github.com/SasView/sasview/pull/4067) Fix the fit_started flag enablement**
-    - **[#4072](https://github.com/SasView/sasview/pull/4072) Don't calculate magnetic models if magnetism is not toggled**
-    - [#4080](https://github.com/SasView/sasview/pull/4080) Enable CodeScene PR checks (minimally)
-    - **[#4082](https://github.com/SasView/sasview/pull/4082) attempting to fix #4047 (composite model failures)**
+    - [#3913](https://github.com/SasView/sasview/pull/3913) Sasbdb load   --- Needs review (waiting for one month)
+    - [#3995](https://github.com/SasView/sasview/pull/3995) Undo/redo stack for perspectives --- Needs final review (waiting for 2 months)
+    - [#4046](https://github.com/SasView/sasview/pull/4046) Remove old cards in What's New --- Status? Who is taking over from Sujaya?
+    - **[#4067](https://github.com/SasView/sasview/pull/4067) Fix the fit_started flag enablement** -- Waiting for @krzywon?
+    - **[#4072](https://github.com/SasView/sasview/pull/4072) Don't calculate magnetic models if magnetism is not toggled**  -- Ready? @dehoni comments?
+    - **[#4082](https://github.com/SasView/sasview/pull/4082) attempting to fix #4047 (composite model failures)** -- Waiting for review @butlerpd
   - CI related
-    - [#3842](https://github.com/SasView/sasview/pull/3842) Add pixi configuration
-    - [#3932](https://github.com/SasView/sasview/pull/3932) Attach binaries to release page on tag
-    - [#3947](https://github.com/SasView/sasview/pull/3947) Cancel concurrent nightly builds
-    - [#3974](https://github.com/SasView/sasview/pull/3974) Allow pytest from base project directory - NEEDS FINAL FUNCTIONALITY REVIEW - butler
+    - [#4080](https://github.com/SasView/sasview/pull/4080) Enable CodeScene PR checks (minimally)  -- Needs review
+    - [#3842](https://github.com/SasView/sasview/pull/3842) Add pixi configuration -- Recommend review by technical group next
+    - [#3932](https://github.com/SasView/sasview/pull/3932) Attach binaries to release page on tag -- Needs Review (waiting for three months)
+    - [#3947](https://github.com/SasView/sasview/pull/3947) Cancel concurrent nightly builds -- Needs Review (perhaps technical group needs to answer @llimeht concern?)
+    - [#3974](https://github.com/SasView/sasview/pull/3974) Allow pytest from base project directory -- Needs final functional review by @butlerpd
 
 ### [sasmodels](https://github.com/SasView/sasmodels/pulls): 11 open, 4 in draft
 
-  - [#719](https://github.com/SasView/sasmodels/pull/719) Aggregate and chain structure-factor models
-  - [#722](https://github.com/SasView/sasmodels/pull/722) Fractal S(Q) accuracy at small Q
-  - **[#737](https://github.com/SasView/sasmodels/pull/737) Remove warnings from non-pd kernels**
-  - [#743](https://github.com/SasView/sasmodels/pull/743) Adding peak_voigt model
-  - [#748](https://github.com/SasView/sasmodels/pull/748) Enable CodeScene PR checks (minimally)
-  - **[#749](https://github.com/SasView/sasmodels/pull/749) Fix composite model name assignement (see also sasview #4082)**
-  - [#722](https://github.com/SasView/sasmodels/pull/722) Fractal S(Q) accuracy at small Q
+  - [#719](https://github.com/SasView/sasmodels/pull/719) Aggregate and chain structure-factor models -- responses to review done. Check with @krzywon
+  - [#722](https://github.com/SasView/sasmodels/pull/722) Fractal S(Q) accuracy at small Q -- Waiting for response to review
+  - **[#737](https://github.com/SasView/sasmodels/pull/737) Remove warnings from non-pd kernels** -- functionality review requested of @butlerpd
+  - [#743](https://github.com/SasView/sasmodels/pull/743) Adding peak_voigt model -- In review (on month since last activity)
+  - [#748](https://github.com/SasView/sasmodels/pull/748) Enable CodeScene PR checks (minimally) -- Needs review
+  - **[#749](https://github.com/SasView/sasmodels/pull/749) Fix composite model name assignement (see also sasview #4082)** -- Needs review @butlerpd
   - [#608](https://github.com/SasView/sasmodels/pull/608) Better integration  -- Recommend a review by technical and/or sasmodels groups first
 
 ### [sasdata](https://github.com/SasView/sasdata/pulls): 4 open, 3 in draft
 
-  - [#216](https://github.com/SasView/sasdata/pull/216) Trend Object Extended Work
+  - [#216](https://github.com/SasView/sasdata/pull/216) Trend Object Extended Work -- Needs review (waiting for 2 months)
 
 ## Help desk staffing
 [https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk](https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk)
