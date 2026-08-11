@@ -53,7 +53,7 @@ Integrating COSMiCS (https://lnkd.in/d4jRffRd) into SasView - Erik Lars Ivar H. 
 
   - [#719](https://github.com/SasView/sasmodels/pull/719) Aggregate and chain structure-factor models -- responses to review done. Check with @krzywon
   - [#722](https://github.com/SasView/sasmodels/pull/722) Fractal S(Q) accuracy at small Q -- Waiting for response to review
-  - **[#737](https://github.com/SasView/sasmodels/pull/737) Remove warnings from non-pd kernels** -- functionality review requested of @butlerpd
+  - [#737](https://github.com/SasView/sasmodels/pull/737) Remove warnings from non-pd kernels -- functionality review requested of @butlerpd
   - [#743](https://github.com/SasView/sasmodels/pull/743) Adding peak_voigt model -- In review (on month since last activity)
   - [#748](https://github.com/SasView/sasmodels/pull/748) Enable CodeScene PR checks (minimally) -- Needs review
   - **[#749](https://github.com/SasView/sasmodels/pull/749) Fix composite model name assignement (see also sasview #4082)** -- Needs review @butlerpd
