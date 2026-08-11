@@ -2,6 +2,7 @@
 - 6.2.0 Release is out!! Any feedback yet?
 - Any technical meeting updates?(Sharp)
 - Any refactoring project updates? (Sharp)
+  - Refactoring hackathon [poll](https://www.when2meet.com/?37745819-Snltm) - 16th -18th September currently looking good.
 - Any SASBDB integration project updates? (Wojciech)
 - [Generic Scattering Calculator](https://github.com/SasView/sasview/wiki/DevNotes_GSC_WG) redesign working group (Wojciech)
   - the webpage has been updated
