@@ -1,6 +1,6 @@
 ## General updates (roundtable)
 - 6.2.0 Release is out!! Any feedback yet?
-- Any technical meeting updates?(Krzywon/Sharp)
+- Any technical meeting updates?(Sharp)
 - Any refactoring project updates? (Sharp)
 - Any SASBDB integration project updates? (Wojciech)
 - [Generic Scattering Calculator](https://github.com/SasView/sasview/wiki/DevNotes_GSC_WG) redesign working group (Wojciech)
