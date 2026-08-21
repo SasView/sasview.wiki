@@ -1,4 +1,5 @@
 **To Discuss**
+* Future technical meetings - Rotating lead?
 * Next Refactor Hackathon
   * https://github.com/SasView/sasview/wiki/RefactorHackathon%E2%80%902026%E2%80%90III
   * Answer the poll: [Poll](https://www.when2meet.com/?37745819-Snltm) - Should we set the dates for Sept. 16-18 today?
