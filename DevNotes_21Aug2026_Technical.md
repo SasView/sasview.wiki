@@ -2,12 +2,14 @@
 * Future technical meetings - Rotating lead?
 * Next Refactor Hackathon
   * https://github.com/SasView/sasview/wiki/RefactorHackathon%E2%80%902026%E2%80%90III
-  * Answer the poll: [Poll](https://www.when2meet.com/?37745819-Snltm) - Should we set the dates for Sept. 16-18 today?
+  * Dates set for Sept. 16-18 - Jeff to update wiki
   * James proposal for a Project Board with more specific work packages
     * Finish data explorer -> Plotting -> Perspectives (MuMag, then Invariant, with Fitting last (most difficult))
     * Project boards for each section and each perspective
     * Hope to be in a state to work on Perspectives during contributor camp* (depends on James' availability)
-* SAND perspective presentation at next technical meeting - would be good to have refactor contributors at the meeting
+    * Issue that need to be decided on during the hackathon
+  * SAND perspective presentation at next technical meeting - would be good to have refactor contributors at the meeting
+  * James to also demo his trend work at next technical meeting to compare where we are to where we want to go
 * Planning for Contributor Camp
   * Register and get travel approval!
   * Discussion on presentations, projects, and collaborations
@@ -43,15 +45,19 @@
   * Sasmodels:
     * Fractal S(Q) accuracy: [SasModels #722](https://github.com/SasView/sasmodels/pull/722)
     * np.trapz -> np.trapezoid: [SasModels #750](https://github.com/SasView/sasmodels/pull/750)
+      * Check SasView (especially invariant and P(r)) for usage)
     * Multiplicity parameter use in shim: [SasModels #751](https://github.com/SasView/sasmodels/pull/751)
     * Include new torus elliptical shell model (already merged)
 
 **Status updates of ongoing projects**
 * MCR-ALS Project
 * COSMiCs Integration
+  * Small issue deploying on pypi - Jeff to help if needed
 * SASBDB Project:
   * One PR ready for review: [SasView #3913](https://github.com/SasView/sasview/pull/3913)
 * James' project(s)
+  * Trend integration and data explorer - PR early September
+  * Once trend work is finished, MuMag integration
 
 **Outstanding PRs**
 * SasView (25 open, 11 ready for review)
@@ -64,6 +70,7 @@
     * Cancel concurrent nightly builds: [#3947](https://github.com/SasView/sasview/pull/3947)
     * Pixi configuration: [#3842](https://github.com/SasView/sasview/pull/3842)
     * Online doc location: [#3926](https://github.com/SasView/sasview/pull/3926) vs. [#3943](https://github.com/SasView/sasview/pull/3943) - WHICH ONE SHOULD WE USE?
+      * Use #3926 as the base, move the sas.system.web changes from #3943 into that PR and put up for review
   * In draft PRs - who needs help?
 * SasModels (13 open, 9 ready for review)
   * Ready to merge?
