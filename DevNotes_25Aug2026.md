@@ -22,6 +22,7 @@
   - Urgency/timeline
     - release prior to contributor camp
   - Content
+    - [Master Issue](https://github.com/SasView/sasview/issues/4084)
 - SAS2027
   - What was the discussion from this?
 
@@ -31,18 +32,18 @@
 
 ### [sasview](https://github.com/SasView/sasview/pulls): 25 open, 14 in draft
   - Bug fixes and feature upgrades
-    - [#3913](https://github.com/SasView/sasview/pull/3913) Sasbdb load   --- Needs review (waiting for one month)
-    - [#3995](https://github.com/SasView/sasview/pull/3995) Undo/redo stack for perspectives --- Needs final review (waiting for 2 months)
-    - [#4046](https://github.com/SasView/sasview/pull/4046) Remove old cards in What's New --- Status? Who is taking over from Sujaya?
+    - [#3995](https://github.com/SasView/sasview/pull/3995) Undo/redo stack for perspectives --- Jeff in review; Could use a second person
     - **[#4067](https://github.com/SasView/sasview/pull/4067) Fix the fit_started flag enablement** -- Waiting for @krzywon?
-    - **[#4072](https://github.com/SasView/sasview/pull/4072) Don't calculate magnetic models if magnetism is not toggled**  -- Ready? @dehoni comments?
-    - **[#4082](https://github.com/SasView/sasview/pull/4082) attempting to fix #4047 (composite model failures)** -- Waiting for review @butlerpd
+    - **[#4072](https://github.com/SasView/sasview/pull/4072) Don't calculate magnetic models if magnetism is not toggled**  -- Changes since last review; needs a fresh look
+    - **[#4082](https://github.com/SasView/sasview/pull/4082) attempting to fix #4047 (composite model failures)** -- Approved; merge?
+    - [#4086](https://github.com/SasView/sasview/pull/4086) What's new fixes -- Approved; merge?
+    - [#4087](https://github.com/SasView/sasview/pull/4087) Flatpak script -- Waiting for review
   - CI related
     - [#4080](https://github.com/SasView/sasview/pull/4080) Enable CodeScene PR checks (minimally) -- Needs review
     - [#3842](https://github.com/SasView/sasview/pull/3842) Add pixi configuration -- Technical group to review
     - [#3932](https://github.com/SasView/sasview/pull/3932) Attach binaries to release page on tag -- Still Needs Review...
     - [#3947](https://github.com/SasView/sasview/pull/3947) Cancel concurrent nightly builds -- Rethink 'nightly' builds?
-    - [#3974](https://github.com/SasView/sasview/pull/3974) Allow pytest from base project directory -- Outstanding issues. New issue or fix here?
+    - [#3974](https://github.com/SasView/sasview/pull/3974) Allow pytest from base project directory -- Logging config conflict between GUI and calc tests; merge this and create issue -or- ask for a fix here (won't affect CI)
 
 ### [sasmodels](https://github.com/SasView/sasmodels/pulls): 11 open, 4 in draft
 
@@ -50,7 +51,7 @@
   - [#722](https://github.com/SasView/sasmodels/pull/722) Fractal S(Q) accuracy at small Q -- Waiting for response to review
   - [#743](https://github.com/SasView/sasmodels/pull/743) Adding peak_voigt model -- In review (on month since last activity)
   - [#748](https://github.com/SasView/sasmodels/pull/748) Enable CodeScene PR checks (minimally) -- Needs review
-  - **[#749](https://github.com/SasView/sasmodels/pull/749) Fix composite model name assignment (see also sasview #4082)** -- Needs review @butlerpd
+  - **[#749](https://github.com/SasView/sasmodels/pull/749) Fix composite model name assignment (see also sasview #4082)** -- Ready to merge?
   - **[#751](https://github.com/SasView/sasmodels/pull/751) Default multiplicity parameter** -- Ready to merge?
   - [#752](https://github.com/SasView/sasmodels/pull/752) TCCBox as an optional dependency -- Reviewed by @pkienzle
 
