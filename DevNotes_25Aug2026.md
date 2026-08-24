@@ -1,38 +1,35 @@
 ## General updates (roundtable)
-- 6.2.0 Release is out!! Any feedback yet?
-- Any technical meeting updates? (Krzywon)
+- Technical meeting updates (Krzywon)
+  - Discussions on Refactor Hackathon and related project boards, 6.2.1 release (fixes to include and who is fixing them), and future technical meetings
 - Any refactoring project updates? (Sharp/Krzywon)
-  - Refactoring hackathon [poll](https://www.when2meet.com/?37745819-Snltm) - 16th-18th September currently looking good.
+  - Refactoring hackathon set for 16th-18th September
+  - Presentations on the SAND perspective (Gaudet) and new trend objects (Crake-Meroni) at next technical meeting on Sept. 4
 - Any SASBDB integration project updates? (Wojciech)
 - [Generic Scattering Calculator](https://github.com/SasView/sasview/wiki/DevNotes_GSC_WG) redesign working group (Wojciech)
   - the webpage has been updated
   - A 3rd meeting will be scheduled to try to finalize a concept.
   - Would be nice to be in a position to start working on implementation at contributor camp
 - Sasmodels working group (refactoring project and marketplace vs core etc) (Butler)
-  - Wiki pages generated https://github.com/SasView/sasview/wiki/DevNotes_ModelsWG
-  - Kickoff meeting delayed until...
+  - [Wiki page generated](https://github.com/SasView/sasview/wiki/DevNotes_ModelsWG)
   - Would be nice to be in a position to start working on implementation at contributor camp
 - Contributor Camps (Butler)
   - camp XV - Prague [planning/info page](https://github.com/SasView/sasview/wiki/ContributorCampXV)
   - camp XVI - Soleil submitted
 - Integrating COSMiCS (https://lnkd.in/d4jRffRd) into SasView (Lars)
-- SAND Perspective (Gaudet?)
 
 ## Discussions
 - 6.2.1
-  - Urgency/timeline?
-    - release prior to contributor camp?
-    - Urgency depends on severity of bugs being fixed?
-  - Content?
+  - Urgency/timeline
+    - release prior to contributor camp
+  - Content
 - SAS2027
-  - Should we schedule a community meeting (as in Traverse City - SAS2018)?
-  - Should we think about training sessions of some kind?
+  - What was the discussion from this?
 
 ## PRs 
 - Bolded are PRs dealing with serious bugs found in testing 6.2.0.
 - Any high priority PRs to look at?
 
-### [sasview](https://github.com/SasView/sasview/pulls): 26 open, 15 in draft
+### [sasview](https://github.com/SasView/sasview/pulls): 25 open, 14 in draft
   - Bug fixes and feature upgrades
     - [#3913](https://github.com/SasView/sasview/pull/3913) Sasbdb load   --- Needs review (waiting for one month)
     - [#3995](https://github.com/SasView/sasview/pull/3995) Undo/redo stack for perspectives --- Needs final review (waiting for 2 months)
@@ -41,25 +38,25 @@
     - **[#4072](https://github.com/SasView/sasview/pull/4072) Don't calculate magnetic models if magnetism is not toggled**  -- Ready? @dehoni comments?
     - **[#4082](https://github.com/SasView/sasview/pull/4082) attempting to fix #4047 (composite model failures)** -- Waiting for review @butlerpd
   - CI related
-    - [#4080](https://github.com/SasView/sasview/pull/4080) Enable CodeScene PR checks (minimally)  -- Needs review
-    - [#3842](https://github.com/SasView/sasview/pull/3842) Add pixi configuration -- Recommend review by technical group next
-    - [#3932](https://github.com/SasView/sasview/pull/3932) Attach binaries to release page on tag -- Needs Review (waiting for three months)
-    - [#3947](https://github.com/SasView/sasview/pull/3947) Cancel concurrent nightly builds -- Needs Review (perhaps technical group needs to answer @llimeht concern?)
-    - [#3974](https://github.com/SasView/sasview/pull/3974) Allow pytest from base project directory -- Needs final functional review by @butlerpd
+    - [#4080](https://github.com/SasView/sasview/pull/4080) Enable CodeScene PR checks (minimally) -- Needs review
+    - [#3842](https://github.com/SasView/sasview/pull/3842) Add pixi configuration -- Technical group to review
+    - [#3932](https://github.com/SasView/sasview/pull/3932) Attach binaries to release page on tag -- Still Needs Review...
+    - [#3947](https://github.com/SasView/sasview/pull/3947) Cancel concurrent nightly builds -- Rethink 'nightly' builds?
+    - [#3974](https://github.com/SasView/sasview/pull/3974) Allow pytest from base project directory -- Outstanding issues. New issue or fix here?
 
 ### [sasmodels](https://github.com/SasView/sasmodels/pulls): 11 open, 4 in draft
 
-  - [#719](https://github.com/SasView/sasmodels/pull/719) Aggregate and chain structure-factor models -- responses to review done. Check with @krzywon
+  - [#719](https://github.com/SasView/sasmodels/pull/719) Aggregate and chain structure-factor models -- @krzywon to revisit
   - [#722](https://github.com/SasView/sasmodels/pull/722) Fractal S(Q) accuracy at small Q -- Waiting for response to review
-  - [#737](https://github.com/SasView/sasmodels/pull/737) Remove warnings from non-pd kernels -- functionality review requested of @butlerpd
   - [#743](https://github.com/SasView/sasmodels/pull/743) Adding peak_voigt model -- In review (on month since last activity)
   - [#748](https://github.com/SasView/sasmodels/pull/748) Enable CodeScene PR checks (minimally) -- Needs review
-  - **[#749](https://github.com/SasView/sasmodels/pull/749) Fix composite model name assignement (see also sasview #4082)** -- Needs review @butlerpd
-  - [#608](https://github.com/SasView/sasmodels/pull/608) Better integration  -- Recommend a review by technical and/or sasmodels groups first
+  - **[#749](https://github.com/SasView/sasmodels/pull/749) Fix composite model name assignment (see also sasview #4082)** -- Needs review @butlerpd
+  - **[#751](https://github.com/SasView/sasmodels/pull/751) Default multiplicity parameter** -- Ready to merge?
+  - [#752](https://github.com/SasView/sasmodels/pull/752) TCCBox as an optional dependency -- Reviewed by @pkienzle
 
-### [sasdata](https://github.com/SasView/sasdata/pulls): 4 open, 3 in draft
+### [sasdata](https://github.com/SasView/sasdata/pulls): 3 open, 2 in draft
 
-  - [#216](https://github.com/SasView/sasdata/pull/216) Trend Object Extended Work -- Needs review (waiting for 2 months)
+  - [#216](https://github.com/SasView/sasdata/pull/216) Trend Object Extended Work -- Awaiting response to review
 
 ## Help desk staffing
 [https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk](https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk) - Into October
