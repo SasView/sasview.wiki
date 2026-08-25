@@ -20,5 +20,6 @@
   * Integrate documentation properly so it does not get uploaded separately
   * Possibly add new categories such as distribution - kept in a separate section but also version controlled etc.
   * Etc 
+* Make plugin model documentation render the same as built in models (SasGUI work)
 * Other as identified
   * The existing issues should be mined for immediate actions (or for removal as obsolete, done, or won’t do)
