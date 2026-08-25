@@ -14,8 +14,10 @@
   - Would be nice to be in a position to start working on implementation at contributor camp
 - Contributor Camps (Butler)
   - camp XV - Prague [planning/info page](https://github.com/SasView/sasview/wiki/ContributorCampXV)
-    - Poster session - SasView, and AI usage in your research
-  - camp XVI - Soleil submitted
+    - Poster session - SasView usage in your research, including how AI is used or would help
+      - Need to send out a reminder and planned poster theme to developer list (Butler)
+    - Will start planning projects and project boards, as well as discussions
+  - camp XVI - Soleil submitted - Late September, early October will know - Early November, 2027
 - Integrating COSMiCS (https://lnkd.in/d4jRffRd) into SasView (Lars)
 
 ## Discussions
@@ -24,7 +26,8 @@
   - Content
     - [Master Issue](https://github.com/SasView/sasview/issues/4084)
 - SAS2027
-  - What was the discussion from this?
+  - September, 2027
+  - Nothing definitive yet, but will keep in the back of our minds
 
 ## PRs 
 - Bolded are PRs dealing with serious bugs found in testing 6.2.0.
