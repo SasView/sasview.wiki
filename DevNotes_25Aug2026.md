@@ -10,17 +10,17 @@
   - A 3rd meeting will be scheduled to try to finalize a concept.
   - Would be nice to be in a position to start working on implementation at contributor camp
 - Sasmodels working group (refactoring project and marketplace vs core etc) (Butler)
-  - [Wiki page generated](https://github.com/SasView/sasview/wiki/DevNotes_ModelsWG)
+  - [Wiki page](https://github.com/SasView/sasview/wiki/DevNotes_ModelsWG)
   - Would be nice to be in a position to start working on implementation at contributor camp
 - Contributor Camps (Butler)
   - camp XV - Prague [planning/info page](https://github.com/SasView/sasview/wiki/ContributorCampXV)
+    - Poster session - SasView, and AI usage in your research
   - camp XVI - Soleil submitted
 - Integrating COSMiCS (https://lnkd.in/d4jRffRd) into SasView (Lars)
 
 ## Discussions
 - 6.2.1
-  - Urgency/timeline
-    - release prior to contributor camp
+  - Release prior to contributor camp
   - Content
     - [Master Issue](https://github.com/SasView/sasview/issues/4084)
 - SAS2027
@@ -36,7 +36,6 @@
     - **[#4067](https://github.com/SasView/sasview/pull/4067) Fix the fit_started flag enablement** -- Waiting for @krzywon?
     - **[#4072](https://github.com/SasView/sasview/pull/4072) Don't calculate magnetic models if magnetism is not toggled**  -- Changes since last review; needs a fresh look
     - **[#4082](https://github.com/SasView/sasview/pull/4082) attempting to fix #4047 (composite model failures)** -- Approved; merge?
-    - [#4086](https://github.com/SasView/sasview/pull/4086) What's new fixes -- Approved; merge?
     - [#4087](https://github.com/SasView/sasview/pull/4087) Flatpak script -- Waiting for review
   - CI related
     - [#4080](https://github.com/SasView/sasview/pull/4080) Enable CodeScene PR checks (minimally) -- Needs review
