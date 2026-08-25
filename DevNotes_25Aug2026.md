@@ -3,7 +3,7 @@
   - Discussions on Refactor Hackathon and related project boards, 6.2.1 release (fixes to include and who is fixing them), and future technical meetings
 - Any refactoring project updates? (Sharp/Krzywon)
   - Refactoring hackathon set for 16th-18th September
-  - Presentations on the SAND perspective (Gaudet) and new trend objects (Crake-Meroni) at next technical meeting on Sept. 4
+  - Presentations on the SAND perspective (Gaudet) and new trend objects (Crake-Merani) at next technical meeting on Sept. 4
 - Any SASBDB integration project updates? (Wojciech)
 - [Generic Scattering Calculator](https://github.com/SasView/sasview/wiki/DevNotes_GSC_WG) redesign working group (Wojciech)
   - the webpage has been updated
