@@ -50,7 +50,7 @@ In order to be more inclusive and encourage full participation from all contribu
 
 Virtual Code Camps and other events
 ==========
-* [[Data Refactor Hackathon III | RefactorHackathon‐2026‐III]] is planned for September, 2026
+* [[Data Refactor Hackathon III | RefactorHackathon‐2026‐III]] is planned for September 16, 17, and 18, 2026
 * [[Data Refactor Hackathon II | RefactorHackathon‐2026‐II]] was held June 3, 4, and 5, 2026
 * [[Data Refactor Hackathon I | RefactorHackathon‐2026‐1]] was held March 13, 16, and 17, 2026
 * [[PR Hackathon | HackathonV]] was held October 28-29, 2024
