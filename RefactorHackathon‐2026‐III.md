@@ -1,13 +1,13 @@
-# Virtual Refactoring Hackathon III: September, 2026
+# Virtual Refactoring Hackathon III: September 16-18, 2026
 
 ## General organization:
 During the hackathon we will primarily focus on work related to the data refactoring project. This is the third quarterly hackathon dedicated to this project.
 
-Dates will be selected based on the results of a [When2Meet Poll](https://www.when2meet.com/?37745819-Snltm).
+Dates were selected based on the results of a [When2Meet Poll](https://www.when2meet.com/?37745819-Snltm).
 
 ## Hackathon rules: 
 
-* Two to three days will be dedicated to working on the refactor project.
+* Three days will be dedicated to working on the refactor project.
 * One daily check-in is planned, at 13:00 UTC (9 am EDT, 2 pm GMT, 3 pm CEST) via the usual Zoom link.
 * Communication can be done through the SasView slack channel (#code-camp), or through the usual Zoom link.
 * All work should be based off the refactoring branches in [sasdata](https://github.com/SasView/sasdata/tree/refactor_24) and [sasview](https://github.com/SasView/sasview/tree/refactor_24)
