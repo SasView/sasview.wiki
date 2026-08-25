@@ -14,10 +14,10 @@ Current Roster
 
 | Month | Primary | Secondary |
 | ----- | ------- | --------- | 
-| January, 2027 |  |  |
-| December, 2026 |  |  |
-| November, 2026 |  |  |
-| October, 2026 | Marianne Imperor-Clerc |  |
+| January, 2027 | Paul Grosskopf |  |
+| December, 2026 | Yun Liu | Paul Grosskopf |
+| November, 2026 | Paul Butler | Yun Liu |
+| October, 2026 | Marianne Imperor-Clerc | Paul Butler |
 | September, 2026 | Jeff Krzywon | Marianne Imperor-Clerc |
 | August, 2026 | Dirk Honecker | Jeff Krzywon |
 | July, 2026 | Paul Butler | Dirk Honecker |
