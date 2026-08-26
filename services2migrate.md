@@ -1,13 +1,14 @@
 # Services to Migrate from DANSE to DANSE2
-* [ ] SasView
-   * [ ] Mailing lists
-   * [ ] Model Marketplace
-   * [ ] Old Trac? or not?
-* [ ] canSAS
+* [x] SasView
+   * [x] Mailing lists
+   * [x] Model Marketplace
+   * old trac NOT migrated
+* [x] canSAS
    * [x] website
-   * [ ] wiki
-   * [ ] mailing lists
-   * [ ] trac?
+   * [x] wiki
+   * [x] mailing lists
+   * [ ] portal
+   * Old trac NOT migrated
 * [ ] IGOR reduction
 * [ ] Reflectometry.org
 * [ ] SASSIE
