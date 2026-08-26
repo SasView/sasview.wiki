@@ -3,7 +3,7 @@
    * [x] Mailing lists
    * [x] Model Marketplace
    * old trac NOT migrated
-* [x] canSAS
+* [ ] canSAS
    * [x] website
    * [x] wiki
    * [x] mailing lists
