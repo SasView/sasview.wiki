@@ -146,8 +146,7 @@ Organizing Committee:
 -   Paul Butler - NIST, UTK and UD
 
 
-Project board
--------------
+### Project board
 New contributors will probably want to start by working on posted "Good First Issue" items to get their feet wet in understanding how to work in the SasView ecosystem and in the code base. Other important bugs also should be addressed as possible. User documentation and tutorials remain an area with very variable coverage and quality and one that needs work.
 
 Beyond those single issue activities there are currently several major projects being considered for group work at the camp:
@@ -160,8 +159,13 @@ Beyond those single issue activities there are currently several major projects 
 
 More Details and Project boards will be posted as the time approaches
 
-Tentative Agenda
-------
+### Posters
+Posters are expected to be an integral part of the camp. The aim is for them to be posted throughout the workshop in one of the main working areas and serve as focal points for feature and project discussions around the use cases or, in some cases, proposals, featured on them. This could include science cases or other software efforts that could inform discussions, for example on the topics above.
+
+In particular, this time we expect some discussions around the potential and emerging roles of AI, and agentic AI, in the SasView ecosystem. This includes both the developer and user side. Posters that describe how AI is currently being used by you to analyze data or to develop code would be very helpful to those discussions.
+
+### Tentative Agenda
+
 The tentative Agenda is posted below with details adjusted over the course of the next few months as appropriate. The focus is on providing a hackathon style, maximum unstructured time for work to get accomplished in whatever teams (of one or more) form. Besides working on specific tasks (code, documentation, tutorials, websites, etc), However, there will also be some tutorials for new contributors, breakout discussions/design planning, plenty of opportunity for learning and getting help for new and experienced contributors alike, and hopefully a roadmap discussion.
 
 <table>
