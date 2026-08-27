@@ -148,7 +148,17 @@ Organizing Committee:
 
 Project board
 -------------
-* will be posted as the time approaches
+New contributors will probably want to start by working on posted "Good First Issue" items to get their feet wet in understanding how to work in the SasView ecosystem and in the code base. Other important bugs also should be addressed as possible. User documentation and tutorials remain an area of 
+
+Beyond those single issue activities there are currently several major projects being considered for group work at the camp:
+* Data Refactoring project https://github.com/SasView/sasdata/blob/refactor_24_trend/sasdata/refactor_roadmap.rst
+* Generic Scattering Calculator Refactor Projecthttps://github.com/SasView/sasview/wiki/DevNotes_ModelsWG
+* Models Refactoring project https://github.com/SasView/sasview/wiki/DevNotes_ModelsWG
+* Diffraction Perspective (tied to Data Refactoring)
+* CI Automation Project
+* Plotting Refactor project
+
+More Details and Project boards will be posted as the time approaches
 
 Tentative Agenda
 ------
