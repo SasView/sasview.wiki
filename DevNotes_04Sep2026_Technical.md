@@ -1,7 +1,8 @@
+**Presentations**
+* SAND Perspective and Real-World Trends Use-Case (Jonathan, 10-15 minutes)
+* Current status of trends in relation to the data, and the data explorer (James, 10-15 minutes)
+
 **To Discuss**
-* Presentations
-  * SAND Perspective and Real-World Trends Use-Case (Jonathan, 10-15 minutes)
-  * Current status of trends in relation to the data, and the data explorer (James, 10-15 minutes)
 * Next Refactor Hackathon
   * https://github.com/SasView/sasview/wiki/RefactorHackathon%E2%80%902026%E2%80%90III
   * Dates set for Sept. 16-18
