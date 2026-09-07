@@ -6,17 +6,14 @@
 - Any refactoring project updates? (Sharp/Krzywon)
   - Hackathon 16–18 Sep — [planning page](https://github.com/SasView/sasview/wiki/RefactorHackathon-2026-III)
   - Proposed board order: finish **data explorer → plotting → perspectives** (MuMag, then Invariant; Fitting last)
-  - Hope to be on perspectives by contributor camp (depends on James’ availability)
   - Trend objects: [sasdata #216](https://github.com/SasView/sasdata/pull/216) **merged 4 Sep**; follow-up draft [sasdata #227](https://github.com/SasView/sasdata/pull/227) and GUI [sasview #4107](https://github.com/SasView/sasview/pull/4107) (draft)
 - Any SASBDB integration project updates? (Wojciech)
   - Draft stack on main: [#4077](https://github.com/SasView/sasview/pull/4077) export core, [#4078](https://github.com/SasView/sasview/pull/4078) export dialog/Tools menu, [#4079](https://github.com/SasView/sasview/pull/4079) fitting auto-fill + CorMap
 - [Generic Scattering Calculator](https://github.com/SasView/sasview/wiki/DevNotes_GSC_WG) redesign working group (Wojciech)
-  - Webpage updated; 3rd meeting still to be scheduled to finalize the concept
   - Aim: in a position to start implementation at contributor camp
 - Sasmodels working group (refactoring / marketplace vs core) (Butler)
+  - Meeting on Sep 23rd
   - [Wiki page](https://github.com/SasView/sasview/wiki/DevNotes_ModelsWG)
-  - [#719](https://github.com/SasView/sasmodels/pull/719) aggregate/chain S(Q) models **merged** (6 new structure-factor models)
-  - Aim: in a position to start implementation at contributor camp
 - Contributor Camps (Butler)
   - Camp XV — Prague, **3–9 Nov 2026** — [planning/info page](https://github.com/SasView/sasview/wiki/ContributorCampXV)
     - **Register and get travel approval**
@@ -25,7 +22,6 @@
     - Expected camp projects (from technical meeting): GSC, refactoring, sasmodels rework, magnetic SANS, MCR-ALS, release automation, pixi (Marie)
     - Will start planning projects, boards, and discussions
   - Camp XVI — Soleil submitted — decision late Sep / early Oct — target early Nov 2027
-- Integrating COSMiCS (https://lnkd.in/d4jRffRd) into SasView (Lars)
 
 ## Discussions
 - 6.2.1
@@ -49,13 +45,9 @@
     - pyausaxs: no conda build; pip wheel issues on Intel Macs — James/Marie + Christian — status?
 - SAS2027
   - September 2027
-  - Nothing definitive yet; keep in the back of our minds
-- Context files in the repo (from technical meeting) — if time
+  - Potential of talk/presentation and user meeting area
 
 ## PRs
-- Bolded are serious 6.2.0-testing / 6.2.1 bugs.
-- Any high-priority PRs to look at?
-
 ### [sasview](https://github.com/SasView/sasview/pulls): 24 open, 14 in draft
 - Bug fixes and feature upgrades
   - [#3995](https://github.com/SasView/sasview/pull/3995) Undo/redo stack for perspectives — Reviewer now James; still could use a second look
