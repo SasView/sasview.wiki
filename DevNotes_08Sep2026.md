@@ -45,7 +45,7 @@
     - pyausaxs: no conda build; pip wheel issues on Intel Macs — James/Marie + Christian — status?
 - SAS2027
   - September 2027
-  - Potential of talk/presentation and user meeting area
+  - Should be possible to have a talk/presentation and user meeting area (instead of booth)
 
 ## PRs
 ### [sasview](https://github.com/SasView/sasview/pulls): 24 open, 14 in draft
