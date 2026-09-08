@@ -21,7 +21,7 @@
       - Reminder + poster theme still to go to the developer list (Butler)
     - Expected camp projects (from technical meeting): GSC, refactoring, sasmodels rework, magnetic SANS, MCR-ALS, release automation, pixi (Marie)
     - Will start planning projects, boards, and discussions
-  - Camp XVI — Soleil submitted — decision late Sep / early Oct — target early Nov 2027
+  - Camp XVI — Soleil submitted — decision late November 2026 — target early Nov 2027
 
 ## Discussions
 - 6.2.1
