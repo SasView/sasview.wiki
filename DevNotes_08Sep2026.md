@@ -67,16 +67,15 @@
 
 ### [sasmodels](https://github.com/SasView/sasmodels/pulls): 9 open, 4 in draft
   - [#722](https://github.com/SasView/sasmodels/pull/722) Fractal S(Q) accuracy at small Q — Reviewer Yun; waiting on review response; candidate for 6.2.1
-  - [#743](https://github.com/SasView/sasmodels/pull/743) Adding peak_voigt model — In review (activity 28 Aug)
+  - [#743](https://github.com/SasView/sasmodels/pull/743) Adding peak_pseudo_Voigt model — Author addressed review (7 Sep); last review expected end of next week
   - [#748](https://github.com/SasView/sasmodels/pull/748) Enable CodeScene PR checks (minimally) — Needs review
   - [#752](https://github.com/SasView/sasmodels/pull/752) TCCBox as an optional dependency — Reviewed by @pkienzle
   - [#754](https://github.com/SasView/sasmodels/pull/754) UTF-8 encoding — New; needs review
   - Merged since 25 Aug: [#749](https://github.com/SasView/sasmodels/pull/749) composite names, [#751](https://github.com/SasView/sasmodels/pull/751) multiplicity, [#719](https://github.com/SasView/sasmodels/pull/719) aggregate/chain S(Q), [#755](https://github.com/SasView/sasmodels/pull/755) radial slit demo
 
-### [sasdata](https://github.com/SasView/sasdata/pulls): 3 open, 3 in draft
-  - [#227](https://github.com/SasView/sasdata/pull/227) Trend improvements — Draft (4 Sep, after #216 merge)
+### [sasdata](https://github.com/SasView/sasdata/pulls): 3 open, 2 in draft
+  - [#227](https://github.com/SasView/sasdata/pull/227) Trend improvements — Ready for review (rebased onto `refactor_24` after #216 merge)
   - [#216](https://github.com/SasView/sasdata/pull/216) Trend object extended work — **Merged 4 Sep**
-
 ## Help desk staffing
 [https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk](https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk)
 - Sep: Jeff (primary) / Marianne
