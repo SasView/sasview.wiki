@@ -20,15 +20,14 @@ Dates were selected based on the results of a [When2Meet Poll](https://www.when2
 * Potential Work Packages:
   * SasView:
     * Undo stack planning and design (http://github.com/orgs/SasView/discussions/2951) - Piotr Rozycko
-    * Data Explorer data/plot/trend/perspective representations
+    * Data Explorer data/plot/trend/perspective representations - James Crake-Merani
     * Plotting refactor integration - https://github.com/SasView/sasview/tree/refactor_24_plotting_refactor_integration_rebase
-    * HDF file loader interface (general loader for any HDF file) - Paul Butler
-    * ASCII file loader interface (fix and/or document issues found in testing) - Paul Butler - 2D DAT files still in question - https://github.com/SasView/sasview/issues/3533
-    * MuMag data handling - The base work is in https://github.com/SasView/sasview/tree/refactor24-data-explorer
+    * HDF file loader interface (general loader for any HDF file) - Jeff Krzywon
+    * ASCII file loader interface (fix and/or document issues found in testing) - Jeff Krzywon - 2D DAT files still in question - https://github.com/SasView/sasview/issues/3533
+    * MuMag data handling
     * Slicer front-end
   * SasData:
     * Data loaders (add ones that are missing) - Jeff Krzywon
-    * Data Trends (finalize) - Miguel Gonzalez (Jeff Krzywon to review)
     * Finalize slicing backend - Jeff Krzywon
   * SasModels:
     * SasData integration (remove built-in data objects)
