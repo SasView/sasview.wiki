@@ -1,0 +1,17 @@
+## Introduction and agenda outline (**5 min**)
+* Welcome
+* The two parts for the working group
+* Expectations for this meeting
+## Remit Discussion (**10 min**)
+* Ongoing activities https://github.com/SasView/sasview/wiki/DevNotes_ModelsWG
+  * anything missing?
+  * anything that should not be there?
+* Refactoring/bug fixing projects https://github.com/SasView/sasview/wiki/M_WG_ProjectsWishList
+  * Anything missing from list?
+## Defining the priorities (**35 min**)
+* Discussion
+  * what are the top priorities?
+  * Are there other priorities for the general community not represented here?
+  * How does "low hanging fruit" etc modulate the priorities
+## Resources and Contributor Camp activities (**10 min**)
+* Discussion
