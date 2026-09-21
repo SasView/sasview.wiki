@@ -9,6 +9,7 @@
     - Do we need to work on refactoring perspectives before adding the plotting widget?
     - What about the new MuMag perspective?
   - We have several PRs, each of which have reviewers assigned.
+  - When will the next refactoring hackathon be held?
 - Any SASBDB integration project updates? (Wojciech)
   - Draft stack on main: [#4077](https://github.com/SasView/sasview/pull/4077) export core, [#4078](https://github.com/SasView/sasview/pull/4078) export dialog/Tools menu, [#4079](https://github.com/SasView/sasview/pull/4079) fitting auto-fill + CorMap
 - [Generic Scattering Calculator](https://github.com/SasView/sasview/wiki/DevNotes_GSC_WG) redesign working group (Wojciech)
