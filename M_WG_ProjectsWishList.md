@@ -13,7 +13,7 @@
     * Plugins chosen by the caller (user)
     * Rewritten to be better parallelizable
   * Add/refactor S(Q)
-    * Provide a locally monodisperse option
+    * Provide a locally monodisperse option [#206](https://github.com/SasView/sasmodels/issues/206)
     * Provide the ability to provide precalculated terms outside of any Q or polydispersity loops, or allow use of master curves?
   * Full support for python models (incl. magnetism, orientational dispersion)
   * Direct support for composite models
