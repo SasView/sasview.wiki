@@ -1,18 +1,26 @@
 ### sasmodels Wish List Page
 * GUI - Remove Sasmodels shim from SasView
-* refactor for better GPU/CPU performance (Perhaps using pytorch?)
+* refactor for better GPU/CPU performance (Perhaps using pytorch or numba [#616](https://github.com/SasView/sasmodels/issues/616)?)
 * sasmodels changes/upgrades 
   * Add Qz correctly (relies on sasdata refactor including that properly)
   * normalize Vol fraction/scale handling
   * Refactor parameters (non-fittable but setable, derived parameters, etc)
     * what about the notion of multiplicity or "control" parameters?
   * Refactor integrations to be
-    * User-settable number of integration terms
+    * User-settable number of integration terms [#712](https://github.com/SasView/sasmodels/issues/712)
     * Plugins chosen by the caller (user)
     * Rewritten to be better parallelizable
   * Add/refactor S(Q)
     * Provide a locally monodisperse option
     * Provide the ability to provide precalculated terms outside of any Q or polydispersity loops, or allow use of master curves?
+  * Direct support for composite models
+    * Parameters for different models separated in the GUI
+    * Composition saved in the project file
+    * No plugin model needed --- the project file can be shared
+  * Better support for model variants
+    * Models have natural variants such as radius_major-radius_minor vs radius-aspect vs volume-aspect
+    * Build the variants into the model?
+    * Hackish support via reparameterize --- better GUI support?
   * GUI - allow fitting on data operations
   * GUI - plot final SLD profile (or FT amplitude?)
   * Other as identified
