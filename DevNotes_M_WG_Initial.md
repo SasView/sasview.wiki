@@ -8,6 +8,7 @@
   * anything that should not be there?
 * Refactoring/bug fixing projects https://github.com/SasView/sasview/wiki/M_WG_ProjectsWishList
   * Anything missing from list?
+  * Anything obsolete?
 ## Defining the priorities (**25 min**)
 * Discussion
   * what are the top priorities?
