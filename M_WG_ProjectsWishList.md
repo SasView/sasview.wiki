@@ -20,7 +20,7 @@
     * Parameters for different models separated in the GUI
     * Composition saved in the project file
     * No plugin model needed --- the project file can be shared
-  * Better support for model variants
+  * Better support for model variants [#215](https://github.com/SasView/sasmodels/issues/215)
     * Models have natural variants such as radius_major-radius_minor vs radius-aspect vs volume-aspect
     * Build the variants into the model?
     * Hackish support via reparameterize --- better GUI support?
