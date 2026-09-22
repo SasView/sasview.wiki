@@ -23,6 +23,7 @@
     * Hackish support via reparameterize --- better GUI support?
   * GUI - allow fitting on data operations
   * GUI - plot final SLD profile (or FT amplitude?)
+  * Assign priorities to existing tickets
   * Other as identified
 * Make plugin model documentation render the same as built in models (SasGUI work)
 * Marketplace refactor?
