@@ -4,14 +4,21 @@
     - Do we want icons for perspectives, theory, data etc?
     - How does all of this look in the midi area?
     - What happens to perspectives when the close button is pressed?
+    - What will this look like? Can we generate some mocks for this?
   - Plotting refactor
     - Right now, we have an isolated demo of a tabbed plotting widget focussed on the Fitting perspective, alongside some code integrating the widget into the **current implementation** of the fitting perspective
     - Do we need to work on refactoring perspectives before adding the plotting widget?
     - What about the new MuMag perspective?
+       - Would a simpler perspective be better?
+       - MuMag perspective PR is currently being reviewed, with plotting done within the perspective.
+       - But, using MuMag will give us the opportunity to demonstrate the new abilities available through the refactoring project.
+       - Maybe try Invariant or Inversion (P(r)) first, then MuMag - advantage that Invariant is being worked on at the moment too.
   - We have several PRs, each of which have reviewers assigned.
   - When will the next refactoring hackathon be held? Maybe early December?
+    - Note that contributor camp ends in early Nov - this could help us keep up momentum.
 - Any SASBDB integration project updates? (Wojciech)
   - Draft stack on main: [#4077](https://github.com/SasView/sasview/pull/4077) export core, [#4078](https://github.com/SasView/sasview/pull/4078) export dialog/Tools menu, [#4079](https://github.com/SasView/sasview/pull/4079) fitting auto-fill + CorMap
+  - First PR now ready for review.
 - [Generic Scattering Calculator](https://github.com/SasView/sasview/wiki/DevNotes_GSC_WG) redesign working group (Wojciech)
   - Aim: in a position to start implementation at contributor camp
 - Sasmodels working group (refactoring / marketplace vs core) (Butler)
@@ -24,6 +31,9 @@
       - Reminder + poster theme still to go to the developer list (Butler)
     - Expected camp projects (from technical meeting): GSC, refactoring, sasmodels rework, magnetic SANS, MCR-ALS, release automation, pixi (Marie)
     - Will start planning projects, boards, and discussions
+  - Need to be across actual attendance dates of some contributors. How can we easily record this?
+    - There is a question on the registration form.
+    - Can we modify this information on the form?
   - Camp XVI — Soleil submitted — decision late November 2026 — target early Nov 2027
 
 ## Discussions
@@ -48,10 +58,13 @@
   - Packaging leftovers from technical meeting:
     - conda-forge 6.2.0: [sasview-feedstock #56](https://github.com/conda-forge/sasview-feedstock/pull/56) still open (Azure/GHA failed; automerge blocked)
     - pyausaxs: no conda build; pip wheel issues on Intel Macs — James/Marie + Kristian — still waiting for release tag?
+  - 6.2.0 documentation issue for installing on ubuntu. Installed from github with pyinstaller.
+    - Possibly just need to be clearer with recommended installation methods.
 
 - SAS2027
   - September 2027
   - Should be possible to have a talk/presentation and user meeting area (instead of booth)
+
 - Where should developer documentation go? (James)
   - At the moment, we have a developer documentation section in the docs we package with SasView, but its mostly empty.
   - Instead, it seems most developer documentation we have (style guides, tutorials etc) seem to be in the wiki. Is this the right place for them?
