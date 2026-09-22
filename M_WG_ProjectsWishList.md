@@ -13,6 +13,7 @@
   * Add/refactor S(Q)
     * Provide a locally monodisperse option
     * Provide the ability to provide precalculated terms outside of any Q or polydispersity loops, or allow use of master curves?
+  * Full support for python models (incl. magnetism)
   * Direct support for composite models
     * Parameters for different models separated in the GUI
     * Composition saved in the project file
