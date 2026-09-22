@@ -9,7 +9,7 @@
     - Do we need to work on refactoring perspectives before adding the plotting widget?
     - What about the new MuMag perspective?
   - We have several PRs, each of which have reviewers assigned.
-  - When will the next refactoring hackathon be held?
+  - When will the next refactoring hackathon be held? Maybe early December?
 - Any SASBDB integration project updates? (Wojciech)
   - Draft stack on main: [#4077](https://github.com/SasView/sasview/pull/4077) export core, [#4078](https://github.com/SasView/sasview/pull/4078) export dialog/Tools menu, [#4079](https://github.com/SasView/sasview/pull/4079) fitting auto-fill + CorMap
 - [Generic Scattering Calculator](https://github.com/SasView/sasview/wiki/DevNotes_GSC_WG) redesign working group (Wojciech)
@@ -47,7 +47,8 @@
     - Include newly merged models from [#719](https://github.com/SasView/sasmodels/pull/719)?
   - Packaging leftovers from technical meeting:
     - conda-forge 6.2.0: [sasview-feedstock #56](https://github.com/conda-forge/sasview-feedstock/pull/56) still open (Azure/GHA failed; automerge blocked)
-    - pyausaxs: no conda build; pip wheel issues on Intel Macs — James/Marie + Christian — status?
+    - pyausaxs: no conda build; pip wheel issues on Intel Macs — James/Marie + Kristian — still waiting for release tag?
+
 - SAS2027
   - September 2027
   - Should be possible to have a talk/presentation and user meeting area (instead of booth)
@@ -68,20 +69,19 @@
   - [#4077](https://github.com/SasView/sasview/pull/4077) / [#4078](https://github.com/SasView/sasview/pull/4078) / [#4079](https://github.com/SasView/sasview/pull/4079) SASBDB export + fitting — Drafts
 - CI / developer tooling
   - **[#4126](https://github.com/SasView/sasview/pull/4126) Add 3.15 to CI - New; needs review**
-  - [#4080](https://github.com/SasView/sasview/pull/4080) Enable CodeScene PR checks (minimally) — Approved but not merged
   - [#3842](https://github.com/SasView/sasview/pull/3842) Add pixi configuration — Technical group to review (camp project)
   - [#3932](https://github.com/SasView/sasview/pull/3932) Attach binaries to release page on tag — Still needs review (quiet since May)
   - [#4099](https://github.com/SasView/sasview/pull/4099) Allow pytest on an editable install — New follow-up after #3974 merge
 
 ### [sasmodels](https://github.com/SasView/sasmodels/pulls): 9 open, 4 in draft
   - [#722](https://github.com/SasView/sasmodels/pull/722) Fractal S(Q) accuracy at small Q — Approved but not merged; candidate for 6.2.1
-  - [#743](https://github.com/SasView/sasmodels/pull/743) Adding peak_pseudo_Voigt model — Author addressed review (7 Sep); last review expected end of next week
-  - [#748](https://github.com/SasView/sasmodels/pull/748) Enable CodeScene PR checks (minimally) — Approved but not merged
+  - [#743](https://github.com/SasView/sasmodels/pull/743) Adding peak_pseudo_Voigt model — Author addressed review (7 Sep); last reviewed last week
   - [#752](https://github.com/SasView/sasmodels/pull/752) TCCBox as an optional dependency — Reviewed by @pkienzle
   - [#754](https://github.com/SasView/sasmodels/pull/754) UTF-8 encoding — New; needs review
 
 ### [sasdata](https://github.com/SasView/sasdata/pulls): 7 open, 2 in draft
   - [#227](https://github.com/SasView/sasdata/pull/227) Trend improvements — reviewed by @krzywon
+
 ## Help desk staffing
 [https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk](https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk)
 - Sep: Jeff (primary) / Marianne
