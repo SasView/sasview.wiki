@@ -61,6 +61,7 @@
 ### [sasview](https://github.com/SasView/sasview/pulls): 29 open, 15 in draft
 - Bug fixes and feature upgrades
   - **[#4118](https://github.com/SasView/sasview/pull/4118) 3993: Remove non-existent models from the FittingWidget - Needs review, may fix 6.2.1 issue**
+  - **[#4135](https://github.com/SasView/sasview/pull/4135) Invariant Perspective Fixes - Approved by James, needs review by Paul Butler**
   - [#4067](https://github.com/SasView/sasview/pull/4067) Fix the fit_started flag enablement — Approved but not merged
   - [#4110](https://github.com/SasView/sasview/pull/4110) Ghost polydispersity function comboboxes (#4105) — Approved but not merged
   - [#4111](https://github.com/SasView/sasview/pull/4111) App-wide event filter / plugin model error (#4109) — New; needs review
