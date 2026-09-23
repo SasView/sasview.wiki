@@ -7,7 +7,7 @@
   * Add Qz correctly (relies on sasdata refactor including that properly) [#514](https://github.com/SasView/sasmodels/issues/514)
   * Add 1D oriented models (or ability to fit 1D cuts of an anisotropic 2D data set)
   * Built in support for complex numbers in models to facilitate non centrosymmetric models as well as a new way to build models from components using the full complex representation of the amplitudes. See for example "A general core shell model [#696](https://github.com/SasView/sasmodels/issues/696)
-  * Normalize Vol fraction/scale handling [#219]([#696](https://github.com/SasView/sasmodels/issues/696)) ...
+  * Normalize Vol fraction/scale handling [#219](https://github.com/SasView/sasmodels/issues/219) [#232](https://github.com/SasView/sasmodels/issues/232) ...
   * Support proper MASKing for 1D - note this may affect how resolution is calculated
   * Support for complex numbers in F(Q) (all 3 directions F(Qx,Qy,Qz))
   * Refactor parameters (non-fittable but setable [#266](https://github.com/SasView/sasmodels/issues/266), derived parameters, etc)
