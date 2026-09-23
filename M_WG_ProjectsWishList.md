@@ -1,6 +1,6 @@
 ### sasmodels Wish List Page
 * GUI - Remove Sasmodels shim from SasView
-* refactor for better GPU/CPU performance (Perhaps using pytorch or numba [#616](https://github.com/SasView/sasmodels/issues/616)?)
+* refactor for better GPU/CPU performance (Perhaps using pytorch or numba? [#616](https://github.com/SasView/sasmodels/issues/616))
   * This will let us drop tccbox from the dependencies
   * Alternatively, supply minimal headers so tccbox can run on mac/linux [#500](https://github.com/SasView/sasmodels/issues/500)
 * sasmodels changes/upgrades 
