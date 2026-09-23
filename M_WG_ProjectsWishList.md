@@ -26,7 +26,6 @@
     * Hackish support via reparameterize --- better GUI support?
   * GUI - allow fitting on data operations
   * GUI - plot final SLD profile (or FT amplitude?)
-  * Assign priorities to existing tickets
   * Other as identified
 * Make plugin model documentation render the same as built in models (SasGUI work)
 * Marketplace refactor?
@@ -39,3 +38,4 @@
   * The existing issues should be mined for immediate actions (or for removal as obsolete, done, or won’t do)
     * 221 issues in [sasmodels](https://github.com/SasView/sasmodels/issues)
     * 16 issues in [model-marketplace](https://github.com/SasView/sasmodel-marketplace/issues)
+    * assign priorities to the existing issues
