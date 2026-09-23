@@ -8,6 +8,7 @@
   * Normalize Vol fraction/scale handling
   * Refactor parameters (non-fittable but setable [#266](https://github.com/SasView/sasmodels/issues/266), derived parameters, etc)
     * what about the notion of multiplicity or "control" parameters?
+    * return intermediate and derived values and vectors from the calculation
   * Better support for model variants [#215](https://github.com/SasView/sasmodels/issues/215)
     * Models have natural variants such as radius_major-radius_minor vs radius-aspect vs volume-aspect
     * Build the variants into the model?
