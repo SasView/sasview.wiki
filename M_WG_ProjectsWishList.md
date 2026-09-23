@@ -6,7 +6,7 @@
 * sasmodels changes/upgrades 
   * Add Qz correctly (relies on sasdata refactor including that properly) [#514](https://github.com/SasView/sasmodels/issues/514)
   * Normalize Vol fraction/scale handling
-  * Support for complex numbers in F(Q)
+  * Support for complex numbers in F(Q) (all 3 directions F(Qx,Qy,Qz))
   * Refactor parameters (non-fittable but setable [#266](https://github.com/SasView/sasmodels/issues/266), derived parameters, etc)
     * what about the notion of multiplicity or "control" parameters?
     * return intermediate and derived values and vectors from the calculation
@@ -58,4 +58,6 @@ MASK for 1D
 A general core shell model which needs complex amplitudes list:https://github.com/SasView/sasmodels/issues/696
 
 https://github.com/nicoratel/debye3d -- Still under development by Nicolas
+
+see for instance https://github.com/nicoratel/debye3d/blob/main/examples/debye3D_spherical_particles.ipynb
 
