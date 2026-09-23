@@ -4,7 +4,7 @@
   * This will let us drop tccbox from the dependencies
   * Alternatively, supply minimal headers so tccbox can run on mac/linux [#500](https://github.com/SasView/sasmodels/issues/500)
 * sasmodels changes/upgrades 
-  * Add Qz correctly (relies on sasdata refactor including that properly)
+  * Add Qz correctly (relies on sasdata refactor including that properly) [#514](https://github.com/SasView/sasmodels/issues/514)
   * Normalize Vol fraction/scale handling
   * Refactor parameters (non-fittable but setable [#266](https://github.com/SasView/sasmodels/issues/266), derived parameters, etc)
     * what about the notion of multiplicity or "control" parameters?
