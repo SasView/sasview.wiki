@@ -27,10 +27,11 @@
     * Parameters for different models separated in the GUI
     * Composition saved in the project file
     * No plugin model needed --- the project file can be shared
-  * GUI - allow fitting on data operations
-  * GUI - plot final SLD profile (or FT amplitude?)
   * Other as identified
-* Make plugin model documentation render the same as built in models (SasGUI work)
+* GUI - allow fitting on data operations
+* GUI - plot final SLD profile (or FT amplitude?)
+* GUI - Advertise marketplace in the fitting window
+* GUI - Make plugin model documentation render the same as built in models
 * Marketplace refactor?
   * Integrate documentation properly so it does not get uploaded separately
   * Add version control to models (i.e. for upgrades or bug fixes)
@@ -38,12 +39,12 @@
   * Possibly add new categories such as distribution - kept in a separate section but also version controlled etc.
   * Etc 
 * Other as identified
-  * The existing issues should be mined for immediate actions (or for removal as obsolete, done, or won’t do)
-    * 221 issues in [sasmodels](https://github.com/SasView/sasmodels/issues)
-    * 16 issues in [model-marketplace](https://github.com/SasView/sasmodel-marketplace/issues)
-    * assign priorities to the existing issues
+* The existing issues should be mined for immediate actions (or for removal as obsolete, done, or won’t do)
+  * 221 issues in [sasmodels](https://github.com/SasView/sasmodels/issues)
+  * 16 issues in [model-marketplace](https://github.com/SasView/sasmodel-marketplace/issues)
+  * assign priorities to the existing issues
 
-advertise marketplace with fitting
+
 1D oriented models - what about oriented SQ in 2D. -- See Nicolas
 
 validation tools (particularly since AI is being used more and more) - also important for moving from marketplace to core
