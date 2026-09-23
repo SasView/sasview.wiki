@@ -6,6 +6,7 @@
 * sasmodels changes/upgrades 
   * Add Qz correctly (relies on sasdata refactor including that properly) [#514](https://github.com/SasView/sasmodels/issues/514)
   * Normalize Vol fraction/scale handling
+  * Support for complex numbers in F(Q)
   * Refactor parameters (non-fittable but setable [#266](https://github.com/SasView/sasmodels/issues/266), derived parameters, etc)
     * what about the notion of multiplicity or "control" parameters?
     * return intermediate and derived values and vectors from the calculation
@@ -20,7 +21,8 @@
   * Add/refactor S(Q)
     * Provide a locally monodisperse option [#206](https://github.com/SasView/sasmodels/issues/206)
     * Provide the ability to provide precalculated terms outside of any Q or polydispersity loops, or allow use of master curves?
-  * Full support for python models (incl. magnetism, orientational dispersion) [#247](https://github.com/SasView/sasmodels/issues/247)
+  * Full support for python models (incl. magnetism, orientational dispersion, including 2D)[#247](https://github.com/SasView/sasmodels/issues/247)
+    * 2D slit resolution (takes 2D and integrates over slit) exits in explore
   * Direct support for composite models [#235](https://github.com/SasView/sasmodels/issues/235)
     * Parameters for different models separated in the GUI
     * Composition saved in the project file
@@ -40,3 +42,20 @@
     * 221 issues in [sasmodels](https://github.com/SasView/sasmodels/issues)
     * 16 issues in [model-marketplace](https://github.com/SasView/sasmodel-marketplace/issues)
     * assign priorities to the existing issues
+
+advertise marketplace with fitting
+1D oriented models - what about oriented SQ in 2D. -- See Nicolas
+
+validation tools (particularly since AI is being used more and more) - also important for moving from marketplace to core
+* help with checking documentation matches code, tests and docs meet specs
+* validating results?
+
+Oriented USANS https://github.com/SasView/sasmodels/blob/master/example/oriented_usans.py
+https://github.com/SasView/sasmodels/blob/7d1a1560ebb95c8b5d15a1ae72ead473993ca635/sasmodels/resolution2d.py#L177-L236
+
+MASK for 1D
+
+A general core shell model which needs complex amplitudes list:https://github.com/SasView/sasmodels/issues/696
+
+https://github.com/nicoratel/debye3d -- Still under development by Nicolas
+
