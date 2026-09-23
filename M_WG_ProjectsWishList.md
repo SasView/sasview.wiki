@@ -36,6 +36,9 @@
 * GUI - plot final SLD profile (or FT amplitude?)
 * GUI - Advertise marketplace in the fitting window
 * GUI - Make plugin model documentation render the same as built in models
+* validation tools (particularly since AI is being used more and more) - also important for moving from marketplace to core
+  * help with checking documentation matches code, tests and docs meet specs
+  * validating results?
 * Marketplace refactor?
   * Integrate documentation properly so it does not get uploaded separately
   * Add version control to models (i.e. for upgrades or bug fixes)
