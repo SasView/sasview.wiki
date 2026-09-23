@@ -5,7 +5,10 @@
   * Alternatively, supply minimal headers so tccbox can run on mac/linux [#500](https://github.com/SasView/sasmodels/issues/500)
 * sasmodels changes/upgrades 
   * Add Qz correctly (relies on sasdata refactor including that properly) [#514](https://github.com/SasView/sasmodels/issues/514)
+  * Add 1D oriented models (or ability to fit 1D cuts of an anisotropic 2D data set)
+  * Built in support for complex numbers in models to facilitate non centrosymmetric models as well as a new way to build models from components using the full complex representation of the amplitudes. See for example "A general core shell model [#696](https://github.com/SasView/sasmodels/issues/696)
   * Normalize Vol fraction/scale handling
+  * Support proper MASKing for 1D - note this may affect how resolution is calculated
   * Support for complex numbers in F(Q) (all 3 directions F(Qx,Qy,Qz))
   * Refactor parameters (non-fittable but setable [#266](https://github.com/SasView/sasmodels/issues/266), derived parameters, etc)
     * what about the notion of multiplicity or "control" parameters?
@@ -20,6 +23,7 @@
     * Rewritten to be better parallelizable
   * Add/refactor S(Q)
     * Provide a locally monodisperse option [#206](https://github.com/SasView/sasmodels/issues/206)
+    * Provide for oriented SQ in 2D. -- See Nicolas under development https://github.com/nicoratel/debye3d and https://github.com/nicoratel/debye3d/blob/main/examples/debye3D_spherical_particles.ipynb
     * Provide the ability to provide precalculated terms outside of any Q or polydispersity loops, or allow use of master curves?
   * Full support for python models (incl. magnetism, orientational dispersion, including 2D)[#247](https://github.com/SasView/sasmodels/issues/247)
     * 2D slit resolution (takes 2D and integrates over slit) exits in explore
@@ -45,7 +49,6 @@
   * assign priorities to the existing issues
 
 
-1D oriented models - what about oriented SQ in 2D. -- See Nicolas
 
 validation tools (particularly since AI is being used more and more) - also important for moving from marketplace to core
 * help with checking documentation matches code, tests and docs meet specs
@@ -54,11 +57,7 @@ validation tools (particularly since AI is being used more and more) - also impo
 Oriented USANS https://github.com/SasView/sasmodels/blob/master/example/oriented_usans.py
 https://github.com/SasView/sasmodels/blob/7d1a1560ebb95c8b5d15a1ae72ead473993ca635/sasmodels/resolution2d.py#L177-L236
 
-MASK for 1D
 
-A general core shell model which needs complex amplitudes list:https://github.com/SasView/sasmodels/issues/696
 
-https://github.com/nicoratel/debye3d -- Still under development by Nicolas
 
-see for instance https://github.com/nicoratel/debye3d/blob/main/examples/debye3D_spherical_particles.ipynb
 
