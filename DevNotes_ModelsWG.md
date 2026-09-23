@@ -15,11 +15,11 @@ By creating a working group to focus on sasmodels needs we hope to address this 
 
 
 **Long-term scope (standing committee/Working group):**
-* Propose changes to sasmodels infrastructure as needed
 * Propose what models should be part of the distribution and what not or other ideas? (an ADR)
 * Propose process for moving from marketplace to distribution (an ADR)
+* Manage the model marketplace (and/or other dissemination tools)
+* Meet regularly to Propose and discuss changes to sasmodels infrastructure as needed
 * Meet regularly to discuss proposed moves from marketplace as they arise
-* Managing the model marketplace (and/or other dissemination tools)
 * Identify and deploy resources to achieve the above aims.
 
 [**Immediate refactoring projects**](M_WG_ProjectsWishList)
