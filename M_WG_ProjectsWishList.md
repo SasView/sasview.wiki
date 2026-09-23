@@ -20,7 +20,7 @@
     * Provide a locally monodisperse option [#206](https://github.com/SasView/sasmodels/issues/206)
     * Provide the ability to provide precalculated terms outside of any Q or polydispersity loops, or allow use of master curves?
   * Full support for python models (incl. magnetism, orientational dispersion) [#247](https://github.com/SasView/sasmodels/issues/247)
-  * Direct support for composite models
+  * Direct support for composite models [#235](https://github.com/SasView/sasmodels/issues/235)
     * Parameters for different models separated in the GUI
     * Composition saved in the project file
     * No plugin model needed --- the project file can be shared
