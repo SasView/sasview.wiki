@@ -1,6 +1,6 @@
 ## Introduction and agenda outline (**5 min**)
 * Welcome
-* The two parts for the working group
+* The two parts for the working group: Immediate and long term
 * Expectations for this meeting
 ## Remit Discussion (**20 min**)
 * Ongoing activities https://github.com/SasView/sasview/wiki/DevNotes_ModelsWG
