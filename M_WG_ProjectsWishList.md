@@ -6,6 +6,8 @@
 * sasmodels changes/upgrades 
   * Add Qz correctly (relies on sasdata refactor including that properly) [#514](https://github.com/SasView/sasmodels/issues/514)
   * Add 1D oriented models (or ability to fit 1D cuts of an anisotropic 2D data set)
+    * Note: Oriented USANS exists https://github.com/SasView/sasmodels/blob/master/example/oriented_usans.py
+https://github.com/SasView/sasmodels/blob/7d1a1560ebb95c8b5d15a1ae72ead473993ca635/sasmodels/resolution2d.py#L177-L236
   * Built in support for complex numbers in models to facilitate non centrosymmetric models as well as a new way to build models from components using the full complex representation of the amplitudes. See for example "A general core shell model [#696](https://github.com/SasView/sasmodels/issues/696)
   * Normalize Vol fraction/scale handling [#232](https://github.com/SasView/sasmodels/issues/232) [#219](https://github.com/SasView/sasmodels/issues/219) [#720](https://github.com/SasView/sasmodels/issues/720)
   * Support proper MASKing for 1D - note this may affect how resolution is calculated
@@ -50,10 +52,6 @@
   * 221 issues in [sasmodels](https://github.com/SasView/sasmodels/issues)
   * 16 issues in [model-marketplace](https://github.com/SasView/sasmodel-marketplace/issues)
   * assign priorities to the existing issues
-
-
-Oriented USANS https://github.com/SasView/sasmodels/blob/master/example/oriented_usans.py
-https://github.com/SasView/sasmodels/blob/7d1a1560ebb95c8b5d15a1ae72ead473993ca635/sasmodels/resolution2d.py#L177-L236
 
 
 
