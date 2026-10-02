@@ -8,14 +8,16 @@
     * Plotting Refactor Integration: https://github.com/SasView/sasview/pull/4151
   * WIP:
      * Project Board: https://github.com/orgs/SasView/projects/30
+  * Next Hackathon - Early December - Dates TBD
 * Planning for Contributor Camp
+  * James to present the current status of the refactor project(?). Would need to be Nov. 3 or 4 (or 6/7/8 am-ish PST on a later day).
   * Expected projects to be worked on
     * ~~GSC based on discussions~~: No one to lead - focus for 2027? Potential link to a LINXS project
     * ~~MCR-ALS project~~: No one to lead
-    * Refactoring Project/Magnetism/SAD: Paul S., Jeff, Dirk, Annika, Jonathon (remote?), James (remote), Paul N.(Attending?)
-    * Sasmodels refactor/rework: Paul B., Paul K., Jan Skov (Attending?), Sara(?), Marianne(?)
+    * Refactoring Data/Magnetism/SAD/Plotting: Paul S., Jeff, Dirk, Annika, Jonathon (remote?), James (remote), Paul N.(Attending?)
+    * Sasmodels refactor/rework: Paul B., Paul K., Jan Skov (Attending?), Sarah(?), Marianne(?)
     * Automating Releases and CI Improvements: Anyone to work on them?
-    * Others: TBD
+    * Bug Fixes, maintenance, etc. (tragedy of the commons)
 
 **Next bug fix release**
 * 6.2.1
