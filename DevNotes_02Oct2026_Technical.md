@@ -13,7 +13,7 @@
     * ~~GSC based on discussions~~: No one to lead - focus for 2027? Potential link to a LINXS project
     * ~~MCR-ALS project~~: No one to lead
     * Refactoring Project/Magnetism/SAD: Paul S., Jeff, Dirk, Annika, Jonathon (remote?), James (remote), Paul N.(Attending?)
-    * Sasmodels refactor/rework: Paul B., Paul K., Jan Skov (Attending?)
+    * Sasmodels refactor/rework: Paul B., Paul K., Jan Skov (Attending?), Sara(?), Marianne(?)
     * Automating Releases and CI Improvements: Anyone to work on them?
     * Others: TBD
 
@@ -28,7 +28,7 @@
   * Sasmodels:
     * Fractal S(Q) accuracy: [SasModels #722](https://github.com/SasView/sasmodels/pull/722)
     * Documentation Fixes: [SasModels #762](https://github.com/SasView/sasmodels/pull/762)
-    * Include new, already merged, models? 7-10 new models not in v6.2.0
+    * Include new, already merged, models? 8 new models not in v6.2.0
 
 **ADRs and other Discussion**
   * Discussions to bring up:
