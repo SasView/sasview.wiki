@@ -65,12 +65,10 @@
 - SAS2027
   - September 2027
   - Should be possible to have a talk/presentation and user meeting area (instead of booth)
-  - Possible
+  - Possible co-share space or collaborate with CCP-SAS/SHAPESPYRE
 
-- Where should developer documentation go? (James)
-  - At the moment, we have a developer documentation section in the docs we package with SasView, but its mostly empty.
-  - Instead, it seems most developer documentation we have (style guides, tutorials etc) seem to be in the wiki. Is this the right place for them?
-  - A new issue to consider is that developers might want to provide style guides to AI tools for reviewing code, and they can't easily access them if they're on the wiki.
+- Improving/adding to Developer documentation beyond docs strings (James)
+  - James adding rst files for top lever overviews
 
 ## PRs
 ### [sasview](https://github.com/SasView/sasview/pulls): 29 open, 15 in draft
