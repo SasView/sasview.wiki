@@ -32,7 +32,7 @@
     - Expected camp projects: Envisioning two main working groups with other ad hoc items  like  Other release automation, pixi (Marie) and bug/maintenance fixes
       - sasmodels rework
       - Discussion about a joint magnetic/diff SAS, data refactor and plot refactoring
-    -Discussion planning
+    - Discussion planning
       - AI discussion (for contributions and for users)
       - Expanded roadmap discussion: what is missing for the community and who can contribute or find resources to fill the gaps
   - Camp XVI — Soleil submitted — decision late November 2026 — target early Nov 2027
