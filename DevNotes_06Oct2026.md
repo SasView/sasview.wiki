@@ -1,25 +1,17 @@
 # NOTE: WORK IN PROGRESS - START FROM COPY OF 2 WEEKS AGO
 ## General updates (roundtable)
 - Refactoring Project (Paul S., James)
-  - What should perspectives look like in the refactored GUI?
-    - Do we want icons for perspectives, theory, data etc?
-    - How does all of this look in the midi area?
-    - What happens to perspectives when the close button is pressed?
-    - What will this look like? Can we generate some mocks for this?
+  - Any remaining PRs waiting for review?
+  - GUI questions - could use a demo to larger group (Do we want icons for perspectives, theory, data etc? How does all of this look in the midi area? What happens to perspectives when the close button is pressed? What will this look like? Can we generate some mocks for this?)
   - Plotting refactor
-    - Right now, we have an isolated demo of a tabbed plotting widget focussed on the Fitting perspective, alongside some code integrating the widget into the **current implementation** of the fitting perspective
-    - Do we need to work on refactoring perspectives before adding the plotting widget?
-    - What about the new MuMag perspective?
-       - Would a simpler perspective be better?
-       - MuMag perspective PR is currently being reviewed, with plotting done within the perspective.
-       - But, using MuMag will give us the opportunity to demonstrate the new abilities available through the refactoring project.
-       - Maybe try Invariant or Inversion (P(r)) first, then MuMag - advantage that Invariant is being worked on at the moment too.
-  - We have several PRs, each of which have reviewers assigned.
+    - Plotting refactoring is being integrated with the sasview data refactor branch.
+    - Detachable windows have a separate PR
   - When will the next refactoring hackathon be held? Maybe early December?
     - Note that contributor camp ends in early Nov - this could help us keep up momentum.
 - Any SASBDB integration project updates? (Wojciech)
-  - Draft stack on main: [#4077](https://github.com/SasView/sasview/pull/4077) export core, [#4078](https://github.com/SasView/sasview/pull/4078) export dialog/Tools menu, [#4079](https://github.com/SasView/sasview/pull/4079) fitting auto-fill + CorMap
-  - First PR now ready for review.
+  - Pr stack on main:
+    - Waiting for review [#4077](https://github.com/SasView/sasview/pull/4077)
+    - Drafts: export core, [#4078](https://github.com/SasView/sasview/pull/4078) export dialog/Tools menu, [#4079](https://github.com/SasView/sasview/pull/4079) fitting auto-fill + CorMap
 - [Generic Scattering Calculator](https://github.com/SasView/sasview/wiki/DevNotes_GSC_WG) redesign working group (Wojciech)
   - Temporarily on back burner. No longer aiming for contriubutor camp
   - May target a focused hackathon in 2027 - possibly in conjunction with LINXS
@@ -37,11 +29,12 @@
     - Currently 21 attendees effectively confirmed with 2 to 3 more in discussion 
     - Poster session — SasView usage in your research, including how AI is used or would help
       - Reminder + poster theme still to go to the developer list (Butler)
-    - Expected camp projects (from technical meeting): refactoring, sasmodels rework, magnetic SANS, release automation, pixi (Marie)
-    - Will start planning projects, boards, and discussions
-  - Need to be across actual attendance dates of some contributors. How can we easily record this?
-    - There is a question on the registration form.
-    - Can we modify this information on the form?
+    - Expected camp projects: Envisioning two main working groups with other ad hoc items  like  Other release automation, pixi (Marie) and bug/maintenance fixes
+      - sasmodels rework
+      - Discussion about a joint magnetic/diff SAS, data refactor and plot refactoring
+    -Discussion planning
+      - AI discussion (for contributions and for users)
+      - Expanded roadmap discussion: what is missing for the community and who can contribute or find resources to fill the gaps
   - Camp XVI — Soleil submitted — decision late November 2026 — target early Nov 2027
 
 ## Discussions
