@@ -71,35 +71,39 @@
   - James adding rst files for top lever overviews
 
 ## PRs
-### [sasview](https://github.com/SasView/sasview/pulls): 29 open, 15 in draft
+### [sasview](https://github.com/SasView/sasview/pulls): 27 open, 12 in draft
 - Bug fixes and feature upgrades
   - **[#4118](https://github.com/SasView/sasview/pull/4118) 3993: Remove non-existent models from the FittingWidget - Needs review, may fix 6.2.1 issue**
   - **[#4135](https://github.com/SasView/sasview/pull/4135) Invariant Perspective Fixes - Approved by James, needs review by Paul Butler**
   - [#4067](https://github.com/SasView/sasview/pull/4067) Fix the fit_started flag enablement — Approved but not merged
+  - [#4077](https://github.com/SasView/sasview/pull/4077) SASBDB export
+  - [#4097](https://github.com/SasView/sasview/pull/4097) UTF-8 encoding — New; needs review
   - [#4110](https://github.com/SasView/sasview/pull/4110) Ghost polydispersity function comboboxes (#4105) — Approved but not merged
   - [#4111](https://github.com/SasView/sasview/pull/4111) App-wide event filter / plugin model error (#4109) — New; needs review
-  - [#4087](https://github.com/SasView/sasview/pull/4087) Flatpak automated update script — Paul Sharp is reviewing
-  - [#4097](https://github.com/SasView/sasview/pull/4097) UTF-8 encoding — New; needs review
-  - [#4077](https://github.com/SasView/sasview/pull/4077) / [#4078](https://github.com/SasView/sasview/pull/4078) / [#4079](https://github.com/SasView/sasview/pull/4079) SASBDB export + fitting — Drafts
+  - [#4124](https://github.com/SasView/sasview/pull/4124) Allow MDI area windows to be detached/reattached on demand
+  - [#4133](https://github.com/SasView/sasview/pull/4133) Mumag refactor to refactoring branch
+  - [#4144](https://github.com/SasView/sasview/pull/4144) Detachable Windows
+  - [#4151](https://github.com/SasView/sasview/pull/4151) Begin plotting refactor integration
 - CI / developer tooling
-  - **[#4126](https://github.com/SasView/sasview/pull/4126) Add 3.15 to CI - New; needs review**
   - [#3842](https://github.com/SasView/sasview/pull/3842) Add pixi configuration — Technical group to review (camp project)
   - [#3932](https://github.com/SasView/sasview/pull/3932) Attach binaries to release page on tag — Still needs review (quiet since May)
+  - [#4087](https://github.com/SasView/sasview/pull/4087) Flatpak automated update script — Paul Sharp is reviewing
   - [#4099](https://github.com/SasView/sasview/pull/4099) Allow pytest on an editable install — New follow-up after #3974 merge
 
-### [sasmodels](https://github.com/SasView/sasmodels/pulls): 9 open, 4 in draft
-  - [#722](https://github.com/SasView/sasmodels/pull/722) Fractal S(Q) accuracy at small Q — Approved but not merged; candidate for 6.2.1
+### [sasmodels](https://github.com/SasView/sasmodels/pulls): 10 open, 4 in draft
   - [#743](https://github.com/SasView/sasmodels/pull/743) Adding peak_pseudo_Voigt model — Author addressed review (7 Sep); last reviewed last week
   - [#752](https://github.com/SasView/sasmodels/pull/752) TCCBox as an optional dependency — Reviewed by @pkienzle
   - [#754](https://github.com/SasView/sasmodels/pull/754) UTF-8 encoding — New; needs review
-
-### [sasdata](https://github.com/SasView/sasdata/pulls): 7 open, 2 in draft
-  - [#227](https://github.com/SasView/sasdata/pull/227) Trend improvements — reviewed by @krzywon
+  - [#762](https://github.com/SasView/sasmodels/pull/762) Fix text in math in model docs
+  - [#764](https://github.com/SasView/sasmodels/pull/764) Adds gaussian quadrature points for adaptive integration for python
+  - [#764](https://github.com/SasView/sasmodels/pull/765) View plugin docs with sasmodels.compare
+### [sasdata](https://github.com/SasView/sasdata/pulls): 5 open, 2 in draft
+  - [#228](https://github.com/SasView/sasdata/pull/228) Fix endianness assumption in data handling
+  - [#235](https://github.com/SasView/sasdata/pull/235) Reorganize refactor data loaders
+  - [#237](https://github.com/SasView/sasdata/pull/237) Centralized importer Class
 
 ## Help desk staffing
 [https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk](https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk)
-- Sep: Jeff (primary) / Marianne
-- Oct: Marianne / Paul Butler — already filled
-- Roster now runs through Jan 2027; confirm Nov+ if needed
+- Roster now runs through Dec 2026 - need secondary for January plus....
 
 ## AOB
