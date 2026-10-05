@@ -121,7 +121,7 @@ All camp activities will take place in the Charles University - Faculty of Scien
 
 Organizing
 ---------
-Contact Information:
+### Contact Information:
 <table>
 <tr>
 <td>
@@ -136,8 +136,7 @@ Prague 1 <br>
 </td>
 </table>
 
-
-Organizing Committee:
+### Organizing Committee:
 -   Dominika Zakutna - ILL and Charles University
 -   Stefan Hricov  - Charles University
 -   Cristian Pilloni  - Charles University
@@ -174,13 +173,14 @@ Organizing Committee:
 ### Project board
 New contributors will probably want to start by working on posted "Good First Issue" items to get their feet wet in understanding how to work in the SasView ecosystem and in the code base. Other important bugs also should be addressed as possible. User documentation and tutorials remain an area with very variable coverage and quality and one that needs work.
 
-Beyond those single issue activities there are currently several major projects being considered for group work at the camp:
-* Data Refactoring project https://github.com/SasView/sasdata/blob/refactor_24_trend/sasdata/refactor_roadmap.rst
-* Generic Scattering Calculator Refactor Project https://github.com/SasView/sasview/wiki/DevNotes_ModelsWG
+Beyond those single issue activities there are a few major projects being considered for group work at the camp:
 * Models Refactoring project https://github.com/SasView/sasview/wiki/DevNotes_ModelsWG
-* Diffraction Perspective (tied to Data Refactoring)
+* The following three projects are very intertwined and a working group will likely bring them together at the camp
+  * Data Refactoring project https://github.com/SasView/sasdata/blob/refactor_24_trend/sasdata/refactor_roadmap.rst
+  * Plotting Refactor project
+  * Diffraction Perspective (tied to Data Refactoring)
 * CI Automation Project
-* Plotting Refactor project
+* AUSAXS integration 
 
 More Details and Project boards will be posted as the time approaches
 
@@ -220,7 +220,6 @@ The tentative Agenda is posted below with details adjusted over the course of th
 </tr class="odd">
 <td><ul>
 <li>09:30 Set up and start work</li>
-<li>11:45 Group Photo</li>
 <li>12:00 Lunch break</li>
 <li>13:00 Work</li>
 <li>18:30 Dinner</li>
@@ -261,6 +260,7 @@ The tentative Agenda is posted below with details adjusted over the course of th
 <tr class="even">
 <td><ul>
 <li>09:00 Regular work</li>
+<li>12:15 Group Photo</li>
 <li>12:30 Lunch break</li>
 <li>13:30 Work</li>
 <li>18:30 Dinner</li>
@@ -284,7 +284,7 @@ The tentative Agenda is posted below with details adjusted over the course of th
 <li>11:00 Regular work</li>
 <li>12:30 Lunch break</li>
 <li>13:30 Work</li>
-<li>18:30 Steak night </li>
+<li>18:30 "Steak" night </li>
 <li>20:30 Social at the hotel bar/lounge</li>
 </ul></td>
 <td><ul>
@@ -303,8 +303,8 @@ The tentative Agenda is posted below with details adjusted over the course of th
 <td><ul>
 <li>9:00 Start Work</li>
 <li>12:30 Lunch break</li>
-<li>13:30 Work</li>
-<li>18:30 Dinner</li>
+<li>14:00 Activity (TBA)
+<li>20:00 Dinner</li>
 <li>20:30 Social at the hotel bar/lounge</li>
 </ul></td>
 <td><ul>
@@ -323,8 +323,8 @@ The tentative Agenda is posted below with details adjusted over the course of th
 <li>09:00 Functionality and code review of pull requests from previous days</li>
 <li>11:00 Regular work</li>
 <li>12:45 Lunch break</li>
-<li>14:00 Activity (TBA)
-<li>20:00 Dinner</li>
+<li>13:30 Work</li>
+<li>18:30 Dinner</li>
 </ul></td>
 <td><ul>
 <li><a href="ContributorCampXV_Posters">Posters</a> all day</li>
