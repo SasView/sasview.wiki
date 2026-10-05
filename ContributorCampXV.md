@@ -115,7 +115,6 @@ All camp activities will take place in the Charles University - Faculty of Scien
 <img width="1030" height="589" alt="map-1" src="https://github.com/user-attachments/assets/8424ff0a-53f6-46a8-864f-4a390324c9eb" />
 
 
-
 ### WiFi
 * Eduroam is available throughout the venue and will be the main wifi access point
 * For those who do not have an eduroam account, alternative wifi access will be provided however it would be very helpful to know ahead of time if you will need such access.
@@ -145,6 +144,32 @@ Organizing Committee:
 -   Romain Conan  - Charles University
 -   Paul Butler - NIST, UTK and UD
 
+### Current Participant List
+
+
+| Participant | Affiliation | Est Arrival | Est Departure | Hotel | Notes |
+| --- | --- | --- | --- | --- | --- |
+| Paul Butler | NIST | Nov 1 | Nov 11 | Hermitage | Everything booked|
+| Santiago Fernandez-Bordin| ESS | Nov 2 | Nov 7 | | |
+| Romain Connan | Charles Uninversity | Nov 2 | Nov 9 | | |
+| Miguel Gonzales | ILL | Nov 5 | Nov 10 | | |
+| Paul Groskopf | ILL | Nov 2 | Nov 9 | | |
+| Oliver Hamond | ESS | Nov 2 | Nov 9 | | |
+| Dirk Honecker | STFC | | | | |
+| Marianne Imperor | CNRS | Nov 2 | Nov 10 | | |
+| Sebastian Jack | ESS | Nov 5 | Nov 9 | | |
+| Andrew Jackson | ESS | Nov 2 | Nov 10 | | |
+| Paul Kienzle | NIST | Nov 2 | Nov 10 | | |
+| Jeff Krzywon | NIST | Nov 2| Nov 10 | | |
+| Kristian Lytje | Saarland University | Nov 2 | Nov 6 | | |
+| Sarah Mokhtari | INSA | Nov 3| Nov 9 | | |
+| Jeff Pantke | PTB | Nov 2 | Nov 10 | | |
+| Ursula Perez-Salas | ILL | Nov 2| Nov 9 | | |
+| Cristian Pilloni | Charles University | Nov 3 | Nov 11 | | |
+| Piotr Rozyczko | ESS | Nov 6 | Nov 9 | | |
+| Paul Sharp | STFC | Nov 2 | Nov 9 | |  |
+| Annika Stellhorn | ESS | Nov 2 | Nov 10 | | |
+| Dominika Zakutna | ILL/Charles University | Nov 2 | Nov 9 | | |
 
 ### Project board
 New contributors will probably want to start by working on posted "Good First Issue" items to get their feet wet in understanding how to work in the SasView ecosystem and in the code base. Other important bugs also should be addressed as possible. User documentation and tutorials remain an area with very variable coverage and quality and one that needs work.
