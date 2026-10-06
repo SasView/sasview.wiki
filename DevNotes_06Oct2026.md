@@ -92,10 +92,11 @@
 ### [sasmodels](https://github.com/SasView/sasmodels/pulls): 10 open, 4 in draft
   - [#743](https://github.com/SasView/sasmodels/pull/743) Adding peak_pseudo_Voigt model — Author addressed review (7 Sep); last reviewed last week
   - [#752](https://github.com/SasView/sasmodels/pull/752) TCCBox as an optional dependency — Reviewed by @pkienzle
-  - [#754](https://github.com/SasView/sasmodels/pull/754) UTF-8 encoding — New; needs review
-  - [#762](https://github.com/SasView/sasmodels/pull/762) Fix text in math in model docs
-  - [#764](https://github.com/SasView/sasmodels/pull/764) Adds gaussian quadrature points for adaptive integration for python
-  - [#764](https://github.com/SasView/sasmodels/pull/765) View plugin docs with sasmodels.compare
+  - [#754](https://github.com/SasView/sasmodels/pull/754) UTF-8 encoding — **NEEDS DISCUSSION**
+  - [#762](https://github.com/SasView/sasmodels/pull/762) Fix text in math in model docs -- APPROVED- READY TO MERGE?
+  - [#764](https://github.com/SasView/sasmodels/pull/764) Adds gaussian quadrature points for adaptive integration for python - New - needs review
+  - [#765](https://github.com/SasView/sasmodels/pull/765) View plugin docs with sasmodels.compare - Needs functionality review
+
 ### [sasdata](https://github.com/SasView/sasdata/pulls): 5 open, 2 in draft
   - [#228](https://github.com/SasView/sasdata/pull/228) Fix endianness assumption in data handling
   - [#235](https://github.com/SasView/sasdata/pull/235) Reorganize refactor data loaders
