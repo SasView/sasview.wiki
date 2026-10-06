@@ -70,7 +70,7 @@
   - James adding rst files for top lever overviews
 
 ## PRs
-### [sasview](https://github.com/SasView/sasview/pulls): 27 open, 12 in draft
+### [sasview](https://github.com/SasView/sasview/pulls): 28 open, 13 in draft
 - Bug fixes and feature upgrades
   - **[#4118](https://github.com/SasView/sasview/pull/4118) 3993: Remove non-existent models from the FittingWidget - Needs review, may fix 6.2.1 issue**
   - **[#4135](https://github.com/SasView/sasview/pull/4135) Invariant Perspective Fixes - Approved by James, needs review by Paul Butler**
