@@ -1,4 +1,3 @@
-# NOTE: WORK IN PROGRESS - START FROM COPY OF 2 WEEKS AGO
 ## General updates (roundtable)
 - Refactoring Project (Paul S., James)
   - Any remaining PRs waiting for review?
