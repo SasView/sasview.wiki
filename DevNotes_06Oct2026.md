@@ -90,7 +90,7 @@
   - [#4099](https://github.com/SasView/sasview/pull/4099) Allow pytest on an editable install — New follow-up after #3974 merge - STATUS OF ERRORS?
 
 ### [sasmodels](https://github.com/SasView/sasmodels/pulls): 10 open, 4 in draft
-  - [#743](https://github.com/SasView/sasmodels/pull/743) Adding peak_pseudo_Voigt model — Author addressed review (7 Sep); last reviewed last week
+  - [#743](https://github.com/SasView/sasmodels/pull/743) Adding peak_pseudo_Voigt model — Author addressed review (30 Sep); **needs final approval**
   - [#752](https://github.com/SasView/sasmodels/pull/752) TCCBox as an optional dependency — Reviewed by @pkienzle
   - [#754](https://github.com/SasView/sasmodels/pull/754) UTF-8 encoding — **NEEDS DISCUSSION**
   - [#762](https://github.com/SasView/sasmodels/pull/762) Fix text in math in model docs -- APPROVED- READY TO MERGE?
