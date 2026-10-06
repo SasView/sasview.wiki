@@ -98,9 +98,9 @@
   - [#765](https://github.com/SasView/sasmodels/pull/765) View plugin docs with sasmodels.compare - Needs functionality review
 
 ### [sasdata](https://github.com/SasView/sasdata/pulls): 5 open, 2 in draft
-  - [#228](https://github.com/SasView/sasdata/pull/228) Fix endianness assumption in data handling
-  - [#235](https://github.com/SasView/sasdata/pull/235) Reorganize refactor data loaders
-  - [#237](https://github.com/SasView/sasdata/pull/237) Centralized importer Class
+  - [#228](https://github.com/SasView/sasdata/pull/228) Fix endianness assumption in data handling - NEEDS REVIEW
+  - [#235](https://github.com/SasView/sasdata/pull/235) Reorganize refactor data loaders --> refactor --issues addressed?
+  - [#237](https://github.com/SasView/sasdata/pull/237) Centralized importer Class --> refactor -- approved but failing tests...
 
 ## Help desk staffing
 [https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk](https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk)
