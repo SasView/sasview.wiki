@@ -44,7 +44,7 @@
   - [Master issue](https://github.com/SasView/sasview/issues/4084) — **6 of 12** tracker items closed
   - Still open on the tracker:
     - [#4081](https://github.com/SasView/sasview/issues/4081) Multiple / batch slicing incompatibilities — no PR - probably leave aside now
-    - [#3986](https://github.com/SasView/sasview/issues/3986) Invariant upgrade part II - PR for bug fixes incoming
+    - [#3986](https://github.com/SasView/sasview/issues/3986) Invariant upgrade part II - PR for bug fixes incoming  see [#4135]
     - [#3993](https://github.com/SasView/sasview/issues/3993) Leftover crumbs when renaming a model - potentially covered by [#4118](https://github.com/SasView/sasview/pull/4118)
     - [#3981](https://github.com/SasView/sasview/issues/3981) Pinned deps not used for release-branch PR builds
     - [#4108](https://github.com/SasView/sasview/issues/4108) Form-factor plugin docs (pure-Python P(Q))
