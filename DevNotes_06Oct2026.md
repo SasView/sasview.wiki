@@ -79,15 +79,15 @@
   - [#4077](https://github.com/SasView/sasview/pull/4077) SASBDB export — **New; needs review**
   - [#4097](https://github.com/SasView/sasview/pull/4097) UTF-8 encoding — **New; needs review**
   - [#4110](https://github.com/SasView/sasview/pull/4110) Ghost polydispersity function comboboxes (#4105) — CAN THIS BE MERGED?
-  - [#4124](https://github.com/SasView/sasview/pull/4124) Allow MDI area windows to be detached/reattached on demand
-  - [#4133](https://github.com/SasView/sasview/pull/4133) Mumag refactor to refactoring branch
-  - [#4144](https://github.com/SasView/sasview/pull/4144) Detachable Windows
-  - [#4151](https://github.com/SasView/sasview/pull/4151) Begin plotting refactor integration
+  - [#4124](https://github.com/SasView/sasview/pull/4124) Allow MDI area windows to be detached/reattached on demand -> refactor24
+  - [#4133](https://github.com/SasView/sasview/pull/4133) Mumag refactor to refactoring branch -> refactor24
+  - [#4144](https://github.com/SasView/sasview/pull/4144) Detachable Windows - how does this relate to 4151? READY EXCEPT FOR SEG FAULT?
+  - [#4151](https://github.com/SasView/sasview/pull/4151) Begin plotting refactor integration -> refactor24
 - CI / developer tooling
   - [#3842](https://github.com/SasView/sasview/pull/3842) Add pixi configuration — Technical group to review (camp project)
   - [#3932](https://github.com/SasView/sasview/pull/3932) Attach binaries to release page on tag — Still needs review (quiet since May)
-  - [#4087](https://github.com/SasView/sasview/pull/4087) Flatpak automated update script — Paul Sharp is reviewing
-  - [#4099](https://github.com/SasView/sasview/pull/4099) Allow pytest on an editable install — New follow-up after #3974 merge
+  - [#4087](https://github.com/SasView/sasview/pull/4087) Flatpak automated update script —  — CODE APPROVED - NEEDS functionality test? Who can do?
+  - [#4099](https://github.com/SasView/sasview/pull/4099) Allow pytest on an editable install — New follow-up after #3974 merge - STATUS OF ERRORS?
 
 ### [sasmodels](https://github.com/SasView/sasmodels/pulls): 10 open, 4 in draft
   - [#743](https://github.com/SasView/sasmodels/pull/743) Adding peak_pseudo_Voigt model — Author addressed review (7 Sep); last reviewed last week
