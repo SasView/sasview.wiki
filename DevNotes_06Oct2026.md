@@ -75,10 +75,10 @@
   - **[#4118](https://github.com/SasView/sasview/pull/4118) 3993: Remove non-existent models from the FittingWidget may fix 6.2.1 issue - READY TO MERGE?**
   - **[#4135](https://github.com/SasView/sasview/pull/4135) Invariant Perspective Fixes - Status of concerns?**
   - [#4067](https://github.com/SasView/sasview/pull/4067) Fix the fit_started flag enablement — READY TO MERGE?
-  - [#4077](https://github.com/SasView/sasview/pull/4077) SASBDB export
-  - [#4097](https://github.com/SasView/sasview/pull/4097) UTF-8 encoding — New; needs review
-  - [#4110](https://github.com/SasView/sasview/pull/4110) Ghost polydispersity function comboboxes (#4105) — Approved but not merged
-  - [#4111](https://github.com/SasView/sasview/pull/4111) App-wide event filter / plugin model error (#4109) — New; needs review
+  - [#4077](https://github.com/SasView/sasview/pull/4077) SASBDB export — **New; needs review**
+  - [#4097](https://github.com/SasView/sasview/pull/4097) UTF-8 encoding — **New; needs review**
+  - [#4110](https://github.com/SasView/sasview/pull/4110) Ghost polydispersity function comboboxes (#4105) — CAN THIS BE MERGED?
+  - [#4111](https://github.com/SasView/sasview/pull/4111) App-wide event filter / plugin model error (#4109) — READY TO MERGE?
   - [#4124](https://github.com/SasView/sasview/pull/4124) Allow MDI area windows to be detached/reattached on demand
   - [#4133](https://github.com/SasView/sasview/pull/4133) Mumag refactor to refactoring branch
   - [#4144](https://github.com/SasView/sasview/pull/4144) Detachable Windows
