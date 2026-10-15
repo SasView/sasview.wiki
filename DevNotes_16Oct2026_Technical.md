@@ -32,6 +32,7 @@ Demo of Free-Form SAS work by Yugal Khanal (STFC)
     * This means that there are no installers for Release Candidate 1.
     * PR [#4161](https://github.com/SasView/sasview/pull/4161) has addressed this by temporarily disabling Windows signing.
     * Any further updates?
+    * When do other signing certificates expire?
   * Please test this and give feedback!
 
 **ADRs and other Discussion**
