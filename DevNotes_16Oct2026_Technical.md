@@ -29,6 +29,7 @@ Demo of Free-Form SAS work by Yugal Khanal (STFC)
     * This was necessitated by discovery of a bug in the CI, which showed that versions of dependencies were not being updated due to cached environments being used instead.
     * Is our approach to release branches the right one? For this release, we created a branch from the v6.2.0 tag, and therefore used those pinned dependencies throughout the development/release cycle.
   * We also found that the CI failed for the first Release Candidate due to the subscription for the Windows signing expiring on 8th October.
+    * This means that there are no installers for Release Candidate 1.
     * PR [#4161](https://github.com/SasView/sasview/pull/4161) has addressed this by temporarily disabling Windows signing.
     * Any further updates?
   * Please test this and give feedback!
