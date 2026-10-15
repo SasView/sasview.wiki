@@ -12,7 +12,7 @@ Demo of Free-Form SAS work by Yugal Khanal (STFC)
   * WIP:
      * Project Board: https://github.com/orgs/SasView/projects/30
   * Adam Washington is working on SasData refactored reader issues next week. The previous PRs have now been merged.
-  * Next Hackathon - Early December - Dates TBD
+  * Next Hackathon - Early December - [Doodle poll](https://doodle.com/group-poll/participate/e33lj39e)
 * Planning for Contributor Camp
   * James to present the current status of the refactor project(?). Would need to be Nov. 3 or 4 (or 6/7/8 am-ish PST on a later day).
   * Expected projects to be worked on
