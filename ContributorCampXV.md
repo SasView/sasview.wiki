@@ -155,7 +155,7 @@ Prague 1 <br>
 | Miguel Gonzales | ILL | Nov 5 | Nov 10 | | |
 | Paul Groskopf | ILL | Nov 2 | Nov 9 | | |
 | Oliver Hamond | ESS | Nov 2 | Nov 9 | | |
-| Dirk Honecker | STFC | | | | |
+| Dirk Honecker | STFC |Nov 2| Nov 8| | |
 | Marianne Imperor | CNRS | Nov 2 | Nov 10 | | |
 | Sebastian Jack | ESS | Nov 5 | Nov 9 | | |
 | Andrew Jackson | ESS | Nov 2 | Nov 10 | | |
