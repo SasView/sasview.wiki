@@ -217,19 +217,21 @@ The tentative Agenda is posted below with details adjusted over the course of th
 </tr>
 <tr class="even">
 <td colspan="2"><ul>
-<li>09:00 Start with orientation and general organizational stuff</li>
+<li>09:00 Orientation and general organizational stuff</li>
+<li>09:15 Planning discussion</li>
 </ul></td>
 </tr class="odd">
 <td><ul>
-<li>09:30 Set up and start work</li>
-<li>12:00 Lunch break</li>
+<li>10:00 WG organizational breakouts</li>
+<li>11:00 Start work</li>
+<li>12:30 Lunch break</li>
 <li>13:00 Work</li>
-<li>18:30 Dinner</li>
-<li>20:00 Social at the hotel bar/lounge </li>
+<li>19:00 Dinner</li>
+<li>20:30 Social at the hotel bar/lounge </li>
 </ul></td>
 <td><ul>
-<li>09:30 Introduction to using github and slack with SasView (repos, branches, issues, discussions, pull requests, wikis, etc) - <b>TBA</b></li>
-<li>13:00 Introduction to model and documentation writing (SasView editors, rst and latex) - <b>TBA</b></li>
+<li>13:30 Introduction to using github and slack with SasView (repos, branches, issues, discussions, pull requests, wikis, etc) - <b>TBA</b></li>
+<li>15:00 Introduction to model and documentation writing (SasView editors, rst and latex) - <b>TBA</b></li>
 <li><a href="ContributorCampXV_Posters">Posters</a> all day</li>
 <li>Breakout Group Discussions as needed</li>
 </ul></td>
