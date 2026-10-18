@@ -223,6 +223,10 @@ The tentative Agenda is posted below with details adjusted over the course of th
 </tr class="odd">
 <td><ul>
 <li>10:00 WG organizational breakouts</li>
+<ul>
+<li>Data/plotting Refactor/SAD</li>
+<li>Models refactoring</li>
+<li>Other?</li></ul>
 <li>11:00 Start work</li>
 <li>12:30 Lunch break</li>
 <li>13:00 Work</li>
