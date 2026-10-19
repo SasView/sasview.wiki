@@ -2,34 +2,33 @@
 - No meeting on November 3rd
 
 ## General updates (roundtable)
-- Refactoring Project (Paul S., James)
-  - Any remaining PRs waiting for review?
-  - Plotting refactor
-    - Plotting refactoring is being integrated with the sasview data refactor branch.
-  - When will the next refactoring hackathon be held? 
+- Technical Meeting Updates (Paul S.)
 - Any SASBDB integration project updates? (Wojciech)
   - Pr stack on main:
     - Waiting for review [#4077](https://github.com/SasView/sasview/pull/4077)
     - Drafts: export core, [#4078](https://github.com/SasView/sasview/pull/4078) export dialog/Tools menu, [#4079](https://github.com/SasView/sasview/pull/4079) fitting auto-fill + CorMap
 - [Generic Scattering Calculator](https://github.com/SasView/sasview/wiki/DevNotes_GSC_WG) redesign working group (Wojciech)
-  - Temporarily on back burner. No longer aiming for contriubutor camp
+  - Temporarily on back burner. No longer aiming for contributor camp
   - Targeting a focused hackathon in 2027
-- Sasmodels working group (refactoring / marketplace vs core) (Butler)
-  - Meeting held on Oct 23 and list updated for contributor camp
-  - Prioritization exercise still waiting for Paul to send out
-  - Marketplace.sasview.org has been upgraded in preparation for the camp
-    - It now runs from the CI on github/marketplace (was completely decoupled from github)
-    - Upgraded from python 3.8 to 3.12 and Django 4.2.30 to Django 5.2.17
-    - Fix for files not uploading applied
-  - [Wiki page](https://github.com/SasView/sasview/wiki/DevNotes_ModelsWG)
-- Contributor Camps (Butler)
+
+## Contributor Camps (Butler)
   - Camp XV — Prague, **3–9 Nov 2026** — [planning/info page](https://github.com/SasView/sasview/wiki/ContributorCampXV)
     - Currently 21 attendees effectively confirmed with 2 to 3 more in discussion 
     - Poster session — SasView usage in your research, including how AI is used or would help
       - Reminder + poster theme still to go to the developer list (Butler)
     - Expected camp projects: Envisioning two main working groups with other ad hoc items  like  Other release automation and bug/maintenance fixes
       - sasmodels rework
+        - Sasmodels working group (refactoring / marketplace vs core)
+          - Meeting held on Oct 23 and list updated for contributor camp
+          - Prioritization exercise still waiting for Paul to send out
+          - Marketplace.sasview.org has been upgraded in preparation for the camp
+            - It now runs from the CI on github/marketplace (was completely decoupled from github)
+            - Upgraded from python 3.8 to 3.12 and Django 4.2.30 to Django 5.2.17
+            - Fix for files not uploading applied
+          - [Wiki page](https://github.com/SasView/sasview/wiki/DevNotes_ModelsWG)
       - Joint magnetic/diff SAS, data refactor and plot refactoring
+        - Refactoring Project
+          - Next Hackathon - Early December - [Doodle poll](https://doodle.com/group-poll/participate/e33lj39e)
     - Discussion planning
       - AI discussion (for contributions and for users)
       - Expanded roadmap discussion: what is missing for the community and who can contribute or find resources to fill the gaps
@@ -37,23 +36,11 @@
 
 ## Discussions
 - 6.2.1 Release - Paul Sharp
-   - Timeline:
-     - Code freeze: Friday 9th October
-     - Release: Friday 23rd October
-  - [Master issue](https://github.com/SasView/sasview/issues/4084) — **6 of 12** tracker items closed
-  - Still open on the tracker:
-    - [#4081](https://github.com/SasView/sasview/issues/4081) Multiple / batch slicing incompatibilities — no PR - probably leave aside now
-    - [#3986](https://github.com/SasView/sasview/issues/3986) Invariant upgrade part II - PR for bug fixes incoming  see [#4135]
-    - [#3993](https://github.com/SasView/sasview/issues/3993) Leftover crumbs when renaming a model - potentially covered by [#4118](https://github.com/SasView/sasview/pull/4118)
-    - [#3981](https://github.com/SasView/sasview/issues/3981) Pinned deps not used for release-branch PR builds
-    - [#4108](https://github.com/SasView/sasview/issues/4108) Form-factor plugin docs (pure-Python P(Q))
-    - [#4109](https://github.com/SasView/sasview/issues/4109) Plugin model error — PR [#4111](https://github.com/SasView/sasview/pull/4111)
-  - Also in flight / discussed for 6.2.1:
-    - [#4067](https://github.com/SasView/sasview/pull/4067) `fit_started` flag — Krzywon tested, wants more before approve; reviewer now Butler
-    - [#4110](https://github.com/SasView/sasview/pull/4110) ghost polydispersity comboboxes ([#4105](https://github.com/SasView/sasview/issues/4105), found after #4072)
-      - Both of these PRs have been approved but not merged. Why is this, and should they be included in 6.2.1?
-    - sasmodels [#722](https://github.com/SasView/sasmodels/pull/722) fractal S(Q) at small Q — listed at technical meeting
-    - Include newly merged models from [#719](https://github.com/SasView/sasmodels/pull/719)?
+  - Timeline:
+    - Code freeze: Friday 9th October
+    - RC2 released Oct. 19: https://github.com/SasView/sasview/releases/tag/v6.2.1rc2 (installers available at https://github.com/SasView/sasview/actions/runs/39248981102 for now)
+    - Final release: TBD (Windows signing issue)
+  - [Master issue](https://github.com/SasView/sasview/issues/4084) — **7 of 12** tracker items closed
   - Packaging leftovers from technical meeting:
     - conda-forge 6.2.0: [sasview-feedstock #56](https://github.com/conda-forge/sasview-feedstock/pull/56) still open (Azure/GHA failed; automerge blocked)
     - pyausaxs: no conda build; pip wheel issues on Intel Macs — James/Marie + Kristian — still waiting for release tag?
