@@ -24,13 +24,12 @@
   - [Wiki page](https://github.com/SasView/sasview/wiki/DevNotes_ModelsWG)
 - Contributor Camps (Butler)
   - Camp XV — Prague, **3–9 Nov 2026** — [planning/info page](https://github.com/SasView/sasview/wiki/ContributorCampXV)
-
     - Currently 21 attendees effectively confirmed with 2 to 3 more in discussion 
     - Poster session — SasView usage in your research, including how AI is used or would help
       - Reminder + poster theme still to go to the developer list (Butler)
-    - Expected camp projects: Envisioning two main working groups with other ad hoc items  like  Other release automation, pixi (Marie) and bug/maintenance fixes
+    - Expected camp projects: Envisioning two main working groups with other ad hoc items  like  Other release automation and bug/maintenance fixes
       - sasmodels rework
-      - Discussion about a joint magnetic/diff SAS, data refactor and plot refactoring
+      - Joint magnetic/diff SAS, data refactor and plot refactoring
     - Discussion planning
       - AI discussion (for contributions and for users)
       - Expanded roadmap discussion: what is missing for the community and who can contribute or find resources to fill the gaps
@@ -70,15 +69,10 @@
   - James adding rst files for top lever overviews
 
 ## PRs
-### [sasview](https://github.com/SasView/sasview/pulls): 28 open, 13 in draft
+### [sasview](https://github.com/SasView/sasview/pulls): 23 open, 15 in draft
 - Bug fixes and feature upgrades
-  - **[#4111](https://github.com/SasView/sasview/pull/4111) App-wide event filter / plugin model error (#4109) — READY TO MERGE?**
-  - **[#4118](https://github.com/SasView/sasview/pull/4118) 3993: Remove non-existent models from the FittingWidget may fix 6.2.1 issue - READY TO MERGE?**
-  - **[#4135](https://github.com/SasView/sasview/pull/4135) Invariant Perspective Fixes - Status of concerns?**
-  - [#4067](https://github.com/SasView/sasview/pull/4067) Fix the fit_started flag enablement — READY TO MERGE?
   - [#4077](https://github.com/SasView/sasview/pull/4077) SASBDB export — **New; needs review**
   - [#4097](https://github.com/SasView/sasview/pull/4097) UTF-8 encoding — **New; needs review**
-  - [#4110](https://github.com/SasView/sasview/pull/4110) Ghost polydispersity function comboboxes (#4105) — CAN THIS BE MERGED?
   - [#4124](https://github.com/SasView/sasview/pull/4124) Allow MDI area windows to be detached/reattached on demand -> refactor24
   - [#4133](https://github.com/SasView/sasview/pull/4133) Mumag refactor to refactoring branch -> refactor24
   - [#4144](https://github.com/SasView/sasview/pull/4144) Detachable Windows - how does this relate to 4151? NEEDS FINAL REVIEW (seg faults fixed?)
@@ -89,18 +83,15 @@
   - [#4087](https://github.com/SasView/sasview/pull/4087) Flatpak automated update script —  — CODE APPROVED - NEEDS functionality test? Who can do?
   - [#4099](https://github.com/SasView/sasview/pull/4099) Allow pytest on an editable install — New follow-up after #3974 merge - STATUS OF ERRORS?
 
-### [sasmodels](https://github.com/SasView/sasmodels/pulls): 10 open, 4 in draft
+### [sasmodels](https://github.com/SasView/sasmodels/pulls): 9 open, 4 in draft
   - [#743](https://github.com/SasView/sasmodels/pull/743) Adding peak_pseudo_Voigt model — Author addressed review (30 Sep); **needs final approval**
   - [#752](https://github.com/SasView/sasmodels/pull/752) TCCBox as an optional dependency — Reviewed by @pkienzle
   - [#754](https://github.com/SasView/sasmodels/pull/754) UTF-8 encoding — **NEEDS DISCUSSION**
-  - [#762](https://github.com/SasView/sasmodels/pull/762) Fix text in math in model docs -- APPROVED- READY TO MERGE?
   - [#764](https://github.com/SasView/sasmodels/pull/764) Adds gaussian quadrature points for adaptive integration for python - New - needs review
   - [#765](https://github.com/SasView/sasmodels/pull/765) View plugin docs with sasmodels.compare - Needs functionality review
 
-### [sasdata](https://github.com/SasView/sasdata/pulls): 5 open, 2 in draft
+### [sasdata](https://github.com/SasView/sasdata/pulls): 3 open, 2 in draft
   - [#228](https://github.com/SasView/sasdata/pull/228) Fix endianness assumption in data handling - NEEDS REVIEW
-  - [#235](https://github.com/SasView/sasdata/pull/235) Reorganize refactor data loaders --> refactor --issues addressed?
-  - [#237](https://github.com/SasView/sasdata/pull/237) Centralized importer Class --> refactor -- approved but failing tests...
 
 ## Help desk staffing
 [https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk](https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk)
