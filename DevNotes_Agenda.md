@@ -4,7 +4,7 @@
 * Dec 1, 2026 - Paul Sharp
 * Nov 17, 2026 - Wojciech Potrzebowski
 * Nov 3, 2026 - SKIP = start of Contributor Camp
-* Oct 20, 2026 - Jeff Krzywon
+* [Oct 20, 2026](DevNotes_20Oct2026) - Jeff Krzywon
 * [Oct 6, 2026](DevNotes_06Oct2026) - Paul Butler
 * [Sep 22, 2026](DevNotes_22Sep2026) - Paul Sharp
 * [Sep 8, 2026](DevNotes_08Sep2026) - Wojciech Potrzebowski
