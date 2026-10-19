@@ -200,8 +200,8 @@ The tentative Agenda is posted below with details adjusted over the course of th
 <col width="50%" />
 </colgroup>
 <tbody>
-<th> Room TBA - Working groups</th>
-<th>Room TBA - training/tutorials/discussion groups</th>
+<th> Chemistry Library - Plenary </th>
+<th>Room 400 (242, 304B) - training/tutorials/discussion groups</th>
 <tr class="odd">
 <td colspan="2"><h3 align="center">Monday November 2nd</h3></td>
 </tr>
@@ -217,6 +217,7 @@ The tentative Agenda is posted below with details adjusted over the course of th
 </tr>
 <tr class="even">
 <td colspan="2"><ul>
+<li><a href="ContributorCampXV_Posters">Posters</a> all day</li>
 <li>09:00 Orientation and general organizational stuff</li>
 <li>09:15 Planning discussion</li>
 </ul></td>
@@ -234,9 +235,8 @@ The tentative Agenda is posted below with details adjusted over the course of th
 <li>20:30 Social at the hotel bar/lounge </li>
 </ul></td>
 <td><ul>
-<li>13:30 Introduction to using github and slack with SasView (repos, branches, issues, discussions, pull requests, wikis, etc) - <b>TBA</b></li>
+<li>13:30 Introduction to community development: issues, Pull Requests, reviews, merging etc - <b>TBA</b></li>
 <li>15:00 Introduction to model and documentation writing (SasView editors, rst and latex) - <b>TBA</b></li>
-<li><a href="ContributorCampXV_Posters">Posters</a> all day</li>
 <li>Breakout Group Discussions as needed</li>
 </ul></td>
 </tr>
@@ -245,6 +245,7 @@ The tentative Agenda is posted below with details adjusted over the course of th
 </tr>
 <tr class="even">
 <td><ul>
+<li>Breakout Group Discussions as needed</li>
 <li>09:00 Start work</li>
 <li>12:30 Lunch break</li>
 <li>13:30 Work</li>
@@ -252,10 +253,8 @@ The tentative Agenda is posted below with details adjusted over the course of th
 <li>20:00 Social at the hotel bar/lounge </li>
 </ul></td>
 <td><ul>
-<li>09:00 Pull Request reviews: functionality and code reviews - <b>TBA</b></li>
 <li>13:30 Introduction to basic SasView code structure - <b>TBA</b></li>
 <li><a href="ContributorCampXV_Posters">Posters</a> all day</li>
-<li>Breakout Group Discussions as needed</li>
 <ul>
 <li>TBA</li>
 <li>TBA</li>
@@ -267,6 +266,7 @@ The tentative Agenda is posted below with details adjusted over the course of th
 </tr>
 <tr class="even">
 <td><ul>
+<li><a href="ContributorCampXV_Posters">Posters</a> all day</li>
 <li>09:00 Regular work</li>
 <li>12:15 Group Photo</li>
 <li>12:30 Lunch break</li>
@@ -275,7 +275,6 @@ The tentative Agenda is posted below with details adjusted over the course of th
 <li>20:00 Social at the hotel bar/lounge </li>
 </ul></td>
 <td><ul>
-<li><a href="ContributorCampXV_Posters">Posters</a> all day</li>
 <li>Breakout Group Discussions as needed</li>
 <ul>
 <li>TBA</li>
@@ -288,6 +287,7 @@ The tentative Agenda is posted below with details adjusted over the course of th
 </tr>
 <tr class="even">
 <td><ul>
+<li><a href="ContributorCampXV_Posters">Posters</a> all day</li>
 <li>09:00 Functionality and code review of pull requests from previous days</li>
 <li>11:00 Regular work</li>
 <li>12:30 Lunch break</li>
@@ -296,7 +296,6 @@ The tentative Agenda is posted below with details adjusted over the course of th
 <li>20:30 Social at the hotel bar/lounge</li>
 </ul></td>
 <td><ul>
-<li><a href="ContributorCampXV_Posters">Posters</a> all day</li>
 <li>Breakout Group Discussions as needed</li>
 <ul>
 <li>TBA</li>
@@ -309,6 +308,7 @@ The tentative Agenda is posted below with details adjusted over the course of th
 </tr>
 <tr class="even">
 <td><ul>
+<li><a href="ContributorCampXV_Posters">Posters</a> all day</li>
 <li>9:00 Start Work</li>
 <li>12:30 Lunch break</li>
 <li>14:00 Activity (TBA)
@@ -316,7 +316,6 @@ The tentative Agenda is posted below with details adjusted over the course of th
 <li>20:30 Social at the hotel bar/lounge</li>
 </ul></td>
 <td><ul>
-<li><a href="ContributorCampXV_Posters">Posters</a> all day</li>
 <li>Breakout Group Discussions as needed</li>
 <ul>
 <li>TBA</li>
@@ -328,6 +327,7 @@ The tentative Agenda is posted below with details adjusted over the course of th
 </tr>
 <tr class="even">
 <td><ul>
+<li><a href="ContributorCampXV_Posters">Posters</a> all day</li>
 <li>09:00 Functionality and code review of pull requests from previous days</li>
 <li>11:00 Regular work</li>
 <li>12:45 Lunch break</li>
@@ -335,7 +335,6 @@ The tentative Agenda is posted below with details adjusted over the course of th
 <li>18:30 Dinner</li>
 </ul></td>
 <td><ul>
-<li><a href="ContributorCampXV_Posters">Posters</a> all day</li>
 <li>Breakout Group Discussions as needed</li>
 <ul>
 <li>TBA</li>
@@ -348,6 +347,7 @@ The tentative Agenda is posted below with details adjusted over the course of th
 </tr>
 <tr class="even">
 <td><ul>
+<li><a href="ContributorCampXV_Posters">Posters</a> all day</li>
 <li>09:00 Pull Request reviews/discussions </li>
 <li>11:30 FINAL SPRINT</li>
 <li>12:15 Pizza Lunch (catered)</li>
@@ -357,7 +357,6 @@ The tentative Agenda is posted below with details adjusted over the course of th
 </ul></td>
 <td>
 <ul>
-<li><a href="ContributorCampXV_Posters">Posters</a> all day</li>
 <li>Breakout Group Discussions as needed</li>
 <ul>
 <li>TBA</li>
