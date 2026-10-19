@@ -162,7 +162,7 @@ Prague 1 <br>
 | Paul Kienzle | NIST | Nov 2 | Nov 10 | | |
 | Jeff Krzywon | NIST | Nov 2| Nov 10 | | |
 | Kristian Lytje | Saarland University | Nov 2 | Nov 6 | | |
-| Sarah Mokhtari | INSA | Nov 3| Nov 9 | | |
+| Sara Mokhtari | INSA | Nov 3| Nov 9 | | |
 | Jeff Pantke | PTB | Nov 2 | Nov 10 | | |
 | Jan Skov Pedersen| Aarhus University | Nov 2 | Nov 5| | |
 | Ursula Perez-Salas | ILL | Nov 2| Nov 9 | | |
