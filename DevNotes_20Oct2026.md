@@ -17,6 +17,7 @@
     - Poster session — SasView usage in your research, including how AI is used or would help
       - Reminder + poster theme still to go to the developer list (Butler)
     - Expected camp projects: Envisioning two main working groups with other ad hoc items  like  Other release automation and bug/maintenance fixes
+      - Need Kanban boards for each sub project
       - sasmodels rework
         - Sasmodels working group (refactoring / marketplace vs core)
           - Meeting held on Oct 23 and list updated for contributor camp
