@@ -245,7 +245,7 @@ The tentative Agenda is posted below with details adjusted over the course of th
 </tr>
 <tr class="even">
 <td><ul>
-<li>Breakout Group Discussions as needed</li>
+<li><a href="ContributorCampXV_Posters">Posters</a> all day</li>
 <li>09:00 Start work</li>
 <li>12:30 Lunch break</li>
 <li>13:30 Work</li>
@@ -254,7 +254,7 @@ The tentative Agenda is posted below with details adjusted over the course of th
 </ul></td>
 <td><ul>
 <li>13:30 Introduction to basic SasView code structure - <b>TBA</b></li>
-<li><a href="ContributorCampXV_Posters">Posters</a> all day</li>
+<li>Breakout Group Discussions as needed</li>
 <ul>
 <li>TBA</li>
 <li>TBA</li>
