@@ -158,7 +158,7 @@ Prague 1 <br>
 | Dirk Honecker | STFC |Nov 2| Nov 8| | |
 | Marianne Imperor | CNRS | Nov 2 | Nov 10 | | |
 | Sebastian Jack | ESS | Nov 5 | Nov 9 | | |
-| Andrew Jackson | ESS | Nov 2 | Nov 10 | | |
+| Andrew Jackson | ESS | Nov 2 | Nov 8 | | |
 | Paul Kienzle | NIST | Nov 2 | Nov 10 | | |
 | Jeff Krzywon | NIST | Nov 2| Nov 10 | | |
 | Kristian Lytje | Saarland University | Nov 2 | Nov 6 | | |
