@@ -256,7 +256,7 @@ The tentative Agenda is posted below with details adjusted over the course of th
 <li>13:30 Introduction to basic SasView code structure - <b>TBA</b></li>
 <li>Breakout Group Discussions as needed</li>
 <ul>
-<li>TBA</li>
+<li>How to enable AI development while mitigating risks: tools and guardrails</li>
 <li>TBA</li>
 </ul>
 </ul></td>
@@ -277,13 +277,13 @@ The tentative Agenda is posted below with details adjusted over the course of th
 <td><ul>
 <li>Breakout Group Discussions as needed</li>
 <ul>
-<li>TBA</li>
+<li>How should SasView respond to the evolving use of AI in data analysis</li>
 <li>TBA</li>
 </ul>
 </ul></td>
 </tr>
 <tr class="odd">
-<td colspan="2"><h3 align="center">Friday Friday November 6th</h3></td>
+<td colspan="2"><h3 align="center">Friday November 6th</h3></td>
 </tr>
 <tr class="even">
 <td><ul>
@@ -298,7 +298,7 @@ The tentative Agenda is posted below with details adjusted over the course of th
 <td><ul>
 <li>Breakout Group Discussions as needed</li>
 <ul>
-<li>TBA</li>
+<li>Roadmap Strategy</li>
 <li>TBA</li>
 </ul>
 </ul></td>
@@ -335,9 +335,10 @@ The tentative Agenda is posted below with details adjusted over the course of th
 <li>18:30 Dinner</li>
 </ul></td>
 <td><ul>
+</li>
 <li>Breakout Group Discussions as needed</li>
 <ul>
-<li>TBA</li>
+<li>Perspectives and Tools and how to support new contributions
 <li>TBA</li>
 </ul>
 </ul></td>
