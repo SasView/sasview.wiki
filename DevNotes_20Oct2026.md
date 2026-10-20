@@ -3,6 +3,7 @@
 
 ## General updates (roundtable)
 - Technical Meeting Updates (Paul S.)
+- Refactoring Project Hackathon [Doodle poll](https://doodle.com/group-poll/participate/e33lj39e)
 - Any SASBDB integration project updates? (Wojciech)
   - Pr stack on main:
     - Waiting for review [#4077](https://github.com/SasView/sasview/pull/4077)
@@ -11,29 +12,31 @@
   - Temporarily on back burner. No longer aiming for contributor camp
   - Targeting a focused hackathon in 2027
 
-## Contributor Camps (Butler)
-  - Camp XV — Prague, **3–9 Nov 2026** — [planning/info page](https://github.com/SasView/sasview/wiki/ContributorCampXV)
-    - Currently 21 attendees effectively confirmed with 2 to 3 more in discussion 
-    - Poster session — SasView usage in your research, including how AI is used or would help
-      - Reminder + poster theme still to go to the developer list (Butler)
-    - Expected camp projects: Envisioning two main working groups with other ad hoc items  like  Other release automation and bug/maintenance fixes
-      - Need Kanban boards for each sub project
-      - sasmodels rework
-        - Sasmodels working group (refactoring / marketplace vs core)
-          - Meeting held on Oct 23 and list updated for contributor camp
-          - Prioritization exercise still waiting for Paul to send out
-          - Marketplace.sasview.org has been upgraded in preparation for the camp
-            - It now runs from the CI on github/marketplace (was completely decoupled from github)
-            - Upgraded from python 3.8 to 3.12 and Django 4.2.30 to Django 5.2.17
-            - Fix for files not uploading applied
-          - [Wiki page](https://github.com/SasView/sasview/wiki/DevNotes_ModelsWG)
-      - Joint magnetic/diff SAS, data refactor and plot refactoring
-        - Refactoring Project
-          - Next Hackathon - Early December - [Doodle poll](https://doodle.com/group-poll/participate/e33lj39e)
-    - Discussion planning
-      - AI discussion (for contributions and for users)
-      - Expanded roadmap discussion: what is missing for the community and who can contribute or find resources to fill the gaps
-  - Camp XVI — Soleil submitted — decision late November 2026 — target early Nov 2027
+## [Contributor Camp XV](https://github.com/SasView/sasview/wiki/ContributorCampXV) Prague, 3–9 Nov 2026 (Butler)
+  - Currently ~ 21 attendees 
+  - Poster session — SasView usage in your research, including how AI is used or would help
+    - https://github.com/SasView/sasview/wiki/ContributorCampXV_Posters - enter directly
+    - 4 so far expected.
+    - Reminder + poster theme still to go to the developer list (Butler)
+  - Trainings and schedule - still need presenters
+    - Remove general git training
+    - Refocus PR and PR review etc to "Introduction to community development: issues, Pull Requests, reviews, merging etc"
+    - Refocus code structure to a higher level given the use of AI 
+  - Work Organization: Two major working groups plus other ad hoc items (individual projects, release automation,bug/maintenance fixes, etc.)
+    - Need Kanban boards for each sub project
+    - Working groups envisaged:
+      - infrastructure refactor and Diffraction perspective - **Three subgroups** + integration
+        - Data refactor
+        - Plotting refactor
+        - Diffraction perspective
+      - sasmodels rework (refactoring / marketplace vs core) [Wiki page](https://github.com/SasView/sasview/wiki/DevNotes_ModelsWG)
+  - Current Plenary discussions
+    - Topics
+      - How to enable AI development while mitigating risks: tools and guardrails
+      - How should SasView respond to the evolving use of AI in data analysis
+      - Roadmap Strategy (replacing 5 year update discussion)
+      - Perspectives and Tools and how to support new contributions
+    - What time slots? How to distribute?
 
 ## Discussions
 - 6.2.1 Release - Paul Sharp
