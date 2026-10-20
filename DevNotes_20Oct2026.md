@@ -40,8 +40,8 @@
     - What time slots? How to distribute?
   - Logistical issues
     - Saturday afternoon excursion options- NEED FEEDBACK
-      - [Pilsner Urquell brewery](https://www.prazdrojvisit.cz/en/tours/pilsner-urquell-brewery-tour)
-      - [Staroprame](https://booking.centrumstaropramen.cz/en/) - tour price from $15 to $25 with beer tasting
+      - [Pilsner Urquell brewery](https://www.prazdrojvisit.cz/en/tours/pilsner-urquell-brewery-tour) - in different city but very popular and books up quickly.
+      - [Staroprame brewry](https://booking.centrumstaropramen.cz/en/) - is local tour price from $15 to $25 with beer tasting
       - Walking tour of Prague Castle and or old town 
     - Thursday evening (EX "steak night") --> [Klášterní šenk]: [https://www.klasternisenk.cz/en/])
     - listing of local restaurants for lunch and dinner being posted soon
