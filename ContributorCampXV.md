@@ -271,7 +271,7 @@ The tentative Agenda is posted below with details adjusted over the course of th
 <li>12:15 Group Photo</li>
 <li>12:30 Lunch break</li>
 <li>13:30 Work</li>
-<li>18:30 Group Dinner (ex "steak night")</li>
+<li>18:30 Group Dinner (ex "steak night"): [Klášterní šenk](https://www.klasternisenk.cz/en/)</li>
 <li>20:00 Social at the hotel bar/lounge </li>
 </ul></td>
 <td><ul>
