@@ -271,7 +271,7 @@ The tentative Agenda is posted below with details adjusted over the course of th
 <li>12:15 Group Photo</li>
 <li>12:30 Lunch break</li>
 <li>13:30 Work</li>
-<li>18:30 Dinner</li>
+<li>18:30 Group Dinner (ex "steak night")</li>
 <li>20:00 Social at the hotel bar/lounge </li>
 </ul></td>
 <td><ul>
@@ -311,7 +311,7 @@ The tentative Agenda is posted below with details adjusted over the course of th
 <li><a href="ContributorCampXV_Posters">Posters</a> all day</li>
 <li>9:00 Start Work</li>
 <li>12:30 Lunch break</li>
-<li>14:00 Activity (TBA)
+<li>14:00 Activity/excursions (TBA)
 <li>20:00 Dinner</li>
 <li>20:30 Social at the hotel bar/lounge</li>
 </ul></td>
