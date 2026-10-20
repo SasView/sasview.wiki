@@ -51,7 +51,7 @@
   - Timeline:
     - Code freeze: Friday 9th October
     - RC2 released Oct. 19: https://github.com/SasView/sasview/releases/tag/v6.2.1rc2 (installers available at https://github.com/SasView/sasview/actions/runs/39248981102 for now)
-    - Final release: TBD (Windows signing issue)
+    - Final release: TBD ([Windows signing issue](https://github.com/SasView/sasview/issues/4160) hopefully resolved next week)
   - [Master issue](https://github.com/SasView/sasview/issues/4084) — **7 of 12** tracker items closed
   - Packaging leftovers from technical meeting:
     - conda-forge 6.2.0: [sasview-feedstock #56](https://github.com/conda-forge/sasview-feedstock/pull/56) still open (Azure/GHA failed; automerge blocked)
