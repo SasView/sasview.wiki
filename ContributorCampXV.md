@@ -102,7 +102,10 @@ Driving is not recommended. In particular, parking may be a problem. If necessar
 ### Meals
 Breakfasts are available in the hotel as well as local cafes. For lunch there are many options near the venue. for Monday, November 9, a Pizza lunch will be provided on site during the final sprint. For dinner, there are many restaurants in the area. Normally attendees join together and pick a restaurant, but depending on the group size, booking ahead is probably advised.
 
-[Here are some lunch suggestions](https://github.com/user-attachments/files/33722039/SasView.Camp.XV.Lunch.Guide.pdf) including the address, food type, typical prices and distance from venue
+Here are some lunch suggestions including the address, food type, typical prices and distance from venue:
+<img width="1500" alt="SasView Camp XV Lunch Guide_Page_1" src="https://github.com/user-attachments/assets/004f8ecc-3fd9-459b-ad79-4b6a24e20982" />
+<img width="3000" alt="SasView Camp XV Lunch Guide_Page_2" src="https://github.com/user-attachments/assets/e7942683-b1cb-4633-9990-dc0384fe1257" />
+[or download the files](https://github.com/user-attachments/files/33722039/SasView.Camp.XV.Lunch.Guide.pdf)
 
 _Note that all meals except the Pizza lunch will be the responsibility of the attendees._ 
 
