@@ -19,6 +19,7 @@
     - 4 so far expected.
     - Reminder + poster theme still to go to the developer list (Butler)
   - Trainings and schedule - still need presenters
+    - Start at 13:30 not 9AM (and 2 in the first afternoon) - see work organization below
     - Remove general git training
     - Refocus PR and PR review etc to "Introduction to community development: issues, Pull Requests, reviews, merging etc"
     - Refocus code structure to a higher level given the use of AI 
