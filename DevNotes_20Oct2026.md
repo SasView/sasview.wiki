@@ -38,6 +38,10 @@
       - Roadmap Strategy (replacing 5 year update discussion)
       - Perspectives and Tools and how to support new contributions
     - What time slots? How to distribute?
+  - Logistical issues
+    - Saturday afternoon excursion options
+    - Thursday evening (EX "steak night") --> monastery restaurant/pub
+    - listing of local restaurants for lunch and dinner being prepared
 
 ## Discussions
 - 6.2.1 Release - Paul Sharp
