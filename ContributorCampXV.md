@@ -190,9 +190,11 @@ Beyond those single issue activities there are a few major projects being consid
 More Details and Project boards will be posted as the time approaches
 
 ### Posters
-Posters are expected to be an integral part of the camp. The aim is for them to be posted throughout the workshop in one of the main working areas and serve as focal points for feature and project discussions around the use cases or, in some cases, proposals, featured on them. This could include science cases or other software efforts that could inform discussions, for example on the topics above.
+[Posters](ContributorCampXV_Posters) are expected to be an integral part of the camp. The aim is for them to be posted throughout the workshop in one of the main working areas and serve as focal points for feature and project discussions around the use cases or, in some cases, proposals, featured on them. This could include science cases or other software efforts that could inform discussions, for example on the topics above.
 
 In particular, this time we expect some discussions around the potential and emerging roles of AI, and agentic AI, in the SasView ecosystem. This includes both the developer and user side. Posters that describe how AI is currently being used by you to analyze data or to develop code would be very helpful to those discussions.
+
+Please just edit the wiki with your contribution
 
 ### Tentative Agenda
 
