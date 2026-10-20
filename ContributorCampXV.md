@@ -112,7 +112,7 @@ Venue
 ### Location
 All camp activities will take place in the Charles University - Faculty of Science, Albertov campus, [Chemistry building](https://natur.cuni.cz/en/contacts/maps/campus-map/building-hlavova-8) at [Hlavova 2030/8](https://www.google.com/maps/place/Department+of+Chemistry,+Charles+University+in+Prague/@50.06829,14.4248494,17z/data=!3m1!4b1!4m6!3m5!1s0x470b9461b0bac047:0x78aba3fd03f0d7d1!8m2!3d50.06829!4d14.4248494!16s%2Fg%2F11c5bpl0ff?entry=ttu&g_ep=EgoyMDI2MDMxNS4wIKXMDSoASAFQAw%3D%3D). Besides the general spaces, four rooms have been reserved for the camp, including 2 breakout/discussion rooms.
 
-<img width="1448" height="700" alt="map" src="https://github.com/user-attachments/assets/2d964dd8-58ae-41f7-a108-78ead935b7e4" />
+<img width="1000" height="600" alt="map" src="https://github.com/user-attachments/assets/2d964dd8-58ae-41f7-a108-78ead935b7e4" />
 
 
 
