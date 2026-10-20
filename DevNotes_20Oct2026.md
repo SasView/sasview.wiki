@@ -62,7 +62,7 @@
 - SAS2027
   - September 2027
   - Should be possible to have a talk/presentation and user meeting area (instead of booth)
-  - Possible co-share space or collaborate with CCP-SAS/SHAPESPYRE
+  - Possible co-share space or collaborate with CCP-SAS/SHAPESPYRE - Room confirmed!
 
 - Improving/adding to Developer documentation beyond docs strings (James)
   - James adding rst files for top lever overviews
