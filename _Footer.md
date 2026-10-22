@@ -1,1 +1,0 @@
-_Synthesis of optimal bimetallic magnetic nanoparticles with controlled anisotropy: experimental structural characterization and machine learning assistance_ - Sara Mokhtari, LPCNO Insa Toulouse
