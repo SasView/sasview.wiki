@@ -172,7 +172,7 @@ Prague 1 <br>
 | Cristian Pilloni | Charles University | Nov 3 | Nov 11 | | |
 | Piotr Rozyczko | ESS | Nov 6 | Nov 9 | | |
 | Paul Sharp | STFC | Nov 2 | Nov 9 | |  |
-| Annika Stellhorn | ESS | Nov 2 | Nov 9 | | |
+| Annika Stellhorn | ESS | Nov 2 | Nov 9 | Hermitage | |
 | Dominika Zakutna | ILL/Charles University | Nov 2 | Nov 9 | | |
 
 ### Project board
