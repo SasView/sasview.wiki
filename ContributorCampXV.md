@@ -225,15 +225,22 @@ The tentative Agenda is posted below with details adjusted over the course of th
 <li><a href="ContributorCampXV_Posters">Posters</a> all day</li>
 <li>09:00 Orientation and general organizational stuff</li>
 <li>09:15 Planning discussion</li>
+<ul>
+<li>9:15 Status of and plans for data and plotting refactoring - <b>James </b></li>
+<li>9:45 Discussion</li>
+<li>10:00 Status of and plans for models projects - <b>Paul Butler</b></li>
+<li>10:20 Discussion</li>
+<li>10:50 Status of and plans for diffraction (and magnetic SANS) projects - <b>TBD</b></li>
+<li>11:05 Discussion</li>
+</ul>
 </ul></td>
 </tr class="odd">
 <td><ul>
-<li>10:00 WG organizational breakouts</li>
+<li>11:15 WG organizational breakouts</li>
 <ul>
 <li>Data/plotting Refactor/SAD</li>
 <li>Models refactoring</li>
 <li>Other?</li></ul>
-<li>11:00 Start work</li>
 <li>12:30 Lunch break</li>
 <li>13:00 Work</li>
 <li>19:00 Dinner</li>
@@ -258,7 +265,7 @@ The tentative Agenda is posted below with details adjusted over the course of th
 <li>20:00 Social at the hotel bar/lounge </li>
 </ul></td>
 <td><ul>
-<li>13:30 Introduction to basic SasView code structure - <b>TBA</b></li>
+<li>13:30 Introduction to basic SasView code structure - <b>Jeff Krzywon</b></li>
 <li>Breakout Group Discussions as needed</li>
 <ul>
 <li>How to enable AI development while mitigating risks: tools and guardrails</li>
