@@ -34,4 +34,7 @@
 
 * Release will be delayed to late Nov/Dec 2026. Note that the release will not happen during the contributor camp.
 
+**Winter Refactor Hackathon**
+* Please respond to the [doodle poll](https://doodle.com/group-poll/participate/e33lj39e) - we will finalize sometime after the contributor camp
+
 **AOB?**
