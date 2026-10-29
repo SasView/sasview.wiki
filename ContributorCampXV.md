@@ -321,7 +321,11 @@ The tentative Agenda is posted below with details adjusted over the course of th
 <li><a href="ContributorCampXV_Posters">Posters</a> all day</li>
 <li>9:00 Start Work</li>
 <li>12:30 Lunch break</li>
-<li>13:20 Activity/excursions ()
+<li>13:20 Activity/excursions
+<ul>
+<li><a href="https://www.centrumstaropramen.cz/eng/gallery/">taropramen brewery tour</a></li>
+<li>town center and or Prague Castle visits Either to start or after brewery tour </li>
+</ul>
 <li>20:00 Dinner</li>
 </ul></td>
 <td><ul>
