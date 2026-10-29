@@ -160,7 +160,6 @@ Prague 1 <br>
 | Oliver Hamond | ESS | Nov 2 | Nov 9 | | |
 | Dirk Honecker | STFC |Nov 2| Nov 8| | |
 | Marianne Imperor | CNRS | Nov 2 | Nov 10 | | |
-| Sebastian Jack | ESS | Nov 5 | Nov 9 | | |
 | Andrew Jackson | ESS | Nov 2 | Nov 8 | | |
 | Paul Kienzle | NIST | Nov 2 | Nov 10 | | |
 | Jeff Krzywon | NIST | Nov 2| Nov 10 | | |
@@ -242,7 +241,7 @@ The tentative Agenda is posted below with details adjusted over the course of th
 <li>Models refactoring</li>
 <li>Other?</li></ul>
 <li>12:30 Lunch break</li>
-<li>13:00 Work</li>
+<li>13:30 Work</li>
 <li>19:00 Dinner</li>
 <li>20:30 Social at the hotel bar/lounge </li>
 </ul></td>
@@ -283,7 +282,7 @@ The tentative Agenda is posted below with details adjusted over the course of th
 <li>12:15 Group Photo</li>
 <li>12:30 Lunch break</li>
 <li>13:30 Work</li>
-<li>18:30 Group Dinner (ex "steak night"): <a href="https://www.klasternisenk.cz/en/">Klášterní šenk</a> </li>
+<li>18:00 Group Dinner (ex "steak night"): <a href="https://www.klasternisenk.cz/en/">Klášterní šenk</a> </li>
 <li>20:00 Social at the hotel bar/lounge </li>
 </ul></td>
 <td><ul>
@@ -303,8 +302,8 @@ The tentative Agenda is posted below with details adjusted over the course of th
 <li>09:00 Start work</li>
 <li>12:30 Lunch break</li>
 <li>13:30 Work</li>
-<li>18:30 "Steak" night </li>
-<li>20:30 Social at the hotel bar/lounge</li>
+<li>18:30 Dinner </li>
+<li>20:00 Social at the hotel bar/lounge</li>
 </ul></td>
 <td><ul>
 <li>Breakout Group Discussions as needed</li>
@@ -322,9 +321,8 @@ The tentative Agenda is posted below with details adjusted over the course of th
 <li><a href="ContributorCampXV_Posters">Posters</a> all day</li>
 <li>9:00 Start Work</li>
 <li>12:30 Lunch break</li>
-<li>14:00 Activity/excursions (TBA)
+<li>13:20 Activity/excursions ()
 <li>20:00 Dinner</li>
-<li>20:30 Social at the hotel bar/lounge</li>
 </ul></td>
 <td><ul>
 <li>Breakout Group Discussions as needed</li>
