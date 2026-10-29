@@ -1,6 +1,7 @@
 **To Discuss**
 * Planning for [Contributor Camp](https://github.com/SasView/sasview/wiki/ContributorCampXV) (Paul. B, Paul. S, and Jeff)
-  * Discussion on who to give what talks (least disruption to larger groups)
+  * Discuss on who to give what talks (least disruption to larger groups)
+  * Discuss groupings and group leads
   * Nov. 3 morning:
     * Current status and plans for the refactor project - James
     * Current status and plans of the models refactoring project - Paul B.
