@@ -225,7 +225,6 @@ The tentative Agenda is posted below with details adjusted over the course of th
 </tr>
 <tr class="even">
 <td colspan="2"><ul>
-<li><a href="ContributorCampXV_Posters">Posters</a> all day</li>
 <li>09:00 Orientation and general organizational stuff</li>
 <li>09:15 Planning discussion</li>
 <ul>
@@ -250,6 +249,7 @@ The tentative Agenda is posted below with details adjusted over the course of th
 <li>20:30 Social at the hotel bar/lounge </li>
 </ul></td>
 <td><ul>
+<li><a href="ContributorCampXV_Posters">Posters</a> Put up in the afternoon for the rest of the camp</li>
 <li>13:30 Introduction to community development: issues, Pull Requests, reviews, merging etc - <b>TBA</b></li>
 <li>15:00 Introduction to model and documentation writing (SasView editors, rst and latex) - <b>TBA</b></li>
 <li>Breakout Group Discussions as needed</li>
@@ -264,7 +264,7 @@ The tentative Agenda is posted below with details adjusted over the course of th
 <li>09:00 Start work</li>
 <li>12:30 Lunch break</li>
 <li>13:30 Work</li>
-<li>18:30 Dinner</li>
+<li>17:45 Leave for Group Dinner (ex "steak night"): <a href="https://www.klasternisenk.cz/en/">Klášterní šenk</a> </li> reservation for 18:30.
 <li>20:00 Social at the hotel bar/lounge </li>
 </ul></td>
 <td><ul>
@@ -286,7 +286,7 @@ The tentative Agenda is posted below with details adjusted over the course of th
 <li>12:15 Group Photo</li>
 <li>12:30 Lunch break</li>
 <li>13:30 Work</li>
-<li>18:00 Group Dinner (ex "steak night"): <a href="https://www.klasternisenk.cz/en/">Klášterní šenk</a> </li>
+<li>19:00 Dinner </li>
 <li>20:00 Social at the hotel bar/lounge </li>
 </ul></td>
 <td><ul>
@@ -306,7 +306,7 @@ The tentative Agenda is posted below with details adjusted over the course of th
 <li>09:00 Start work</li>
 <li>12:30 Lunch break</li>
 <li>13:30 Work</li>
-<li>18:30 Dinner </li>
+<li>19:00 Dinner </li>
 <li>20:00 Social at the hotel bar/lounge</li>
 </ul></td>
 <td><ul>
@@ -348,7 +348,7 @@ The tentative Agenda is posted below with details adjusted over the course of th
 <li>09:00 Start work</li>
 <li>12:45 Lunch break</li>
 <li>13:30 Work</li>
-<li>18:30 Dinner</li>
+<li>19:00 Dinner</li>
 </ul></td>
 <td><ul>
 </li>
@@ -369,8 +369,7 @@ The tentative Agenda is posted below with details adjusted over the course of th
 <li>9:45 FINAL SPRINT</li>
 <li>12:15 Pizza Lunch (catered)</li>
 <li>13:00 FINAL SPRINT</li>
-<li>18:30 Dinner</li>
-<li>19:00 </li>
+<li>19:00 Leave/Dinner</li>
 </ul></td>
 <td>
 <ul>
