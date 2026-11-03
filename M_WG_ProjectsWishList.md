@@ -45,10 +45,9 @@ https://github.com/SasView/sasmodels/blob/7d1a1560ebb95c8b5d15a1ae72ead473993ca6
   * Validating results? How?
 * Marketplace refactor?
   * Integrate documentation properly so it does not get uploaded separately [#16](https://github.com/SasView/sasmodel-marketplace/issues/16)
-  * Add version control to models (i.e. for upgrades or bug fixes)
-  * Add fields for newer versions of a model, for which versions of sasmodels the models work/no longer work etc.
-  * Possibly add new categories such as distribution - kept in a separate section but also version controlled etc.
-  * Etc 
+  * Add version control and version field to models (i.e. for upgrades or bug fixes) [#85](https://github.com/SasView/sasmodel-marketplace/issues/85)
+  * Add field for which versions of sasmodels the models are compatible with - should be backed by tests [#86](https://github.com/SasView/sasmodel-marketplace/issues/86)
+  * Re-work categories handling - enable add category groupings other than model class, such as distribution or built-in/contributed. Update landing page to provide filtering view? [#20](https://github.com/SasView/sasmodel-marketplace/issues/20) - updated old ticket to include new requirements.
 * Other as identified
 * The existing issues should be mined for immediate actions (or for removal as obsolete, done, or won’t do)
   * 221 issues in [sasmodels](https://github.com/SasView/sasmodels/issues)
