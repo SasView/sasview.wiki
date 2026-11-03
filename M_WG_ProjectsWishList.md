@@ -35,12 +35,10 @@ https://github.com/SasView/sasmodels/blob/7d1a1560ebb95c8b5d15a1ae72ead473993ca6
     * Composition saved in the project file
     * No plugin model needed --- the project file can be shared
   * Other as identified
-* GUI - allow fitting on data operations
-* GUI - plot final SLD profile (or FT amplitude?)
-* GUI - Advertise marketplace in the fitting window
-* GUI - Make plugin model documentation render the same as built in models [#761](https://github.com/SasView/sasmodels/issues/761)
-* GUI - Constrained fitting
-* Provide validation tools (particularly since AI is being used more and more) - also important for moving from marketplace to core
+  * GUI - allow fitting on data operations
+  * GUI - plot final SLD profile (or FT amplitude?)
+  * GUI - Make plugin model documentation render the same as built in models [#761](https://github.com/SasView/sasmodels/issues/761)
+* Provide model validation tools (particularly since AI is being used more and more) - also important for moving from marketplace to core
   * Help with checking documentation matches code, tests and docs meet specs before moving to core
   * Validating results? How?
 * Marketplace refactor?
