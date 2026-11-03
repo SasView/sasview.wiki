@@ -49,11 +49,11 @@ https://github.com/SasView/sasmodels/blob/7d1a1560ebb95c8b5d15a1ae72ead473993ca6
   * Add field for which versions of sasmodels the models are compatible with - should be backed by tests [#86](https://github.com/SasView/sasmodel-marketplace/issues/86)
   * Re-work categories handling - enable add category groupings other than model class, such as distribution or built-in/contributed. Update landing page to provide filtering view? [#20](https://github.com/SasView/sasmodel-marketplace/issues/20) - updated old ticket to include new requirements.
 * Based on the discussion at the meeting:
- * Resolution handling ... needs function from ESS as example
- * Generalised graded model interfaces - could be treated as "roughness" or debye-waller factor approach - needs careful thought to avoid "abuse".
- * Mixture models - enable "on-the-fly" mixture models rather than having to write one explicitly? possible issue already noted - [#235](https://github.com/SasView/sasmodels/issues/235)
- * GUI : simplified GUI for constrained simultaneous fitting of contrast series [#4172](https://github.com/SasView/sasview/issues/4172)
- * Model-marketplace : consider having ability of SasView to pull contributed models directly from the marketplace / have a marketplace UI in SasView to improve discoverability.[#4173](https://github.com/SasView/sasview/issues/4173)
+  * Resolution handling ... needs function from ESS as example
+  * Generalised graded model interfaces - could be treated as "roughness" or debye-waller factor approach - needs careful thought to avoid "abuse".
+  * Mixture models - enable "on-the-fly" mixture models rather than having to write one explicitly? possible issue already noted - [#235](https://github.com/SasView/sasmodels/issues/235)
+  * GUI : simplified GUI for constrained simultaneous fitting of contrast series [#4172](https://github.com/SasView/sasview/issues/4172)
+  * Model-marketplace : consider having ability of SasView to pull contributed models directly from the marketplace / have a marketplace UI in SasView to improve discoverability.[#4173](https://github.com/SasView/sasview/issues/4173)
 
 * The existing issues should be mined for immediate actions (or for removal as obsolete, done, or won’t do)
   * 221 issues in [sasmodels](https://github.com/SasView/sasmodels/issues)
