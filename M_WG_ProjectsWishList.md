@@ -44,7 +44,7 @@ https://github.com/SasView/sasmodels/blob/7d1a1560ebb95c8b5d15a1ae72ead473993ca6
   * Help with checking documentation matches code, tests and docs meet specs before moving to core
   * Validating results? How?
 * Marketplace refactor?
-  * Integrate documentation properly so it does not get uploaded separately [#16]
+  * Integrate documentation properly so it does not get uploaded separately [sasmodel-marketplace#16]
   * Add version control to models (i.e. for upgrades or bug fixes)
   * Add fields for newer versions of a model, for which versions of sasmodels the models work/no longer work etc.
   * Possibly add new categories such as distribution - kept in a separate section but also version controlled etc.
