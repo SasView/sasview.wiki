@@ -147,9 +147,10 @@ Prague 1 <br>
 ### Organizing Committee:
 -   Dominika Zakutna - ILL and Charles University
 -   Stefan Hricov  - Charles University
+-   Andrea Žáková  - Charles University
 -   Cristian Pilloni  - Charles University
 -   Romain Conan  - Charles University
--   Paul Butler - NIST, UTK and UD
+-   Paul Butler - NIST, UD and UTK
 
 ### Current Participant List
 
