@@ -315,7 +315,7 @@ The tentative Agenda is posted below with details adjusted over the course of th
 <li>Breakout Group Discussions as needed</li>
 <ul>
 <li>Roadmap Strategy</li>
-<li>TBA</li>
+<li>14:30 - Magnetic and Polarized SANS Workflows</li>
 </ul>
 </ul></td>
 </tr>
