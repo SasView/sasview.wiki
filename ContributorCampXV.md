@@ -265,7 +265,8 @@ The tentative Agenda is posted below with details adjusted over the course of th
 <li>09:00 Start work</li>
 <li>12:30 Lunch break</li>
 <li>13:30 Work</li>
-<li>17:45 Leave for Group Dinner (ex "steak night"): <a href="https://www.klasternisenk.cz/en/">Klášterní šenk</a> </li> reservation for 18:30.
+<li>17:15 Group Photo in front of periodic table</li>
+<li>17:40 Leave from Hotel lobby for Group Dinner (ex "steak night"): <a href="https://www.klasternisenk.cz/en/">Klášterní šenk</a> </li> reservation for 18:30.
 <li>20:00 Social at the hotel bar/lounge </li>
 </ul></td>
 <td><ul>
