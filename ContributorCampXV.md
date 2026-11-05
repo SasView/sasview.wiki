@@ -294,7 +294,7 @@ The tentative Agenda is posted below with details adjusted over the course of th
 <li>Breakout Group Discussions as needed</li>
 <ul>
 <li>09:00 How to enable AI development while mitigating risks: tools and guardrails</li>
-<li>14:00 How should SasView respond to the evolving use of AI in data analysis</li>
+<li>14:00 (<b>after lunch</b>) How should SasView respond to the evolving use of AI in data analysis</li>
 <li>TBA</li>
 </ul>
 </ul></td>
@@ -314,8 +314,8 @@ The tentative Agenda is posted below with details adjusted over the course of th
 <td><ul>
 <li>Breakout Group Discussions as needed</li>
 <ul>
-<li>Roadmap Strategy</li>
 <li>14:30 - Magnetic and Polarized SANS Workflows</li>
+<li>16:00 Roadmap Strategy</li>
 </ul>
 </ul></td>
 </tr>
