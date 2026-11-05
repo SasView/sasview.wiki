@@ -293,8 +293,8 @@ The tentative Agenda is posted below with details adjusted over the course of th
 <td><ul>
 <li>Breakout Group Discussions as needed</li>
 <ul>
-<li>09:00 How to enable AI development while mitigating risks: tools and guardrails</li>
-<li>14:00 (<b>after lunch</b>) How should SasView respond to the evolving use of AI in data analysis</li>
+<li>09:00 <a href="ContributorCampXV_AI4DevDiscussion">How to enable AI development while mitigating risks: tools and guardrails</a></li>
+<li>14:00 (<b>after lunch</b>) <a href="ContributorCampXV_AI4UsersDiscussion">How should SasView respond to the evolving use of AI in data analysis</a></li>
 <li>TBA</li>
 </ul>
 </ul></td>
