@@ -1,4 +1,4 @@
-### WHAT ARE THE BIGGEST PAIN POINTS
+### CONTRIBUTOR PRIORITIES
 * Slicers - NIST, ESS
 * Constrained Simultaneous fits in GUI, NIST, ILL
 * GUI robustness (refactoring projects) - NIST, ESS
