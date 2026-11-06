@@ -315,7 +315,7 @@ The tentative Agenda is posted below with details adjusted over the course of th
 <li>Breakout Group Discussions as needed</li>
 <ul>
 <li>14:30 - Magnetic and Polarized SANS Workflows</li>
-<li>16:00 Roadmap Strategy</li>
+<li>16:00 <a href="ContributorCampXV_RoadmapDiscussion">Roadmap Strategy</a></li>
 </ul>
 </ul></td>
 </tr>
