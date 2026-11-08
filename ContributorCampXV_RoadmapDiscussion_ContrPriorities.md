@@ -4,5 +4,5 @@
 * GUI robustness (refactoring projects) - NIST, ESS
 * Pol Beam and diffraction - NIST, ESS
 * Macros - ILL
-* Models kernels refactoring (models project) - ILL
+* Models kernels refactoring (models project) - ILL,NIST
 * Issue feedback made easier - sasview
