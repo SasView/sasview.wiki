@@ -1,6 +1,8 @@
 Contributor Camp XV Planning
 =============================
 
+### [WATCH THE PROGRESS!!](https://www.sasview.org/event-dashboard/) 
+
 Communication During the Camp
 -----------------------------
 A WhatsApp channel is available for coordination and meet up purposes. A QR code will be available at the meet up and during the camp. 
