@@ -1,7 +1,7 @@
 Contributor Camp XV Planning
 =============================
 
-### [WATCH THE PROGRESS!!](https://www.sasview.org/event-dashboard/) 
+### [WATCH THE PROGRESS!!](https://www.sasview.org/event-dashboard/?event=contributor-camp-xv) 
 
 Communication During the Camp
 -----------------------------
