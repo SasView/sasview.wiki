@@ -12,18 +12,18 @@
   - Progress Made: https://www.sasview.org/event-dashboard/?event=contributor-camp-xv
     - Many PRs still need reviewing (more below)
   - Work Organization: Two major working groups plus other ad hoc items (individual projects, release automation,bug/maintenance fixes, etc.)
-    - Need Kanban boards for each sub project
-    - Working groups envisaged:
-      - infrastructure refactor and Diffraction perspective - **Three subgroups** + integration
-        - Data refactor
-        - Plotting refactor
-        - Diffraction perspective
+    - Work accomplished:
+      - infrastructure refactor and Diffraction perspective
+        - **TODO** List all work done here
       - sasmodels rework (refactoring / marketplace vs core) [Wiki page](https://github.com/SasView/sasview/wiki/DevNotes_ModelsWG)
+        - **TODO** List all work done here
+      - other
+        - **TODO** List all work done here
   - Summary of plenary discussions
-    - How to enable AI development while mitigating risks: tools and guardrails
-    - How should SasView respond to the evolving use of AI in data analysis
-    - Roadmap Strategy (replacing 5 year update discussion)
-    - Perspectives and Tools and how to support new contributions quickly.
+    - [How to enable AI development while mitigating risks: tools and guardrails](https://github.com/SasView/sasview/wiki/ContributorCampXV_AI4DevDiscussion)
+    - [How should SasView respond to the evolving use of AI in data analysis](https://github.com/SasView/sasview/wiki/ContributorCampXV_AI4UsersDiscussion)
+    - [Roadmap Strategy (replacing 5 year update discussion)](https://github.com/SasView/sasview/wiki/ContributorCampXV_RoadmapDiscussion)
+    - Perspectives and Tools and how to support new contributions quickly. - No formal meeting
 
 ***
 
