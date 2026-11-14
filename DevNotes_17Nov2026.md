@@ -2,7 +2,7 @@
 - [Refactoring Project Hackathon IV](https://github.com/SasView/sasview/wiki/RefactorHackathon%E2%80%902026%E2%80%90IV) set for Dec. 7-9
   - Planning page is up. Focus: data refactoring project. Daily check-in planned at 13:00 UTC via the usual Zoom link. Initial planning session still to be scheduled a week or two prior.
 - Any SASBDB integration project updates? (Wojciech)
-  - [#4077](https://github.com/SasView/sasview/pull/4077) SASBDB export core library — still open; last human review is comments from @krzywon (26 Oct) suggesting most of this should live in `sascalc` rather than `qtgui`. Drafts still open: [#4078](https://github.com/SasView/sasview/pull/4078) export dialog/Tools menu, [#4079](https://github.com/SasView/sasview/pull/4079) fitting auto-fill + CorMap
+  - [#4077](https://github.com/SasView/sasview/pull/4077) SASBDB export core library — still open; last review is comments from @krzywon (26 Oct) suggesting most of this should live in `sascalc` rather than `qtgui`. Drafts still open: [#4078](https://github.com/SasView/sasview/pull/4078) export dialog/Tools menu, [#4079](https://github.com/SasView/sasview/pull/4079) fitting auto-fill + CorMap
 - [Generic Scattering Calculator](https://github.com/SasView/sasview/wiki/DevNotes_GSC_WG) redesign working group (Wojciech)
   - Targeting a focused hackathon in 2027
   - Related merge during camp: sasview [#4185](https://github.com/SasView/sasview/pull/4185) make GSC window resizable (merged 9 Nov)
