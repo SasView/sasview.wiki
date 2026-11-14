@@ -1,9 +1,12 @@
 ## General updates (roundtable)
 - [Refactoring Project Hackathon IV](https://github.com/SasView/sasview/wiki/RefactorHackathon%E2%80%902026%E2%80%90IV) set for Dec. 7-9
+  - Planning page is up. Focus: data refactoring project. Daily check-in planned at 13:00 UTC via the usual Zoom link. Initial planning session still to be scheduled a week or two prior.
 - Any SASBDB integration project updates? (Wojciech)
+  - [#4077](https://github.com/SasView/sasview/pull/4077) SASBDB export core library — still open; last human review is comments from @krzywon (26 Oct) suggesting most of this should live in `sascalc` rather than `qtgui`. Drafts still open: [#4078](https://github.com/SasView/sasview/pull/4078) export dialog/Tools menu, [#4079](https://github.com/SasView/sasview/pull/4079) fitting auto-fill + CorMap
 - [Generic Scattering Calculator](https://github.com/SasView/sasview/wiki/DevNotes_GSC_WG) redesign working group (Wojciech)
   - Targeting a focused hackathon in 2027
-
+  - Related merge during camp: sasview [#4185](https://github.com/SasView/sasview/pull/4185) make GSC window resizable (merged 9 Nov)
+- Contributor Camp XVI — Soleil proposal: decision expected late November 2026; target early Nov 2027 (carry-over from 20 Oct). Status? [TBD]
 ***
 
 ***
@@ -33,15 +36,29 @@
 - 6.2.1 Release - Paul Sharp
   - Timeline:
     - Code freeze: Friday 9th October
-    - RC2 released Oct. 19: https://github.com/SasView/sasview/releases/tag/v6.2.1rc2
-    - Final release: TBD ([Windows signing issue](https://github.com/SasView/sasview/issues/4160) resolved soon, dependency issues seemingly resolved)
+    - RC1 tagged 12th October (technical-meeting notes; installers were missing because Windows signing had expired)
+    - RC2 released Oct. 19: https://github.com/SasView/sasview/releases/tag/v6.2.1rc2 (published assets currently include the wheel only)
+    - A git tag `v6.2.1` exists, but there is **no published GitHub Release** for 6.2.1. The latest published full release remains [v6.2.0](https://github.com/SasView/sasview/releases/tag/v6.2.0) (30 July 2026). Status of the `v6.2.1` tag / whether a release is about to be published: [TBD]
+    - Final release: TBD
+  - Windows signing: [#4160](https://github.com/SasView/sasview/issues/4160) is still open. Last GitHub comment (20 Oct, @rozyczko) said the certificate was still being acquired and should be ready by the end of the following week. The 30 Oct technical meeting recorded “Certificate renewed!” and that secrets were to be updated in the repositories during or before camp. Current status of signing and secrets: [TBD]
+  - Dependency-pin issues discussed before camp were described on the existing 17 Nov wiki draft as “seemingly resolved” — confirm with Paul Sharp. [TBD]
   - 6.2.0 documentation issue for installing on ubuntu. Installed from github with pyinstaller.
-    - Possibly just need to be clearer with recommended installation methods.
+    - Possibly just need to be clearer with recommended installation methods. (carry-over)
+  - The 6.2.1 master tracker previously cited as [#4084](https://github.com/SasView/sasview/issues/4084) now returns 404. Current tracker / remaining open items: [TBD]
+  - Packaging leftovers from earlier meetings (status since 20 Oct not verified):
+    - conda-forge 6.2.0: [sasview-feedstock #56](https://github.com/conda-forge/sasview-feedstock/pull/56) — [TBD]
+    - pyausaxs conda/pip wheel issues — [TBD]
+
+- SAS2027 (carry-over from 20 Oct)
+  - September 2027
+  - Talk/presentation and user meeting area (instead of a booth); possible collaboration with CCP-SAS/SHAPESPYRE — room was reported as confirmed on 20 Oct. Any further updates? [TBD]
+
+- Improving/adding to Developer documentation beyond docstrings (James) (carry-over from 20 Oct)
+  - James adding rst files for top-level overviews. Status? [TBD]
 
 ***
 
 ***
-
 ## PRs
 ### [sasview](https://github.com/SasView/sasview/pulls): 31 open, 13 in draft
 
