@@ -21,6 +21,7 @@
     - new ESS SasView tools moved into SasView ecosystem ((IQuana, SincCity, sassafras))
     - quite a few interesting/useful posters
     - Many PRs still need reviewing (more below)
+    -
   - Work Organization: Two major working groups plus other ad hoc items (individual projects, release automation, bug/maintenance fixes, etc.)
     - Work accomplished:
       - infrastructure refactor and Diffraction perspective
@@ -32,7 +33,16 @@
           - Many working groups discussions over zoom
           - Basic plan of attack agreed
       - sasmodels rework (refactoring / marketplace vs core) [Wiki page](https://github.com/SasView/sasview/wiki/DevNotes_ModelsWG)
-        - Merged around camp: [#743](https://github.com/SasView/sasmodels/pull/743) peak_voigt model, [#754](https://github.com/SasView/sasmodels/pull/754) UTF-8 encoding, [#784](https://github.com/SasView/sasmodels/pull/784) Guinier–Porod docs, [#785](https://github.com/SasView/sasmodels/pull/785) unified power Rg docs, [#794](https://github.com/SasView/sasmodels/pull/794) Fixes SasModels build. A number of new model and documentation PRs are still open (see PRs below).
+        - [Kanban board](https://github.com/orgs/SasView/projects/31) created including issue cleanup
+        - Many old issues closed ... many left to check.
+        - SasView shim removal started.
+        - Sasmodels Pytorch vs numba refactor progress --- Hope to finish during the year?
+        - Parameter sliders finished
+        - Fix to default units on scale in docs
+        - Parameter Sensitivity Analysis feature being added. Calc work moved to bumps
+        - a series of new models and fixes to documentation in old models.
+        - Merged around camp: [#743](https://github.com/SasView/sasmodels/pull/743) peak_voigt model, [#754]
+(https://github.com/SasView/sasmodels/pull/754) UTF-8 encoding, [#784](https://github.com/SasView/sasmodels/pull/784) Guinier–Porod docs, [#785](https://github.com/SasView/sasmodels/pull/785) unified power Rg docs, [#794](https://github.com/SasView/sasmodels/pull/794) Fixes SasModels build. A number of new model and documentation PRs are still open (see PRs below).
       - other
         - Also merged: sasview [#4097](https://github.com/SasView/sasview/pull/4097) UTF-8 encoding, [#4184](https://github.com/SasView/sasview/pull/4184) restrict parameter range to physical limits for mumag, [#4189](https://github.com/SasView/sasview/pull/4189) Q resolution estimator docs, [#4221](https://github.com/SasView/sasview/pull/4221) size distribution property decorator, [#4176](https://github.com/SasView/sasview/pull/4176) add Jan Skov as contributor, plus CI/test housekeeping ([#4182](https://github.com/SasView/sasview/pull/4182), [#4183](https://github.com/SasView/sasview/pull/4183), [#4197](https://github.com/SasView/sasview/pull/4197), [#4222](https://github.com/SasView/sasview/pull/4222)).
   - Plenary discussions
@@ -45,7 +55,6 @@
       - Current conclusion: watch but nothing to do yet.
     - [Roadmap Strategy (replacing 5 year update discussion)](https://github.com/SasView/sasview/wiki/ContributorCampXV_RoadmapDiscussion)
       - what's missing, pain points and priorities.
-    - Perspectives and Tools and how to support new contributions quickly. - No formal meeting
 
 ***
 
@@ -59,18 +68,19 @@
     - RC2 released Oct. 19: https://github.com/SasView/sasview/releases/tag/v6.2.1rc2 (published assets currently include the wheel only)
     - Due to technical difficulties - starting with a serious bug in a dependency, a git tag `v6.2.1` exists, but there is **no published GitHub Release** for 6.2.1. The latest published full release remains [v6.2.0](https://github.com/SasView/sasview/releases/tag/v6.2.0) (30 July 2026).
     - Current status of final release (Paul Sharp)
-  - Windows signing: [#4160](https://github.com/SasView/sasview/issues/4160) is still open. Last GitHub comment (20 Oct, @rozyczko) said the certificate was still being acquired and should be ready by the end of the following week. The 30 Oct technical meeting recorded “Certificate renewed!” and that secrets were to be updated in the repositories during or before camp. Current status of signing and secrets: [TBD]
-  - Dependency-pin issues discussed before camp were described on the existing 17 Nov wiki draft as “seemingly resolved” — confirm with Paul Sharp. [TBD]
+  - Status of Windows signing: [#4160](https://github.com/SasView/sasview/issues/4160) is still open. 
+  - Status of Dependency-pin issues discussed.
   - 6.2.0 documentation issue for installing on ubuntu. Installed from github with pyinstaller.
     - Possibly just need to be clearer with recommended installation methods. (carry-over)
-  - The 6.2.1 master tracker previously cited as [#4084](https://github.com/SasView/sasview/issues/4084) now returns 404. Current tracker / remaining open items: [TBD]
-  - Packaging leftovers from earlier meetings (status since 20 Oct not verified):
-    - conda-forge 6.2.0: [sasview-feedstock #56](https://github.com/conda-forge/sasview-feedstock/pull/56) — [TBD]
-    - pyausaxs conda/pip wheel issues — [TBD]
+  - The 6.2.1 master tracker previously cited as [#4084](https://github.com/SasView/sasview/issues/4084) now returns 404.
+  - Status of conda-forge 6.2.0: [sasview-feedstock #56](https://github.com/conda-forge/sasview-feedstock/pull/56)
+  - Status of pyausaxs conda/pip wheel issues
 
-- SAS2027 (carry-over from 20 Oct)
-  - September 2027
-  - Talk/presentation and user meeting area (instead of a booth); possible collaboration with CCP-SAS/SHAPESPYRE — room was reported as confirmed on 20 Oct. Any further updates? [TBD]
+- SAS2027 - September 2027
+  - User meeting area in collaboration with CCP-SAS/SHAPESPYRE
+    - will need something for the program
+    - There seems to be some interest in the user community for user tutorials?
+    - Off line discussions at camp: travel is getting restricted - maybe satellites leading to lengthy single trips are more interesting than they used to be? 
 
 
 ***
