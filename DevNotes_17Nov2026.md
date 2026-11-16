@@ -7,6 +7,7 @@
   - Targeting a focused hackathon in 2027
   - Related merge during camp: sasview [#4185](https://github.com/SasView/sasview/pull/4185) make GSC window resizable (merged 9 Nov)
 - Contributor Camp XVI — Soleil proposal: decision expected late November 2026; target early Nov 2027 (carry-over from 20 Oct). Status? [TBD]
+- Contributor Camp XVII — Fall 2028; Discuss options - Aarhus University, ILL/ESRF, ISIS, others [TBD]
 ***
 
 ***
