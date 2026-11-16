@@ -6,15 +6,20 @@
 - [Generic Scattering Calculator](https://github.com/SasView/sasview/wiki/DevNotes_GSC_WG) redesign working group (Wojciech)
   - Targeting a focused hackathon in 2027
   - Related merge during camp: sasview [#4185](https://github.com/SasView/sasview/pull/4185) make GSC window resizable (merged 9 Nov)
-- Contributor Camp XVI — Soleil proposal: decision expected late November 2026; target early Nov 2027 (carry-over from 20 Oct). Status? [TBD]
-- Contributor Camp XVII — Fall 2028; Discuss options - Aarhus University, ILL/ESRF, ISIS, others [TBD]
+- Contributor Camp XVI — Soleil proposal: decision expected 27 November 2026; target early Nov 2027. Planning a user tutorial day prior to the meeting.
+- Contributor Camp XVII — Fall 2028; Discuss options - Aarhus University, ISIS, ILL/ESRF, others [TBD]
 ***
 
 ***
 
 ## [Contributor Camp XV](https://github.com/SasView/sasview/wiki/ContributorCampXV) Prague, 3–9 Nov 2026 (Butler)
-  - Progress Made: https://www.sasview.org/event-dashboard/?event=contributor-camp-xv
+  - Overview
+    - Progress Made: https://www.sasview.org/event-dashboard/?event=contributor-camp-xv
+    - Branches and issues cleanup (still more to do)
     - Many PRs still need reviewing (more below)
+    - PyPi sasview organization created (thanks Piotr) and our packages moved under the umbrella
+    - new ESS SasView tools moved into SasView ecosystem
+    - quite a few interesting/useful posters
   - Work Organization: Two major working groups plus other ad hoc items (individual projects, release automation, bug/maintenance fixes, etc.)
     - Work accomplished:
       - infrastructure refactor and Diffraction perspective
@@ -27,7 +32,11 @@
       - other
         - Also merged: sasview [#4097](https://github.com/SasView/sasview/pull/4097) UTF-8 encoding, [#4184](https://github.com/SasView/sasview/pull/4184) restrict parameter range to physical limits, [#4189](https://github.com/SasView/sasview/pull/4189) Q resolution estimator docs, [#4221](https://github.com/SasView/sasview/pull/4221) size distribution property decorator, [#4176](https://github.com/SasView/sasview/pull/4176) add Jan Skov as contributor, plus CI/test housekeeping ([#4182](https://github.com/SasView/sasview/pull/4182), [#4183](https://github.com/SasView/sasview/pull/4183), [#4197](https://github.com/SasView/sasview/pull/4197), [#4222](https://github.com/SasView/sasview/pull/4222)). Activity also landed in sibling repos during camp (IQuana, SincCity, sassafras); [TBD] whether to summarise here.
   - Summary of plenary discussions
-    - [How to enable AI development while mitigating risks: tools and guardrails](https://github.com/SasView/sasview/wiki/ContributorCampXV_AI4DevDiscussion)
+    - [How to enable AI development while mitigating risks: tools and guardrails]
+(https://github.com/SasView/sasview/wiki/ContributorCampXV_AI4DevDiscussion)
+      - Current conclusion: every PR is the responsibility of the person submitting regardless of how it was generated. In other words the human takes full responsibility
+      - Add a statement/question on PR template (still in discussion)
+      - Should this be an ADR?
     - [How should SasView respond to the evolving use of AI in data analysis](https://github.com/SasView/sasview/wiki/ContributorCampXV_AI4UsersDiscussion)
     - [Roadmap Strategy (replacing 5 year update discussion)](https://github.com/SasView/sasview/wiki/ContributorCampXV_RoadmapDiscussion)
     - Perspectives and Tools and how to support new contributions quickly. - No formal meeting
