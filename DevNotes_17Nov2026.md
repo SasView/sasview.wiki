@@ -62,29 +62,41 @@
 ***
 
 ***
+
 ## PRs
 ### [sasview](https://github.com/SasView/sasview/pulls): 31 open, 13 in draft
 
 ***
 
 Bug fixes and feature upgrades
-  - [#4077](https://github.com/SasView/sasview/pull/4077) SASBDB export — **New; needs review**
-  - [#4097](https://github.com/SasView/sasview/pull/4097) UTF-8 encoding — **New; needs review**
-  - [#4124](https://github.com/SasView/sasview/pull/4124) Allow MDI area windows to be detached/reattached on demand -> refactor24
-  - [#4133](https://github.com/SasView/sasview/pull/4133) Mumag refactor to refactoring branch -> refactor24
-  - [#4144](https://github.com/SasView/sasview/pull/4144) Detachable Windows - how does this relate to 4151? NEEDS FINAL REVIEW (seg faults fixed?)
-  - [#4151](https://github.com/SasView/sasview/pull/4151) Begin plotting refactor integration -> refactor24
+  - [#4077](https://github.com/SasView/sasview/pull/4077) SASBDB export core library — still open; @krzywon comments 26 Oct (should live in `sascalc` not `qtgui`); drafts [#4078](https://github.com/SasView/sasview/pull/4078), [#4079](https://github.com/SasView/sasview/pull/4079)
+  - [#4180](https://github.com/SasView/sasview/pull/4180) Add AI usage questions to the pull request template — @krzywon (updated 13 Nov)
+  - [#4188](https://github.com/SasView/sasview/pull/4188) 2494: advanced 2D display control — @dehoni
+  - [#4205](https://github.com/SasView/sasview/pull/4205) parameter slider - alternative version (#2091) — @rozyczko (related older PR: [#3790](https://github.com/SasView/sasview/pull/3790))
+  - [#4206](https://github.com/SasView/sasview/pull/4206) Remove pluginmodel.py — @krzywon
+  - [#4207](https://github.com/SasView/sasview/pull/4207) 2735 polydisperse constraints in projects — @gonzalezma
+  - [#4225](https://github.com/SasView/sasview/pull/4225) 4223 data operation tool — @Cristian2299
+  - [#4235](https://github.com/SasView/sasview/pull/4235) Parse typed values in double precision — @butlerpd
+  - [#4236](https://github.com/SasView/sasview/pull/4236) Numerical baseline tests for the fit page calculation (1 of 3 for #4216) — @butlerpd
+  - From the 20 Oct agenda, now merged (do not re-review): [#4097](https://github.com/SasView/sasview/pull/4097) UTF-8 encoding, [#4151](https://github.com/SasView/sasview/pull/4151) plotting refactor integration. [#4144](https://github.com/SasView/sasview/pull/4144) and [#4133](https://github.com/SasView/sasview/pull/4133) were already recorded as merged at the 16 Oct technical meeting.
 
 ***
 
 Refactor changes
+  - [#4157](https://github.com/SasView/sasview/pull/4157) Perspective Creation Tutorial and Data Manager documentation — @jamescrake-merani
+  - [#4190](https://github.com/SasView/sasview/pull/4190) Restore drag & drop functionality to the data explorer window — @klytje
+  - [#4192](https://github.com/SasView/sasview/pull/4192) Add "load data" row to the DataExplorer — @klytje
+  - [#4195](https://github.com/SasView/sasview/pull/4195) Restore the central send button — @klytje
+  - [#4199](https://github.com/SasView/sasview/pull/4199) Add filtering logic to the DataExplorer — @klytje
+  - Draft: [#4233](https://github.com/SasView/sasview/pull/4233) refactored calculators so they all are plugin-like — @rozyczko
+  - Long-running draft: [#3006](https://github.com/SasView/sasview/pull/3006) Refactoring Branch
 
 ***
 
 CI / developer tooling
-  - [#3842](https://github.com/SasView/sasview/pull/3842) Add pixi configuration — Technical group to review (camp project)
-  - [#3932](https://github.com/SasView/sasview/pull/3932) Attach binaries to release page on tag
-  - [#4099](https://github.com/SasView/sasview/pull/4099) Allow pytest on an editable install — New follow-up after #3974 merge
+  - [#3842](https://github.com/SasView/sasview/pull/3842) Add pixi configuration — Technical group to review (camp project); quiet since August
+  - [#3932](https://github.com/SasView/sasview/pull/3932) Attach binaries to release page on tag — still needs review (quiet since May)
+  - [#4099](https://github.com/SasView/sasview/pull/4099) Allow pytest on an editable install — follow-up after #3974 merge; status of errors? (carry-over; last update 31 Aug)
 
 ***
 
@@ -95,38 +107,32 @@ CI / developer tooling
 ***
 
 New Models:
-  - [#792](https://github.com/SasView/sasmodels/pull/792) Core shell bifrustrum model
-  - [#790](https://github.com/SasView/sasmodels/pull/790) bifrustrum model
-  - [#782](https://github.com/SasView/sasmodels/pull/782) Multi shell vesicle model
+  - [#792](https://github.com/SasView/sasmodels/pull/792) Core shell bifrustum model — @sara-mokhtari
+  - [#790](https://github.com/SasView/sasmodels/pull/790) bifrustum model — @sara-mokhtari
+  - [#782](https://github.com/SasView/sasmodels/pull/782) Multi shell vesicle model — @ursulap
 
 ***
 
 Model Improvements:
-  - [#803](https://github.com/SasView/sasmodels/pull/803) Remove units from ratios in hollow prism models
-  - [#791](https://github.com/SasView/sasmodels/pull/791) Broad peak model exponent handling
+  - [#803](https://github.com/SasView/sasmodels/pull/803) Remove units from ratios in hollow prism models — @turneradam
+  - [#791](https://github.com/SasView/sasmodels/pull/791) Broad peak model exponent handling — @turneradam
+  - [#781](https://github.com/SasView/sasmodels/pull/781) Support for pure python 2D models — @pkienzle
 
 ***
 
 Documentation Changes:
-  - [#783](https://github.com/SasView/sasmodels/pull/783) Updated Ellipsoid documentation
-  - [#779](https://github.com/SasView/sasmodels/pull/779) DAB scale factor units clarification
-  - [#778](https://github.com/SasView/sasmodels/pull/778) Clarifying documentation for volume fraction in hollow models
-  - [#777](https://github.com/SasView/sasmodels/pull/777) Star polymer model documentation clarification
-  - [#765](https://github.com/SasView/sasmodels/pull/765) View plugin model docs using sasmodels.compare
+  - [#783](https://github.com/SasView/sasmodels/pull/783) Updated Ellipsoid documentation — @olihammond
+  - [#779](https://github.com/SasView/sasmodels/pull/779) DAB scale factor units clarification — @olihammond
+  - [#778](https://github.com/SasView/sasmodels/pull/778) Clarifying documentation for volume fraction in hollow models — @olihammond
+  - [#777](https://github.com/SasView/sasmodels/pull/777) Star polymer model documentation clarification — @olihammond
+  - [#765](https://github.com/SasView/sasmodels/pull/765) View plugin model docs using sasmodels.compare — @pkienzle
 
 ***
 
 Others:
-  - [#752](https://github.com/SasView/sasmodels/pull/752) TCCBox as an optional dependency — Reviewed by @pkienzle
-  - [#764](https://github.com/SasView/sasmodels/pull/764) Adds gaussian quadrature points for adaptive integration for python - New - needs review
-
-***
-
-***
-
-### [sasdata](https://github.com/SasView/sasdata/pulls): 4 open, 2 in draft
-  - [#267](https://github.com/SasView/sasdata/pull/267) Data type assignment on file load (Refactor)
-  - [#267](https://github.com/SasView/sasdata/pull/267) Export capabilities (Refactor)
+  - [#752](https://github.com/SasView/sasmodels/pull/752) TCCBox as an optional dependency — Reviewed by @pkienzle (carry-over; still open)
+  - [#764](https://github.com/SasView/sasmodels/pull/764) Adds gaussian quadrature points for adaptive integration for python - needs review (carry-over; last update 25 Sep)
+  - From the 20 Oct agenda, now merged: [#743](https://github.com/SasView/sasmodels/pull/743) peak_voigt / peak_pseudo_Voigt (4 Nov), [#754](https://github.com/SasView/sasmodels/pull/754) UTF-8 encoding (5 Nov)
 
 ## Help desk staffing
 [https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk](https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk)
