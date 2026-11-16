@@ -14,12 +14,13 @@
 
 ## [Contributor Camp XV](https://github.com/SasView/sasview/wiki/ContributorCampXV) Prague, 3–9 Nov 2026 (Butler)
   - Overview
-    - Progress Made: https://www.sasview.org/event-dashboard/?event=contributor-camp-xv
+    - New Progress dashboard created (new repo: event-dashboard) which can be used for other events.
+      - By the numbers (Progress Made this camp): https://www.sasview.org/event-dashboard/?event=contributor-camp-xv
     - Branches and issues cleanup (still more to do)
-    - Many PRs still need reviewing (more below)
     - PyPi sasview organization created (thanks Piotr) and our packages moved under the umbrella
-    - new ESS SasView tools moved into SasView ecosystem
+    - new ESS SasView tools moved into SasView ecosystem ((IQuana, SincCity, sassafras))
     - quite a few interesting/useful posters
+    - Many PRs still need reviewing (more below)
   - Work Organization: Two major working groups plus other ad hoc items (individual projects, release automation, bug/maintenance fixes, etc.)
     - Work accomplished:
       - infrastructure refactor and Diffraction perspective
@@ -27,18 +28,23 @@
           - Plotting / perspectives: [#4151](https://github.com/SasView/sasview/pull/4151) plotting refactor integration, [#4166](https://github.com/SasView/sasview/pull/4166) Plotting Refactor Refactor, [#4164](https://github.com/SasView/sasview/pull/4164) inversion perspective integration, [#4186](https://github.com/SasView/sasview/pull/4186) add close button, [#4203](https://github.com/SasView/sasview/pull/4203) Esc closes perspectives, [#4232](https://github.com/SasView/sasview/pull/4232) Invariant error fix
           - Data explorer / loaders: [#4174](https://github.com/SasView/sasview/pull/4174) apply data IO changes, [#4212](https://github.com/SasView/sasview/pull/4212) apply new importer classes, [#4210](https://github.com/SasView/sasview/pull/4210) restore missing SasData import, [#4213](https://github.com/SasView/sasview/pull/4213) axes labels and units in data explorer plot, plus several ASCII advanced-loader fixes ([#4201](https://github.com/SasView/sasview/pull/4201), [#4220](https://github.com/SasView/sasview/pull/4220), [#4227](https://github.com/SasView/sasview/pull/4227), [#4229](https://github.com/SasView/sasview/pull/4229), [#4198](https://github.com/SasView/sasview/pull/4198))
           - sasdata importer work: [#249](https://github.com/SasView/sasdata/pull/249), [#255](https://github.com/SasView/sasdata/pull/255), [#256](https://github.com/SasView/sasdata/pull/256), [#258](https://github.com/SasView/sasdata/pull/258), [#260](https://github.com/SasView/sasdata/pull/260), [#262](https://github.com/SasView/sasdata/pull/262), [#264](https://github.com/SasView/sasdata/pull/264), [#266](https://github.com/SasView/sasdata/pull/266); also [#228](https://github.com/SasView/sasdata/pull/228) endianness (merged 3 Nov)
+        - Diffraction, magnetic and Pol beam
+          - Many working groups discussions over zoom
+          - Basic plan of attack agreed
       - sasmodels rework (refactoring / marketplace vs core) [Wiki page](https://github.com/SasView/sasview/wiki/DevNotes_ModelsWG)
         - Merged around camp: [#743](https://github.com/SasView/sasmodels/pull/743) peak_voigt model, [#754](https://github.com/SasView/sasmodels/pull/754) UTF-8 encoding, [#784](https://github.com/SasView/sasmodels/pull/784) Guinier–Porod docs, [#785](https://github.com/SasView/sasmodels/pull/785) unified power Rg docs, [#794](https://github.com/SasView/sasmodels/pull/794) Fixes SasModels build. A number of new model and documentation PRs are still open (see PRs below).
       - other
-        - Also merged: sasview [#4097](https://github.com/SasView/sasview/pull/4097) UTF-8 encoding, [#4184](https://github.com/SasView/sasview/pull/4184) restrict parameter range to physical limits, [#4189](https://github.com/SasView/sasview/pull/4189) Q resolution estimator docs, [#4221](https://github.com/SasView/sasview/pull/4221) size distribution property decorator, [#4176](https://github.com/SasView/sasview/pull/4176) add Jan Skov as contributor, plus CI/test housekeeping ([#4182](https://github.com/SasView/sasview/pull/4182), [#4183](https://github.com/SasView/sasview/pull/4183), [#4197](https://github.com/SasView/sasview/pull/4197), [#4222](https://github.com/SasView/sasview/pull/4222)). Activity also landed in sibling repos during camp (IQuana, SincCity, sassafras); [TBD] whether to summarise here.
-  - Summary of plenary discussions
+        - Also merged: sasview [#4097](https://github.com/SasView/sasview/pull/4097) UTF-8 encoding, [#4184](https://github.com/SasView/sasview/pull/4184) restrict parameter range to physical limits for mumag, [#4189](https://github.com/SasView/sasview/pull/4189) Q resolution estimator docs, [#4221](https://github.com/SasView/sasview/pull/4221) size distribution property decorator, [#4176](https://github.com/SasView/sasview/pull/4176) add Jan Skov as contributor, plus CI/test housekeeping ([#4182](https://github.com/SasView/sasview/pull/4182), [#4183](https://github.com/SasView/sasview/pull/4183), [#4197](https://github.com/SasView/sasview/pull/4197), [#4222](https://github.com/SasView/sasview/pull/4222)).
+  - Plenary discussions
     - [How to enable AI development while mitigating risks: tools and guardrails]
 (https://github.com/SasView/sasview/wiki/ContributorCampXV_AI4DevDiscussion)
       - Current conclusion: every PR is the responsibility of the person submitting regardless of how it was generated. In other words the human takes full responsibility
       - Add a statement/question on PR template (still in discussion)
       - Should this be an ADR?
     - [How should SasView respond to the evolving use of AI in data analysis](https://github.com/SasView/sasview/wiki/ContributorCampXV_AI4UsersDiscussion)
+      - Current conclusion: watch but nothing to do yet.
     - [Roadmap Strategy (replacing 5 year update discussion)](https://github.com/SasView/sasview/wiki/ContributorCampXV_RoadmapDiscussion)
+      - what's missing, pain points and priorities.
     - Perspectives and Tools and how to support new contributions quickly. - No formal meeting
 
 ***
@@ -51,8 +57,8 @@
     - Code freeze: Friday 9th October
     - RC1 tagged 12th October (technical-meeting notes; installers were missing because Windows signing had expired)
     - RC2 released Oct. 19: https://github.com/SasView/sasview/releases/tag/v6.2.1rc2 (published assets currently include the wheel only)
-    - A git tag `v6.2.1` exists, but there is **no published GitHub Release** for 6.2.1. The latest published full release remains [v6.2.0](https://github.com/SasView/sasview/releases/tag/v6.2.0) (30 July 2026). Status of the `v6.2.1` tag / whether a release is about to be published: [TBD]
-    - Final release: TBD
+    - Due to technical difficulties - starting with a serious bug in a dependency, a git tag `v6.2.1` exists, but there is **no published GitHub Release** for 6.2.1. The latest published full release remains [v6.2.0](https://github.com/SasView/sasview/releases/tag/v6.2.0) (30 July 2026).
+    - Current status of final release (Paul Sharp)
   - Windows signing: [#4160](https://github.com/SasView/sasview/issues/4160) is still open. Last GitHub comment (20 Oct, @rozyczko) said the certificate was still being acquired and should be ready by the end of the following week. The 30 Oct technical meeting recorded “Certificate renewed!” and that secrets were to be updated in the repositories during or before camp. Current status of signing and secrets: [TBD]
   - Dependency-pin issues discussed before camp were described on the existing 17 Nov wiki draft as “seemingly resolved” — confirm with Paul Sharp. [TBD]
   - 6.2.0 documentation issue for installing on ubuntu. Installed from github with pyinstaller.
@@ -66,8 +72,6 @@
   - September 2027
   - Talk/presentation and user meeting area (instead of a booth); possible collaboration with CCP-SAS/SHAPESPYRE — room was reported as confirmed on 20 Oct. Any further updates? [TBD]
 
-- Improving/adding to Developer documentation beyond docstrings (James) (carry-over from 20 Oct)
-  - James adding rst files for top-level overviews. Status? [TBD]
 
 ***
 
