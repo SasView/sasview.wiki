@@ -21,7 +21,7 @@
     - new ESS SasView tools moved into SasView ecosystem ((IQuana, SincCity, sassafras))
     - quite a few interesting/useful posters
     - Many PRs still need reviewing (more below)
-    -
+    - Lots of bigger projects with a strong start
   - Work Organization: Two major working groups plus other ad hoc items (individual projects, release automation, bug/maintenance fixes, etc.)
     - Work accomplished:
       - infrastructure refactor and Diffraction perspective
