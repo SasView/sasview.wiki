@@ -25,6 +25,11 @@
   - Work Organization: Two major working groups plus other ad hoc items (individual projects, release automation, bug/maintenance fixes, etc.)
     - Work accomplished:
       - infrastructure refactor and Diffraction perspective
+        - 2.5 perspectives integrated and working with new data structure
+        - Loaders loading all but 4 data types correctly
+        - Data explorer mostly working with new features indicating drag and drop
+        - Plotting now integrated to data refactor
+        - Exporters mostly done
         - GitHub merges around camp include, among others:
           - Plotting / perspectives: [#4151](https://github.com/SasView/sasview/pull/4151) plotting refactor integration, [#4166](https://github.com/SasView/sasview/pull/4166) Plotting Refactor Refactor, [#4164](https://github.com/SasView/sasview/pull/4164) inversion perspective integration, [#4186](https://github.com/SasView/sasview/pull/4186) add close button, [#4203](https://github.com/SasView/sasview/pull/4203) Esc closes perspectives, [#4232](https://github.com/SasView/sasview/pull/4232) Invariant error fix
           - Data explorer / loaders: [#4174](https://github.com/SasView/sasview/pull/4174) apply data IO changes, [#4212](https://github.com/SasView/sasview/pull/4212) apply new importer classes, [#4210](https://github.com/SasView/sasview/pull/4210) restore missing SasData import, [#4213](https://github.com/SasView/sasview/pull/4213) axes labels and units in data explorer plot, plus several ASCII advanced-loader fixes ([#4201](https://github.com/SasView/sasview/pull/4201), [#4220](https://github.com/SasView/sasview/pull/4220), [#4227](https://github.com/SasView/sasview/pull/4227), [#4229](https://github.com/SasView/sasview/pull/4229), [#4198](https://github.com/SasView/sasview/pull/4198))
