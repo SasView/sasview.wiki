@@ -25,7 +25,7 @@
   - Work Organization: Two major working groups plus other ad hoc items (individual projects, release automation, bug/maintenance fixes, etc.)
     - Work accomplished:
       - infrastructure refactor and Diffraction perspective
-        - 2.5 perspectives integrated and working with new data structure
+        - 2.5 perspectives integrated and working with new data structure (mumag, Pr + invariant being worked on)
         - Loaders loading all but 4 data types correctly
         - Data explorer mostly working with new features indicating drag and drop
         - Plotting now integrated to data refactor
