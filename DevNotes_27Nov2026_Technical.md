@@ -28,15 +28,6 @@
   * We are rapidly approaching the point where we will need to invest considerable time in an extensive refactor of our CI. In particular, we should look to make use of Actions in the github marketplace to replace jobs we are doing manually.
   * Does anyone want to look at this?
 
-**Refactor Hackathon IV**
-  
-* Scheduled for December 7th-9th
-* Daily check ins at 9am EST, 2pm GMT, 3pm CEST
-* Two big discussion topics:
-  * How to better manage the increasingly unwieldy refactoring branches, particularly as work is now being added to both SasData and SasView, with both repos also receiving updates to their main branches.
-  * Clarifying the role of the `SasData`, `SasMeasurement`, and `SasDerivedMeasurement` data objects, and how they will be implemented in both SasView and SasData.
-* Intention is for Refactor Hackathon V to take place in February 2027.
-
 **Version 6.2.1 Release**
 * A new [release candidate](https://github.com/SasView/sasview/releases/tag/v6.2.1rc3) is now available
   * Note that installers will be added at a later date (hopefully next week).
@@ -47,6 +38,15 @@
   * There are no installers for Release Candidate 1 or 2.
 * Signing Certificate renewed! Likely a one-off issue due to changes in purchasing. Future updates are likely to be seamless.
   * Secrets were updated in the repositories during the contributor camp, still need to verify they work properly.
+
+**Refactor Hackathon IV**
+  
+* Scheduled for December 7th-9th
+* Daily check ins at 9am EST, 2pm GMT, 3pm CEST
+* Two big discussion topics:
+  * How to better manage the increasingly unwieldy refactoring branches, particularly as work is now being added to both SasData and SasView, with both repos also receiving updates to their main branches.
+  * Clarifying the role of the `SasData`, `SasMeasurement`, and `SasDerivedMeasurement` data objects, and how they will be implemented in both SasView and SasData.
+* Intention is for Refactor Hackathon V to take place in February 2027.
 
 **Vulnerability Checks**
 * Review [NIST vulnerabilities list](https://nvd.nist.gov/vuln) and potential impacts on SasView.
