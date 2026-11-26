@@ -2,12 +2,16 @@
 
 **Contributor Camp Review**
 * PRs that need review - **These PRs should be updated to incorporate the CI fixes done at the camp:**
-  * [#4180](https://github.com/SasView/sasview/pull/4180) Add AI usage questions to the pull request template - Feedback very welcome here!
-  * [#4205](https://github.com/SasView/sasview/pull/4205) parameter slider - alternative version (#2091) - discussion between this and [#3790](https://github.com/SasView/sasview/pull/3790).
-  * [#4206](https://github.com/SasView/sasview/pull/4206) Remove pluginmodel.py - should be merged after update.
+  * [#4180](https://github.com/SasView/sasview/pull/4180) Add AI usage questions to the pull request template
+    * Feedback very welcome here!
+  * [#4205](https://github.com/SasView/sasview/pull/4205) parameter slider - alternative version (#2091)
+    * Discussion between this and [#3790](https://github.com/SasView/sasview/pull/3790).
+  * [#4206](https://github.com/SasView/sasview/pull/4206) Remove pluginmodel.py
+    * Should be merged after update.
   * [#4207](https://github.com/SasView/sasview/pull/4207) 2735 polydisperse constraints in projects
   * [#4225](https://github.com/SasView/sasview/pull/4225) 4223 data operation tool
-  * [#4233](https://github.com/SasView/sasview/pull/4233) refactored calculators so they all are plugin-like, based on a common baseclass - still marked as draft.
+  * [#4233](https://github.com/SasView/sasview/pull/4233) refactored calculators so they all are plugin-like, based on a common baseclass
+    * Still marked as draft.
 
 * AI Discussion
   * Use of AI within SasView was discussed at length at the camp, any further thoughts?
