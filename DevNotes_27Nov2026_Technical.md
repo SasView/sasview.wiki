@@ -17,6 +17,11 @@
   * Use of AI within SasView was discussed at length at the camp, any further thoughts?
   * Do we need an AI policy for SasView?
     * Can we take inspiration from the Mantid [AI policy](https://github.com/mantidproject/mantid/blob/main/AI_POLICY.md) and [AGENTS.md](https://github.com/mantidproject/mantid/blob/main/AGENTS.md)
+    * How can a developer tell that code does not breach copyright?
+    * Higher-quality LLMs do take account of licences for linking modules - e.g. Claude noticed a licence mismatch - maybe make this explicit ourselves.
+    * Want to push this soon given the rise of AI in software.
+    * Need to make sure PRs remain a sensible size, so high-quality reviews are possible - check existing SasView guidance.
+    * Can we include existing developer guidance from the wiki?
 
 * CI Discussion
   * A **very** lot of time was taken up both at the contributor camp and since in trying to fix our CI.
@@ -29,6 +34,7 @@
     * Skipped/xfailed tests are not reviewed - I was able to re-enable some now passing tests.
     * The code to use pinned dependencies for release branches did not work properly.
   * It is still the case that wheels are built for SasData and SasModels that can are discarded if a particular version of either library is specified.
+    * Do we still need to build the separate wheels?
   * We are rapidly approaching the point where we will need to invest considerable time in an extensive refactor of our CI. In particular, we should look to make use of Actions in the github marketplace to replace jobs we are doing manually.
   * Does anyone want to look at this?
 
@@ -54,5 +60,6 @@
 
 **Vulnerability Checks**
 * Review [NIST vulnerabilities list](https://nvd.nist.gov/vuln) and potential impacts on SasView.
+  * Is there an RSS feed for this?
 
 **AOB?**
