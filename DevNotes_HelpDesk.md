@@ -14,7 +14,10 @@ Current Roster
 
 | Month | Primary | Secondary |
 | ----- | ------- | --------- | 
-| January, 2027 | Paul Grosskopf |  |
+| April, 2027 |  |  |
+| March, 2027 |  |  |
+| February, 2027 | Paul Sharp |  |
+| January, 2027 | Paul Grosskopf | Paul Sharp |
 | December, 2026 | Yun Liu | Paul Grosskopf |
 | November, 2026 | Paul Butler | Yun Liu |
 | October, 2026 | Marianne Imperor-Clerc | Paul Butler |
