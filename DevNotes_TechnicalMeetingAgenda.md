@@ -1,4 +1,5 @@
 ## Technical Meeting Agenda Minutes
+* [December 11, 2026](https://github.com/SasView/sasview/wiki/DevNotes_11Dec2026_Technical)
 * [November 27, 2026](https://github.com/SasView/sasview/wiki/DevNotes_27Nov2026_Technical)
 * [October 30, 2026](https://github.com/SasView/sasview/wiki/DevNotes_30Oct2026_Technical)
 * [October 16, 2026](https://github.com/SasView/sasview/wiki/DevNotes_16Oct2026_Technical)
