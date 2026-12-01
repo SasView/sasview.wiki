@@ -1,0 +1,38 @@
+- AI Discussion - James Crake-Merani
+  - Do we need an AI policy for SasView?
+    - Can we take inspiration from the Mantid [AI policy](https://github.com/mantidproject/mantid/blob/main/AI_POLICY.md) and [AGENTS.md](https://github.com/mantidproject/mantid/blob/main/AGENTS.md)
+    - How can a developer tell that code does not breach copyright?
+    - Higher-quality LLMs do take account of licences for linking modules - e.g. Claude noticed a licence mismatch - maybe make this explicit ourselves.
+    - Want to push this soon given the rise of AI in software.
+    - Need to make sure PRs remain a sensible size, so high-quality reviews are possible - check existing SasView guidance.
+    - Can we include existing developer guidance from the wiki?
+  - The Mantid policy has some good broad ideas, but is perhaps too specific in places. We will collate and examine alternative policies in the technical meeting on 11th December.
+
+- Managing refactor branches: to cherry-pick, merge, or rebase? Squash-merge or merge PRs?
+  - Keeping the refactor branches up-to-date with the default branches is difficult. Force-pushes are blocked from the default and refactor_24 branches for now. Limits rebase options
+  - How was the Qt refactor managed? Piotr/Wojtek?
+  - https://www.atlassian.com/git/tutorials/merging-vs-rebasing
+  - Cherry-pick:
+    - Pros:
+      - Cleaner commit history that matches the changes from another branch, but not the exact history
+    - Cons:
+      - Large number of commits make it harder to manage
+  - Merge:
+    - Pros:
+      - Easiest to perform and manage
+      - No force-pushing required
+    - Cons:
+      - Each merge creates a single, extra commit in the history which is propagated through other branches
+  - Rebase:
+    - Pros:
+      - Cleanest commit history (all commits from the base branch are the original commits)
+    - Cons:
+      - Changes the commit history for the rebased branch by moving commits in time and creating 
+
+- [Refactoring Project Hackathon IV](https://github.com/SasView/sasview/wiki/RefactorHackathon%E2%80%902026%E2%80%90IV) set for Dec. 7th-9th
+  - Daily check ins at 9am EST, 2pm GMT, 3pm CET via the usual Zoom link.
+  - Two big discussion topics:
+    - How to better manage the increasingly unwieldy refactoring branches, particularly as work is now being added to both SasData and SasView, with both repos also receiving updates to their main branches.
+    - Clarifying the role of the `SasData`, `SasMeasurement`, and `SasDerivedMeasurement` data objects, and how they will be implemented in both SasView and SasData.
+  - Also planning on leftover work from Contributor Camp.
+  - Kristian's work
