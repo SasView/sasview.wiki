@@ -56,6 +56,7 @@
   - It is still the case that wheels are built for SasData and SasModels that can are discarded if a particular version of either library is specified.
     - Do we still need to build the separate wheels?
   - The refactor branch CI is also still broken.
+    - I have a rebase that solves the CI issues, but now exposes failing GUI tests. I am currently unable to force push the rebased branch - have permissions been changed recently?
   - We are rapidly approaching the point where we will need to invest considerable time in an extensive refactor of our CI. In particular, we should look to make use of Actions in the github marketplace to replace jobs we are doing manually.
   - Does anyone want to look at this?
 
