@@ -69,6 +69,7 @@
     - For now, we will look at cherry-picking CI fixes.
   - We are rapidly approaching the point where we will need to invest considerable time in an extensive refactor of our CI. In particular, we should look to make use of Actions in the github marketplace to replace jobs we are doing manually.
   - Does anyone want to look at this?
+  - Please remember the [SasView golden rule](https://github.com/SasView/sasview/wiki/DevNotes_DevGuide_CodingRules#Golden-Rule). If the CI is broken and you cannot fix it, reach out to another developer for assistance.
 
 - Noting both for the refactoring project and CI that we tend to merge commits from PRs directly, resulting in a large number of commits being added to both main/master and refactoring branches. However, our [developer guides](https://github.com/SasView/sasview/wiki/DevNotes_DevGuide_CodingRules#GIT) recommend squashing the commits from pull requests into one when merging.
   - Taking a squash approach may help prevent the problems we have in these areas. Can we apply this approach to past PRs?
