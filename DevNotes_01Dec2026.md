@@ -5,12 +5,18 @@
     - How to better manage the increasingly unwieldy refactoring branches, particularly as work is now being added to both SasData and SasView, with both repos also receiving updates to their main branches.
     - Clarifying the role of the `SasData`, `SasMeasurement`, and `SasDerivedMeasurement` data objects, and how they will be implemented in both SasView and SasData.
   - Also planning on leftover work from Contributor Camp.
+  - Kristian's work
 - Any SASBDB integration project updates? (Wojciech)
   - [#4077](https://github.com/SasView/sasview/pull/4077) SASBDB export core library — still open; last review is comments from Jeff (26 Oct) suggesting most of this should live in `sascalc` rather than `qtgui`. Drafts still open: [#4078](https://github.com/SasView/sasview/pull/4078) export dialog/Tools menu, [#4079](https://github.com/SasView/sasview/pull/4079) fitting auto-fill + CorMap
 - [Generic Scattering Calculator](https://github.com/SasView/sasview/wiki/DevNotes_GSC_WG) redesign working group (Wojciech)
-  - Targeting a focused hackathon in 2027
+  - Targeting a focused hackathon in 2027 - Mikhail Lund 
+  - Engaging with Piotr on SincCity
 - Contributor Camp XVI — Soleil proposal: decision expected 27 November 2026; target early Nov 2027. Planning a user tutorial day prior to the meeting.
+  - We have a yes! Week of Nov. 8th
+  - Training/introductions on Nov. 8th, camp proper starts on Nov. 9th
+  - Visit to SAXS beamline
 - Contributor Camp XVII — Fall 2028; Discuss options - Aarhus University, ISIS, ILL/ESRF, others [TBD]
+  - Explore idea of Aarhus with Jan Skov Petersen first.
 
 ## Discussions
 - 6.2.1 Release - Paul Sharp
@@ -27,6 +33,7 @@
   - Because of this, dependency pins were updated, and CI fixes were also included.
   - Signing Certificate renewed! Likely a one-off issue due to changes in purchasing. Future updates are likely to be seamless.
     - Secrets were updated in the repositories during the contributor camp, still need to verify they work properly.
+    - Still have Windows installer not properly signed.
 
 - SAS2027 - September 2027
   - User meeting area in collaboration with CCP-SAS/SHAPESPYRE
@@ -42,6 +49,7 @@
     - Want to push this soon given the rise of AI in software.
     - Need to make sure PRs remain a sensible size, so high-quality reviews are possible - check existing SasView guidance.
     - Can we include existing developer guidance from the wiki?
+  - The Mantid policy has some good broad ideas, but is perhaps too specific in places. We will collate and examine alternative policies in the technical meeting on 11th December.
 
 - CI Discussion
   - A **very** lot of time was taken up both at the contributor camp and since in trying to fix our CI.
@@ -57,6 +65,8 @@
     - Do we still need to build the separate wheels?
   - The refactor branch CI is also still broken.
     - I have a rebase that solves the CI issues, but now exposes failing GUI tests. I am currently unable to force push the rebased branch - have permissions been changed recently?
+    - This is due to changes made during the contributor camp as part of discussions about rebase vs merge. These points will be further examined in the technical meeting on 11th December.
+    - For now, we will look at cherry-picking CI fixes.
   - We are rapidly approaching the point where we will need to invest considerable time in an extensive refactor of our CI. In particular, we should look to make use of Actions in the github marketplace to replace jobs we are doing manually.
   - Does anyone want to look at this?
 
@@ -97,7 +107,8 @@ CI / developer tooling
 
 ### [sasmodels](https://github.com/SasView/sasmodels/pulls): 26 open, 5 in draft
 
-Github user [@CAOShurong](https://github.com/CAOShurong) has submitted seven PRs to SasModels that should be discussed in detail.
+- Github user [@CAOShurong](https://github.com/CAOShurong) has submitted seven PRs to SasModels that should be discussed in detail.
+  - The PRs will be examined further, we will hold off on running CI and merging until we have a better handle on the nature of the contributions.
 
 New Models:
   - [#792](https://github.com/SasView/sasmodels/pull/792) Core shell bifrustum model
