@@ -11,6 +11,8 @@
 - Managing refactor branches: to cherry-pick, merge, or rebase? Squash-merge or merge PRs?
   - Keeping the refactor branches up-to-date with the default branches is difficult. Force-pushes are blocked from the default and refactor_24 branches for now. Limits rebase options
   - How was the Qt refactor managed? Piotr/Wojtek?
+    - Parallel PRs for different branches to ensure ESS_GUI branch was never behind
+      - example: [#1370](https://github.com/SasView/sasview/pull/1370) and [#1384](https://github.com/SasView/sasview/pull/1384)
   - https://www.atlassian.com/git/tutorials/merging-vs-rebasing
   - Cherry-pick:
     - Pros:
