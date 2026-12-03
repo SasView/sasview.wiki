@@ -17,8 +17,8 @@ Current Roster
 | July, 2027 |  |  |
 | June, 2027 |  |  |
 | May, 2027 |  |  |
-| April, 2027 |  |  |
-| March, 2027 | Jeff Krzywon |  |
+| April, 2027 | Marianne Imperor-Clerc |  |
+| March, 2027 | Jeff Krzywon | Marianne Imperor-Clerc |
 | February, 2027 | Paul Sharp | Jeff Krzywon |
 | January, 2027 | Paul Grosskopf | Paul Sharp |
 | December, 2026 | Yun Liu | Paul Grosskopf |
