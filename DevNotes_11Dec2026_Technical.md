@@ -38,3 +38,5 @@
     - Clarifying the role of the `SasData`, `SasMeasurement`, and `SasDerivedMeasurement` data objects, and how they will be implemented in both SasView and SasData.
   - Also planning on leftover work from Contributor Camp.
   - Kristian's work
+
+- MacOS GitHub runner limitations
