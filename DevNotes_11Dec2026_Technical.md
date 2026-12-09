@@ -40,3 +40,5 @@
   - Kristian's work
 
 - MacOS GitHub runner limitations
+  - Might need to minimize the number of runners for PRs
+  - Currently only test against one python version on push
