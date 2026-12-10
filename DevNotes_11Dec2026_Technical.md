@@ -3,10 +3,13 @@ Announcements
 - James with us through March
 - Summer student projects - start thinking about projects and applying
 - Refactor Hackathon V - planning for late February
+- Last technical meeting for 2026 - next meeting January 7, 2027
+- Fortnightly meeting on December 15 will be last for 2026 - restart January 12, 2027
 
 AI Discussion
 =============
-  - Do we need an AI policy for SasView?
+  - Started from a discussion during the last Contributor Camp and led to https://github.com/SasView/sasview/pull/4180
+  - What should our AI policy for SasView be?
     - Can we take inspiration from the Mantid [AI policy](https://github.com/mantidproject/mantid/blob/main/AI_POLICY.md) and [AGENTS.md](https://github.com/mantidproject/mantid/blob/main/AGENTS.md)
     - How can a developer tell that code does not breach copyright?
     - Higher-quality LLMs do take account of licences for linking modules - e.g. Claude noticed a licence mismatch - maybe make this explicit ourselves.
