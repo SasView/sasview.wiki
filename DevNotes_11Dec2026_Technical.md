@@ -32,7 +32,7 @@ Release Cycle
 =============
 
 - 6.2.1
-  - Released today
+  - Released today - https://github.com/SasView/sasview/releases/tag/v6.2.1
 - 6.3.0
   - March 2027-ish
   - Potential New Features:
