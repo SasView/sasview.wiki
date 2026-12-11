@@ -1,6 +1,6 @@
 Announcements
 ==============
-- James with us through March
+- James with us until March-ish
 - Summer student projects - start thinking about projects and applying
 - Refactor Hackathon V - planning for late February
 - Last technical meeting for 2026 - next meeting January 7, 2027
@@ -17,6 +17,31 @@ AI Discussion
     - Need to make sure PRs remain a sensible size, so high-quality reviews are possible - check existing SasView guidance.
     - Can we include existing developer guidance from the wiki?
   - The Mantid policy has some good broad ideas, but is perhaps too specific in places. We will collate and examine alternative policies in the technical meeting on 11th December.
+  - Today's focus: AI policy
+    - Common themes:
+      - Protections without limiting contributions
+      - A person behind the contribution whom understands the contribution. Not 'The AI told me to'
+    - What is the problem we are trying to solve and how does an AI policy solve it?
+      - A set of standards about what is acceptable and what is not. No unwritten rules
+    - What can we enforce without limiting our community?
+      - Tools used are your own, but you are responsible for the contribution. - Paul B. - KISS
+      - Outside contributors that may be AI agents? Treat like all other PRs. Accept useful contributions regardless of the source.
+    - A lot of new AI-driven contributions already. Not only from outside contributors. (The call is coming from inside the house!)
+    - Easier to say what we don't allow than what we do allow.
+      - The following are not allowed (as suggested by Wojtek) - for simplicity:
+        - Fully autonomous submissions. An AI agent may not open issues, post comments, or submit pull requests on its own.
+        - Unreviewed submissions. Do not submit AI-generated code, text, or review suggestions that you have not checked or cannot explain.
+        - Misleading attribution. Do not present substantial AI-generated work as entirely your own, list an AI tool as a co-author, or let it sign off on a commit.
+        - Copyright violations. Do not submit AI-generated material that you do not have the right to contribute.
+    - Facility-driven conversations may drive this
+    - pydantic: https://pydantic.dev/docs/validation/latest/get-started/contributing/#ai-policy - 'We reserve the right to close any PR without reason at our discretion'
+    - Only one PR for new contributors - Limits new contributions, but __"This policy is set to avoid unnecessary burden on repository maintainers."__ (from mantidimaging) Maybe keep the language but not the 1 PR policy.
+    - Agents opening PRs/issues/comments is different than AI helping summarize changes/issues
+    - Mantid policy: Reviewed every line - How can we enforce this? Previously, an implication that a human wrote the code, now that isn't true. Dealing with AI generated code that the first human never looked at it. __May make the review more difficult.__
+      - How detailed does the human review need to be?
+    - Any policy will be under continuous review and the policy may change in the future. Dynamic area
+    - AI reviews - speeds up initial review, but may allow a quick rejection/list of suggestions
+    - Get something out now - Submitter is responsible for any submission.
 
 [Refactoring Project Hackathon IV](https://github.com/SasView/sasview/wiki/RefactorHackathon%E2%80%902026%E2%80%90IV) from Dec. 7th-9th recap
 =============
@@ -45,6 +70,10 @@ Release Cycle
   - Will we have a v6.4.0? Depends on our branch management scheme and where we are with the refactor project
 - 7.0.0alpha1
   - As soon as the fitting perspective is functional using the new data objects
+  - Merge sasdata refactor branch into master ASAP
+  - Any new feature should use the refactored data objects, not the old objects
+  - Deprecation warning to old objects/features
+  - sasdata 1.0.0alpha1 release sooner rather than later (Dec. 2026)
 - 7.0.0 (final)
   - ¯\\_(ツ)_/¯ (late 2027...?)
 
@@ -80,3 +109,6 @@ MacOS GitHub runner limitations
 ===============================
   - Need to minimize the number of runners for PRs - failed builds because GitHub doesn't have enough resources
   - Currently only test against one python version on push, but pull request builds test against 4 versions, plus build, plus test the build (6 macOS runners total)
+  - Use our own runner? Would need our own Mac available - one at ISIS that may be available (James to check) - ESS has a Mac runner for this purpose.
+    - Same yaml file, but specify the github runner in the repo settings. Runner needs to access GitHub (one-directional for security purposes)
+    - James to look into the STFC-side and reach out to Piotr if unable to
