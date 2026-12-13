@@ -1,0 +1,105 @@
+## General updates (roundtable)
+- Refactoring Project update and next Hackathon
+- Any SASBDB integration project updates? (Wojciech)
+  - [#4077](https://github.com/SasView/sasview/pull/4077) SASBDB export core library — still open; last review is comments from Jeff (26 Oct) suggesting most of this should live in `sascalc` rather than `qtgui`. Drafts still open: [#4078](https://github.com/SasView/sasview/pull/4078) export dialog/Tools menu, [#4079](https://github.com/SasView/sasview/pull/4079) fitting auto-fill + CorMap
+- [Generic Scattering Calculator](https://github.com/SasView/sasview/wiki/DevNotes_GSC_WG) redesign working group (Wojciech)
+  - May have to go on back burner for a while
+  - Still targeting a focused hackathon in 2027 with Mikhail Lund's project if possible 
+  - Engaging with Piotr on SincCity
+- Contributor Camp XVI — Soleil week of Nov 9-15, 2027
+  - Training/introductions on Nov. 8th, camp proper starts on Nov. 9th
+  - Visit to SAXS beamline
+- Contributor Camp XVII — Fall 2028; current options under discussion: Aarhus University, ISIS, and ILL/ESRF
+  - Paul Butler to start reaching out to ISIS and Jan Skov in mid January to gather information and better understands
+
+## Discussions
+- 6.2.1 Release - Paul Sharp
+  - Release is out: Are the installers there?
+  - Any issues noted yet?
+  - Do we need an announcement?
+- 6.3.0 planning/aspriration - Paul Sharp/Jeff Krzywon
+- SAS2027 - September 2027
+  - User meeting area in collaboration with CCP-SAS/SHAPESPYRE
+  - Will need to flesh out plan early in the new year
+- Refactoring branches and sasview 7.x vs 6.x
+  - Proposal:
+    - each repo has an independent release cycle (mostly true already) and follows strict semantic versioning
+    - sasdata refactor does not yet remove anything so plan to merge it into main soonish
+      - All new features added to sasview or sasmodels should use the refactored sasdata not the legacy sasdata calls?
+  - Questions:
+    - How do we announce deprecation of old sasdata calls?
+    - How do we handle the plotting refactor (sasview refactor)
+- Identifying maintenance vs feature work and ISIS tags
+- AI Discussion continued
+  - Basic: Human is responsible for whatever they submit regardless of how generated
+    - How much explanation of what that means to us should be codified?
+    - How much beyond that should we add and codify
+  - Things to keep in mind:
+    - What is the goal (minimize burden on reviewing? other?)
+    - What can we enforce (I.e. actually makes a difference)
+    - Balancing raising the barrier to entry against drowning in bad code to review.
+
+## PRs
+We are collecting a rather large body of Pull Requests that need addressing. Given all the holidays and end of year leave these will probably not be fully addressed till the New Year, but finishing off the contributor camp PR at least should be a very high priority. particularly with the hope for a 6.3 release in March/April 2027!
+
+- **These PRs should be updated to incorporate the CI fixes done at the camp**
+
+### [sasview](https://github.com/SasView/sasview/pulls): 32 open, 13 in draft
+
+Bug fixes and feature upgrades
+  - [#4077](https://github.com/SasView/sasview/pull/4077) SASBDB export core library — still open; [@krzywon](https://github.com/krzywon) comments 26 Oct (should live in `sascalc` not `qtgui`); drafts [#4078](https://github.com/SasView/sasview/pull/4078), [#4079](https://github.com/SasView/sasview/pull/4079)
+  - [#4180](https://github.com/SasView/sasview/pull/4180) Add AI usage questions to the pull request template - Feedback very welcome here!
+  - [#4188](https://github.com/SasView/sasview/pull/4188) 2494: advanced 2D display control
+  - [#4205](https://github.com/SasView/sasview/pull/4205) parameter slider - alternative version (#2091) (related older PR: [#3790](https://github.com/SasView/sasview/pull/3790))
+  - [#4206](https://github.com/SasView/sasview/pull/4206) Remove pluginmodel.py - [@krzywon](https://github.com/krzywon) please update this PR so it can be merged.
+  - [#4207](https://github.com/SasView/sasview/pull/4207) 2735 polydisperse constraints in projects
+  - [#4225](https://github.com/SasView/sasview/pull/4225) 4223 data operation tool
+  - [#4235](https://github.com/SasView/sasview/pull/4235) Parse typed values in double precision
+  - [#4236](https://github.com/SasView/sasview/pull/4236) Numerical baseline tests for the fit page calculation (1 of 3 for #4216)
+
+Refactor changes
+  - [#4157](https://github.com/SasView/sasview/pull/4157) Perspective Creation Tutorial and Data Manager documentation
+  - [#4192](https://github.com/SasView/sasview/pull/4192) Add "load data" row to the DataExplorer
+  - [#4195](https://github.com/SasView/sasview/pull/4195) Restore the central send button - approved, but stacked on [#4192](https://github.com/SasView/sasview/pull/4192)
+  - [#4243](https://github.com/SasView/sasview/pull/4243) Remove the mouse button signal argument
+  - [#4249](https://github.com/SasView/sasview/pull/4249) Remove separate theory class
+  - Draft: [#4199](https://github.com/SasView/sasview/pull/4199) Add filtering logic to the DataExplorer
+  - Draft: [#4233](https://github.com/SasView/sasview/pull/4233) refactored calculators so they all are plugin-like
+  - Long-running draft: [#3006](https://github.com/SasView/sasview/pull/3006) Refactoring Branch
+
+CI / developer tooling
+  - [#3842](https://github.com/SasView/sasview/pull/3842) Add pixi configuration — Technical group to review (camp project); quiet since August
+  - [#3932](https://github.com/SasView/sasview/pull/3932) Attach binaries to release page on tag — still needs review (quiet since May) - [@ps1401](https://github.com/ps1401) to review after 6.2.1 release
+  - [#4099](https://github.com/SasView/sasview/pull/4099) Allow pytest on an editable install — follow-up after #3974 merge; status of errors? (carry-over; last update 31 Aug)
+
+### [sasmodels](https://github.com/SasView/sasmodels/pulls): 26 open, 5 in draft
+
+- Github user [@CAOShurong](https://github.com/CAOShurong) has submitted seven PRs to SasModels that should be discussed in detail.
+  - The PRs will be examined further, we will hold off on running CI and merging until we have a better handle on the nature of the contributions.
+
+New Models:
+  - [#792](https://github.com/SasView/sasmodels/pull/792) Core shell bifrustum model
+  - [#790](https://github.com/SasView/sasmodels/pull/790) bifrustum model
+  - [#782](https://github.com/SasView/sasmodels/pull/782) Multi shell vesicle model
+
+Model Improvements:
+  - [#803](https://github.com/SasView/sasmodels/pull/803) Remove units from ratios in hollow prism models
+  - [#791](https://github.com/SasView/sasmodels/pull/791) Broad peak model exponent handling
+  - [#781](https://github.com/SasView/sasmodels/pull/781) Support for pure python 2D models
+
+Documentation Changes:
+  - [#783](https://github.com/SasView/sasmodels/pull/783) Updated Ellipsoid documentation
+  - [#779](https://github.com/SasView/sasmodels/pull/779) DAB scale factor units clarification
+  - [#778](https://github.com/SasView/sasmodels/pull/778) Clarifying documentation for volume fraction in hollow models
+  - [#777](https://github.com/SasView/sasmodels/pull/777) Star polymer model documentation clarification
+  - [#765](https://github.com/SasView/sasmodels/pull/765) View plugin model docs using sasmodels.compare
+
+Others:
+  - [#752](https://github.com/SasView/sasmodels/pull/752) TCCBox as an optional dependency — Reviewed by [@pkienzle](https://github.com/pkienzle) (carry-over; still open)
+  - [#764](https://github.com/SasView/sasmodels/pull/764) Adds gaussian quadrature points for adaptive integration for python - needs review (carry-over; last update 25 Sep)
+
+## Help desk staffing
+[https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk](https://github.com/SasView/sasview/wiki/DevNotes_HelpDesk)
+- Roster now runs through Dec 2026 - need secondary for February plus....
+
+## AOB
