@@ -31,7 +31,7 @@
     - How do we handle the plotting refactor (sasview refactor)
 - Identifying maintenance vs feature work and ISIS tags
 - AI Discussion continued
-  - Basic: Human is responsible for whatever they submit regardless of how generated
+  - Basic: Human is responsible for whatever they submit regardless of how generated: https://github.com/SasView/sasview/pull/4285
     - How much explanation of what that means to us should be codified?
     - How much beyond that should we add and codify
   - Things to keep in mind:
@@ -44,7 +44,7 @@ We are collecting a rather large body of Pull Requests that need addressing. Giv
 
 - **These PRs should be updated to incorporate the CI fixes done at the camp**
 
-### [sasview](https://github.com/SasView/sasview/pulls): 32 open, 13 in draft
+### [sasview](https://github.com/SasView/sasview/pulls): 36 open, 12 in draft
 
 Bug fixes and feature upgrades
   - [#4077](https://github.com/SasView/sasview/pull/4077) SASBDB export core library — still open; [@krzywon](https://github.com/krzywon) comments 26 Oct (should live in `sascalc` not `qtgui`); drafts [#4078](https://github.com/SasView/sasview/pull/4078), [#4079](https://github.com/SasView/sasview/pull/4079)
