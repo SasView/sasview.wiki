@@ -1,4 +1,5 @@
 ## General updates (roundtable)
+- LAST MEETING OF THE YEAR - next meeting: Jan 12, 2027
 - Refactoring Project update and next Hackathon
 - Any SASBDB integration project updates? (Wojciech)
   - [#4077](https://github.com/SasView/sasview/pull/4077) SASBDB export core library — still open; last review is comments from Jeff (26 Oct) suggesting most of this should live in `sascalc` rather than `qtgui`. Drafts still open: [#4078](https://github.com/SasView/sasview/pull/4078) export dialog/Tools menu, [#4079](https://github.com/SasView/sasview/pull/4079) fitting auto-fill + CorMap
@@ -9,6 +10,7 @@
 - Contributor Camp XVI — Soleil week of Nov 9-15, 2027
   - Training/introductions on Nov. 8th, camp proper starts on Nov. 9th
   - Visit to SAXS beamline
+  - Planning starts in the New Year
 - Contributor Camp XVII — Fall 2028; current options under discussion: Aarhus University, ISIS, and ILL/ESRF
   - Paul Butler to start reaching out to ISIS and Jan Skov in mid January to gather information and better understands
 
