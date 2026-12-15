@@ -1,12 +1,17 @@
 ## General updates (roundtable)
 - LAST MEETING OF THE YEAR - next meeting: Jan 12, 2027
 - Refactoring Project update and next Hackathon
+  - See branch management discussion below - this is becoming critical
+  - Hope to have the next hackathon late Feb or early March.
+  - Potentially aim for an alpha release shortly after the hackathon
 - Any SASBDB integration project updates? (Wojciech)
   - [#4077](https://github.com/SasView/sasview/pull/4077) SASBDB export core library — still open; last review is comments from Jeff (26 Oct) suggesting most of this should live in `sascalc` rather than `qtgui`. Drafts still open: [#4078](https://github.com/SasView/sasview/pull/4078) export dialog/Tools menu, [#4079](https://github.com/SasView/sasview/pull/4079) fitting auto-fill + CorMap
+  - This will be prioritized for a while, partly as it may be used in future funding requests
 - [Generic Scattering Calculator](https://github.com/SasView/sasview/wiki/DevNotes_GSC_WG) redesign working group (Wojciech)
   - May have to go on back burner for a while
-  - Still targeting a focused hackathon in 2027 with Mikhail Lund's project if possible 
+  - Still targeting a focused hackathon in 2027 with Mikhail Lund's project if possible. If not there are thoughts on moving forward anyway
   - Engaging with Piotr on SincCity
+  - NOTE: Any refactoring should co-ordinate with the data/plotting refactor project to minimize duplication of effort.
 - Contributor Camp XVI — Soleil week of Nov 9-15, 2027
   - Training/introductions on Nov. 8th, camp proper starts on Nov. 9th
   - Visit to SAXS beamline
@@ -16,13 +21,19 @@
 
 ## Discussions
 - 6.2.1 Release - Paul Sharp
-  - Release is out: Are the installers there?
+  - Release is out:
+    - installers are available
+    - PS to hit "publish" to Zenodo and, docs to website and update the latestversion.json on github.io
+    - JK to update website and add news item on website
   - Any issues noted yet?
   - Do we need an announcement?
 - 6.3.0 planning/aspriration - Paul Sharp/Jeff Krzywon
+  - Looking for a March 2027 release
+  - But first need to identify a release manager and then a code freeze date etc.
 - SAS2027 - September 2027
   - User meeting area in collaboration with CCP-SAS/SHAPESPYRE
   - Will need to flesh out plan early in the new year
+    - This would be a great opportunity to introduce 7.0 and get feedback
 - Refactoring branches and sasview 7.x vs 6.x
   - Proposal:
     - each repo has an independent release cycle (mostly true already) and follows strict semantic versioning
@@ -32,7 +43,7 @@
     - How do we announce deprecation of old sasdata calls?
     - How do we handle the plotting refactor (sasview refactor)
 - Identifying maintenance vs feature work and ISIS tags
-- AI Discussion continued
+- AI Discussion continued - agreed that this should be an ongoing discussion
   - Basic: Human is responsible for whatever they submit regardless of how generated: https://github.com/SasView/sasview/pull/4285
     - How much explanation of what that means to us should be codified?
     - How much beyond that should we add and codify
@@ -113,3 +124,5 @@ Others:
 - Roster now runs through April 2027 - need secondary for May plus.... THANKS
 
 ## AOB
+- Should we enforce 2 factor authentication at the organization level? or is that already enforces - a security measure
+- Should we start pruning out contributor accounts that have not contributed in "a long time" - a security measure
